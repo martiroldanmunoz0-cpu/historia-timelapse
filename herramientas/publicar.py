@@ -44,7 +44,7 @@ def descripcion(ep: dict, guion: Path | None = None, reg: dict | None = None) ->
         reg = {r["guion"]: r for r in json.loads(REG.read_text(encoding="utf-8"))}
     if rel and reg and rel in reg:
         partes = [f"▶ Full video: https://youtube.com/watch?v={reg[rel]['video_id']}", ""] + partes
-    partes += ["The Ledger of Ages: every monument, year by year. Recreation is illustrative (AI/3D); figures are estimates with sources below.", ""]
+    partes += ["The Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.", ""]
     caps = capitulos(guion) if guion and ep.get("tipo") == "largo" else []
     if caps:
         partes += ["Chapters:"] + caps + [""]

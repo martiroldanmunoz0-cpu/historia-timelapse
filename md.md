@@ -67,6 +67,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   `producir.yml` (voces + narrador en 3 máquinas + animación + vídeo a gh-pages + actualizar panel): TODO se produce en GitHub y se ve en el panel.
 - 2026-12-06 — Le gusta Notre-Dame, pero **los dos vídeos tienen el mismo formato** (monumento de frente construyéndose). Quiere
   **formatos diferentes** (p. ej. "yendo por dentro"). → Catálogo en `docs/05-formatos.md`; fijo solo el Ledger y el bucle.
+- 2026-12-06 — **Le gustan TODOS los formatos → mezclarlos** (cada vídeo un formato distinto de `docs/05-formatos.md`).
+  **Empezar ya los vídeos reales** y **conectar las APIs**: que Publicar / Cambiar hora / Eliminar del panel actúen en el canal de YouTube.
+  Quiere **todos los pasos de una vez**, paso a paso → `docs/CONFIGURACION.md` reescrito.
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
@@ -103,7 +106,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
       Cadena: `voz-narrador.yml` (guion) → `montar.py guion salida/NNN` → `node herramientas/anim/render.js salida/NNN <ep>`.
 - [ ] Después: Short 02 Coliseo de verdad (guion en `guiones/borradores/02-coliseo.md`) con este motor + workflow `producir.yml` para el panel.
 - [x] Panel copiado de `clipping` y adaptado (nombre del canal, repo, bot, descripción de YouTube, categoría Educación).
-- [ ] Usuario: confirmar nombre del canal y crearlo; credenciales de la API de YouTube (como en clipping).
+- [ ] Usuario: pasos de `docs/CONFIGURACION.md` (canal, ID/secreto, refresh token, 3 secrets, token del panel) → yo compruebo con «Diagnóstico».
 - [ ] Usuario: hacer el repo público + Pages con "GitHub Actions" → yo relanzo `pagina.yml`.
 - [ ] Investigar y citar las cifras del Ledger (obreros, coste actual) de cada monumento.
 - [ ] Primer vídeo largo: "La Gran Pirámide, año a año" (estructura en `guiones/borradores/03-gran-piramide.md`).

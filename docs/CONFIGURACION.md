@@ -1,73 +1,59 @@
-# Puesta en marcha del canal (una sola vez, ~30 min)
+# Conectar el panel con YouTube (una sola vez, ~30 min)
 
-> ⚠️ **Nunca pegues el client secret, el refresh token ni el token de GitHub en el chat.**
-> Van solo en los *secrets* de GitHub (pasos 3 y 4) y en el panel (paso 6).
+> ⚠️ **Nunca pegues el secreto del cliente, el refresh token ni el token de GitHub en el chat.**
+> Van solo en los *Secrets* de GitHub (paso 4) y en el panel (paso 5).
 
-## 1. Crear el canal en YouTube
-1. Entra en YouTube con tu cuenta de Google → foto (arriba a la derecha) → **Configuración** →
-   **Añadir o gestionar tus canales** → **Crear un canal**.
-   (Así se crea como "cuenta de marca" y puedes tener varios canales con la misma cuenta.)
-2. Nombre: **The Ledger of Ages**. Identificador: `@theledgerofages` (alternativas en `canal/canal.md`).
-3. **YouTube Studio → Personalización**:
-   - *Imagen de marca*: foto `canal/marca/avatar.png`, banner `canal/marca/banner.png`
-     (también se descargan desde el panel, pestaña **Canal**).
-   - *Información básica*: descripción y palabras clave de `canal/canal.md`. Idioma del canal: inglés.
-4. **Verifica el canal por teléfono**: <https://www.youtube.com/verify> (permite miniaturas personalizadas
-   y vídeos de más de 15 min, necesarios para los largos).
+Hecho ya: repo público + panel en https://martiroldanmunoz0-cpu.github.io/historia-timelapse/ (GitHub Pages).
 
-## 2. Credenciales de Google (client ID y client secret)
-**Si ya tienes el proyecto de Google Cloud de Youtube-auto, puedes reutilizar ese mismo ID de cliente y
-secreto**: solo cambia el *refresh token* (paso 3), que es lo que dice a qué canal se sube.
+## 1. Crear el canal
+YouTube → tu foto → **Configuración → Añadir o gestionar tus canales → Crear un canal** (cuenta de marca).
+Nombre **The Ledger of Ages**, idioma inglés. Verifica por teléfono: https://www.youtube.com/verify
 
-Si no, créalo:
-1. <https://console.cloud.google.com> → crea un proyecto (p. ej. `the-ledger-of-ages`).
-2. **APIs y servicios → Biblioteca** → **YouTube Data API v3** → *Habilitar*.
-3. **Pantalla de consentimiento OAuth** (*Google Auth Platform*): tipo **Externo**, nombre de la app
-   "The Ledger of Ages Publisher", tu email. En *Usuarios de prueba* añade tu email.
-   Después pulsa **Publicar app** (*En producción*). Si se queda en *Prueba*, el permiso caduca cada 7 días.
-   El aviso de "app no verificada" al autorizar es normal: *Configuración avanzada → Ir a…*.
-   - Página principal / privacidad / términos (los pide Google): usa las de tu panel (paso 5):
-     `https://martiroldanmunoz0-cpu.github.io/historia-timelapse/`, `…/privacidad.html`, `…/terminos.html` (activa antes el panel, paso 5).
-4. **Credenciales → Crear credenciales → ID de cliente de OAuth** → tipo **Aplicación web** →
-   URI de redireccionamiento: `https://developers.google.com/oauthplayground` → copia **ID** y **secreto**.
+## 2. Credenciales de Google (ID y secreto del cliente)
+**Atajo:** si ya tienes el proyecto de Google Cloud del canal de clipping, reutiliza ese mismo ID y secreto
+y salta al paso 3 (el refresh token es lo que elige el canal).
+1. https://console.cloud.google.com → **Nuevo proyecto** `the-ledger-of-ages`.
+2. **APIs y servicios → Biblioteca → YouTube Data API v3 → Habilitar**.
+3. **Google Auth Platform / Pantalla de consentimiento**: tipo **Externo**, nombre "The Ledger of Ages Publisher", tu email.
+   Página principal, privacidad y términos: `https://martiroldanmunoz0-cpu.github.io/historia-timelapse/`,
+   `…/privacidad.html`, `…/terminos.html`. **Público → Publicar app** (si se queda en *Prueba*, el permiso caduca a los 7 días).
+4. **Clientes → Crear cliente → Aplicación web** → URI de redireccionamiento autorizado:
+   `https://developers.google.com/oauthplayground` → guarda el **ID de cliente** y el **secreto**.
 
-## 3. Refresh token (el permiso para subir al canal nuevo)
-1. <https://developers.google.com/oauthplayground> → rueda ⚙️ → **Use your own OAuth credentials** →
-   pega ID y secreto.
-2. En *Input your own scopes*:
-   ```
-   https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube
-   ```
-3. **Authorize APIs** → tu cuenta → **elige el canal The Ledger of Ages** (no el de Curio Lab) → permitir.
+## 3. Refresh token (el permiso para TU canal nuevo)
+1. https://developers.google.com/oauthplayground → ⚙️ → **Use your own OAuth credentials** → pega ID y secreto.
+2. Abajo a la izquierda, en *Input your own scopes*, pega y pulsa **Authorize APIs**:
+   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube`
+3. Elige tu cuenta → **elige el canal The Ledger of Ages** → "app no verificada" → *Configuración avanzada → Ir a…* → Permitir.
 4. **Exchange authorization code for tokens** → copia el **Refresh token**.
 
-## 4. Guardar los secretos en GitHub
-Abre <https://github.com/martiroldanmunoz0-cpu/historia-timelapse/settings/secrets/actions/new> y crea uno por fila:
+## 4. Guardar los 3 secretos en GitHub
+https://github.com/martiroldanmunoz0-cpu/historia-timelapse/settings/secrets/actions/new → uno por fila:
 
 | Name | Secret |
 |---|---|
 | `YT_CLIENT_ID` | ID de cliente |
 | `YT_CLIENT_SECRET` | Secreto del cliente |
-| `YT_REFRESH_TOKEN` | Refresh token del paso 3 |
+| `YT_REFRESH_TOKEN` | Refresh token |
 
-## 5. Activar el panel (GitHub Pages)
-Repo **historia-timelapse → Settings → Pages → Build and deployment → Source: GitHub Actions**.
-Después: **Actions → «Actualizar panel» → Run workflow**. El panel queda en
-`https://martiroldanmunoz0-cpu.github.io/historia-timelapse/`.
+## 5. Token de GitHub para el panel
+El panel usa un token guardado solo en tu navegador. **El de clipping no sirve** (está limitado a ese repo):
+https://github.com/settings/personal-access-tokens/new → *Repository access: Only select repositories* → `historia-timelapse`
+→ *Permissions*: **Actions: Read and write**, **Contents: Read and write** → *Generate*.
+En el panel: **⚙︎ Conectar** → pégalo. (O edita el token de clipping y añádele este repo.)
 
-## 6. Conectar el panel
-Abre el panel → **⚙︎ Conectar** y sigue las instrucciones (token de GitHub con permisos *Actions* y
-*Contents* solo para el repo `historia-timelapse`). Se guarda únicamente en tu navegador.
+## 6. Prueba de conexión
+GitHub → **Actions → «Diagnóstico del canal» → Run workflow**. Si sale ✅, la conexión funciona:
+Claude lee `data/diagnostico.json` y confirma el nombre del canal.
 
 ## 7. Auditoría de la API (para que los vídeos salgan públicos solos)
-Igual que en Youtube-auto: los proyectos nuevos sin auditar dejan en **privado** lo que suben por API.
-- Formulario (gratis, tarda días o semanas): <https://support.google.com/youtube/contact/yt_api_form>
-- Mientras tanto: el vídeo se sube privado con título, descripción y etiquetas; en **YouTube Studio →
-  Contenido** lo cambias a *Programado* en dos toques.
+Un proyecto sin auditar sube los vídeos por API en **privado**. Formulario gratis (días o semanas):
+https://support.google.com/youtube/contact/yt_api_form — mientras tanto, en YouTube Studio → Contenido
+se pasa a *Programado* en dos toques.
 
 ---
-
-# Uso diario
-1. Yo escribo el guion (`guiones/shorts/NNN-tema.json`) y lo subo.
-2. Panel → **Producir** (≈ 30 min: voz clonada, efectos y animación 3D en GitHub).
-3. Panel → miras el vídeo → **Publicar** → eliges fecha y hora → se sube programado a YouTube.
+# Uso diario (todo desde el panel)
+1. Claude escribe el guion (`guiones/shorts/NNN-tema.json`, con `"animacion"`) y lo sube.
+2. **Producir** → GitHub hace voces + animación (≈ 10-60 min según haya que clonar voz) → sale en «Aprobar».
+3. **Publicar** → fecha y hora → se sube a YouTube programado.
+4. **Cambiar hora** / **Eliminar** → cambia la hora o borra el vídeo del canal.
