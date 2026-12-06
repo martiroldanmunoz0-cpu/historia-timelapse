@@ -31,6 +31,12 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-06 — Mandó la **imagen de referencia**: stickman de cabeza redonda grande, ojos con párpado caído, cuerpo de
   judía con la ropa, brazos/piernas de palo, planos sobre fondo detallado, subtítulos en caja oscura. «Así quiero que sean.»
 - 2026-12-06 — Orden: **primero aclarar personajes, voz y todo**; **después** conectar APIs y todo lo demás.
+- 2026-12-06 — Los personajes **reaccionan con el entorno** (el constructor da con el martillo, etc.), todos ellos.
+- 2026-12-06 — Si el guion pide **personajes nuevos, se crean**; **no reutilizar personajes**.
+- 2026-12-06 — **Expresiones en la cara** y gestos (cansado → se remanga y se quita el sudor con el brazo…).
+- 2026-12-06 — Duda: ¿personajes que hablan entre ellos (muchas voces, pagar ElevenLabs) o narrador externo? Pide ayuda.
+  → Recomendado: **narrador + frases cortas de personajes** con ElevenLabs Creator (`docs/04-personajes-y-produccion.md`).
+  Pendiente su decisión.
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
@@ -62,7 +68,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Siguiente:** que el usuario apruebe la hoja de personajes (`docs/personajes-prueba.png`) y elija voz
+- [ ] **Siguiente:** que el usuario vea `docs/prueba-personajes.mp4` y decida la voz; luego la hoja de personajes (`docs/personajes-prueba.png`) y elija voz
       (`docs/04-personajes-y-produccion.md`) → motor de animación
       → Short 02 Coliseo (guion en `guiones/borradores/02-coliseo.md`).
 - [ ] Hablar de la voz.
@@ -80,3 +86,4 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - 2026-12-06: creada esta memoria (`md.md` + `CLAUDE.md`).
 - 2026-12-06: copiado el panel de `clipping` (web + workflows de publicar/reprogramar/eliminar/diagnóstico/reempaquetar).
 - 2026-12-06: hoja de personajes stickman (`herramientas/personajes/stickman.js`, `docs/personajes-prueba.png`) y propuesta de voz/producción (`docs/04-personajes-y-produccion.md`).
+- 2026-12-06: personajes con expresiones y acciones (martillar, sudor, cargar, señalar…), prueba animada `docs/prueba-personajes.mp4`; recomendación de voz.

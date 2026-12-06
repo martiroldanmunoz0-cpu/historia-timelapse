@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="stickman.js"></script>
+<script>
+// Escena de prueba: obrero martillando → se cansa y se quita el sudor; cantero trae un bloque, lo deja y se estira;
+// el arquitecto le señala enfadado → el obrero se sorprende, se remanga y vuelve a martillar.
+const W = 1080, H = 1920, c = document.getElementById('c').getContext('2d'), S = Stickman, s = 2.3, SUELO = 1600;
+const rnd = k => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), lerp = (a, b, k) => a + (b - a) * k;
+const OBRERO = S.nuevo({ ...S.ROPA.obrero, manchas: true }), CANTERO = S.nuevo({ ...S.ROPA.cantero, prop: null }), ARQ = S.nuevo({ ...S.ROPA.arquitecto });
+const P = .6, MARTILLA = [[0, 4.2], [8.3, 10]];
+const golpes = []; for (const [a, b] of MARTILLA) for (let t = a + P; t <= b; t += P) golpes.push(t);
+window.golpes = golpes;
+function fondo(t) {
+  const g = c.createLinearGradient(0, 0, 0, SUELO); g.addColorStop(0, '#7fb6e3'); g.addColorStop(1, '#f2e2c4'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  // Coliseo a medio construir al fondo
+  c.fillStyle = '#e4d3b2'; c.fillRect(-20, 820, 1120, 420); c.fillStyle = '#d0bc96';
+  for (let f = 0; f < 3; f++) for (let i = 0; i < 9; i++) { if (f === 2 && i > 4) continue; c.beginPath(); c.roundRect(10 + i * 122, 850 + f * 130, 64, 100, [32, 32, 0, 0]); c.fill(); }
+  c.fillStyle = '#7fb6e3'; c.fillRect(600, 800, 520, 150); // el piso de arriba aún no está
+  // grúa de rueda romana
+  c.strokeStyle = '#6b4a2b'; c.lineWidth = 12; c.beginPath(); c.moveTo(760, 1240); c.lineTo(900, 640); c.lineTo(1040, 1240); c.stroke();
+  c.beginPath(); c.moveTo(900, 640); c.lineTo(1000, 700); c.stroke(); c.lineWidth = 4; c.beginPath(); c.moveTo(1000, 700); c.lineTo(1000, 900 + Math.sin(t) * 20); c.stroke();
+  S.PROPS.bloque(c, 1000, 925 + Math.sin(t) * 20, 0, 70, 36);
+  c.save(); c.translate(900, 1130); c.rotate(t * .8); c.strokeStyle = '#6b4a2b'; c.lineWidth = 8; c.beginPath(); c.arc(0, 0, 80, 0, 7); c.stroke(); for (let i = 0; i < 6; i++) { c.rotate(Math.PI / 3); c.beginPath(); c.moveTo(0, 0); c.lineTo(80, 0); c.stroke(); } c.restore();
+  // suelo
+  c.fillStyle = '#c7ad80'; c.fillRect(0, 1240, W, H - 1240); c.fillStyle = 'rgba(0,0,0,.07)'; for (let i = 0; i < 260; i++) c.fillRect((i * 137) % W, 1250 + (i * 53) % 660, 26, 4);
+  // muro en obra delante (hiladas de bloques)
+  for (let r = 0; r < 3; r++) for (let i = 0; i < 6; i++) S.PROPS.bloque(c, 40 + i * 190 + (r % 2) * 95, 1250 - r * 50, 0, 186, 50);
+}
+function polvo(t, x0, y0) { // lascas de piedra en cada golpe
+  for (const tg of golpes) { const dt = t - tg; if (dt < 0 || dt > .7) continue;
+    for (let i = 0; i < 9; i++) { const vx = (rnd(tg * 9 + i) - .3) * 520, vy = -260 - rnd(tg + i * 3) * 380;
+      const x = x0 + vx * dt, y = y0 + vy * dt + 1400 * dt * dt; c.globalAlpha = 1 - dt / .7; c.fillStyle = i % 3 ? '#efe7d6' : '#b9ad95'; c.fillRect(x, y, 9, 7); }
+    c.globalAlpha = Math.max(0, .5 - dt); c.fillStyle = '#efe6d2'; c.beginPath(); c.arc(x0, y0, 30 + dt * 160, 0, 7); c.fill(); c.globalAlpha = 1; }
+}
+window.escena = function (t) {
+  fondo(t);
+  // ---- obrero ----
+  const ox = 250; let po;
+  if (t < 4.2) po = S.accion('martillar', t, { ritmo: P, cara: t > 2.6 ? 'cansado' : 'esfuerzo' });
+  else if (t < 5.8) po = S.accion('limpiarSudor', t - 4.2);
+  else if (t < 6.9) po = { cara: 'alivio', respira: true, manoD: [-25, -150], manoT: [-55, -120] }; // descansa con las manos atrás
+  else if (t < 7.5) po = { ...S.accion('sorpresa', t - 6.9) };
+  else if (t < 8.3) po = S.accion('remangarse', t - 7.5);
+  else po = S.accion('martillar', t - 8.3, { ritmo: P, cara: 'serio' });
+  if (t >= 5.8 && t < 8.3) po.mira = -.2;
+  const objX = ox + 92 * s; S.PROPS.bloque(c, objX + 30, SUELO - 50, 0, 180, 100); // bloque que tallan
+  S.dibujar(c, ox, SUELO, s, { ...OBRERO, ...po, t, dir: 1 });
+  polvo(t, objX, SUELO - 100);
+  // ---- cantero: entra con el bloque, lo deja, se estira ----
+  let cx, pc, cd = -1;
+  if (t < 3.2) { cx = lerp(1300, 880, t / 3.2); pc = S.accion('cargar', t); }
+  else if (t < 4.0) { cx = 880; pc = S.accion('dejar', t - 3.2); }
+  else if (t < 5.4) { cx = 880; pc = S.accion('estirarse', t - 4.0); }
+  else { cx = lerp(880, 1400, clamp((t - 5.4) / 1.4)); pc = S.accion('andar', t); cd = 1; } // se va
+  if (t >= 4.0) S.PROPS.bloque(c, 880 - 100 * s * .92, SUELO + 20, 0, 84 * 2, 50 * 2);
+  if (cx < 1350) S.dibujar(c, cx, SUELO + 60, s * .92, { ...CANTERO, ...pc, t, dir: cd });
+  // ---- arquitecto: aparece y le señala enfadado ----
+  if (t > 5.6) {
+    const ax = lerp(1350, 900, clamp((t - 5.6) / .7)), pa = t < 6.3 ? S.accion('andar', t) : t < 8.6 ? S.accion('señalar', t, { enfadado: true }) : { cara: 'orgulloso', respira: true, manoD: [70, -150] };
+    S.dibujar(c, ax, SUELO + 40, s * .98, { ...ARQ, ...pa, t, dir: -1, prop: t < 6.3 || t >= 8.6 ? 'pergamino' : null });
+  }
+  // etiqueta
+  c.font = '800 40px Inter'; c.fillStyle = 'rgba(15,15,20,.85)'; const tx = 'PRUEBA · personajes que actúan'; const w = c.measureText(tx).width + 40;
+  c.fillRect(W / 2 - w / 2, 140, w, 64); c.fillStyle = '#b9b4ff'; c.textAlign = 'center'; c.fillText(tx, W / 2, 186);
+};
+</script></body></html>

@@ -10,6 +10,17 @@
   apuntando las cifras del Ledger. Es lo que hace reconocible el canal y lo que no puede copiar una plantilla.
 - Código: `herramientas/personajes/stickman.js` · prueba: `docs/personajes-prueba.png`.
 
+## Personajes vivos (pedido del usuario, 2026-12-06)
+- **Interactúan con el entorno**: el que construye da con el martillo y saltan lascas; el que carga anda con el peso y lo
+  deja en el suelo; el capataz señala; la grúa gira. Cada personaje hace algo que tenga sentido en la escena.
+- **Expresiones** (`CARAS`): neutral, contento, pillo, orgulloso, serio, cansado (sudor + jadeo), esfuerzo (dientes +
+  sudor), enfadado, sorpresa, miedo, triste, alivio. Parpadean solos.
+- **Acciones** (`ACCIONES`): martillar (con golpe y lascas), limpiarSudor (con el antebrazo), remangarse, cargar, dejar,
+  andar, señalar (también enfadado), sorpresa (salto), celebrar, estirarse. Se añaden las que pida cada guion.
+- **Personajes nuevos para cada guion** (`Stickman.nuevo({...})`): no se reutilizan. Cada uno con su ropa, pelo, barba,
+  gorro y objetos de su oficio y su época.
+- Prueba animada: `docs/prueba-personajes.mp4` (`herramientas/personajes/demo.html`).
+
 ## Fondos
 - Monumentos en **3D propio (Three.js)**: el edificio crece de verdad, año a año, desde el mismo ángulo. Es contenido
   original y permite la transformación completa (lo que retiene).
@@ -18,7 +29,19 @@
 ## Subtítulos
 Como la referencia: caja oscura con el texto en color claro, abajo, palabra a palabra.
 
-## Voz (pendiente de decidir con el usuario)
+## Voz: recomendación (2026-12-06)
+**Narrador + personajes que hablan poco**, con una API de voz IA (ElevenLabs, plan Creator).
+- El **narrador** cuenta la historia y los datos (autoridad, precisión).
+- Los **personajes dicen frases cortas en momentos clave** (1-3 por Short, 5-10 por largo): «¡Otro bloque!», «¿Esto es
+  mármol de San Pedro?»… Humanizan y dan momentos para comentar. Además, sonidos sin voz gratis (resoplidos, golpes).
+- **Muchas voces NO cuestan más**: en ElevenLabs se paga por caracteres leídos, no por número de voces.
+- Cálculo aproximado (≈1 crédito por carácter): Short ≈ 700, largo de 10 min ≈ 9.000. 12 Shorts + 3 largos al mes ≈
+  36.000 en inglés; con la pista en español ≈ 72.000 → cabe en **Creator (~121.000 créditos, ~22 $/mes)**.
+  **Starter (~30.000, ~6 $)** solo llega para inglés con pocos largos. El plan gratis no permite uso comercial.
+  (Precios de la web de ElevenLabs a diciembre de 2026; comprobar antes de pagar.)
+- Alternativa gratis: narrador con voz clonada gratis y personajes que «hablan» con murmullos + subtítulos.
+
+### Opciones que se valoraron
 | Opción | Ventajas | Inconvenientes |
 | --- | --- | --- |
 | **A. API de voz IA (p. ej. ElevenLabs)** | Mejor calidad; una voz distinta por personaje; doblaje al español para la 2.ª pista | De pago (plan mensual) |
