@@ -58,7 +58,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
-- **Idioma:** inglés principal, español como segunda pista de audio.
+- **Idioma:** todo en inglés (sin pista en español, decisión del 2026-12-06).
 - **Sello:** The Ledger (barra YEAR / WORKERS / BUILT % / TODAY'S COST) + Same Spot (final con el
   monumento real desde el mismo ángulo). Cifras siempre con "~" y fuente; si no se sabe, "?".
 - **Algoritmo y comentarios:** `docs/02-algoritmo-youtube.md`. Debates históricos reales, mitos corregidos,
