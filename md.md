@@ -37,6 +37,11 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-06 — Duda: ¿personajes que hablan entre ellos (muchas voces, pagar ElevenLabs) o narrador externo? Pide ayuda.
   → Recomendado: **narrador + frases cortas de personajes** con ElevenLabs Creator (`docs/04-personajes-y-produccion.md`).
   Pendiente su decisión.
+- 2026-12-06 — **Le gustan los personajes.** Pide **más cosas en el fondo** → hecho: nubes, pájaros, colinas con cipreses y
+  templos, andamios con trabajadores pequeños (cada uno haciendo algo), grúa con hombre en la rueda, carro de bueyes, tienda, ánforas, polvo.
+- 2026-12-06 — **No quiere pagar voces (nada de ElevenLabs).** Quiere opciones **gratis**: varias voces parecidas a las de canales de
+  TikTok/YouTube para elegir. → Muestras con **Kokoro-82M** (gratis, Apache 2.0) en `muestras/voces/` (workflow `voces-muestra.yml`).
+  No se imita la voz de ningún creador concreto: estilos típicos del nicho.
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas

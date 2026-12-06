@@ -11,20 +11,55 @@ const P = .6, MARTILLA = [[0, 4.2], [8.3, 10]];
 const golpes = []; for (const [a, b] of MARTILLA) for (let t = a + P; t <= b; t += P) golpes.push(t);
 window.golpes = golpes;
 function fondo(t) {
-  const g = c.createLinearGradient(0, 0, 0, SUELO); g.addColorStop(0, '#7fb6e3'); g.addColorStop(1, '#f2e2c4'); c.fillStyle = g; c.fillRect(0, 0, W, H);
-  // Coliseo a medio construir al fondo
-  c.fillStyle = '#e4d3b2'; c.fillRect(-20, 820, 1120, 420); c.fillStyle = '#d0bc96';
-  for (let f = 0; f < 3; f++) for (let i = 0; i < 9; i++) { if (f === 2 && i > 4) continue; c.beginPath(); c.roundRect(10 + i * 122, 850 + f * 130, 64, 100, [32, 32, 0, 0]); c.fill(); }
-  c.fillStyle = '#7fb6e3'; c.fillRect(600, 800, 520, 150); // el piso de arriba aún no está
-  // grúa de rueda romana
-  c.strokeStyle = '#6b4a2b'; c.lineWidth = 12; c.beginPath(); c.moveTo(760, 1240); c.lineTo(900, 640); c.lineTo(1040, 1240); c.stroke();
-  c.beginPath(); c.moveTo(900, 640); c.lineTo(1000, 700); c.stroke(); c.lineWidth = 4; c.beginPath(); c.moveTo(1000, 700); c.lineTo(1000, 900 + Math.sin(t) * 20); c.stroke();
-  S.PROPS.bloque(c, 1000, 925 + Math.sin(t) * 20, 0, 70, 36);
-  c.save(); c.translate(900, 1130); c.rotate(t * .8); c.strokeStyle = '#6b4a2b'; c.lineWidth = 8; c.beginPath(); c.arc(0, 0, 80, 0, 7); c.stroke(); for (let i = 0; i < 6; i++) { c.rotate(Math.PI / 3); c.beginPath(); c.moveTo(0, 0); c.lineTo(80, 0); c.stroke(); } c.restore();
-  // suelo
-  c.fillStyle = '#c7ad80'; c.fillRect(0, 1240, W, H - 1240); c.fillStyle = 'rgba(0,0,0,.07)'; for (let i = 0; i < 260; i++) c.fillRect((i * 137) % W, 1250 + (i * 53) % 660, 26, 4);
-  // muro en obra delante (hiladas de bloques)
-  for (let r = 0; r < 3; r++) for (let i = 0; i < 6; i++) S.PROPS.bloque(c, 40 + i * 190 + (r % 2) * 95, 1250 - r * 50, 0, 186, 50);
+  // cielo, sol, nubes que se mueven y pájaros
+  const g = c.createLinearGradient(0, 0, 0, 1250); g.addColorStop(0, '#6eaee0'); g.addColorStop(.7, '#cfe3ef'); g.addColorStop(1, '#f4e3c3'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const sg = c.createRadialGradient(840, 330, 10, 840, 330, 260); sg.addColorStop(0, 'rgba(255,248,215,1)'); sg.addColorStop(.25, 'rgba(255,240,190,.6)'); sg.addColorStop(1, 'rgba(255,240,190,0)'); c.fillStyle = sg; c.fillRect(500, 0, 600, 650);
+  for (let i = 0; i < 5; i++) { const x = ((i * 290 + t * (14 + i * 4)) % 1500) - 200, y = 230 + i * 95 + (i % 2) * 30; c.fillStyle = 'rgba(255,255,255,.85)';
+    for (let k = 0; k < 4; k++) { c.beginPath(); c.ellipse(x + k * 55, y - (k % 2) * 22, 70, 34, 0, 0, 7); c.fill(); } }
+  c.strokeStyle = '#3a3a48'; c.lineWidth = 3; for (let i = 0; i < 4; i++) { const x = (200 + i * 70 + t * 60) % 1200, y = 520 + i * 26 + Math.sin(t * 3 + i) * 8, w = Math.sin(t * 10 + i) * 8;
+    c.beginPath(); c.moveTo(x - 14, y - w); c.quadraticCurveTo(x - 6, y - 6, x, y); c.quadraticCurveTo(x + 6, y - 6, x + 14, y - w); c.stroke(); }
+  // colinas lejanas con cipreses y templos
+  c.fillStyle = '#b9c89a'; c.beginPath(); c.moveTo(0, 860); c.quadraticCurveTo(250, 700, 560, 800); c.quadraticCurveTo(820, 690, 1080, 790); c.lineTo(1080, 900); c.lineTo(0, 900); c.fill();
+  for (let i = 0; i < 14; i++) { const x = 30 + i * 78 + (i % 3) * 12, y = 805 + Math.sin(i * 1.7) * 30; c.fillStyle = '#5f7a45'; c.beginPath(); c.ellipse(x, y, 11, 42, 0, 0, 7); c.fill(); }
+  const templo = (x, y, w) => { c.fillStyle = '#efe6d3'; c.fillRect(x, y, w, 60); c.fillStyle = '#b5523b'; c.beginPath(); c.moveTo(x - 8, y); c.lineTo(x + w / 2, y - 30); c.lineTo(x + w + 8, y); c.fill();
+    c.fillStyle = '#d2c3a6'; for (let k = 0; k < 6; k++) c.fillRect(x + 6 + k * (w - 16) / 5, y + 6, 5, 50); };
+  templo(90, 760, 120); templo(700, 745, 150); c.fillStyle = '#e6d9bf'; c.fillRect(300, 800, 90, 50); c.fillStyle = '#b5523b'; c.fillRect(295, 790, 100, 12);
+  // Coliseo a medio construir: arcos, cornisas y el piso de arriba con andamios
+  c.fillStyle = '#e4d3b2'; c.fillRect(-20, 880, 1120, 370);
+  for (let f = 0; f < 3; f++) { c.fillStyle = '#cdb892'; c.fillRect(-20, 880 + f * 123, 1120, 10);
+    for (let i = 0; i < 9; i++) { if (f === 0 && i > 4) continue; c.fillStyle = '#b8a37c'; c.beginPath(); c.roundRect(10 + i * 122, 905 + f * 123, 66, 96, [33, 33, 0, 0]); c.fill();
+      c.fillStyle = '#d9c7a3'; c.fillRect(86 + i * 122, 900 + f * 123, 12, 104); } }
+  c.fillStyle = '#c9e0ee'; c.fillRect(600, 860, 520, 140); // el último piso aún no existe
+  c.strokeStyle = '#8b6a43'; c.lineWidth = 5; // andamio de madera
+  for (let i = 0; i < 6; i++) { c.beginPath(); c.moveTo(610 + i * 90, 1010); c.lineTo(610 + i * 90, 760); c.stroke(); }
+  for (let k = 0; k < 3; k++) { c.beginPath(); c.moveTo(600, 990 - k * 80); c.lineTo(1080, 990 - k * 80); c.stroke(); }
+  c.lineWidth = 3; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(610 + i * 90, 990); c.lineTo(700 + i * 90, 910); c.stroke(); }
+  // trabajadores pequeños al fondo (todos haciendo algo)
+  S.dibujar(c, 660, 990, .32, { ...S.ROPA.obrero, ...S.accion('martillar', t + .3, { ritmo: .5 }), t, dir: 1 });
+  S.dibujar(c, 780 + ((t * 30) % 160), 910, .3, { ...S.nuevo({ cuerpo: '#8a6a9a', cuello: '#6b4f78', pelo: 'corto' }), ...S.accion('cargar', t), t, dir: 1 });
+  S.dibujar(c, 1010, 830, .3, { ...S.nuevo({ cuerpo: '#4f7a8a', cuello: '#3a5c68', pelo: 'despeinado' }), ...S.accion('señalar', t), t, dir: -1 });
+  // grúa de rueda romana con un trabajador dentro de la rueda
+  c.strokeStyle = '#6b4a2b'; c.lineWidth = 12; c.beginPath(); c.moveTo(760, 1250); c.lineTo(900, 640); c.lineTo(1040, 1250); c.stroke();
+  c.beginPath(); c.moveTo(900, 640); c.lineTo(1000, 700); c.stroke(); c.lineWidth = 4; const yb = 880 + Math.sin(t * .8) * 40; c.beginPath(); c.moveTo(1000, 700); c.lineTo(1000, yb); c.stroke();
+  S.PROPS.bloque(c, 1000, yb + 22, 0, 70, 36);
+  c.save(); c.translate(900, 1140); c.rotate(t * .8); c.strokeStyle = '#6b4a2b'; c.lineWidth = 8; c.beginPath(); c.arc(0, 0, 80, 0, 7); c.stroke(); for (let i = 0; i < 6; i++) { c.rotate(Math.PI / 3); c.beginPath(); c.moveTo(0, 0); c.lineTo(80, 0); c.stroke(); } c.restore();
+  S.dibujar(c, 900, 1212, .28, { ...S.nuevo({ cuerpo: '#7a8a4f', cuello: '#5c683a', pelo: 'corto' }), ...S.accion('andar', t), t, dir: 1 });
+  // suelo con textura, piedras, herramientas, ánforas y una tienda
+  c.fillStyle = '#c7ad80'; c.fillRect(0, 1250, W, H - 1250);
+  for (let i = 0; i < 320; i++) { c.fillStyle = i % 4 ? 'rgba(0,0,0,.07)' : 'rgba(255,255,255,.12)'; c.fillRect((i * 137) % W, 1260 + (i * 53) % 660, 10 + (i % 5) * 6, 4); }
+  for (let i = 0; i < 40; i++) { c.fillStyle = '#b8a888'; c.beginPath(); c.ellipse((i * 211) % W, 1300 + (i * 97) % 600, 6 + i % 4 * 3, 4 + i % 3 * 2, 0, 0, 7); c.fill(); }
+  // muro en obra (detrás de lo que hay en el suelo)
+  for (let r = 0; r < 2; r++) for (let i = 0; i < 6; i++) S.PROPS.bloque(c, 40 + i * 190 + (r % 2) * 95, 1225 - r * 50, 0, 186, 50);
+  c.fillStyle = '#d8c7a0'; c.beginPath(); c.moveTo(560, 1400); c.lineTo(660, 1250); c.lineTo(760, 1400); c.fill(); c.strokeStyle = '#2a2622'; c.lineWidth = 3; c.stroke(); c.fillStyle = '#9b2a22'; c.fillRect(655, 1240, 10, 22);
+  for (const [x, y] of [[60, 1360], [100, 1372]]) { c.fillStyle = '#b5623b'; c.beginPath(); c.ellipse(x, y, 20, 30, 0, 0, 7); c.fill(); c.stroke(); c.fillRect(x - 6, y - 44, 12, 16); }
+  // carro de bueyes que cruza al fondo con bloques
+  const cx0 = ((t * 45) % 1500) - 300; c.fillStyle = '#7a5532'; c.fillRect(cx0, 1305, 150, 26); S.PROPS.bloque(c, cx0 + 40, 1286, 0, 60, 34); S.PROPS.bloque(c, cx0 + 105, 1286, 0, 60, 34);
+  for (const k of [25, 125]) { c.save(); c.translate(cx0 + k, 1340); c.rotate(t * 2); c.strokeStyle = '#4a3220'; c.lineWidth = 5; c.beginPath(); c.arc(0, 0, 20, 0, 7); c.stroke(); c.beginPath(); c.moveTo(-20, 0); c.lineTo(20, 0); c.moveTo(0, -20); c.lineTo(0, 20); c.stroke(); c.restore(); }
+  c.fillStyle = '#e9e2d4'; c.beginPath(); c.ellipse(cx0 + 205, 1312, 42, 24, 0, 0, 7); c.fill(); c.strokeStyle = '#2a2622'; c.lineWidth = 2.5; c.stroke(); c.beginPath(); c.ellipse(cx0 + 245, 1298, 15, 13, 0, 0, 7); c.fill(); c.stroke();
+  for (const k of [-25, -8, 12, 28]) { c.beginPath(); c.moveTo(cx0 + 205 + k, 1330); c.lineTo(cx0 + 205 + k + Math.sin(t * 6 + k) * 5, 1352); c.lineWidth = 4; c.stroke(); }
+  S.dibujar(c, 470, 1345, .42, { ...S.nuevo({ cuerpo: '#a0603a', cuello: '#7a4628', pelo: 'calvo', barba: '#6b4a2b' }), ...S.accion('martillar', t, { ritmo: .7 }), t, dir: -1 });
+  // motas de polvo en el aire
+  for (let i = 0; i < 30; i++) { const x = (i * 173 + t * 20) % W, y = 1100 + ((i * 97 + t * 15) % 500); c.fillStyle = 'rgba(255,245,220,.35)'; c.beginPath(); c.arc(x, y, 2 + i % 3, 0, 7); c.fill(); }
 }
 function polvo(t, x0, y0) { // lascas de piedra en cada golpe
   for (const tg of golpes) { const dt = t - tg; if (dt < 0 || dt > .7) continue;
