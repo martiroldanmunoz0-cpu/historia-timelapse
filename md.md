@@ -73,7 +73,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Siguiente:** que el usuario vea `docs/prueba-personajes.mp4` y decida la voz; luego la hoja de personajes (`docs/personajes-prueba.png`) y elija voz
+- [ ] **Siguiente:** que el usuario elija narrador (N01–N10 / E01–E03) y voces de personajes (P01–P10) de `muestras/voces/`
+      (catálogos `catalogo_narradores.mp3` y `catalogo_personajes.mp3`); luego la hoja de personajes (`docs/personajes-prueba.png`) y elija voz
       (`docs/04-personajes-y-produccion.md`) → motor de animación
       → Short 02 Coliseo (guion en `guiones/borradores/02-coliseo.md`).
 - [ ] Hablar de la voz.
@@ -92,3 +93,4 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - 2026-12-06: copiado el panel de `clipping` (web + workflows de publicar/reprogramar/eliminar/diagnóstico/reempaquetar).
 - 2026-12-06: hoja de personajes stickman (`herramientas/personajes/stickman.js`, `docs/personajes-prueba.png`) y propuesta de voz/producción (`docs/04-personajes-y-produccion.md`).
 - 2026-12-06: personajes con expresiones y acciones (martillar, sudor, cargar, señalar…), prueba animada `docs/prueba-personajes.mp4`; recomendación de voz.
+- 2026-12-06: 23 muestras de voz gratis (Kokoro) generadas en GitHub Actions y enviadas al usuario para elegir.
