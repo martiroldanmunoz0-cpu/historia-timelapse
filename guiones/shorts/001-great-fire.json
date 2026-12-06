@@ -114,7 +114,8 @@
    "quien": "narrador",
    "escena": "balance",
    "audio": "salida/001/voz/10.wav",
-   "texto": "Thirteen thousand houses. Eighty-seven churches. About seventy thousand people homeless. Officially, only six deaths were recorded."
+   "texto": "Thirteen thousand houses. Eighty-seven churches. About seventy thousand people homeless. Officially, only six deaths were recorded.",
+   "pausa_antes": 2.2
   },
   {
    "id": "11",
