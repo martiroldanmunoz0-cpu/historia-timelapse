@@ -1,4 +1,5 @@
 name: Muestras de voz
+run-name: "${{ github.workflow }} ${{ inputs.guion || inputs.grupo || '' }}"
 
 # Genera muestras de voces gratis (Kokoro-82M) en muestras/voces/ para elegir narrador y personajes.
 on:

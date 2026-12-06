@@ -1,0 +1,112 @@
+name: Producir vídeo
+run-name: "Producir ${{ inputs.guion }}"
+
+# Todo el vídeo en GitHub (se ve en «En marcha» del panel):
+#   1) voces de los personajes (Kokoro, gratis)   2) narrador clonado (VoxCPM2, en 3 máquinas)
+#   3) montaje + animación + efectos (montar.py + render.js)   4) vídeo al panel (rama gh-pages) y voces al repo
+# Las frases que ya tengan audio en salida/<NNN>/voz/ no se repiten.
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { description: "Guion (ej. 903-notre-dame)", required: true }
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: { group: "producir-${{ github.event.inputs.guion }}", cancel-in-progress: false }
+
+env:
+  GUION: ${{ github.event.inputs.guion }}
+
+jobs:
+  personajes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: ¿Faltan voces de personajes?
+        id: f
+        run: |
+          F=$(ls guiones/*/"$GUION".json | head -1); EP=$(echo "$GUION" | cut -d- -f1)
+          echo "EP=$EP" >> "$GITHUB_ENV"; echo "F=$F" >> "$GITHUB_ENV"
+          python3 -c "import json,os,sys;e=json.load(open('$F'));sys.exit(0 if any(l.get('quien','narrador')!='narrador' and not os.path.exists(f'salida/$EP/voz/{l[\"id\"]}.wav') for l in e['lineas']) else 1)" && echo "falta=1" >> "$GITHUB_OUTPUT" || echo "todas hechas"
+      - if: steps.f.outputs.falta == '1'
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "kokoro>=0.9" soundfile "misaki[en]"
+          python herramientas/voz/personajes.py "$F" "salida/$EP"
+      - uses: actions/upload-artifact@v4
+        with: { name: voz-personajes, path: "salida/*/voz/", if-no-files-found: ignore }
+
+  narrador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { parte: [0, 1, 2] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-voz.txt }
+      - name: ¿Faltan frases del narrador en esta parte?
+        id: f
+        run: |
+          F=$(ls guiones/*/"$GUION".json | head -1); EP=$(echo "$GUION" | cut -d- -f1)
+          echo "EP=$EP" >> "$GITHUB_ENV"; echo "F=$F" >> "$GITHUB_ENV"
+          python3 -c "import json,os,sys;e=json.load(open('$F'));n=[l for l in e['lineas'] if l.get('quien','narrador')=='narrador'];sys.exit(0 if any(k%3==${{ matrix.parte }} and not os.path.exists(f'salida/$EP/voz/{l[\"id\"]}.wav') for k,l in enumerate(n)) else 1)" && echo "falta=1" >> "$GITHUB_OUTPUT" || echo "parte ya hecha"
+      - if: steps.f.outputs.falta == '1'
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-voz.txt
+      - if: steps.f.outputs.falta == '1'
+        uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
+      - if: steps.f.outputs.falta == '1'
+        run: python herramientas/voz/clonar_voz.py "$F" "salida/$EP" --parte ${{ matrix.parte }}/3
+      - uses: actions/upload-artifact@v4
+        with: { name: "voz-narrador-${{ matrix.parte }}", path: "salida/*/voz/", if-no-files-found: ignore }
+
+  video:
+    needs: [personajes, narrador]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: salida, pattern: "voz-*", merge-multiple: true }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Herramientas (ffmpeg, Chromium, fuentes)
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+          sudo apt-get install -y -q fonts-inter || echo "sin Inter en apt"
+          npm i --no-save playwright@1 && npx playwright install --with-deps chromium
+      - name: Montar y animar
+        run: |
+          F=$(ls guiones/*/"$GUION".json | head -1); EP=$(echo "$GUION" | cut -d- -f1)
+          ANIM=$(python3 -c "import json;print(json.load(open('$F')).get('animacion',''))")
+          [ -n "$ANIM" ] || { echo "::error::el guion no dice qué animación usar (campo \"animacion\")"; exit 1; }
+          python3 herramientas/anim/montar.py "$F" "salida/$EP"
+          NODE_PATH=$(pwd)/node_modules node herramientas/anim/render.js "salida/$EP" "$ANIM"
+          ffmpeg -v error -y -ss 0.5 -i "salida/$EP/video.mp4" -frames:v 1 -q:v 3 "salida/$EP/portada.jpg"
+          echo "EP=$EP" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: "salida/${{ env.EP }}/video.mp4" }
+      - name: Guardar voces en el repo y el vídeo en el panel
+        run: |
+          git config user.name "ledger-bot"; git config user.email "ledger-bot@users.noreply.github.com"
+          cp "salida/$EP/video.mp4" /tmp/v.mp4; cp "salida/$EP/portada.jpg" /tmp/v.jpg
+          git add -f "salida/$EP/voz" "salida/$EP/timeline.json"
+          git commit -q -m "Producción: $GUION (voces y línea de tiempo)" && for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && break; sleep 7; done || true
+          if git fetch -q origin gh-pages; then git switch -q -c gh-pages --track origin/gh-pages; else git switch -q --orphan gh-pages; fi
+          mkdir -p videos && cp /tmp/v.mp4 "videos/$GUION.mp4" && cp /tmp/v.jpg "videos/$GUION.jpg"
+          git add "videos/$GUION.mp4" "videos/$GUION.jpg" && git commit -q -m "Vídeo: $GUION"
+          for i in 1 2 3 4 5 6; do git push -q origin gh-pages && break; git pull --rebase -q origin gh-pages; sleep 5; done
+      - name: Actualizar el panel
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run pagina.yml --ref main

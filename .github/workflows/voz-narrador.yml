@@ -1,4 +1,5 @@
 name: Voz del narrador (clonada)
+run-name: "${{ github.workflow }} ${{ inputs.guion || inputs.grupo || '' }}"
 
 # Clona la voz del narrador (assets/voz/narrador.wav, fragmento de assets/voz/original.mp3) con VoxCPM2 (gratis,
 # Apache-2.0) + control con Whisper, y sube las frases a salida/<NNN>/voz/. Mismo método que el repo clipping.

@@ -1,4 +1,5 @@
 name: Voces de personajes (Kokoro)
+run-name: "${{ github.workflow }} ${{ inputs.guion || inputs.grupo || '' }}"
 
 # Genera las frases de los personajes de un guion con el banco de voces elegido (gratis, Kokoro-82M).
 on:
