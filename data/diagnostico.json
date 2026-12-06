@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-06T15:08:32.420448+00:00",
+ "fecha": "2026-12-06T16:32:43.238718+00:00",
  "canal": {
   "id": "UC895dojq6qGFlkDCxAUxS6g",
   "titulo": "The Ledger of Ages",
@@ -16,5 +16,48 @@
    "isChannelMonetizationEnabled": false
   }
  },
- "videos": []
+ "videos": [
+  {
+   "guion": "001-great-fire",
+   "video_id": "0j97Lm9ylu4",
+   "titulo": "The Mayor Saw This Fire and Went Back to Bed",
+   "privacidad": "private",
+   "publishAt": "2026-12-06T18:00:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT1M4S",
+   "publicado": "2026-12-06T16:24:39Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "002-great-pyramid",
+   "video_id": "8FbrblKTpWQ",
+   "titulo": "Everyone Enters the Great Pyramid Through a Robbers' Hole",
+   "privacidad": "private",
+   "publishAt": "2026-12-06T20:00:00Z",
+   "uploadStatus": "uploaded",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "P0D",
+   "publicado": "2026-12-06T16:32:02Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [
+    "uploadStatus=uploaded rejection=None failure=None"
+   ]
+  }
+ ]
 }
