@@ -113,14 +113,12 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Siguiente:** opinión del usuario sobre `docs/prueba-notre-dame.mp4` (prueba 2, ambientada por épocas, 60 s).
-      Producir un vídeo: el guion lleva `"animacion": "<ep>"` (archivo `herramientas/anim/ep/<ep>.js`) → panel «Producir» o `producir.yml`.
-      Cadena: `voz-narrador.yml` (guion) → `montar.py guion salida/NNN` → `node herramientas/anim/render.js salida/NNN <ep>`.
-- [ ] Después: Short 02 Coliseo de verdad (guion en `guiones/borradores/02-coliseo.md`) con este motor + workflow `producir.yml` para el panel.
-- [x] Panel copiado de `clipping` y adaptado (nombre del canal, repo, bot, descripción de YouTube, categoría Educación).
-- [ ] Usuario: pasos de `docs/CONFIGURACION.md` (canal, ID/secreto, refresh token, 3 secrets, token del panel) → yo compruebo con «Diagnóstico».
-- [ ] Usuario: hacer el repo público + Pages con "GitHub Actions" → yo relanzo `pagina.yml`.
-- [ ] Investigar y citar las cifras del Ledger (obreros, coste actual) de cada monumento.
+- [ ] **Siguiente:** opinión del usuario sobre el Short 001 (Gran Incendio) y el 002 (Gran Pirámide, produciéndose). Aprobar/publicar desde el panel.
+- [ ] Short 003 y siguientes, cada uno con un formato distinto de `docs/05-formatos.md` (quedan: corte transversal, capas bajo tus pies, POV,
+      sigue al objeto, un día en…, antes/después) y siempre con la muerte de Bob. Ideas: Pompeya (un día en…), Titanic (corte transversal), Roma bajo tierra (capas).
+- [ ] Opcional: meter a Bob en las dos pruebas (Coliseo, Notre-Dame) si el usuario quiere publicarlas.
+- [ ] Usuario: subir avatar/banner en YouTube Studio; token nuevo de GitHub para el panel; solicitar la auditoría de la API.
+- [x] YouTube conectado (Diagnóstico OK: canal The Ledger of Ages). Marca: avatar 1 + banner 6 (Bob).
 - [ ] Primer vídeo largo: "La Gran Pirámide, año a año" (estructura en `guiones/borradores/03-gran-piramide.md`).
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
@@ -138,3 +136,9 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
   París medieval / s. XVIII / Haussmann, Sena con barcas, andamios de madera y grúa de rueda, 1793 de noche con antorchas y 28 cabezas que caen,
   lluvia y cuervos, restauración con aguja de 1859, incendio de 2019, 1977 cabezas bajo un banco; 17 sonidos sintetizados; bucle.
   Ropa de época en stickman (mitra, báculo, gorro frigio, escarapela, antorcha, casco de bombero, manguera, chistera, cofia).
+- 2026-12-06: Bob (`stickman.js`: gorro rojo, cara de muerto, fantasma, aplastado). Marca nueva con Bob (`canal/marca/`).
+- 2026-12-06: **Short 001 Gran Incendio de Londres** (`guiones/shorts/001-great-fire.json`, `ep/londres1666.js`, formato mapa vivo: la City vista desde arriba,
+  ~800 casas que arden según el reloj del incendio, Támesis con barcas, Pepys y su parmesano, San Pablo con río de plomo, cortafuegos con pólvora,
+  Bob vuela con su casa, balance con "+1", Monumento de 202 ft y bucle). Producido en GitHub (61,6 s).
+- 2026-12-06: **Short 002 Gran Pirámide** (`guiones/shorts/002-great-pyramid.json`, `ep/piramide.js`, recorrido por dentro: corte norte-sur con cámara
+  que viaja por el túnel de al-Ma'mun, tapones de granito (Bob aplastado en 2560 a. C.), Gran Galería, Cámara del Rey, grafitis de 1837, vacío de 2017).
