@@ -1,0 +1,126 @@
+{
+ "titulo": "Everyone Enters the Great Pyramid Through a Robbers' Hole",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Recorrido por dentro",
+ "gancho": {
+  "texto": "How do you get inside the Great Pyramid? Through a hole robbers dug twelve hundred years ago. Watch what they missed.",
+  "hookscore": 56
+ },
+ "bucle": "empieza y acaba fuera, ante el agujero de los ladrones en la cara norte; la última frase ('...still the only way in') enlaza con 'How do you get inside the Great Pyramid?'",
+ "bob": "Bob es un obrero de 2560 a. C. que suelta los tapones de granito... y se queda debajo. Fantasma con aureola.",
+ "ledger": {
+  "construida": "~2560 a. C. (Keops)",
+  "túnel de los ladrones": "~820 d. C. (califa al-Ma'mun)",
+  "tapones": "3 bloques de granito en el pasaje ascendente",
+  "Gran Galería": "~154 ft de largo, ~29 ft de alto (PBS NOVA)",
+  "granito": "de Asuán, ~800 km (~500 mi) Nilo arriba",
+  "grafitis": "nombres de cuadrillas en las cámaras de descarga (Vyse, 1837)",
+  "Gran Vacío": "2017, muones, ≥30 m, encima de la Gran Galería (ScanPyramids)"
+ },
+ "fuentes": [
+  "https://www.pbs.org/wgbh/nova/interactive/explore-ancient-egypt/app/media/popupcontent/360view/khufu_inside_1.html",
+  "https://www.smithsonianmag.com/travel/inside-the-great-pyramid-75164298/",
+  "https://arxiv.org/abs/1711.01576",
+  "https://www.pbs.org/wgbh/nova/article/cosmic-ray-muons-reveal-hidden-void-in-the-great-pyramid",
+  "https://www.britannica.com/topic/Great-Pyramid-of-Giza",
+  "https://gizamedia.rc.fas.harvard.edu/documents/wheeler_antiquity_9_2.pdf"
+ ],
+ "cola": 0.6,
+ "animacion": "piramide",
+ "nota": "Short 002 · formato Recorrido por dentro: la cámara avanza por los pasajes de la pirámide en corte",
+ "descripcion": "Tourists still enter the Great Pyramid through a tunnel robbers hacked around AD 820. Inside: granite plugs, the Grand Gallery, an empty granite box, builders' graffiti, and a void found in 2017 that nobody has entered. What do you think is in it?",
+ "tags": [
+  "great pyramid",
+  "pyramid of giza",
+  "khufu",
+  "ancient egypt",
+  "scanpyramids",
+  "grand gallery",
+  "history",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #egypt #pyramid",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "entrada",
+   "audio": "salida/002/voz/01.wav",
+   "texto": "How do you get inside the Great Pyramid? Through a hole robbers dug twelve hundred years ago. Watch what they missed."
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "tunel",
+   "audio": "salida/002/voz/02.wav",
+   "texto": "Around AD 820, the caliph's men hacked straight into the stone, looking for gold."
+  },
+  {
+   "id": "03",
+   "quien": "DIGGER",
+   "escena": "excavador",
+   "audio": "salida/002/voz/03.wav",
+   "texto": "Good news, boss. Behind this rock... is more rock.",
+   "voz": "P01"
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "tapones",
+   "audio": "salida/002/voz/04.wav",
+   "texto": "Then they hit three granite plugs, slid down the passage to seal it forever. Granite was too hard, so they dug around them."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/002/voz/05.wav",
+   "texto": "Four and a half thousand years earlier, someone had to release those plugs. And get out of the way."
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "galeria",
+   "audio": "salida/002/voz/06.wav",
+   "texto": "Up the passage: the Grand Gallery. About twenty-nine feet high, a hundred and fifty feet long, in total darkness.",
+   "pausa_antes": 1.8
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "camara",
+   "audio": "salida/002/voz/07.wav",
+   "texto": "At the top, the King's Chamber. Pink granite, hauled from Aswan, about five hundred miles up the Nile. Inside? One empty stone box."
+  },
+  {
+   "id": "08",
+   "quien": "DIGGER",
+   "escena": "decepcion",
+   "audio": "salida/002/voz/08.wav",
+   "texto": "That's it? Where's the gold?",
+   "voz": "P01"
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "grafiti",
+   "audio": "salida/002/voz/09.wav",
+   "texto": "Above that ceiling, the builders left their team names in red paint. One gang called itself the Friends of Khufu."
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "vacio",
+   "audio": "salida/002/voz/10.wav",
+   "texto": "And in 2017, scientists using particles from space found a huge empty space above the gallery. Nobody has ever been inside it."
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/002/voz/11.wav",
+   "texto": "So twelve hundred years later, the robbers' hole is still the only way in."
+  }
+ ]
+}

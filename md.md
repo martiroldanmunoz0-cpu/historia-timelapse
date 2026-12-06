@@ -82,6 +82,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-06: Banners 3, 4 y 5 tampoco le gustan: generar más, con estilos distintos.
 - 2026-12-06: Banner elegido = opción 6 (tira de cómic: Bob en 4 épocas a punto de morir, título en medio, "BOB DOESN'T SURVIVE"). Marca cerrada: canal/marca/avatar.png + banner.png.
 - 2026-12-06: Banner 6 elegido; YouTube ya conectado (diagnóstico OK, canal The Ledger of Ages). "Empieza con los Shorts" → guiones/shorts/, uno por formato. 001 = Gran Incendio de Londres (mapa vivo).
+- 2026-12-06: Short 002 = Gran Pirámide (recorrido por dentro). Bob muere en cada Short (001: cortafuegos de pólvora; 002: tapones de granito).
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
