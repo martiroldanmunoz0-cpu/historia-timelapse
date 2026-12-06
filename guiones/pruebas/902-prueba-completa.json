@@ -11,5 +11,5 @@
   {"id": "07", "quien": "narrador", "escena": "terremoto", "audio": "salida/900/voz/04.wav", "texto": "Then the games end. But the building is still whole. Until an earthquake hits the south side.", "pausa_antes": 0.2},
   {"id": "08", "quien": "P03",      "escena": "cantero",   "audio": "muestras/voces/P03.mp3", "texto": "Nobody's watching. That stone is mine now."}
  ],
- "cola": 1.0
+ "cola": 2.8
 }

@@ -53,6 +53,11 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   Panel: https://martiroldanmunoz0-cpu.github.io/historia-timelapse/
 - 2026-12-06 — **Todo en inglés. Nada de narradores en español** (se descarta la pista de audio en español por ahora).
   Cuando esté el vídeo de prueba, mandarlo por el chat.
+- 2026-12-06 — Vídeo de prueba: **le gusta bastante**. Cambios pedidos (hechos): fuera las **casas/templos que no pintan** en el fondo
+  de escenas medievales; **más detalle** (pinos, farolas, hierba, carro de bueyes, cabras, saqueador, polvo, piedras que ruedan);
+  **el último fotograma igual al primero** (bucle: ▶▶ hasta 2026 y acaba exacto en el fotograma 0) para que no se note el final.
+  → Regla para todos los Shorts: **final en bucle**.
+- 2026-12-06 — **Voz de niño: "la que quieras"** → elegida **P08c** (am_puck, niño travieso).
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
