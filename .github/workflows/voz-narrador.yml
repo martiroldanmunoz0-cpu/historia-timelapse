@@ -18,11 +18,11 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-      - name: Memoria extra (los runners de repos privados solo tienen 7 GB)
+      - name: Memoria extra solo si el runner es pequeño
         run: |
-          sudo swapoff -a || true
-          sudo fallocate -l 14G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile && sudo swapon /mnt/swapfile
-          free -h
+          if [ $(awk '/MemTotal/{print $2}' /proc/meminfo) -lt 12000000 ]; then
+            sudo fallocate -l 6G /mnt/swap2 && sudo chmod 600 /mnt/swap2 && sudo mkswap /mnt/swap2 && sudo swapon /mnt/swap2; fi
+          free -h; df -h / /mnt
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-voz.txt }
       - run: |
