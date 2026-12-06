@@ -4,3 +4,10 @@ __pycache__/
 render/
 *.mp4
 *.mov
+
+# intermedios del animador
+salida/*/voz.wav
+salida/*/audio.wav
+salida/*/foto_*.jpg
+salida/*/hoja.jpg
+salida/*/mudo.mp4
