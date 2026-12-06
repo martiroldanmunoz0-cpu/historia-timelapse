@@ -46,6 +46,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   con VoxCPM2 en Actions (`voz-narrador.yml`), referencia `assets/voz/narrador.wav` (21,6 s) + `narrador.txt`.
 - 2026-12-06 — **Voces de personajes elegidas:** SÍ P01 obrero, P02 arquitecto, P03 cantero, P05 gladiador, P06 Ledger Keeper,
   P07 mujer romana, P09 anciana. **NO** P04 (emperador) ni P10 (guardia papal). **P08 (niño): más de niño** → variantes P08a–e.
+- 2026-12-06 — **Avisar cuando estén las voces** y entonces **generar una prueba con todo** (narrador clonado + personajes con voz
+  y boca + fondos + Ledger + subtítulos + efectos) y mandársela por el chat.
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
@@ -77,11 +79,9 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Siguiente:** que el usuario elija narrador (N01–N10 / E01–E03) y voces de personajes (P01–P10) de `muestras/voces/`
-      (catálogos `catalogo_narradores.mp3` y `catalogo_personajes.mp3`); luego la hoja de personajes (`docs/personajes-prueba.png`) y elija voz
-      (`docs/04-personajes-y-produccion.md`) → motor de animación
-      → Short 02 Coliseo (guion en `guiones/borradores/02-coliseo.md`).
-- [ ] Hablar de la voz.
+- [ ] **Siguiente:** mandar al usuario la prueba completa `salida/902/video.mp4` y las variantes de niño (P08a–e) para que elija.
+      Cadena: `voz-narrador.yml` (guion) → `montar.py guion salida/NNN` → `node herramientas/anim/render.js salida/NNN <ep>`.
+- [ ] Después: Short 02 Coliseo de verdad (guion en `guiones/borradores/02-coliseo.md`) con este motor + workflow `producir.yml` para el panel.
 - [x] Panel copiado de `clipping` y adaptado (nombre del canal, repo, bot, descripción de YouTube, categoría Educación).
 - [ ] Usuario: confirmar nombre del canal y crearlo; credenciales de la API de YouTube (como en clipping).
 - [ ] Usuario: GitHub Pages en repo **privado** necesita plan de pago → o hacer el repo público (como clipping) o
@@ -98,3 +98,5 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - 2026-12-06: hoja de personajes stickman (`herramientas/personajes/stickman.js`, `docs/personajes-prueba.png`) y propuesta de voz/producción (`docs/04-personajes-y-produccion.md`).
 - 2026-12-06: personajes con expresiones y acciones (martillar, sudor, cargar, señalar…), prueba animada `docs/prueba-personajes.mp4`; recomendación de voz.
 - 2026-12-06: 23 muestras de voz gratis (Kokoro) generadas en GitHub Actions y enviadas al usuario para elegir.
+- 2026-12-06: motor de animación: `herramientas/anim/` (fondos.js Coliseo en todas las épocas, capa.js Ledger/subtítulos, montar.py,
+  render.js con efectos sintetizados por ffmpeg), boca sincronizada con la voz. `voz-narrador.yml` con swap (runner privado = 7 GB).
