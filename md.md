@@ -84,7 +84,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Siguiente:** mandar al usuario la prueba completa `salida/902/video.mp4` y las variantes de niño (P08a–e) para que elija.
+- [ ] **Siguiente:** opinión del usuario sobre `docs/prueba-completa-coliseo.mp4` (enviada) y elegir niño P08a–e.
       Cadena: `voz-narrador.yml` (guion) → `montar.py guion salida/NNN` → `node herramientas/anim/render.js salida/NNN <ep>`.
 - [ ] Después: Short 02 Coliseo de verdad (guion en `guiones/borradores/02-coliseo.md`) con este motor + workflow `producir.yml` para el panel.
 - [x] Panel copiado de `clipping` y adaptado (nombre del canal, repo, bot, descripción de YouTube, categoría Educación).
