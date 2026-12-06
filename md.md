@@ -48,6 +48,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   P07 mujer romana, P09 anciana. **NO** P04 (emperador) ni P10 (guardia papal). **P08 (niño): más de niño** → variantes P08a–e.
 - 2026-12-06 — **Avisar cuando estén las voces** y entonces **generar una prueba con todo** (narrador clonado + personajes con voz
   y boca + fondos + Ledger + subtítulos + efectos) y mandársela por el chat.
+- 2026-12-06 — **Repo público** para que funcione el panel (GitHub Pages gratis). Desde aquí no se puede (el proxy bloquea
+  cambiar ajustes del repo): lo hace el usuario en Settings → General → Change visibility, y Settings → Pages → Source: GitHub Actions.
+  Panel: https://martiroldanmunoz0-cpu.github.io/historia-timelapse/
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
@@ -84,8 +87,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Después: Short 02 Coliseo de verdad (guion en `guiones/borradores/02-coliseo.md`) con este motor + workflow `producir.yml` para el panel.
 - [x] Panel copiado de `clipping` y adaptado (nombre del canal, repo, bot, descripción de YouTube, categoría Educación).
 - [ ] Usuario: confirmar nombre del canal y crearlo; credenciales de la API de YouTube (como en clipping).
-- [ ] Usuario: GitHub Pages en repo **privado** necesita plan de pago → o hacer el repo público (como clipping) o
-      no habrá panel web.
+- [ ] Usuario: hacer el repo público + Pages con "GitHub Actions" → yo relanzo `pagina.yml`.
 - [ ] Investigar y citar las cifras del Ledger (obreros, coste actual) de cada monumento.
 - [ ] Primer vídeo largo: "La Gran Pirámide, año a año" (estructura en `guiones/borradores/03-gran-piramide.md`).
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
