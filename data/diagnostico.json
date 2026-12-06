@@ -1,1 +1,20 @@
-{}
+{
+ "fecha": "2026-12-06T15:08:32.420448+00:00",
+ "canal": {
+  "id": "UC895dojq6qGFlkDCxAUxS6g",
+  "titulo": "The Ledger of Ages",
+  "estadisticas": {
+   "viewCount": "0",
+   "subscriberCount": "0",
+   "hiddenSubscriberCount": false,
+   "videoCount": "0"
+  },
+  "status": {
+   "privacyStatus": "public",
+   "isLinked": true,
+   "longUploadsStatus": "allowed",
+   "isChannelMonetizationEnabled": false
+  }
+ },
+ "videos": []
+}
