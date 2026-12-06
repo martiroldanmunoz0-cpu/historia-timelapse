@@ -28,6 +28,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   (todo eso se decide ahora, en este proyecto).
 - 2026-12-06 — **Personajes: tipo stickman** con **cabeza redonda y cuerpo redondo**, y detalles según el oficio
   (p. ej. constructor → casco, herramientas…). Va a mandar una **imagen de referencia**.
+- 2026-12-06 — Mandó la **imagen de referencia**: stickman de cabeza redonda grande, ojos con párpado caído, cuerpo de
+  judía con la ropa, brazos/piernas de palo, planos sobre fondo detallado, subtítulos en caja oscura. «Así quiero que sean.»
+- 2026-12-06 — Orden: **primero aclarar personajes, voz y todo**; **después** conectar APIs y todo lo demás.
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
@@ -59,7 +62,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Siguiente:** recibir la imagen de referencia de los stickman → diseñar personajes → motor de animación
+- [ ] **Siguiente:** que el usuario apruebe la hoja de personajes (`docs/personajes-prueba.png`) y elija voz
+      (`docs/04-personajes-y-produccion.md`) → motor de animación
       → Short 02 Coliseo (guion en `guiones/borradores/02-coliseo.md`).
 - [ ] Hablar de la voz.
 - [x] Panel copiado de `clipping` y adaptado (nombre del canal, repo, bot, descripción de YouTube, categoría Educación).
@@ -75,3 +79,4 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
   `hookscore_es.py`, repo privado creado y subido.
 - 2026-12-06: creada esta memoria (`md.md` + `CLAUDE.md`).
 - 2026-12-06: copiado el panel de `clipping` (web + workflows de publicar/reprogramar/eliminar/diagnóstico/reempaquetar).
+- 2026-12-06: hoja de personajes stickman (`herramientas/personajes/stickman.js`, `docs/personajes-prueba.png`) y propuesta de voz/producción (`docs/04-personajes-y-produccion.md`).
