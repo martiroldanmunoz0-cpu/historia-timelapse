@@ -65,6 +65,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   → Nueva prueba: **Notre-Dame** (1163 obra → 1345 → 1793 Revolución → 1831 Hugo → incendio 2019 → 2024), guion 903.
 - 2026-12-06 — **"¿Por qué no me sale en marcha en el panel?"** → el render se hacía en la sesión de Claude, no en GitHub. Ahora existe
   `producir.yml` (voces + narrador en 3 máquinas + animación + vídeo a gh-pages + actualizar panel): TODO se produce en GitHub y se ve en el panel.
+- 2026-12-06 — Le gusta Notre-Dame, pero **los dos vídeos tienen el mismo formato** (monumento de frente construyéndose). Quiere
+  **formatos diferentes** (p. ej. "yendo por dentro"). → Catálogo en `docs/05-formatos.md`; fijo solo el Ledger y el bucle.
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
