@@ -16,6 +16,9 @@ jobs:
   voz:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { parte: [0, 1, 2] }   # 3 máquinas a la vez: cada una clona 1 de cada 3 frases
     steps:
       - uses: actions/checkout@v4
       - name: Memoria extra solo si el runner es pequeño
@@ -35,11 +38,11 @@ jobs:
         env: { GUION: "${{ github.event.inputs.guion }}" }
         run: |
           F=$(ls guiones/*/"$GUION".json | head -1); EP=$(echo "$GUION" | cut -d- -f1)
-          python herramientas/voz/clonar_voz.py "$F" "salida/$EP"
+          python herramientas/voz/clonar_voz.py "$F" "salida/$EP" --parte ${{ matrix.parte }}/3
           echo "EP=$EP" >> "$GITHUB_ENV"
       - name: Subir audios
         run: |
           git config user.name "ledger-bot"; git config user.email "ledger-bot@users.noreply.github.com"
           git add -f "salida/$EP/voz"
-          git commit -m "Voz del narrador: ${{ github.event.inputs.guion }}" || exit 0
-          for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep 7; done
+          git commit -m "Voz del narrador: ${{ github.event.inputs.guion }} (parte ${{ matrix.parte }})" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push && break; sleep 7; done

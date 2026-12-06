@@ -1,0 +1,116 @@
+{
+ "titulo": "Prueba 2: Notre-Dame, 1163 → 2024 (ambientado por épocas)",
+ "tipo": "short",
+ "idioma": "en",
+ "gancho": {
+  "texto": "You think the 2019 fire almost killed Notre-Dame. It survived worse.",
+  "hookscore": 53
+ },
+ "bucle": "acaba en el mismo plano de 2024 que el primer fotograma; la última frase (cabezas) deja la pregunta abierta y vuelve a 'You think the 2019 fire...'",
+ "ledger": {
+  "inicio obras": "1163 (primera piedra, obispo Maurice de Sully)",
+  "terminada": "~1345",
+  "torres": "~68 m",
+  "reyes decapitados": "28 (reyes de Judá, 1793)",
+  "cabezas encontradas": "21 (1977)",
+  "reapertura": "diciembre de 2024"
+ },
+ "fuentes": [
+  "https://www.britannica.com/topic/Notre-Dame-de-Paris",
+  "https://notredamedeparis.fr/en/?p=3437",
+  "https://www.history.com/news/notre-dame-fire-french-revolution",
+  "https://www.france.fr/en/article/notre-dame-de-paris-in-7-secrets/",
+  "https://www.nationalgeographic.com/history/history-magazine/article/notre-dame-de-paris"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "hoy",
+   "audio": "salida/903/voz/01.wav",
+   "texto": "You think the 2019 fire almost killed Notre-Dame. It survived worse."
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "rebobinar",
+   "audio": "salida/903/voz/02.wav",
+   "texto": "Rewind to 1163. A muddy island in the Seine, a forest of wooden scaffolding, and a bishop with a huge idea."
+  },
+  {
+   "id": "03",
+   "quien": "MASON",
+   "escena": "obra",
+   "audio": "salida/903/voz/03.wav",
+   "texto": "A cathedral? My grandson's grandson will finish this.",
+   "voz": "P01"
+  },
+  {
+   "id": "04",
+   "quien": "BISHOP",
+   "escena": "obra",
+   "audio": "salida/903/voz/04.wav",
+   "texto": "Higher! I want all of Paris to see it.",
+   "voz": "P02"
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "completo",
+   "audio": "salida/903/voz/05.wav",
+   "texto": "Almost two hundred years later, it's done. Two towers, sixty-eight meters each. And a roof so full of oak, they call it the forest."
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "revolucion",
+   "audio": "salida/903/voz/06.wav",
+   "texto": "1793. A revolutionary mob beheads twenty-eight stone kings above the doors."
+  },
+  {
+   "id": "07",
+   "quien": "CITIZEN",
+   "escena": "revolucion",
+   "audio": "salida/903/voz/07.wav",
+   "texto": "Off with their heads! Wait. Who even are they?",
+   "voz": "P07"
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "olvido",
+   "audio": "salida/903/voz/08.wav",
+   "texto": "Wrong kings. They were kings of Judah, not France. After that, the church is left to rot."
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "hugo",
+   "audio": "salida/903/voz/09.wav",
+   "texto": "Until 1831, when a novel about a hunchback shames Paris into saving it."
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "fuego",
+   "audio": "salida/903/voz/10.wav",
+   "texto": "April 2019. The forest burns. The spire falls."
+  },
+  {
+   "id": "11",
+   "quien": "FIREFIGHTER",
+   "escena": "fuego",
+   "audio": "salida/903/voz/11.wav",
+   "texto": "Forget the roof. Save the towers!",
+   "voz": "P05"
+  },
+  {
+   "id": "12",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/903/voz/12.wav",
+   "texto": "Five years later, it opens again. And the lost stone heads? Twenty-one turned up in 1977, buried under a bank."
+  }
+ ],
+ "cola": 0.6
+}

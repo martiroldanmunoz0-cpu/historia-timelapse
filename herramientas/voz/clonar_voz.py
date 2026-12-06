@@ -99,7 +99,8 @@ def main() -> int:
     sr = model.tts_model.sample_rate
 
     informe = []
-    for k, ln in enumerate(ep["lineas"]):
+    narr = [ln for ln in ep["lineas"] if ln.get("quien", "narrador") == "narrador"]  # los personajes van con Kokoro
+    for k, ln in enumerate(narr):
         if k % partes != parte or (out / "voz" / f"{ln['id']}.wav").exists():
             continue
         text, best = ln["texto"], None

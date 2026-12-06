@@ -1,0 +1,34 @@
+name: Voces de personajes (Kokoro)
+
+# Genera las frases de los personajes de un guion con el banco de voces elegido (gratis, Kokoro-82M).
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { description: "Guion (ej. 903-notre-dame)", required: true }
+
+permissions:
+  contents: write
+
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "kokoro>=0.9" soundfile "misaki[en]"
+      - name: Generar voces
+        env: { GUION: "${{ github.event.inputs.guion }}" }
+        run: |
+          F=$(ls guiones/*/"$GUION".json | head -1); EP=$(echo "$GUION" | cut -d- -f1)
+          python herramientas/voz/personajes.py "$F" "salida/$EP"
+          echo "EP=$EP" >> "$GITHUB_ENV"
+      - name: Subir audios
+        run: |
+          git config user.name "ledger-bot"; git config user.email "ledger-bot@users.noreply.github.com"
+          git add -f "salida/$EP/voz" && git commit -m "Voces de personajes: ${{ github.event.inputs.guion }}" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push && break; sleep 7; done
