@@ -65,6 +65,8 @@
     miedo:     { caida: 0,   ceja: -.7, alto: .7, ojos: 'grandes', boca: 'ondulada', sudor: 2 },
     triste:    { caida: .6,  ceja: -.8, boca: 'triste' },
     alivio:    { caida: .85, ceja: -.3, boca: 'sonrisa' },
+    muerto:    { caida: 0,   ceja: 0,   ojos: 'x', boca: 'lengua' },
+    feliz:     { caida: .15, ceja: -.2, boca: 'sonrisa' },
   };
   function cara(c, x, y, r, nombre, mira, parpadeo, t, habla = 0) {
     const e = CARAS[nombre] || CARAS.neutral, ey = y - r * .05, dx = r * .36, pr = r * .085, lx = mira * r * .08;
@@ -72,6 +74,7 @@
     for (const s of [-1, 1]) {
       const ex = x + s * dx + lx;
       if (parpadeo > .5) { c.beginPath(); c.moveTo(ex - pr * 1.6, ey); c.lineTo(ex + pr * 1.6, ey); c.lineWidth = r * .045; c.stroke(); }
+      else if (e.ojos === 'x') { c.lineWidth = r * .05; c.beginPath(); c.moveTo(ex - pr * 1.5, ey - pr * 1.5); c.lineTo(ex + pr * 1.5, ey + pr * 1.5); c.moveTo(ex + pr * 1.5, ey - pr * 1.5); c.lineTo(ex - pr * 1.5, ey + pr * 1.5); c.stroke(); continue; }
       else if (e.ojos === 'grandes') { ell(c, ex, ey, pr * 2, pr * 2.3, '#fff', INK, r * .03); ell(c, ex + lx * .3, ey, pr * .9, pr, INK, null); }
       else {
         ell(c, ex, ey, pr, pr * 1.15, INK, null);
@@ -93,6 +96,7 @@
       case 'pillo': c.moveTo(mx - r * .14, my); c.quadraticCurveTo(mx, my + r * .07, mx + r * .18, my - r * .05); c.stroke(); break;
       case 'triste': c.moveTo(mx - r * .14, my + r * .05); c.quadraticCurveTo(mx, my - r * .07, mx + r * .14, my + r * .05); c.stroke(); break;
       case 'mueca': c.moveTo(mx - r * .15, my + r * .03); c.lineTo(mx + r * .15, my - r * .01); c.stroke(); break;
+      case 'lengua': c.moveTo(mx - r * .16, my); c.lineTo(mx + r * .16, my); c.stroke(); c.fillStyle = '#e0707a'; c.beginPath(); c.ellipse(mx + r * .06, my + r * .07, r * .06, r * .08, 0, 0, Math.PI * 2); c.fill(); c.lineWidth = r * .025; c.stroke(); break;
       case 'O': ell(c, mx, my + r * .02, r * .08, r * .11, '#5a2a2a', INK, r * .03); break;
       case 'jadeo': { const o = .05 + .03 * Math.sin(t * 9); ell(c, mx, my + r * .02, r * .09, r * o, '#5a2a2a', INK, r * .03); break; }
       case 'dientes': c.fillStyle = '#fff'; c.beginPath(); c.roundRect(mx - r * .16, my - r * .05, r * .32, r * .11, r * .03); c.fill(); c.stroke(); c.beginPath(); c.moveTo(mx - r * .16, my); c.lineTo(mx + r * .16, my); c.lineWidth = r * .02; c.stroke(); break;
@@ -177,6 +181,11 @@
       c.fillStyle = 'rgba(240,200,90,.55)'; c.beginPath(); c.ellipse(0, headY - headR * .02, headR * .85, headR * .28, 0, 0, Math.PI); c.fill(); c.fillStyle = '#b8322a'; c.fillRect(-5, headY - headR - 8, 10, headR * .8); }
     if (o.chistera) { c.fillStyle = '#1e1c22'; c.fillRect(-headR * .62, headY - headR * 1.75, headR * 1.24, headR * 1.05); c.fillRect(-headR * .95, headY - headR * .78, headR * 1.9, 10); c.fillStyle = '#6b2a2a'; c.fillRect(-headR * .62, headY - headR * .98, headR * 1.24, 9); }
     if (o.cofia) { c.fillStyle = o.cofia; c.beginPath(); c.ellipse(0, headY - headR * .35, headR * 1.05, headR * .78, 0, Math.PI, 0); c.fill(); c.lineWidth = 2.5; c.strokeStyle = INK; c.stroke(); }
+    if (o.bob) { const col = typeof o.bob === 'string' ? o.bob : '#d9322b';
+      c.fillStyle = col; c.beginPath(); c.moveTo(-headR * .98, headY - headR * .42); c.quadraticCurveTo(-headR * .95, headY - headR * 1.32, 0, headY - headR * 1.36); c.quadraticCurveTo(headR * .95, headY - headR * 1.32, headR * .98, headY - headR * .42); c.closePath(); c.fill(); c.lineWidth = 3; c.strokeStyle = INK; c.stroke();
+      c.strokeStyle = 'rgba(0,0,0,.18)'; c.lineWidth = 3; for (let i = -3; i <= 3; i++) { c.beginPath(); c.moveTo(i * headR * .24, headY - headR * .5); c.lineTo(i * headR * .2, headY - headR * 1.2); c.stroke(); }
+      c.fillStyle = '#f4efe2'; c.beginPath(); c.roundRect(-headR * 1.02, headY - headR * .6, headR * 2.04, headR * .26, 8); c.fill(); c.strokeStyle = INK; c.lineWidth = 3; c.stroke();
+      c.fillStyle = '#f4efe2'; c.beginPath(); c.arc(headR * .1, headY - headR * 1.42, headR * .2, 0, 7); c.fill(); c.stroke(); }
     const parp = o.parpadeo ?? ((t % 3.3) > 3.18 ? 1 : 0);
     cara(c, 0, headY + (o.casco ? 6 : 0), headR, o.cara || 'neutral', mira, parp, t, o.habla || 0);
     if (o.gafas) { c.lineWidth = 3; c.strokeStyle = INK; for (const sx of [-1, 1]) { c.beginPath(); c.arc(sx * headR * .36 + mira * 4, headY - headR * .05, 13, 0, 7); c.stroke(); } }
@@ -223,5 +232,19 @@
   };
   const accion = (n, t, x) => (ACCIONES[n] || ACCIONES.quieto)(t, x || {});
 
-  G.Stickman = { dibujar, accion, nuevo, ROPA, PROPS, CARAS, ACCIONES };
+  // ---------- Bob, el que muere en cada vídeo ----------
+  function fantasma(c, x, y, s, k, t = 0) { // k 0..1: cuánto ha subido
+    c.save(); c.globalAlpha = .75 * (1 - Math.max(0, k - .7) / .3); c.translate(x + Math.sin(t * 3) * 10 * s, y - k * 420 * s); c.scale(s, s);
+    c.fillStyle = 'rgba(240,248,255,.9)'; c.strokeStyle = 'rgba(120,140,170,.9)'; c.lineWidth = 3;
+    c.beginPath(); c.arc(0, -150, 46, Math.PI, 0); c.lineTo(46, -60); for (let i = 0; i < 5; i++) c.quadraticCurveTo(46 - i * 23 - 11, -40 + (i % 2) * 12, 46 - (i + 1) * 23, -60 + Math.sin(t * 8 + i) * 6); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = '#d9322b'; c.beginPath(); c.moveTo(-44, -168); c.quadraticCurveTo(0, -222, 44, -168); c.closePath(); c.fill(); c.fillStyle = '#f4efe2'; c.beginPath(); c.arc(4, -214, 9, 0, 7); c.fill();
+    c.fillStyle = INK; c.lineWidth = 4; c.strokeStyle = INK; for (const sx of [-1, 1]) { c.beginPath(); c.moveTo(sx * 16 - 6, -150); c.lineTo(sx * 16 + 6, -138); c.moveTo(sx * 16 + 6, -150); c.lineTo(sx * 16 - 6, -138); c.stroke(); }
+    c.strokeStyle = '#f2c230'; c.lineWidth = 6; c.beginPath(); c.ellipse(0, -236, 34, 9, 0, 0, 7); c.stroke(); c.restore(); }
+  function aplastado(c, x, y, s, ropa) { // Bob plano como un sello, debajo de lo que le haya caído
+    c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = ropa.cuerpo || '#888'; c.strokeStyle = INK; c.lineWidth = 4;
+    c.beginPath(); c.ellipse(0, -8, 90, 14, 0, 0, 7); c.fill(); c.stroke(); c.fillStyle = SKIN; c.beginPath(); c.ellipse(-104, -10, 44, 16, 0, 0, 7); c.fill(); c.stroke();
+    c.fillStyle = ropa.bob && typeof ropa.bob === 'string' ? ropa.bob : '#d9322b'; c.beginPath(); c.ellipse(-140, -12, 22, 14, 0, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#f4efe2'; c.beginPath(); c.arc(-160, -12, 8, 0, 7); c.fill(); c.stroke();
+    c.lineWidth = 5; c.beginPath(); c.moveTo(60, -6); c.lineTo(130, 4); c.moveTo(50, -2); c.lineTo(120, 14); c.moveTo(-40, -14); c.lineTo(-60, -40); c.moveTo(20, -14); c.lineTo(40, -42); c.stroke(); c.restore(); }
+  const BOB = { bob: true, cara: 'feliz' };
+  G.Stickman = { fantasma, aplastado, BOB, dibujar, accion, nuevo, ROPA, PROPS, CARAS, ACCIONES };
 })(typeof window !== 'undefined' ? window : globalThis);

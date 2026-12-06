@@ -73,6 +73,10 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-06 — **No le gustan la foto de perfil ni el banner** (v1 en `canal/marca/`) → hacer otros.
 - 2026-12-06 — Quiere un **elemento único, gracioso y que llame la atención, que pase en CADA vídeo**: como en TikTok @construyeloguey
   (se rompe la tele en cada vídeo) o South Park (muere siempre el mismo). Algo que se rompa, alguien que muera… (no copiar: idea propia).
+- 2026-12-06 — **Elegido: BOB, el que muere siempre.** Stickman fijo con **gorro de lana rojo con pompón** (lo lleva en todas las épocas,
+  con la ropa de cada época), cara de no enterarse; en CADA vídeo la historia lo mata de forma graciosa (bloque, cabeza de rey, aguja…)
+  y sale su fantasmita con aureola. **SIN contador** (el usuario no lo quiere). Bob será la foto de perfil.
+  (Excepción a "no reutilizar personajes": Bob es el sello del canal.)
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas

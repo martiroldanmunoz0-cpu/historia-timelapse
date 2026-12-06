@@ -1,58 +1,63 @@
 <!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#000">
-<canvas id="a" width="800" height="800"></canvas><canvas id="b" width="2560" height="1440"></canvas>
+<canvas id="a1" width="800" height="800"></canvas><canvas id="a2" width="800" height="800"></canvas><canvas id="a3" width="800" height="800"></canvas>
+<canvas id="b1" width="2560" height="1440"></canvas><canvas id="b2" width="2560" height="1440"></canvas>
 <script src="../personajes/stickman.js"></script><script src="fondos.js"></script><script src="fondos_paris.js"></script>
 <script>
+// Marca del canal con BOB (el que muere en cada vídeo). 3 fotos de perfil + 2 banners para elegir.
 const S = Stickman, INK = '#1d1b26', ORO = '#e8c15a', MONO = '"DejaVu Sans Mono", monospace';
-// ---------- FOTO DE PERFIL (800x800; YouTube la recorta en círculo) ----------
-function libro(c, x, y, w, h) {
-  c.fillStyle = '#5a2e1e'; c.beginPath(); c.roundRect(x - w / 2 - 14, y - 10, w + 28, h + 24, 14); c.fill(); c.lineWidth = 6; c.strokeStyle = INK; c.stroke();
-  for (const sx of [-1, 1]) { c.fillStyle = '#f6ecd4'; c.beginPath(); c.moveTo(x, y + 6); c.quadraticCurveTo(x + sx * w * .25, y - 18, x + sx * w / 2, y); c.lineTo(x + sx * w / 2, y + h); c.quadraticCurveTo(x + sx * w * .25, y + h - 18, x, y + h); c.closePath(); c.fill(); c.lineWidth = 4; c.stroke();
-    c.strokeStyle = 'rgba(90,60,30,.35)'; c.lineWidth = 4; for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(x + sx * 24, y + 40 + i * 34); c.lineTo(x + sx * (w / 2 - 22), y + 30 + i * 34); c.stroke(); } c.strokeStyle = INK; }
-  c.fillStyle = ORO; c.font = `900 30px ${MONO}`; c.textAlign = 'center'; c.fillText('AD', x - w / 4, y + h - 30); c.fillText('2024', x + w / 4, y + h - 30);
-  c.fillStyle = '#c8282d'; c.fillRect(x + w * .3, y - 4, 22, h * .75); c.beginPath(); c.moveTo(x + w * .3, y + h * .75 - 4); c.lineTo(x + w * .3 + 11, y + h * .75 - 18); c.lineTo(x + w * .3 + 22, y + h * .75 - 4); c.fill();
-}
-(function () {
-  const c = document.getElementById('a').getContext('2d'), W = 800;
-  const g = c.createRadialGradient(400, 360, 40, 400, 400, 520); g.addColorStop(0, '#2b2a4a'); g.addColorStop(1, '#0d0c16'); c.fillStyle = g; c.fillRect(0, 0, W, W);
-  c.strokeStyle = 'rgba(232,193,90,.25)'; c.lineWidth = 3; for (let i = 0; i < 24; i++) { const a = i / 24 * Math.PI * 2; c.beginPath(); c.moveTo(400 + Math.cos(a) * 300, 400 + Math.sin(a) * 300); c.lineTo(400 + Math.cos(a) * (i % 6 ? 318 : 340), 400 + Math.sin(a) * (i % 6 ? 318 : 340)); c.stroke(); }
-  c.strokeStyle = ORO; c.lineWidth = 10; c.beginPath(); c.arc(400, 400, 360, 0, 7); c.stroke();
-  // el guardián del Ledger asomando por encima del libro
-  S.dibujar(c, 400, 760, 3.1, { cuerpo: '#d9a520', cuello: '#b8861a', pelo: 'lado', colorPelo: '#3b2a1e', cara: 'pillo', mira: .15, manoD: [70, -150], manoT: [-70, -150], codoD: 1, codoT: -1, t: 0, parpadeo: 0 });
-  libro(c, 400, 520, 470, 220);
-})();
-// ---------- BANNER (2560x1440; en ordenador solo se ve la franja central 2560x423, en móvil 1546x423) ----------
-(function () {
-  const c = document.getElementById('b').getContext('2d'), W = 2560, H = 1440, Y0 = 508, Y1 = 931, BASE = 900;
-  const g = c.createLinearGradient(0, 0, W, 0); g.addColorStop(0, '#f0c98a'); g.addColorStop(.45, '#f3dcb0'); g.addColorStop(1, '#9cc8e8'); c.fillStyle = g; c.fillRect(0, 0, W, H);
-  const v = c.createLinearGradient(0, 0, 0, H); v.addColorStop(0, 'rgba(255,255,255,.0)'); v.addColorStop(.62, 'rgba(255,255,255,.25)'); v.addColorStop(.63, 'rgba(0,0,0,0)'); c.fillStyle = v; c.fillRect(0, 0, W, H);
-  for (let i = 0; i < 9; i++) { const x = 140 + i * 300, y = 560 + (i % 3) * 40; c.fillStyle = 'rgba(255,255,255,.7)'; c.beginPath(); c.ellipse(x, y, 90, 24, 0, 0, 7); c.ellipse(x + 50, y - 14, 56, 24, 0, 0, 7); c.fill(); }
-  const sg = c.createLinearGradient(0, 0, W, 0); sg.addColorStop(0, '#d9b47a'); sg.addColorStop(.5, '#c9ad80'); sg.addColorStop(1, '#b8b2a6'); c.fillStyle = sg; c.fillRect(0, BASE, W, H - BASE);
-  c.fillStyle = 'rgba(0,0,0,.1)'; for (let i = 0; i < 160; i++) c.fillRect((i * 173) % W, BASE + 8 + (i * 37) % (H - BASE), 18, 4);
-  // pirámide
-  const px = 330, pw = 430, ph = 300; c.fillStyle = '#e2c48a'; c.beginPath(); c.moveTo(px - pw / 2, BASE); c.lineTo(px, BASE - ph); c.lineTo(px + pw / 2, BASE); c.fill();
-  c.fillStyle = '#c9a66a'; c.beginPath(); c.moveTo(px, BASE - ph); c.lineTo(px + pw / 2, BASE); c.lineTo(px + 40, BASE); c.fill(); c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(px - pw / 2, BASE); c.lineTo(px, BASE - ph); c.lineTo(px + pw / 2, BASE); c.stroke();
-  c.strokeStyle = 'rgba(120,90,50,.35)'; c.lineWidth = 2; for (let k = 1; k < 12; k++) { const y = BASE - k * ph / 12, w = pw / 2 * (1 - k / 12); c.beginPath(); c.moveTo(px - w, y); c.lineTo(px + w, y); c.stroke(); }
-  // Coliseo
-  Fondos.Coliseo.dibujar(c, 760, BASE - 20, 190, 190, { obra: 4, gente: .6, toldo: 1, t: 0 });
-  // Notre-Dame
-  Paris.notreDame(c, 1860, BASE, .44, { aguja: 'viollet', cabezas: 28, t: 0 });
-  // ciudad moderna
-  for (let i = 0; i < 7; i++) { const x = 2120 + i * 62, h = 140 + ((i * 53) % 5) * 45; c.fillStyle = ['#6a7f96', '#8a9bb0', '#5a6e84'][i % 3]; c.fillRect(x, BASE - h, 54, h); c.strokeStyle = INK; c.lineWidth = 3; c.strokeRect(x, BASE - h, 54, h);
-    c.fillStyle = 'rgba(255,240,190,.75)'; for (let r = 0; r < h / 26 - 1; r++) for (let k = 0; k < 3; k++) if ((r + k + i) % 3) c.fillRect(x + 8 + k * 16, BASE - h + 12 + r * 26, 8, 12); }
-  // stickmen a pie de monumento (época de cada uno)
-  S.dibujar(c, 520, BASE + 2, .55, { cuerpo: '#f2ede0', cuello: '#d9b44a', pelo: 'calvo', t: 0, cara: 'contento', manoD: [80, -170], codoD: 1, dir: 1 });
-  S.dibujar(c, 1020, BASE + 2, .55, { cuerpo: '#8f2b22', cuello: '#c9cdd2', casco: true, t: 0, cara: 'orgulloso', prop: 'espada', dir: -1 });
-  S.dibujar(c, 1600, BASE + 2, .55, { cuerpo: '#7d6a4a', cuello: '#5e4f36', cofia: '#efe8da', prop: 'martillo', t: 0, cara: 'cansado', dir: 1 });
-  S.dibujar(c, 2400, BASE + 2, .55, { cuerpo: '#4f8ac9', cuello: '#3a6a9c', pelo: 'lado', pantalon: true, gorro: '#e0b040', t: 0, cara: 'sorpresa', manoD: [60, -200], codoD: 1, dir: -1 });
-  // barra del Ledger con el nombre (zona segura central)
-  const bx = 1100, bw = 640, by = 600, bh = 250;
-  c.fillStyle = 'rgba(16,15,22,.88)'; c.beginPath(); c.roundRect(bx - bw / 2, by, bw, bh, 26); c.fill(); c.strokeStyle = 'rgba(232,193,90,.8)'; c.lineWidth = 4; c.stroke();
-  c.fillStyle = ORO; c.font = `800 30px ${MONO}`; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText('THE LEDGER', bx - bw / 2 + 32, by + 42); c.fillStyle = 'rgba(232,193,90,.5)'; c.fillRect(bx - bw / 2 + 250, by + 41, bw - 282, 3);
-  c.textAlign = 'center'; c.fillStyle = '#fff'; c.font = '900 92px Inter'; c.fillText('OF AGES', bx, by + 130);
-  c.fillStyle = 'rgba(255,255,255,.75)'; c.font = `700 30px ${MONO}`; c.fillText('HISTORY, YEAR BY YEAR', bx, by + 205);
-  // línea del tiempo bajo la franja visible
-  c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(120, BASE + 14); c.lineTo(W - 120, BASE + 14); c.stroke();
-  [[330, '2560 BC'], [760, 'AD 80'], [1860, '1163'], [2300, '2024']].forEach(([x, t]) => { c.fillStyle = INK; c.beginPath(); c.arc(x, BASE + 14, 9, 0, 7); c.fill(); c.font = `800 26px ${MONO}`; c.fillText(t, x, BASE + 48); });
-})();
+const ctx = id => document.getElementById(id).getContext('2d');
+const BOB = (o = {}) => ({ bob: true, cuerpo: '#4f7ec2', cuello: '#3a5f96', pelo: 'corto', cara: 'feliz', t: 0, parpadeo: 0, ...o });
+function bloque(c, x, y, w, h, a = 0) { c.save(); c.translate(x, y); c.rotate(a); c.fillStyle = '#e8dcc2'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 6); c.fill(); c.stroke();
+  c.fillStyle = 'rgba(0,0,0,.12)'; for (let i = 0; i < 14; i++) c.fillRect(-w / 2 + 10 + (i * 47) % (w - 24), -h / 2 + 10 + (i * 29) % (h - 20), 6, 6); c.fillStyle = 'rgba(0,0,0,.15)'; c.fillRect(-w / 2, h / 2 - 14, w, 14); c.restore(); }
+function rayas(c, x, y, w, n = 4, l = 60) { c.strokeStyle = 'rgba(29,27,38,.55)'; c.lineWidth = 6; c.lineCap = 'round'; for (let i = 0; i < n; i++) { const xx = x - w / 2 + (i + .5) * w / n; c.beginPath(); c.moveTo(xx, y - l - (i % 2) * 20); c.lineTo(xx, y - 10 - (i % 2) * 20); c.stroke(); } }
+function anillo(c, col) { c.strokeStyle = col; c.lineWidth = 14; c.beginPath(); c.arc(400, 400, 386, 0, 7); c.stroke(); }
+
+// A1: Bob, feliz, sin enterarse del bloque que le cae encima
+(function () { const c = ctx('a1'); const g = c.createLinearGradient(0, 0, 0, 800); g.addColorStop(0, '#ffd45a'); g.addColorStop(1, '#ff9f3a'); c.fillStyle = g; c.fillRect(0, 0, 800, 800);
+  c.fillStyle = 'rgba(0,0,0,.18)'; c.beginPath(); c.ellipse(430, 160, 170, 30, 0, 0, 7); c.fill();
+  S.dibujar(c, 420, 1270, 3.6, BOB({ mira: -.2, cabeza: .06, manoD: [70, -140], codoD: 1 }));
+  bloque(c, 430, 135, 300, 130, -.08); rayas(c, 430, 60, 260, 5, 40);
+  c.fillStyle = INK; c.font = '900 120px Inter'; c.textAlign = 'center'; c.fillText('!', 690, 260); anillo(c, INK); })();
+// A2: el fantasma de Bob con su aureola
+(function () { const c = ctx('a2'); const g = c.createRadialGradient(400, 380, 30, 400, 400, 520); g.addColorStop(0, '#3a3a72'); g.addColorStop(1, '#0d0c1e'); c.fillStyle = g; c.fillRect(0, 0, 800, 800);
+  for (let i = 0; i < 60; i++) { c.fillStyle = `rgba(255,255,240,${.3 + (i % 5) * .12})`; c.fillRect((i * 137) % 800, (i * 89) % 800, 4, 4); }
+  S.fantasma(c, 400, 900, 2.7, 0, 0); anillo(c, ORO); })();
+// A3: Bob asomado tras el libro del Ledger (cara de "uy")
+(function () { const c = ctx('a3'); const g = c.createLinearGradient(0, 0, 0, 800); g.addColorStop(0, '#3fb6a8'); g.addColorStop(1, '#1f7d86'); c.fillStyle = g; c.fillRect(0, 0, 800, 800);
+  S.dibujar(c, 400, 1090, 3.3, BOB({ cara: 'sorpresa', mira: .5, manoD: [70, -150], manoT: [-70, -150], codoD: 1, codoT: -1 }));
+  const x = 400, y = 560, w = 520, h = 210; c.fillStyle = '#5a2e1e'; c.beginPath(); c.roundRect(x - w / 2 - 14, y - 10, w + 28, h + 24, 14); c.fill(); c.lineWidth = 6; c.strokeStyle = INK; c.stroke();
+  for (const sx of [-1, 1]) { c.fillStyle = '#f6ecd4'; c.beginPath(); c.moveTo(x, y + 6); c.quadraticCurveTo(x + sx * w * .25, y - 18, x + sx * w / 2, y); c.lineTo(x + sx * w / 2, y + h); c.quadraticCurveTo(x + sx * w * .25, y + h - 18, x, y + h); c.closePath(); c.fill(); c.lineWidth = 4; c.stroke(); }
+  c.fillStyle = ORO; c.font = `900 40px ${MONO}`; c.textAlign = 'center'; c.fillStyle = '#7a5a2a'; c.fillText('THE', x - w / 4, y + 90); c.fillText('LEDGER', x + w / 4, y + 90); anillo(c, '#f4efe2'); })();
+
+// B1: Bob en cada época… a punto de morir
+(function () { const c = ctx('b1'), W = 2560, H = 1440, BASE = 905;
+  const g = c.createLinearGradient(0, 0, W, 0); g.addColorStop(0, '#f6c77a'); g.addColorStop(.5, '#f7e0b2'); g.addColorStop(1, '#a9d2ee'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const sg = c.createLinearGradient(0, 0, W, 0); sg.addColorStop(0, '#d9b47a'); sg.addColorStop(1, '#b9b4aa'); c.fillStyle = sg; c.fillRect(0, BASE, W, H - BASE);
+  // Egipto: pirámide y bloque rodando hacia Bob
+  c.fillStyle = '#e2c48a'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(40, BASE); c.lineTo(230, BASE - 270); c.lineTo(420, BASE); c.closePath(); c.fill(); c.stroke();
+  bloque(c, 360, BASE - 110, 90, 60, .6); S.dibujar(c, 480, BASE, .62, BOB({ cuerpo: '#f4efe2', cuello: '#d9b44a', mira: .6 }));
+  // Roma: Coliseo y una piedra cayendo
+  Fondos.Coliseo.dibujar(c, 640, BASE - 18, 170, 175, { obra: 4, t: 0 }); bloque(c, 870, 600, 80, 56, .3); rayas(c, 870, 560, 70, 3, 40); S.dibujar(c, 870, BASE, .62, BOB({ cuerpo: '#8f2b22', cuello: '#c9cdd2', casco: false, cara: 'feliz', prop: 'espada' }));
+  // Notre-Dame: gárgola cayendo
+  Paris.notreDame(c, 1960, BASE, .42, { aguja: 'viollet', t: 0 }); S.dibujar(c, 1720, BASE, .62, BOB({ cuerpo: '#7d6a4a', cuello: '#5e4f36', prop: 'martillo', mira: -.4 }));
+  c.fillStyle = '#d9cfb8'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.ellipse(1720, 610, 46, 30, .5, 0, 7); c.fill(); c.stroke(); c.fillStyle = INK; c.beginPath(); c.arc(1740, 600, 5, 0, 7); c.fill(); rayas(c, 1720, 570, 70, 3, 40);
+  // hoy: rascacielos y un piano
+  for (let i = 0; i < 6; i++) { const x = 2140 + i * 64, h = 160 + ((i * 53) % 5) * 45; c.fillStyle = ['#6a7f96', '#8a9bb0', '#5a6e84'][i % 3]; c.fillRect(x, BASE - h, 56, h); c.strokeStyle = INK; c.lineWidth = 3; c.strokeRect(x, BASE - h, 56, h); }
+  c.fillStyle = '#1d1b26'; c.beginPath(); c.roundRect(2390, 560, 110, 70, 10); c.fill(); c.fillStyle = '#f4efe2'; c.fillRect(2398, 612, 94, 12); rayas(c, 2445, 540, 90, 3, 40);
+  S.dibujar(c, 2445, BASE, .62, BOB({ cuerpo: '#e07a9a', cuello: '#b85c78', pantalon: true, manoD: [60, -205], codoD: 1, mira: .3 }));
+  // título en la franja segura
+  const bx = 1290, bw = 700, by = 590, bh = 260; c.fillStyle = 'rgba(16,15,22,.9)'; c.beginPath(); c.roundRect(bx - bw / 2, by, bw, bh, 26); c.fill(); c.strokeStyle = ORO; c.lineWidth = 4; c.stroke();
+  c.fillStyle = ORO; c.font = `800 30px ${MONO}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('THE LEDGER OF', bx, by + 50);
+  c.fillStyle = '#fff'; c.font = '900 120px Inter'; c.fillText('AGES', bx, by + 140); c.fillStyle = 'rgba(255,255,255,.8)'; c.font = `700 28px ${MONO}`; c.fillText('HISTORY, YEAR BY YEAR', bx, by + 222); })();
+// B2: oscuro tipo Ledger, con el chiste en el lema
+(function () { const c = ctx('b2'), W = 2560, H = 1440; c.fillStyle = '#121120'; c.fillRect(0, 0, W, H);
+  c.strokeStyle = 'rgba(232,193,90,.08)'; c.lineWidth = 2; for (let x = 0; x < W; x += 80) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke(); } for (let y = 0; y < H; y += 80) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
+  c.strokeStyle = 'rgba(232,193,90,.6)'; c.lineWidth = 4; c.beginPath(); c.moveTo(300, 960); c.lineTo(2260, 960); c.stroke();
+  [['2560 BC', 420], ['AD 80', 760], ['1163', 1800], ['1793', 2000], ['2024', 2160]].forEach(([t, x]) => { c.fillStyle = ORO; c.beginPath(); c.arc(x, 960, 8, 0, 7); c.fill(); c.font = `700 24px ${MONO}`; c.textAlign = 'center'; c.fillText(t, x, 992); });
+  c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = ORO; c.font = `800 40px ${MONO}`; c.fillText('THE LEDGER OF', 1280, 580);
+  c.fillStyle = '#fff'; c.font = '900 150px Inter'; c.fillText('AGES', 1280, 692); c.fillStyle = 'rgba(255,255,255,.78)'; c.font = `700 32px ${MONO}`; c.fillText('HISTORY, YEAR BY YEAR.  BOB DIES EVERY TIME.', 1280, 800);
+  S.fantasma(c, 2060, 1050, .95, 0, 0);
+  bloque(c, 560, 900, 200, 90, 0); S.aplastado(c, 560, 952, .55, BOB({ cuerpo: '#4f7ec2' }));
+  c.fillStyle = 'rgba(0,0,0,.0)'; })();
 window.__ready = true;
 </script></body></html>
