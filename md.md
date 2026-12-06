@@ -58,6 +58,11 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   **el último fotograma igual al primero** (bucle: ▶▶ hasta 2026 y acaba exacto en el fotograma 0) para que no se note el final.
   → Regla para todos los Shorts: **final en bucle**.
 - 2026-12-06 — **Voz de niño: "la que quieras"** → elegida **P08c** (am_puck, niño travieso).
+- 2026-12-06 — **El nicho pasa a ser HISTORIA en general**: cosas pasadas y cosas que fueron pasando (hechos, épocas, lugares
+  que cambian con el tiempo), no solo monumentos. Le gustó mucho más la v2 del Coliseo.
+- 2026-12-06 — **Más detalle**. Le gusta mucho el **rebobinado donde aparecen los andamios/vigas**: mantenerlo y potenciarlo.
+- 2026-12-06 — **Más ambiente y AMBIENTADO EN LA ÉPOCA**: ropa, casas, objetos, luz y sonidos de cada época (tenerlo siempre en cuenta).
+  → Nueva prueba: **Notre-Dame** (1163 obra → 1345 → 1793 Revolución → 1831 Hugo → incendio 2019 → 2024), guion 903.
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
