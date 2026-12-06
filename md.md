@@ -51,6 +51,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-06 — **Repo público** para que funcione el panel (GitHub Pages gratis). Desde aquí no se puede (el proxy bloquea
   cambiar ajustes del repo): lo hace el usuario en Settings → General → Change visibility, y Settings → Pages → Source: GitHub Actions.
   Panel: https://martiroldanmunoz0-cpu.github.io/historia-timelapse/
+- 2026-12-06 — **Todo en inglés. Nada de narradores en español** (se descarta la pista de audio en español por ahora).
+  Cuando esté el vídeo de prueba, mandarlo por el chat.
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
