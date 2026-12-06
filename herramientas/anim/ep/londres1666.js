@@ -231,7 +231,7 @@
         if (tf < .25) { c.fillStyle = `rgba(255,250,220,${1 - tf / .25})`; c.fillRect(-50, -50, W + 100, H + 100); }
       }
       c.restore();
-      C.grande(c, W, 420, lt > d * .62 ? 'BOB, YOU IDIOT.' : tf > 1.2 ? 'ALMOST.' : '', 1, lt > d * .62 ? 1 + .08 * Math.max(0, 1 - (lt - d * .62) * 4) : 1, lt > d * .62 ? '#ff9a8a' : '#ffffff');
+      C.grande(c, W, 420, t > lerp(l.inicio, l.fin, .5) ? 'BOB, YOU IDIOT.' : tf > 1.2 ? 'ALMOST.' : '', 1, t > lerp(l.inicio, l.fin, .5) ? 1 : 1, t > lerp(l.inicio, l.fin, .5) ? '#ff9a8a' : '#ffffff');
       return [T('DATE', 'SEP 5, 1666'), T('TIME', '2 AM'), T('BOB', tf > 1.2 ? 'GHOST' : tf > 0 ? '?!' : 'NAPPING', tf > 1.2 ? '#c9c4ff' : '#fff')];
     },
     balance(t, lt, d, l) { // el mapa entero quemado y las cuentas
