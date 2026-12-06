@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#000">
 <canvas id="a1" width="800" height="800"></canvas><canvas id="a2" width="800" height="800"></canvas><canvas id="a3" width="800" height="800"></canvas>
-<canvas id="b1" width="2560" height="1440"></canvas><canvas id="b2" width="2560" height="1440"></canvas>
+<canvas id="b1" width="2560" height="1440"></canvas><canvas id="b2" width="2560" height="1440"></canvas><canvas id="b3" width="2560" height="1440"></canvas><canvas id="b4" width="2560" height="1440"></canvas><canvas id="b5" width="2560" height="1440"></canvas>
 <script src="../personajes/stickman.js"></script><script src="fondos.js"></script><script src="fondos_paris.js"></script>
 <script>
 // Marca del canal con BOB (el que muere en cada vídeo). 3 fotos de perfil + 2 banners para elegir.
@@ -59,5 +59,32 @@ function anillo(c, col) { c.strokeStyle = col; c.lineWidth = 14; c.beginPath(); 
   S.fantasma(c, 2060, 1050, .95, 0, 0);
   bloque(c, 560, 900, 200, 90, 0); S.aplastado(c, 560, 952, .55, BOB({ cuerpo: '#4f7ec2' }));
   c.fillStyle = 'rgba(0,0,0,.0)'; })();
+
+// Zona segura del banner (lo que se ve en todos los dispositivos): x 507-2053, y 508-932
+function piano(c, x, y, s, a = 0) { c.save(); c.translate(x, y); c.rotate(a); c.scale(s, s); c.fillStyle = INK; c.beginPath(); c.roundRect(-80, -50, 160, 100, 12); c.fill(); c.fillStyle = '#f4efe2'; c.fillRect(-70, 20, 140, 18); c.fillStyle = INK; for (let i = 0; i < 9; i++) c.fillRect(-64 + i * 15, 20, 6, 10); c.fillRect(-70, 50, 10, 30); c.fillRect(60, 50, 10, 30); c.restore(); }
+function yunque(c, x, y, s, a = 0) { c.save(); c.translate(x, y); c.rotate(a); c.scale(s, s); c.fillStyle = '#5b5f6a'; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.moveTo(-70, -30); c.lineTo(60, -30); c.quadraticCurveTo(100, -28, 110, -10); c.lineTo(40, -6); c.lineTo(30, 20); c.lineTo(50, 40); c.lineTo(-50, 40); c.lineTo(-30, 20); c.lineTo(-40, -6); c.lineTo(-70, -6); c.closePath(); c.fill(); c.stroke(); c.restore(); }
+function sombra(c, x, y, w) { c.fillStyle = 'rgba(0,0,0,.16)'; c.beginPath(); c.ellipse(x, y, w, w * .16, 0, 0, 7); c.fill(); }
+function fondoAmarillo(c) { const g = c.createLinearGradient(0, 0, 0, 1440); g.addColorStop(0, '#ffd45a'); g.addColorStop(1, '#ff9f3a'); c.fillStyle = g; c.fillRect(0, 0, 2560, 1440);
+  c.fillStyle = 'rgba(255,255,255,.12)'; for (let i = 0; i < 26; i++) { c.beginPath(); c.moveTo(1280, 720); const a = i / 26 * Math.PI * 2; c.arc(1280, 720, 2400, a, a + Math.PI / 26); c.fill(); } }
+function titulo(c, x, y, al = 'left', col = INK, sub = 'HISTORY, YEAR BY YEAR') { c.textAlign = al; c.textBaseline = 'alphabetic'; c.fillStyle = col; c.font = `800 46px ${MONO}`; c.fillText('THE LEDGER OF', x, y);
+  c.font = '900 190px Inter'; c.fillText('AGES', x - (al === 'left' ? 8 : 0), y + 175); c.font = `700 36px ${MONO}`; c.globalAlpha = .8; c.fillText(sub, x, y + 235); c.globalAlpha = 1; }
+// B3: como la foto de perfil: Bob feliz + bloque encima, título al lado (todo dentro de la zona segura)
+(function () { const c = ctx('b3'); fondoAmarillo(c);
+  sombra(c, 920, 930, 90); S.dibujar(c, 920, 930, 1.0, BOB({ mira: .25, manoD: [60, -150], codoD: 1 }));
+  bloque(c, 920, 560, 200, 80, -.08); rayas(c, 920, 515, 170, 4, 0); c.fillStyle = INK; c.font = '900 90px Inter'; c.textAlign = 'center'; c.fillText('!', 1065, 700);
+  titulo(c, 1180, 640); })();
+// B4: título a la izquierda; a la derecha Bob saludando mientras le cae un piano
+(function () { const c = ctx('b4'); fondoAmarillo(c);
+  titulo(c, 600, 640, 'left', INK, 'BOB NEVER MAKES IT.');
+  piano(c, 1780, 580, .95, -.12); rayas(c, 1780, 520, 120, 3, 0);
+  yunque(c, 1460, 560, .55, .3); c.fillStyle = '#d9cfb8'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.ellipse(1990, 600, 34, 22, -.5, 0, 7); c.fill(); c.stroke();
+  sombra(c, 1780, 930, 110); S.dibujar(c, 1780, 930, 1.0, BOB({ manoD: [60, -205], codoD: 1, mira: -.3 })); })();
+// B5: lápida "R.I.P. BOB" y su fantasma subiendo, título a la izquierda
+(function () { const c = ctx('b5'); const g = c.createLinearGradient(0, 0, 2560, 0); g.addColorStop(0, '#ff9f3a'); g.addColorStop(.55, '#ffd45a'); g.addColorStop(1, '#ffd45a'); c.fillStyle = g; c.fillRect(0, 0, 2560, 1440);
+  c.fillStyle = '#7bb35a'; c.fillRect(0, 925, 2560, 515); c.fillStyle = INK; c.fillRect(0, 921, 2560, 6);
+  titulo(c, 600, 640);
+  const x = 1650, y = 925, w = 210, h = 290; c.fillStyle = '#b9b4aa'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(x - w / 2, y); c.lineTo(x - w / 2, y - h + w / 2); c.arc(x, y - h + w / 2, w / 2, Math.PI, 0); c.lineTo(x + w / 2, y); c.closePath(); c.fill(); c.stroke();
+  c.fillStyle = INK; c.textAlign = 'center'; c.font = `800 44px ${MONO}`; c.fillText('R.I.P.', x, y - 170); c.font = '900 60px Inter'; c.fillText('BOB', x, y - 105); c.font = `700 22px ${MONO}`; c.fillText('?? – ALWAYS', x, y - 60);
+  S.fantasma(c, 1900, 1010, 1.0, 0, 0); })();
 window.__ready = true;
 </script></body></html>
