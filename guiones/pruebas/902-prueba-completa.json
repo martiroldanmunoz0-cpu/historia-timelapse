@@ -1,0 +1,15 @@
+{
+ "titulo": "Prueba completa: Coliseo (narrador clonado + personajes + Ledger)",
+ "tipo": "short",
+ "lineas": [
+  {"id": "01", "quien": "narrador", "escena": "hoy",       "audio": "salida/900/voz/01.wav", "texto": "You think time destroyed the Colosseum. It didn't."},
+  {"id": "02", "quien": "narrador", "escena": "rebobinar", "audio": "salida/900/voz/02.wav", "texto": "Rewind. A drained lake, a hundred thousand cubic meters of stone, and about ten years."},
+  {"id": "03", "quien": "P01",      "escena": "obra",      "audio": "muestras/voces/P01.mp3", "texto": "Another block? My arms are made of stone by now."},
+  {"id": "04", "quien": "P02",      "escena": "obra",      "audio": "muestras/voces/P02.mp3", "texto": "Again! The arch is crooked. Do it again."},
+  {"id": "05", "quien": "narrador", "escena": "completo",  "audio": "salida/900/voz/03.wav", "texto": "Eighty arches. Fifty thousand seats. And a giant awning to block the sun."},
+  {"id": "06", "quien": "P06",      "escena": "keeper",    "audio": "muestras/voces/P06.mp3", "texto": "Year ten. Eighty arches. Write that down!"},
+  {"id": "07", "quien": "narrador", "escena": "terremoto", "audio": "salida/900/voz/04.wav", "texto": "Then the games end. But the building is still whole. Until an earthquake hits the south side.", "pausa_antes": 0.2},
+  {"id": "08", "quien": "P03",      "escena": "cantero",   "audio": "muestras/voces/P03.mp3", "texto": "Nobody's watching. That stone is mine now."}
+ ],
+ "cola": 1.0
+}

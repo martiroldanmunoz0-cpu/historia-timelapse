@@ -18,6 +18,11 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - name: Memoria extra (los runners de repos privados solo tienen 7 GB)
+        run: |
+          sudo swapoff -a || true
+          sudo fallocate -l 14G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile && sudo swapon /mnt/swapfile
+          free -h
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-voz.txt }
       - run: |
