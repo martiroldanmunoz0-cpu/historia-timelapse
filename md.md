@@ -70,6 +70,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-06 — **Le gustan TODOS los formatos → mezclarlos** (cada vídeo un formato distinto de `docs/05-formatos.md`).
   **Empezar ya los vídeos reales** y **conectar las APIs**: que Publicar / Cambiar hora / Eliminar del panel actúen en el canal de YouTube.
   Quiere **todos los pasos de una vez**, paso a paso → `docs/CONFIGURACION.md` reescrito.
+- 2026-12-06 — **No le gustan la foto de perfil ni el banner** (v1 en `canal/marca/`) → hacer otros.
+- 2026-12-06 — Quiere un **elemento único, gracioso y que llame la atención, que pase en CADA vídeo**: como en TikTok @construyeloguey
+  (se rompe la tele en cada vídeo) o South Park (muere siempre el mismo). Algo que se rompa, alguien que muera… (no copiar: idea propia).
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
