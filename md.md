@@ -63,6 +63,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-06 — **Más detalle**. Le gusta mucho el **rebobinado donde aparecen los andamios/vigas**: mantenerlo y potenciarlo.
 - 2026-12-06 — **Más ambiente y AMBIENTADO EN LA ÉPOCA**: ropa, casas, objetos, luz y sonidos de cada época (tenerlo siempre en cuenta).
   → Nueva prueba: **Notre-Dame** (1163 obra → 1345 → 1793 Revolución → 1831 Hugo → incendio 2019 → 2024), guion 903.
+- 2026-12-06 — **"¿Por qué no me sale en marcha en el panel?"** → el render se hacía en la sesión de Claude, no en GitHub. Ahora existe
+  `producir.yml` (voces + narrador en 3 máquinas + animación + vídeo a gh-pages + actualizar panel): TODO se produce en GitHub y se ve en el panel.
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
@@ -94,7 +96,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Siguiente:** opinión del usuario sobre `docs/prueba-completa-coliseo.mp4` (enviada) y elegir niño P08a–e.
+- [ ] **Siguiente:** opinión del usuario sobre `docs/prueba-notre-dame.mp4` (prueba 2, ambientada por épocas, 60 s).
+      Producir un vídeo: el guion lleva `"animacion": "<ep>"` (archivo `herramientas/anim/ep/<ep>.js`) → panel «Producir» o `producir.yml`.
       Cadena: `voz-narrador.yml` (guion) → `montar.py guion salida/NNN` → `node herramientas/anim/render.js salida/NNN <ep>`.
 - [ ] Después: Short 02 Coliseo de verdad (guion en `guiones/borradores/02-coliseo.md`) con este motor + workflow `producir.yml` para el panel.
 - [x] Panel copiado de `clipping` y adaptado (nombre del canal, repo, bot, descripción de YouTube, categoría Educación).
@@ -114,3 +117,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - 2026-12-06: 23 muestras de voz gratis (Kokoro) generadas en GitHub Actions y enviadas al usuario para elegir.
 - 2026-12-06: motor de animación: `herramientas/anim/` (fondos.js Coliseo en todas las épocas, capa.js Ledger/subtítulos, montar.py,
   render.js con efectos sintetizados por ffmpeg), boca sincronizada con la voz. `voz-narrador.yml` con swap (runner privado = 7 GB).
+- 2026-12-06: prueba 2 **Notre-Dame** (`guiones/pruebas/903-notre-dame.json`, `herramientas/anim/fondos_paris.js`, `ep/notredame.js`):
+  París medieval / s. XVIII / Haussmann, Sena con barcas, andamios de madera y grúa de rueda, 1793 de noche con antorchas y 28 cabezas que caen,
+  lluvia y cuervos, restauración con aguja de 1859, incendio de 2019, 1977 cabezas bajo un banco; 17 sonidos sintetizados; bucle.
+  Ropa de época en stickman (mitra, báculo, gorro frigio, escarapela, antorcha, casco de bombero, manguera, chistera, cofia).
