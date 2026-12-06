@@ -52,7 +52,7 @@
     triste:    { caida: .6,  ceja: -.8, boca: 'triste' },
     alivio:    { caida: .85, ceja: -.3, boca: 'sonrisa' },
   };
-  function cara(c, x, y, r, nombre, mira, parpadeo, t) {
+  function cara(c, x, y, r, nombre, mira, parpadeo, t, habla = 0) {
     const e = CARAS[nombre] || CARAS.neutral, ey = y - r * .05, dx = r * .36, pr = r * .085, lx = mira * r * .08;
     c.strokeStyle = INK; c.lineCap = 'round';
     for (const s of [-1, 1]) {
@@ -70,6 +70,10 @@
       c.beginPath(); c.moveTo(ex - s * pr * 2, by - inn * .2); c.quadraticCurveTo(ex, by - pr * .5, ex + s * pr * 2, by + inn); c.lineWidth = r * .035; c.stroke();
     }
     const my = y + r * .42, mx = x + lx; c.lineWidth = r * .04; c.beginPath();
+    if (habla > .06) { // hablando: la boca se abre al ritmo de la voz
+      ell(c, mx, my + r * .02, r * (.1 + habla * .05), r * (.03 + habla * .12), '#5a2a2a', INK, r * .03);
+      c.fillStyle = '#d9776f'; c.beginPath(); c.ellipse(mx, my + r * (.03 + habla * .08), r * .06, r * .025 * (1 + habla), 0, 0, 7); c.fill();
+    } else
     switch (e.boca) {
       case 'sonrisa': c.moveTo(mx - r * .17, my - r * .03); c.quadraticCurveTo(mx, my + r * .14, mx + r * .17, my - r * .03); c.stroke(); break;
       case 'pillo': c.moveTo(mx - r * .14, my); c.quadraticCurveTo(mx, my + r * .07, mx + r * .18, my - r * .05); c.stroke(); break;
@@ -151,7 +155,7 @@
     if (o.casco) { c.fillStyle = '#b7bcc2'; c.beginPath(); c.arc(0, headY - 4, headR + 3, Math.PI * 1.05, Math.PI * 1.95); c.lineTo(headR * .6, headY - headR * .15); c.lineTo(-headR * .6, headY - headR * .15); c.closePath(); c.fill(); c.lineWidth = 3; c.strokeStyle = INK; c.stroke(); c.fillStyle = '#9b2a22'; c.beginPath(); c.ellipse(0, headY - headR * 1.12, 10, 26, 0, 0, 7); c.fill(); c.stroke(); }
     if (o.gorro) { c.fillStyle = o.gorro; c.beginPath(); c.ellipse(0, headY - headR * .7, headR * .95, headR * .5, 0, Math.PI, 0); c.fill(); c.lineWidth = 2.5; c.strokeStyle = INK; c.stroke(); }
     const parp = o.parpadeo ?? ((t % 3.3) > 3.18 ? 1 : 0);
-    cara(c, 0, headY + (o.casco ? 6 : 0), headR, o.cara || 'neutral', mira, parp, t);
+    cara(c, 0, headY + (o.casco ? 6 : 0), headR, o.cara || 'neutral', mira, parp, t, o.habla || 0);
     if (o.gafas) { c.lineWidth = 3; c.strokeStyle = INK; for (const sx of [-1, 1]) { c.beginPath(); c.arc(sx * headR * .36 + mira * 4, headY - headR * .05, 13, 0, 7); c.stroke(); } }
     c.restore();
     c.restore();
