@@ -1,5 +1,5 @@
 {
- "titulo": "Prueba completa: Coliseo (narrador clonado + personajes + Ledger)",
+ "titulo": "Time Didn't Destroy the Colosseum. People Did.",
  "tipo": "short",
  "lineas": [
   {
@@ -61,5 +61,18 @@
   }
  ],
  "cola": 2.8,
- "animacion": "coliseo_prueba"
+ "animacion": "coliseo_prueba",
+ "nota": "Prueba 1 (Coliseo): narrador clonado + personajes + Ledger + bucle",
+ "descripcion": "Everyone blames earthquakes and time. But the Colosseum's missing half was carried off stone by stone. Who would you blame?",
+ "tags": [
+  "colosseum",
+  "rome",
+  "roman history",
+  "ancient rome",
+  "history",
+  "timelapse",
+  "architecture",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #colosseum #rome"
 }

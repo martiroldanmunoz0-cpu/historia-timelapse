@@ -40,8 +40,8 @@ jobs:
           import json, glob, os, subprocess
           eps = []
           for f in sorted(glob.glob("codigo/guiones/*/*.json")):
-              if "/pruebas/" in f: continue  # guiones de prueba: no salen en el panel
               d = json.load(open(f, encoding="utf-8")); n = os.path.basename(f)[:-5]
+              if "/pruebas/" in f and not d.get("animacion"): continue  # pruebas sin vídeo (p. ej. solo voz): fuera del panel
               eps.append({"id": n, "tipo": os.path.basename(os.path.dirname(f)), "titulo": d.get("titulo"), "formato": d.get("formato"),
                           "video": os.path.exists(f"sitio/videos/{n}.mp4"), "lineas": len(d.get("lineas", []))})
           # guiones que solo están en una rama de trabajo: salen si ya tienen vídeo; los botones del panel lanzan los
@@ -52,7 +52,7 @@ jobs:
           for b in [r for r in ramas if r not in ("HEAD", "main", "gh-pages")]:
               for f in git("ls-tree", "-r", "--name-only", f"origin/{b}", "--", "guiones").split():
                   n, tipo = os.path.basename(f)[:-5], os.path.basename(os.path.dirname(f))
-                  if not f.endswith(".json") or "/pruebas/" in f or n in ya or not os.path.exists(f"sitio/videos/{n}.mp4"): continue
+                  if not f.endswith(".json") or n in ya or not os.path.exists(f"sitio/videos/{n}.mp4"): continue
                   try: d = json.loads(git("show", f"origin/{b}:{f}"))
                   except ValueError: continue
                   if not isinstance(d, dict) or "lineas" not in d: continue
