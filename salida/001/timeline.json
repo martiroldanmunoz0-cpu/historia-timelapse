@@ -1,6 +1,6 @@
 {
  "titulo": "The Mayor Saw This Fire and Went Back to Bed",
- "total": 61.713,
+ "total": 63.43,
  "lineas": [
   {
    "id": "01",
@@ -334,9 +334,9 @@
    "quien": "narrador",
    "escena": "bob",
    "audio": "salida/001/voz/09.wav",
-   "texto": "Everybody got out. Almost everybody.",
+   "texto": "Everybody got out. Almost everybody. Except Bob. Bob, you absolute idiot.",
    "inicio": 40.265,
-   "fin": 43.024
+   "fin": 45.54
   },
   {
    "id": "10",
@@ -344,9 +344,9 @@
    "escena": "balance",
    "audio": "salida/001/voz/10.wav",
    "texto": "Thirteen thousand houses. Eighty-seven churches. About seventy thousand people homeless. Officially, only six deaths were recorded.",
-   "pausa_antes": 2.2,
-   "inicio": 45.504,
-   "fin": 53.702
+   "pausa_antes": 1.4,
+   "inicio": 47.22,
+   "fin": 55.419
   },
   {
    "id": "11",
@@ -354,8 +354,8 @@
    "escena": "monumento",
    "audio": "salida/001/voz/11.wav",
    "texto": "Today a column stands two hundred and two feet tall, exactly two hundred and two feet from where it all started. In one small oven.",
-   "inicio": 53.982,
-   "fin": 60.833
+   "inicio": 55.699,
+   "fin": 62.55
   }
  ]
 }
