@@ -153,7 +153,7 @@
         const gk = clamp((lt - 3.5) / 2.4); if (lt > 3.5) S.fantasma(c, X(bx), Y(bh), Z * .006, gk, t); if (Math.abs(lt - 3.6) < .02) sfx('campana', t, .25); }
       oscuro([[X(bx), Y(bh + 1), 520], [X(J[0] - 33 * .89), Y(J[1] + 33 * .45 + 1), 480]], .6); sepia(1);
       if (lt < .35) { c.fillStyle = `rgba(255,255,255,${1 - lt / .35})`; c.fillRect(0, 0, W, H); }
-      C.grande(c, W, 420, aplastado ? 'BOB.' : '◀◀ 2560 BC', 1, 1, aplastado ? '#ffffff' : '#ffd23f');
+      C.grande(c, W, 420, aplastado && lt > d * .7 ? 'BOB, YOU IDIOT.' : aplastado ? 'NOT BOB.' : '◀◀ 2560 BC', 1, 1, aplastado && lt > d * .7 ? '#ff9a8a' : aplastado ? '#ffffff' : '#ffd23f');
       return [T('YEAR', '~2560 BC'), T('PLUGS', tp >= 1 ? 'SEALED' : tp > 0 ? 'SLIDING' : 'READY', tp >= 1 ? '#ff9a8a' : '#fff'), T('BOB', aplastado ? 'FLAT' : 'FINE', aplastado ? '#c9c4ff' : '#9dff9d')];
     },
     galeria(t, lt, d, l) { // subiendo por la Gran Galería con una antorcha

@@ -8,7 +8,7 @@
   "hookscore": 56
  },
  "bucle": "empieza y acaba fuera, ante el agujero de los ladrones en la cara norte; la última frase ('...still the only way in') enlaza con 'How do you get inside the Great Pyramid?'",
- "bob": "Bob es un obrero de 2560 a. C. que suelta los tapones de granito... y se queda debajo. Fantasma con aureola.",
+ "bob": "Bob es un obrero de 2560 a. C. que suelta los tapones de granito... y se queda debajo. Fantasma con aureola. Remate fijo: 'Not Bob. Bob, you absolute idiot.'",
  "ledger": {
   "construida": "~2560 a. C. (Keops)",
   "túnel de los ladrones": "~820 d. C. (califa al-Ma'mun)",
@@ -76,7 +76,7 @@
    "quien": "narrador",
    "escena": "bob",
    "audio": "salida/002/voz/05.wav",
-   "texto": "Four and a half thousand years earlier, someone had to release those plugs. And get out of the way."
+   "texto": "Four and a half thousand years earlier, someone had to release those plugs and get out of the way. Not Bob. Bob, you absolute idiot."
   },
   {
    "id": "06",
@@ -84,7 +84,7 @@
    "escena": "galeria",
    "audio": "salida/002/voz/06.wav",
    "texto": "Up the passage: the Grand Gallery. About twenty-nine feet high, a hundred and fifty feet long, in total darkness.",
-   "pausa_antes": 1.8
+   "pausa_antes": 1.0
   },
   {
    "id": "07",

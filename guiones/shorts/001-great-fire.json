@@ -8,7 +8,7 @@
   "hookscore": 56
  },
  "bucle": "empieza y acaba en el mismo plano: mapa nocturno de 1666 con la llamita en Pudding Lane; la última frase ('In one small oven.') enlaza con 'Watch this tiny fire.'",
- "bob": "Bob duerme en la casa que los soldados vuelan con pólvora; sale su fantasma con aureola. En el balance, 'OFFICIALLY: 6' y el fantasma de Bob levanta un cartel '+1'.",
+ "bob": "Bob duerme en la casa que los soldados vuelan con pólvora; sale su fantasma con aureola. En el balance, 'OFFICIALLY: 6' y el fantasma de Bob levanta un cartel '+1'. Remate fijo del canal: el narrador lo nombra y lo insulta con cariño: 'Bob, you absolute idiot.'",
  "ledger": {
   "inicio": "2 sep 1666, ~1 h, panadería de Thomas Farriner, Pudding Lane",
   "duración": "~4 días (2-6 sep)",
@@ -107,7 +107,7 @@
    "quien": "narrador",
    "escena": "bob",
    "audio": "salida/001/voz/09.wav",
-   "texto": "Everybody got out. Almost everybody."
+   "texto": "Everybody got out. Almost everybody. Except Bob. Bob, you absolute idiot."
   },
   {
    "id": "10",
@@ -115,7 +115,7 @@
    "escena": "balance",
    "audio": "salida/001/voz/10.wav",
    "texto": "Thirteen thousand houses. Eighty-seven churches. About seventy thousand people homeless. Officially, only six deaths were recorded.",
-   "pausa_antes": 2.2
+   "pausa_antes": 1.4
   },
   {
    "id": "11",
