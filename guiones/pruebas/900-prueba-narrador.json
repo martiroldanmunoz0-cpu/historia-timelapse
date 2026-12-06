@@ -1,0 +1,10 @@
+{
+ "titulo": "Prueba del narrador (Coliseo)",
+ "idioma": "en",
+ "lineas": [
+  {"id": "01", "texto": "You think time destroyed the Colosseum. It didn't."},
+  {"id": "02", "texto": "Rewind. A drained lake, a hundred thousand cubic meters of stone, and about ten years."},
+  {"id": "03", "texto": "Eighty arches. Fifty thousand seats. And a giant awning to block the sun."},
+  {"id": "04", "texto": "Then the games end. But the building is still whole. Until an earthquake hits the south side."}
+ ]
+}

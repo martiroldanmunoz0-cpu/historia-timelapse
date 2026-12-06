@@ -47,6 +47,16 @@ PERSONAJES = [
     ("P10", "Guardia papal (británico serio)", "bm_george", "b", 1.0, DOWN, "By order of the Pope, this stone goes to Saint Peter's."),
 ]
 
+# versiones más infantiles de la voz del niño (P08), a petición del usuario
+NINO_TXT = "Mom, why is half of it missing? Look! A gladiator!"
+NINOS = [
+    ("P08a", "Niño (más agudo)", "af_sky", "a", 1.05, "asetrate={sr}*1.38,aresample={sr},atempo=0.725", NINO_TXT),
+    ("P08b", "Niño pequeño (muy agudo)", "af_sky", "a", 1.0, "asetrate={sr}*1.5,aresample={sr},atempo=0.667", NINO_TXT),
+    ("P08c", "Niño travieso (voz de chico)", "am_puck", "a", 1.05, "asetrate={sr}*1.45,aresample={sr},atempo=0.69", NINO_TXT),
+    ("P08d", "Niño británico", "bf_lily", "b", 1.05, "asetrate={sr}*1.33,aresample={sr},atempo=0.752", NINO_TXT),
+    ("P08e", "Niña", "af_jessica", "a", 1.05, "asetrate={sr}*1.35,aresample={sr},atempo=0.741", NINO_TXT),
+]
+
 
 def sintetiza(pipes, voz, lang, vel, texto):
     if lang not in pipes:
@@ -57,8 +67,9 @@ def sintetiza(pipes, voz, lang, vel, texto):
 
 def main():
     out = sys.argv[1]; os.makedirs(out, exist_ok=True)
-    pipes, catal = {}, {"narradores": [], "personajes": []}
-    for grupo, lista in (("narradores", NARRADORES), ("personajes", PERSONAJES)):
+    grupos = (("ninos", NINOS),) if "ninos" in sys.argv[2:] else (("narradores", NARRADORES), ("personajes", PERSONAJES))
+    pipes, catal = {}, {g: [] for g, _ in grupos}
+    for grupo, lista in grupos:
         for vid, nombre, voz, lang, vel, fx, texto in lista:
             crudo = os.path.join(out, f"_{vid}.wav")
             sf.write(crudo, sintetiza(pipes, voz, lang, vel, texto), SR)
@@ -76,6 +87,8 @@ def main():
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c:a", "libmp3lame", "-b:a", "128k", os.path.join(out, f"catalogo_{g}.mp3")], check=True)
         os.remove(lst)
     os.remove(bip)
+    if "ninos" in sys.argv[2:]:
+        return
     with open(os.path.join(out, "LEEME.md"), "w") as f:
         f.write("# Muestras de voz (Kokoro-82M, gratis, Apache 2.0)\n\n| Nº | Estilo | Voz base | Frase |\n|---|---|---|---|\n")
         for vid, nombre, voz, *_, texto in NARRADORES + PERSONAJES:

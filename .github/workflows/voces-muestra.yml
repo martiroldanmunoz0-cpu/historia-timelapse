@@ -3,6 +3,8 @@ name: Muestras de voz
 # Genera muestras de voces gratis (Kokoro-82M) en muestras/voces/ para elegir narrador y personajes.
 on:
   workflow_dispatch:
+    inputs:
+      grupo: { description: "vacío = todas; 'ninos' = solo las variantes de niño", required: false, default: "" }
 
 permissions:
   contents: write
@@ -19,7 +21,7 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install "kokoro>=0.9" soundfile "misaki[en]"
-      - run: python herramientas/voz/muestras.py muestras/voces
+      - run: python herramientas/voz/muestras.py muestras/voces ${{ github.event.inputs.grupo }}
       - name: Subir muestras
         run: |
           git config user.name "ledger-bot"; git config user.email "ledger-bot@users.noreply.github.com"

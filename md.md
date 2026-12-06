@@ -42,6 +42,10 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-06 — **No quiere pagar voces (nada de ElevenLabs).** Quiere opciones **gratis**: varias voces parecidas a las de canales de
   TikTok/YouTube para elegir. → Muestras con **Kokoro-82M** (gratis, Apache 2.0) en `muestras/voces/` (workflow `voces-muestra.yml`).
   No se imita la voz de ningún creador concreto: estilos típicos del nicho.
+- 2026-12-06 — **Voz del narrador = su audio** `Audio_Cloud_2.mp3` (es el mismo `original.mp3` de clipping: su voz IA). Se clona gratis
+  con VoxCPM2 en Actions (`voz-narrador.yml`), referencia `assets/voz/narrador.wav` (21,6 s) + `narrador.txt`.
+- 2026-12-06 — **Voces de personajes elegidas:** SÍ P01 obrero, P02 arquitecto, P03 cantero, P05 gladiador, P06 Ledger Keeper,
+  P07 mujer romana, P09 anciana. **NO** P04 (emperador) ni P10 (guardia papal). **P08 (niño): más de niño** → variantes P08a–e.
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
