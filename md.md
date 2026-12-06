@@ -24,6 +24,11 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   lo mismo (aprobar, calendario, publicar en YouTube…).
 - 2026-12-06 — **Shorts = para que nos conozcan. Largos = para monetizar.** En el futuro quiere hacer
   vídeos largos de verdad.
+- 2026-12-06 — **Del repo `clipping` solo quería el PANEL.** Nada de personajes, voz ni producción de allí
+  (todo eso se decide ahora, en este proyecto).
+- 2026-12-06 — **Personajes: tipo stickman** con **cabeza redonda y cuerpo redondo**, y detalles según el oficio
+  (p. ej. constructor → casco, herramientas…). Va a mandar una **imagen de referencia**.
+- 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -35,14 +40,18 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   elección concreta del próximo monumento. Nunca errores a propósito.
 - **Ritmo:** 3-4 Shorts/semana para crecer + 1 largo cada 1-2 semanas para monetizar.
 - **Primeros guiones:** 01 Sagrada Familia, 02 Coliseo, 03 Gran Pirámide (+ versión larga). Narración en
-  inglés en `guiones/en-voiceovers.md`.
+  inglés en `guiones/borradores/en-voiceovers.md` (los guiones están en `guiones/borradores/`).
 
 ## Herramientas
+- **Panel** (copiado de `clipping`): `web/index.html` → GitHub Pages con `pagina.yml`. Pestañas Aprobar, Calendario,
+  Vídeos, Programados, En marcha, Canal. Workflows: `publicar.yml`, `reprogramar.yml`, `eliminar.yml`,
+  `diagnostico.yml`, `reempaquetar.yml` (+ `herramientas/*.py`). Los botones «Producir» y «🖼 Miniatura» llaman a
+  `producir.yml`/`miniatura.yml`, que **aún no existen** (llegan con el motor de animación).
+  Necesita los secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (ver `docs/CONFIGURACION.md`).
 - Skills `yt-*` en `.claude/skills/` (MIT, Jake Schincariol). `hookscore.py`/`title.py` calibrados en inglés;
   `hookscore_es.py` es nuestra versión en español.
 - vidIQ: **0 créditos** hasta el **29-12-2026** (no se puede generar vídeo con IA ni sacar datos del nicho).
-  Por eso el vídeo se hace con el **motor 3D propio** copiado de `clipping` (Three.js), que además es
-  contenido original.
+  Por eso el vídeo se hará con un **motor de animación propio** (estilo stickman, por decidir con la imagen).
 
 ## Al empezar una conversación nueva
 ```bash
@@ -50,16 +59,19 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] Short 02 Coliseo: guion JSON en inglés → voz → animación 3D con el Ledger → revisar → panel.
-- [ ] Copiar el panel y los workflows de `clipping` adaptados a este canal.
+- [ ] **Siguiente:** recibir la imagen de referencia de los stickman → diseñar personajes → motor de animación
+      → Short 02 Coliseo (guion en `guiones/borradores/02-coliseo.md`).
+- [ ] Hablar de la voz.
+- [x] Panel copiado de `clipping` y adaptado (nombre del canal, repo, bot, descripción de YouTube, categoría Educación).
 - [ ] Usuario: confirmar nombre del canal y crearlo; credenciales de la API de YouTube (como en clipping).
 - [ ] Usuario: GitHub Pages en repo **privado** necesita plan de pago → o hacer el repo público (como clipping) o
       no habrá panel web.
 - [ ] Investigar y citar las cifras del Ledger (obreros, coste actual) de cada monumento.
-- [ ] Primer vídeo largo: "La Gran Pirámide, año a año" (estructura en `guiones/03-gran-piramide.md`).
+- [ ] Primer vídeo largo: "La Gran Pirámide, año a año" (estructura en `guiones/borradores/03-gran-piramide.md`).
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
 - 2026-12-06: análisis del nicho, algoritmo, sello del canal, 3 guiones de Short (ES + voz EN), 11 skills instaladas,
   `hookscore_es.py`, repo privado creado y subido.
 - 2026-12-06: creada esta memoria (`md.md` + `CLAUDE.md`).
+- 2026-12-06: copiado el panel de `clipping` (web + workflows de publicar/reprogramar/eliminar/diagnóstico/reempaquetar).

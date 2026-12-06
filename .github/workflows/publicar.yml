@@ -1,0 +1,57 @@
+name: Publicar en YouTube
+run-name: "Publicar ${{ inputs.guion }} → ${{ inputs.fecha }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { description: "Guion (ej. 001-kola-superdeep)", required: true }
+      fecha: { description: "Cuándo se publica (ej. 2026-12-05T19:00:00+01:00)", required: true }
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: { group: publicar, cancel-in-progress: false }
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: gh-pages, path: gp }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install google-api-python-client google-auth
+      - name: Vídeo a calidad completa (Release), si existe
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          G="${{ github.event.inputs.guion }}"
+          if gh release download "video-$G" -p video3d.mp4 -D full 2>/dev/null; then mv full/video3d.mp4 "gp/videos/$G.mp4"; echo "usando la Release"; fi
+          gh release download "video-$G" -p portada.jpg -D full 2>/dev/null && mv full/portada.jpg "gp/videos/$G.jpg" || true
+      - name: Subir
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GUION: ${{ github.event.inputs.guion }}
+          FECHA: ${{ github.event.inputs.fecha }}
+        run: |
+          F=$(ls guiones/*/"$GUION".json | head -1)
+          python herramientas/publicar.py "$F" "gp/videos/$GUION.mp4" "$FECHA"
+      - name: Guardar registro
+        # se fusiona con la última versión de main (antes, dos publicaciones seguidas chocaban y se perdía una)
+        env: { G: "${{ github.event.inputs.guion }}" }
+        run: |
+          python3 -c "import json,os; r=json.load(open('data/publicados.json')); json.dump([x for x in r if x['guion']==os.environ['G']], open('/tmp/nuevo.json','w'))"
+          git config user.name "ledger-bot"; git config user.email "ledger-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 herramientas/registro.py data/publicados.json /tmp/nuevo.json
+            git add data/publicados.json && git commit -qm "Publicado: $G" || break
+            git push -q origin HEAD:main && break; sleep $((i * 4))
+          done
+          grep -q "\"$G\"" data/publicados.json || { echo "::error::no se pudo guardar el registro"; exit 1; }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run pagina.yml --ref main

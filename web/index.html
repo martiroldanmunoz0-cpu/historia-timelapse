@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ledger of Ages · Panel</title>
+<link rel="icon" href="marca/avatar.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2fb;--card:#fff;--ink:#1d1b26;--mute:#6b6880;--line:#e3dff3;--brand:#6c4fd8;--brand2:#241a4f;--yel:#ffcc1f;--ok:#1f9d55;--bad:#d64545;--chip:#ede8ff;--chipink:#3b2a99}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15121f;--card:#1f1b2e;--ink:#f1effa;--mute:#a7a3bd;--line:#2f2a45;--chip:#2e2552;--chipink:#d9d0ff}}
+:root[data-theme="dark"]{--bg:#15121f;--card:#1f1b2e;--ink:#f1effa;--mute:#a7a3bd;--line:#2f2a45;--chip:#2e2552;--chipink:#d9d0ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+header{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;padding:18px 16px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header .wrap{display:flex;align-items:center;gap:14px;padding:0}
+header img{width:56px;height:56px;border-radius:50%;border:3px solid var(--yel)}
+header h1{margin:0;font-size:22px;font-weight:900}header h1 span{color:var(--yel)}
+header p{margin:0;opacity:.85;font-size:13px}
+header .sp{flex:1}
+button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:8px 14px;cursor:pointer;background:var(--brand);color:#fff}
+button.sec{background:transparent;color:inherit;border:2px solid currentColor}
+button.del{background:transparent;color:var(--bad);border:2px solid var(--bad)}
+button:disabled{opacity:.5;cursor:default}
+nav{display:flex;gap:6px;margin:16px 0;flex-wrap:wrap}
+nav button{background:var(--card);color:var(--ink);border:1px solid var(--line)}nav button.on{background:var(--ink);color:var(--bg)}
+section{display:none}section.on{display:block}
+h2{font-size:18px;margin:8px 0 12px}.hint{color:var(--mute);font-size:13px;margin:-6px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card video,.card .ph{width:100%;aspect-ratio:9/16;background:#0d0b14;display:block;object-fit:cover}
+.card video.h,.card .ph.h{aspect-ratio:16/9}
+.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:99px;background:var(--bad);color:#fff;font-size:12px;line-height:20px}
+.aprobar{align-items:start;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.aprobar .card{border-width:2px}
+.aprobar .big{font-size:16px;padding:11px 18px;background:var(--ok)}
+.mini{border-top:1px solid var(--line);padding:10px 12px 0}.mini img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:block;background:#0d0b14}
+.mini .tag{margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;gap:8px}.mini button{padding:4px 10px;font-size:12px}
+.card .ph{display:grid;place-items:center;color:#8d88a8;font-size:13px;text-align:center;padding:20px}
+.card .b{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:15px;margin:0}.tag{font-size:12px;color:var(--mute)}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:2px 9px;background:var(--line)}
+.pill.ok{background:#d6f5e3;color:#11643a}.pill.wait{background:#fff1c2;color:#7a5b00}.pill.busy{background:#e3e9ff;color:#2a3f99}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,textarea{font:inherit;width:100%;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.list{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.list>div{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap}.list>div:last-child{border:0}
+.banner{background:#fff1c2;color:#5a4300;border-radius:12px;padding:10px 14px;margin:12px 0}
+.brandimg{max-width:100%;border-radius:14px;border:1px solid var(--line)}
+/* calendario */
+.cal-head{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.cal-head h3{flex:1;margin:0;font-size:17px;text-transform:capitalize;min-width:140px}
+.iconbtn{background:var(--card);color:var(--ink);border:1px solid var(--line);padding:6px 12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border-radius:0;background:var(--card);color:var(--ink);padding:6px 12px}.seg button.on{background:var(--ink);color:var(--bg)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .dow{font-size:11px;color:var(--mute);text-align:center}
+.cal .d{min-height:84px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px;display:flex;flex-direction:column;gap:3px;overflow:hidden}
+.cal .d.out{opacity:.35}.cal .d.today{border-color:var(--brand);border-width:2px}
+.cal .num{font-size:12px;color:var(--mute)}.cal .today .num{color:var(--brand);font-weight:800}
+.week{display:flex;flex-direction:column;gap:6px}
+.wday{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;align-items:flex-start}
+.wday.today{border-color:var(--brand);border-width:2px}
+.wday .dn{width:46px;text-align:center;color:var(--mute);font-size:12px;text-transform:capitalize}.wday .dn b{display:block;font-size:20px;color:var(--ink)}
+.wday .its{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.none{color:var(--mute);padding-top:8px}
+.vchip{display:flex;min-width:0;gap:6px;align-items:center;text-align:left;background:var(--chip);color:var(--chipink);font-weight:600;font-size:13px;padding:6px 9px;border-radius:8px;width:100%}
+.vchip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vchip.past{background:#d6f5e3;color:#11643a;cursor:default}.vchip.busy{opacity:.6}
+.cal .vchip{font-size:11px;padding:3px 5px}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--chip);margin-right:5px;vertical-align:-1px}
+.legend span.p::before{background:#d6f5e3}
+dialog{border:0;border-radius:16px;max-width:520px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog label{font-size:13px;font-weight:700;display:block;margin:10px 0 4px}
+.warn{color:#a15c00;font-size:13px;min-height:18px}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;display:none;z-index:9;max-width:calc(100% - 32px)}
+#toast.bad{background:var(--bad);color:#fff}
+a{color:var(--brand)}
+footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
+@media(max-width:700px){.cal .d{min-height:60px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="marca/avatar.png" alt="">
+  <div><h1>THE LEDGER <span>OF AGES</span></h1><p>Panel del canal · Same spot. Every year.</p></div>
+  <div class="sp"></div>
+  <button class="sec" id="cfg">⚙︎ Conectar</button>
+</div></header>
+
+<div class="wrap">
+  <div class="banner" id="notoken" hidden>Para producir, publicar, mover o borrar vídeos desde aquí, conecta tu cuenta de GitHub una vez: <button id="notoken-btn">conectar</button></div>
+  <nav id="tabs">
+    <button data-t="aprobar" class="on">Aprobar<span class="badge" id="nap" hidden></span></button>
+    <button data-t="calendario">Calendario</button>
+    <button data-t="videos">Vídeos</button>
+    <button data-t="programados">Programados</button>
+    <button data-t="marcha">En marcha</button>
+    <button data-t="canal">Canal</button>
+  </nav>
+
+  <section id="aprobar" class="on">
+    <h2>Vídeos para aprobar</h2>
+    <p class="hint">Míralos enteros. Si te gusta, pulsa <b>Publicar</b>: se sube a YouTube y se publica solo el día y la hora que elijas.
+      Si algo no te convence, pulsa <b>Rehacer</b> (o dímelo en el chat para cambiarlo) o 🗑 para descartarlo.</p>
+    <div class="aprobar" id="aps"></div>
+  </section>
+
+  <section id="calendario">
+    <div class="cal-head">
+      <button class="iconbtn" id="cal-prev">‹</button><h3 id="cal-title"></h3><button class="iconbtn" id="cal-next">›</button>
+      <button class="iconbtn" id="cal-today">Hoy</button>
+      <div class="seg"><button data-v="semana">Semana</button><button data-v="mes">Mes</button></div>
+    </div>
+    <div id="cal-body"></div>
+    <div class="legend"><span>Programado (tócalo para cambiar día y hora, o eliminarlo)</span><span class="p">Ya publicado</span></div>
+    <p class="hint" style="margin-top:8px">Horas de España 🇪🇸. Para programar un vídeo nuevo: pestaña <b>Vídeos</b> → <b>Publicar</b>.</p>
+  </section>
+
+  <section id="videos">
+    <h2>Vídeos</h2>
+    <div class="grid" id="eps"></div>
+  </section>
+
+  <section id="programados">
+    <h2>Programados y publicados</h2>
+    <p class="hint">🇪🇸 Hora de España y 🇺🇸 hora de Nueva York (el público es de EE. UU.).</p>
+    <div class="list" id="pubs"><div>Cargando…</div></div>
+  </section>
+
+  <section id="marcha">
+    <h2>Generándose ahora</h2>
+    <div class="list" id="runs"><div>Cargando…</div></div>
+  </section>
+
+  <section id="canal">
+    <h2>Foto de perfil y banner</h2>
+    <div class="row" style="align-items:flex-start">
+      <a href="marca/avatar.png" download><img class="brandimg" src="marca/avatar.png" style="width:180px;border-radius:50%" alt="Foto de perfil"></a>
+      <a href="marca/banner.png" download style="flex:1;min-width:260px"><img class="brandimg" src="marca/banner.png" alt="Banner"></a>
+    </div>
+    <p class="tag">Pulsa una imagen para descargarla y súbela en YouTube Studio → Personalización → Imagen de marca.</p>
+  </section>
+</div>
+
+<dialog id="dlg">
+  <h2>Conectar con GitHub</h2>
+  <ol>
+    <li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">esta página de GitHub</a>.</li>
+    <li><b>Token name</b>: panel-ledger. <b>Expiration</b>: 1 año.</li>
+    <li><b>Repository access</b>: Only select repositories → <b>historia-timelapse</b>.</li>
+    <li><b>Permissions</b> → Repository: <b>Actions: Read and write</b> y <b>Contents: Read and write</b>.</li>
+    <li>Pulsa <b>Generate token</b>, cópialo y pégalo aquí. Se guarda solo en este navegador.</li>
+  </ol>
+  <input id="tok" type="password" placeholder="github_pat_…" autocomplete="off">
+  <div class="row" style="margin-top:12px;justify-content:flex-end">
+    <button class="del" id="tokdel">Borrar</button>
+    <button class="sec" id="tokcancel">Cancelar</button>
+    <button id="toksave">Guardar</button>
+  </div>
+</dialog>
+
+<dialog id="dlg-when">
+  <h2 id="w-head">Publicar en YouTube</h2>
+  <p id="w-title" class="tag"></p>
+  <p id="w-now" class="tag"></p>
+  <div class="row" style="flex-wrap:nowrap">
+    <div style="flex:1"><label for="w-date">Día</label><input id="w-date" type="date"></div>
+    <div style="flex:1"><label for="w-time">Hora (España)</label><input id="w-time" type="time" step="300"></div>
+  </div>
+  <p class="tag" id="w-ny"></p>
+  <p class="warn" id="w-warn"></p>
+  <div class="row" style="justify-content:space-between">
+    <button class="del" id="w-del">Eliminar vídeo</button>
+    <div class="row"><button class="sec" id="w-asap">Lo antes posible</button><button class="sec" id="w-cancel">Cancelar</button><button id="w-ok">Guardar</button></div>
+  </div>
+</dialog>
+<div id="toast"></div>
+<footer><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a> · Usa los Servicios de API de YouTube</footer>
+
+<script>
+(() => {
+  const host = location.hostname.endsWith("github.io") ? location.hostname.split(".")[0] : "martiroldanmunoz0-cpu";
+  const OWNER = host, REPO = "historia-timelapse", API = `https://api.github.com/repos/${OWNER}/${REPO}`;
+  const TZ = "Europe/Madrid", NY = "America/New_York";
+  const store = { get(k) { try { return localStorage.getItem(k) || ""; } catch { return ""; } },
+                  set(k, v) { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch {} } };
+  let token = store.get("gh_token");
+  const $ = s => document.querySelector(s);
+  const toast = (m, bad) => { const t = $("#toast"); t.textContent = m; t.className = bad ? "bad" : ""; t.style.display = "block"; clearTimeout(t._h); t._h = setTimeout(() => t.style.display = "none", 4500); };
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const banner = () => { $("#notoken").hidden = !!token; };
+  async function gh(path, opt = {}) {
+    const headers = { Accept: "application/vnd.github+json", ...(opt.headers || {}) };
+    if (token) headers.Authorization = `Bearer ${token}`;
+    const r = await fetch(API + path, { ...opt, headers });
+    if (r.status === 401) { toast("El token no vale: vuelve a conectarlo", true); throw new Error("401"); }
+    if (!r.ok) throw new Error(`${r.status}`);
+    return r.status === 204 ? null : r.json();
+  }
+  const need = () => { if (!token) { $("#dlg").showModal(); return true; } return false; };
+  // el vídeo puede estar aún solo en una rama de trabajo (sin fusionar en main): publicar, miniatura y producir se
+  // lanzan en esa rama (allí está el guion); reprogramar/eliminar siempre en main (guardan el registro en su rama)
+  const EN_RAMA = new Set(["publicar.yml", "miniatura.yml", "producir.yml"]);
+  const ramaDe = (wf, id) => (EN_RAMA.has(wf) && (DATA.episodios.find(e => e.id === id) || {}).rama) || "main";
+  async function dispatch(wf, inputs) {
+    if (need()) return null;
+    const t0 = Date.now();
+    try { await gh(`/actions/workflows/${wf}/dispatches`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ref: ramaDe(wf, inputs.guion), inputs }) }); setTimeout(loadRuns, 4000); return t0; }
+    catch (e) { toast("No se pudo lanzar (" + e.message + ")", true); return null; }
+  }
+  // espera a que termine la ejecución del workflow cuyo título contiene `id`
+  async function watch(wf, id, t0, okMsg, badMsg, onOk) {
+    for (let i = 0; i < 40; i++) {
+      await new Promise(r => setTimeout(r, 10000));
+      try {
+        const r = (await gh(`/actions/workflows/${wf}/runs?per_page=5`)).workflow_runs
+          .filter(x => new Date(x.created_at) >= new Date(t0 - 60000) && (x.display_title || "").includes(id))[0];
+        if (!r || r.status !== "completed") continue;
+        busy.delete(id);
+        if (r.conclusion === "success") { onOk && onOk(); toast(okMsg); setTimeout(loadData, 45000); setTimeout(loadData, 120000); }
+        else { toast(badMsg, true); window.open(r.html_url, "_blank"); }
+        render(); return;
+      } catch {}
+    }
+    busy.delete(id); render();
+  }
+
+  // ---------- horas ----------
+  function parts(d, tz) {
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(d).map(x => [x.type, x.value]));
+    return { date: `${p.year}-${p.month}-${p.day}`, time: `${p.hour}:${p.minute}` };
+  }
+  function madridToDate(date, time) {
+    const g = new Date(`${date}T${time}:00Z`);
+    for (let i = 0; i < 3; i++) { const p = parts(g, TZ); g.setTime(g.getTime() - (new Date(`${p.date}T${p.time}:00Z`) - new Date(`${date}T${time}:00Z`))); }
+    return g;
+  }
+  const dayKey = d => parts(d, TZ).date;
+  const fmtTime = (d, tz = TZ) => parts(d, tz).time;
+  const fmtDay = d => new Intl.DateTimeFormat("es-ES", { timeZone: TZ, weekday: "long", day: "numeric", month: "long" }).format(d);
+
+  // ---------- pestañas y token ----------
+  document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
+    document.querySelectorAll("#tabs button, section").forEach(x => x.classList.remove("on"));
+    b.classList.add("on"); $("#" + b.dataset.t).classList.add("on"); store.set("tab", b.dataset.t);
+  });
+  const saved = store.get("tab"); if (saved) document.querySelector(`#tabs [data-t="${saved}"]`)?.click();
+  $("#cfg").onclick = $("#notoken-btn").onclick = () => { $("#tok").value = token; $("#dlg").showModal(); };
+  $("#tokcancel").onclick = () => $("#dlg").close();
+  $("#toksave").onclick = () => { token = $("#tok").value.trim(); store.set("gh_token", token); $("#dlg").close(); banner(); toast("✓ Conectado"); loadRuns(); };
+  $("#tokdel").onclick = () => { token = ""; store.set("gh_token", ""); $("#dlg").close(); banner(); };
+
+  // ---------- datos ----------
+  let DATA = { episodios: [], publicados: [] };
+  const busy = new Set();
+  // vídeos que acabas de publicar desde aquí: salen de «Aprobar» al momento, aunque GitHub tarde en actualizar el panel
+  const hechos = (() => { try { return JSON.parse(store.get("hechos") || "{}"); } catch { return {}; } })();
+  const marcarHecho = id => { hechos[id] = Date.now(); store.set("hechos", JSON.stringify(hechos)); };
+  const ver = Date.now();
+  const titleOf = id => (DATA.episodios.find(e => e.id === id) || {}).titulo || id;
+  async function loadData() {
+    try { DATA = await (await fetch("datos.json?" + Date.now())).json(); } catch { DATA = { episodios: [], publicados: [] }; }
+    render();
+  }
+  function render() { renderAprobar(); renderVideos(); renderCalendar(); renderProgramados(); }
+  const isLargo = e => e.tipo === "largos" || e.tipo === "largo";
+
+  // ---------- aprobar ----------
+  function renderAprobar() {
+    const pub = new Set(DATA.publicados.map(p => p.guion));
+    for (const [id, t] of Object.entries(hechos)) if (Date.now() - t < 3 * 3600000) pub.add(id);
+    const L = DATA.episodios.filter(e => e.video && !pub.has(e.id));
+    $("#nap").textContent = L.length; $("#nap").hidden = !L.length;
+    $("#aps").innerHTML = L.length ? L.map(e => { const b = busy.has(e.id), h = isLargo(e) ? " h" : "";
+      return `<div class="card"><video class="${h}" src="videos/${esc(e.id)}.mp4" poster="videos/${esc(e.id)}.jpg" controls preload="none" playsinline></video>
+        <div class="b"><h3>${esc(e.titulo)}</h3>
+        <div class="tag">${isLargo(e) ? "🎬 Vídeo largo (monetiza)" : "📱 Short (para que nos conozcan)"} · ${esc(e.id)}</div>
+        ${b ? `<span class="pill busy">Subiendo…</span>` : `<span class="pill wait">Pendiente de aprobar</span>`}
+        ${isLargo(e) ? `<div class="mini" style="padding:0;border:0"><div class="tag"><b>🖼 Miniatura (lo que la gente ve antes de hacer clic)</b>
+          <button class="sec" data-mini="${esc(e.id)}" ${b ? "disabled" : ""}>Rehacer</button></div>
+          <a href="videos/${esc(e.id)}.jpg?v=${ver}" target="_blank" rel="noopener"><img src="videos/${esc(e.id)}.jpg?v=${ver}" alt="Miniatura de ${esc(e.titulo)}" loading="lazy"></a></div>` : ""}
+        <div class="row" style="margin-top:auto">
+          <button class="big" data-pub="${esc(e.id)}" ${b ? "disabled" : ""}>✓ Publicar</button>
+          <button class="sec" data-prod="${esc(e.id)}" ${b ? "disabled" : ""}>Rehacer</button>
+          <button class="del" data-del="${esc(e.id)}" ${b ? "disabled" : ""} title="Descartar">🗑</button>
+        </div></div></div>`; }).join("")
+      : `<p class="tag">No hay nada pendiente. 🎉 Cuando haya vídeos nuevos aparecerán aquí.</p>`;
+  }
+  // siguiente hueco libre: Shorts 2 al día (13:00 y 19:00 de España), largos 1 a la semana a las 19:00 (docs/plan-monetizar.md)
+  function nextSlot(id) {
+    const e = DATA.episodios.find(x => x.id === id) || {}, largo = isLargo(e);
+    const tipoDe = g => isLargo(DATA.episodios.find(x => x.id === g) || {});
+    const ocupados = DATA.publicados.filter(p => tipoDe(p.guion) === largo).map(p => new Date(p.publica));
+    const horas = largo ? ["19:00"] : ["13:00", "19:00"], ahora = Date.now() + 3600000;
+    for (let i = 0; i < 120; i++) {
+      const d = parts(new Date(Date.now() + i * 86400000), TZ).date;
+      for (const h of horas) {
+        const when = madridToDate(d, h); if (when < ahora) continue;
+        const lejos = ocupados.every(t => Math.abs(t - when) >= (largo ? 7 * 86400000 : 5 * 3600000) - 3600000);
+        const libre = DATA.publicados.every(p => Math.abs(new Date(p.publica) - when) >= 3 * 3600000);
+        if (lejos && libre) return when;
+      }
+    }
+    return madridToDate(parts(new Date(Date.now() + 86400000), TZ).date, "19:00");
+  }
+
+  function renderVideos() {
+    const pubBy = Object.fromEntries(DATA.publicados.map(p => [p.guion, p]));
+    $("#eps").innerHTML = DATA.episodios.length ? DATA.episodios.map(e => {
+      const p = pubBy[e.id], b = busy.has(e.id);
+      const media = e.video ? `<video class="${isLargo(e) ? "h" : ""}" src="videos/${esc(e.id)}.mp4" poster="videos/${esc(e.id)}.jpg" controls preload="none" playsinline></video>`
+                            : `<div class="ph">Aún sin vídeo.<br>Pulsa «Producir» (≈ 30 min).</div>`;
+      const estado = b ? `<span class="pill busy">Cambiando…</span>`
+        : p ? `<span class="pill ok">${new Date(p.publica) <= new Date() ? "Publicado" : "Programado"} · ${esc(fmtDay(new Date(p.publica)))} ${esc(fmtTime(new Date(p.publica)))}</span>`
+        : e.video ? `<span class="pill wait">Listo para publicar</span>` : `<span class="pill">Solo guion</span>`;
+      return `<div class="card">${media}<div class="b"><h3>${esc(e.titulo)}</h3>
+        <div class="tag">${esc(e.id)} · ${esc(e.formato)}</div>${estado}
+        <div class="row" style="margin-top:auto">
+          <button class="sec" data-prod="${esc(e.id)}" ${b ? "disabled" : ""}>${e.video ? "Rehacer" : "Producir"}</button>
+          ${e.video && !p ? `<button data-pub="${esc(e.id)}" ${b ? "disabled" : ""}>Publicar</button>` : ""}
+          ${p && new Date(p.publica) > new Date() ? `<button data-move="${esc(e.id)}" ${b ? "disabled" : ""}>Cambiar hora</button>` : ""}
+          ${p ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">YouTube</a>` : ""}
+          ${e.video && isLargo(e) ? `<button class="sec" data-mini="${esc(e.id)}" ${b ? "disabled" : ""} title="Rehacer la miniatura (y ponerla en YouTube si ya está subido)">🖼 Miniatura</button>` : ""}
+          ${(e.video || p) ? `<button class="del" data-del="${esc(e.id)}" ${b ? "disabled" : ""} title="Eliminar vídeo">🗑</button>` : ""}
+        </div></div></div>`;
+    }).join("") : `<p class="tag">No hay guiones todavía.</p>`;
+  }
+
+  // ---------- calendario ----------
+  let calView = store.get("calView") || (matchMedia("(max-width: 700px)").matches ? "semana" : "mes"), calMonth = null, calWeek = null;
+  function byDay() {
+    const m = {};
+    for (const p of DATA.publicados) { const t = new Date(p.publica); (m[dayKey(t)] ||= []).push({ ...p, t }); }
+    Object.values(m).forEach(a => a.sort((x, y) => x.t - y.t)); return m;
+  }
+  const chip = (q, now) => { const past = q.t <= now, b = busy.has(q.guion);
+    return `<button class="vchip${past ? " past" : ""}${b ? " busy" : ""}" ${past || b ? "" : `data-move="${esc(q.guion)}"`} title="${esc(titleOf(q.guion))}"><b>${esc(fmtTime(q.t))}</b><span>${b ? "cambiando… " : ""}${esc(titleOf(q.guion))}</span></button>`; };
+  const mondayOf = k => { const d = new Date(k + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7); return d; };
+  function renderCalendar() {
+    const now = new Date(), todayK = dayKey(now), m = byDay();
+    document.querySelectorAll(".seg button").forEach(b => b.classList.toggle("on", b.dataset.v === calView));
+    if (calView === "semana") {
+      calWeek ||= mondayOf(todayK);
+      const end = new Date(calWeek); end.setUTCDate(end.getUTCDate() + 6);
+      const f = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "short", timeZone: "UTC" });
+      $("#cal-title").textContent = `${f.format(calWeek)} – ${f.format(end)}`;
+      let h = `<div class="week">`;
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(calWeek); d.setUTCDate(d.getUTCDate() + i);
+        const k = d.toISOString().slice(0, 10), its = m[k] || [];
+        const wd = new Intl.DateTimeFormat("es-ES", { weekday: "short", timeZone: "UTC" }).format(d);
+        h += `<div class="wday${k === todayK ? " today" : ""}"><div class="dn">${esc(wd)}<b>${d.getUTCDate()}</b></div><div class="its">${its.length ? its.map(q => chip(q, now)).join("") : `<div class="none">—</div>`}</div></div>`;
+      }
+      $("#cal-body").innerHTML = h + "</div>"; return;
+    }
+    if (!calMonth) { const [y, mo] = todayK.split("-").map(Number); calMonth = { y, m: mo }; }
+    const { y, m: mo } = calMonth;
+    $("#cal-title").textContent = new Intl.DateTimeFormat("es-ES", { month: "long", year: "numeric", timeZone: "UTC" }).format(Date.UTC(y, mo - 1, 15));
+    const off = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7;
+    let h = ["L", "M", "X", "J", "V", "S", "D"].map(d => `<div class="dow">${d}</div>`).join("");
+    for (let i = 0; i < 42; i++) {
+      const d = new Date(Date.UTC(y, mo - 1, 1 - off + i));
+      if (i >= 35 && d.getUTCMonth() !== mo - 1) break;
+      const k = d.toISOString().slice(0, 10), its = m[k] || [];
+      h += `<div class="d${d.getUTCMonth() !== mo - 1 ? " out" : ""}${k === todayK ? " today" : ""}"><span class="num">${d.getUTCDate()}</span>${its.map(q => chip(q, now)).join("")}</div>`;
+    }
+    $("#cal-body").innerHTML = `<div class="cal">${h}</div>`;
+  }
+  document.querySelector(".seg").onclick = e => { const b = e.target.closest("button"); if (!b) return; calView = b.dataset.v; store.set("calView", calView); renderCalendar(); };
+  $("#cal-prev").onclick = () => { if (calView === "semana") calWeek.setUTCDate(calWeek.getUTCDate() - 7); else if (--calMonth.m < 1) { calMonth.m = 12; calMonth.y--; } renderCalendar(); };
+  $("#cal-next").onclick = () => { if (calView === "semana") calWeek.setUTCDate(calWeek.getUTCDate() + 7); else if (++calMonth.m > 12) { calMonth.m = 1; calMonth.y++; } renderCalendar(); };
+  $("#cal-today").onclick = () => { calMonth = null; calWeek = null; renderCalendar(); };
+
+  function renderProgramados() {
+    const L = DATA.publicados.slice().sort((a, b) => new Date(a.publica) - new Date(b.publica)), now = new Date();
+    $("#pubs").innerHTML = L.length ? L.map(p => { const t = new Date(p.publica), past = t <= now;
+      return `<div><span class="pill ${past ? "ok" : "wait"}">${past ? "Publicado" : "Programado"}</span>
+        <b style="flex:1;min-width:180px">${esc(titleOf(p.guion))}</b>
+        <span class="tag">🇪🇸 ${esc(fmtDay(t))} ${esc(fmtTime(t))} · 🇺🇸 ${esc(fmtTime(t, NY))}</span>
+        <a href="${esc(p.url)}" target="_blank" rel="noopener">YouTube</a>
+        ${past ? "" : `<button class="sec" data-move="${esc(p.guion)}" ${busy.has(p.guion) ? "disabled" : ""}>Cambiar</button>`}</div>`; }).join("")
+      : "<div>Nada programado todavía.</div>";
+  }
+
+  // ---------- publicar / cambiar hora / eliminar ----------
+  let mode = null, cur = null;
+  function openWhen(id, m) {
+    if (need()) return;
+    mode = m; cur = id;
+    const p = DATA.publicados.find(x => x.guion === id);
+    $("#w-head").textContent = m === "pub" ? "Publicar en YouTube" : "Cambiar día y hora";
+    $("#w-title").textContent = titleOf(id);
+    $("#w-now").textContent = p ? `Ahora: ${fmtDay(new Date(p.publica))} a las ${fmtTime(new Date(p.publica))}` : "Te propongo el siguiente hueco libre. Se sube privado y YouTube lo publica solo a esa hora.";
+    $("#w-asap").hidden = m !== "pub"; $("#w-ok").textContent = m === "pub" ? "✓ Publicar" : "Guardar";
+    const base = p ? new Date(p.publica) : nextSlot(id);
+    const pp = parts(base, TZ); $("#w-date").value = pp.date; $("#w-time").value = pp.time; $("#w-date").min = parts(new Date(), TZ).date;
+    $("#w-del").hidden = m === "pub"; check(); $("#dlg-when").showModal();
+  }
+  function check() {
+    const date = $("#w-date").value, time = $("#w-time").value; $("#w-ny").textContent = ""; $("#w-warn").textContent = "";
+    if (!date || !time) return "Elige día y hora.";
+    const when = madridToDate(date, time);
+    $("#w-ny").textContent = `🇺🇸 En Nueva York: ${fmtTime(when, NY)} (${new Intl.DateTimeFormat("es-ES", { timeZone: NY, weekday: "long" }).format(when)})`;
+    if (when < new Date(Date.now() + 20 * 60000)) return "Tiene que ser al menos 20 minutos en el futuro.";
+    const same = DATA.publicados.filter(x => x.guion !== cur && dayKey(new Date(x.publica)) === date);
+    const near = same.find(x => Math.abs(new Date(x.publica) - when) < 2 * 3600000);
+    let w = ""; if (same.length >= 3) w = `Ese día ya hay ${same.length} vídeos. `;
+    if (near) w += `Queda a menos de 2 horas de «${titleOf(near.guion).slice(0, 40)}».`;
+    $("#w-warn").textContent = w; return null;
+  }
+  $("#w-date").onchange = $("#w-time").onchange = () => { const e = check(); if (e) $("#w-warn").textContent = e; };
+  $("#w-cancel").onclick = () => $("#dlg-when").close();
+  $("#w-asap").onclick = () => { const p = parts(new Date(Date.now() + 35 * 60000), TZ); $("#w-date").value = p.date; $("#w-time").value = p.time; const e = check(); if (e) $("#w-warn").textContent = e; };
+  $("#w-ok").onclick = async () => {
+    const err = check(); if (err) { $("#w-warn").textContent = err; return; }
+    const date = $("#w-date").value, time = $("#w-time").value, id = cur; $("#dlg-when").close();
+    if (mode === "pub") {
+      const t0 = await dispatch("publicar.yml", { guion: id, fecha: madridToDate(date, time).toISOString() });
+      if (t0) { busy.add(id); render(); toast("Subiendo a YouTube… (2–3 min)"); watch("publicar.yml", id, t0, "✓ Subido y programado en YouTube", "✕ No se pudo subir. Mira «detalles».", () => marcarHecho(id)); }
+    } else {
+      const p = DATA.publicados.find(x => x.guion === id), before = p.publica;
+      const t0 = await dispatch("reprogramar.yml", { guion: id, fecha: date, hora: time });
+      if (t0) { p.publica = madridToDate(date, time).toISOString(); busy.add(id); render(); toast("Cambiando la fecha en YouTube… (1–2 min)");
+        watch("reprogramar.yml", id, t0, "✓ Fecha cambiada también en YouTube", "✕ No se pudo cambiar en YouTube.").then(() => { if (busy.has(id)) p.publica = before; }); }
+    }
+  };
+  async function del(id) {
+    if (need()) return;
+    if (!confirm(`¿Eliminar «${titleOf(id)}»?\n\nSe borra de YouTube (si estaba subido), del calendario y del panel. El guion se conserva por si quieres rehacerlo. No se puede deshacer.`)) return;
+    $("#dlg-when").close();
+    const t0 = await dispatch("eliminar.yml", { guion: id });
+    if (t0) { busy.add(id); render(); toast("Eliminando… (1–2 min)"); watch("eliminar.yml", id, t0, "✓ Vídeo eliminado. Su hueco queda libre.", "✕ No se pudo eliminar (¿ya era público?). Mira «detalles»."); }
+  }
+  $("#w-del").onclick = () => del(cur);
+  document.addEventListener("click", ev => {
+    const t = ev.target.closest("[data-prod],[data-pub],[data-move],[data-del],[data-mini]"); if (!t) return;
+    if (t.dataset.mini) { const id = t.dataset.mini; dispatch("miniatura.yml", { guion: id }).then(t0 => { if (!t0) return; busy.add(id); render(); toast("Rehaciendo la miniatura… (≈ 3 min)");
+      watch("miniatura.yml", id, t0, "✓ Miniatura nueva lista" + (DATA.publicados.some(x => x.guion === id) ? " y puesta en YouTube" : ""), "✕ La miniatura no se pudo poner en YouTube (¿canal sin verificar?). Mira «detalles»."); }); return; }
+    if (t.dataset.prod) { if (confirm(`¿Producir «${titleOf(t.dataset.prod)}»? Tarda unos 30 minutos.`)) dispatch("producir.yml", { guion: t.dataset.prod }).then(t0 => t0 && toast("✓ Producción lanzada (≈ 30 min)")); }
+    else if (t.dataset.pub) openWhen(t.dataset.pub, "pub");
+    else if (t.dataset.move) openWhen(t.dataset.move, "move");
+    else if (t.dataset.del) del(t.dataset.del);
+  });
+
+  // ---------- en marcha ----------
+  async function loadRuns() {
+    try {
+      const r = await gh("/actions/runs?per_page=12");
+      const icon = x => x.status !== "completed" ? "⏳" : x.conclusion === "success" ? "✅" : "❌";
+      $("#runs").innerHTML = r.workflow_runs.map(x => `<div>${icon(x)} <b>${esc(x.display_title || x.name)}</b>
+        <span class="tag">${new Date(x.created_at).toLocaleString("es-ES", { timeZone: TZ })}</span>
+        <a href="${esc(x.html_url)}" target="_blank" rel="noopener">detalles</a></div>`).join("") || "<div>Nada en marcha.</div>";
+    } catch { $("#runs").innerHTML = "<div>No se pudo leer (conecta el token).</div>"; }
+  }
+  banner(); loadData(); loadRuns(); setInterval(loadRuns, 30000);
+})();
+</script>
+</body>
+</html>

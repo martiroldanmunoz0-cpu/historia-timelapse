@@ -11,8 +11,9 @@ en pantalla) + **Same Spot** (cierre con el monumento real desde el mismo ángul
 | `docs/01-analisis-nicho.md` | ¿Se puede monetizar? Riesgos, estrategia e idioma |
 | `docs/02-algoritmo-youtube.md` | Cómo recomienda YouTube, retención y comentarios sin preguntas tontas |
 | `docs/03-sello-del-canal.md` | The Ledger + Same Spot: lo que hace único al canal |
-| `guiones/01-03` | 3 Shorts escena a escena (voz, pantalla, prompt de IA, comentario fijado) |
-| `guiones/en-voiceovers.md` | Narración en inglés de los 3 Shorts |
+| `guiones/borradores/01-03` | 3 Shorts escena a escena (voz, pantalla, prompt de IA, comentario fijado) |
+| `guiones/borradores/en-voiceovers.md` | Narración en inglés de los 3 Shorts |
+| `web/index.html` | Panel del canal (copiado de clipping): aprobar, calendario, publicar, mover y borrar vídeos |
 | `config/voice.md` | Perfil de voz del canal (lo leen todas las skills) |
 | `.claude/skills/yt-*` | Las 11 skills de [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) (MIT) |
 | `.claude/skills/yt-script/hookscore_es.py` | Puntuador de ganchos adaptado al español (añadido aquí) |
