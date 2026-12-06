@@ -79,6 +79,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   (Excepción a "no reutilizar personajes": Bob es el sello del canal.)
 - 2026-12-06 — **La voz se habla después** (no decidir nada de voz todavía).
 - 2026-12-06: Foto de perfil elegida = opción 1 (Bob feliz con el bloque cayéndole encima, fondo amarillo). El banner (opciones 1 y 2) no le gusta: hacer otros.
+- 2026-12-06: Banners 3, 4 y 5 tampoco le gustan: generar más, con estilos distintos.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,

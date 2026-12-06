@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#000">
 <canvas id="a1" width="800" height="800"></canvas><canvas id="a2" width="800" height="800"></canvas><canvas id="a3" width="800" height="800"></canvas>
-<canvas id="b1" width="2560" height="1440"></canvas><canvas id="b2" width="2560" height="1440"></canvas><canvas id="b3" width="2560" height="1440"></canvas><canvas id="b4" width="2560" height="1440"></canvas><canvas id="b5" width="2560" height="1440"></canvas>
+<canvas id="b1" width="2560" height="1440"></canvas><canvas id="b2" width="2560" height="1440"></canvas><canvas id="b3" width="2560" height="1440"></canvas><canvas id="b4" width="2560" height="1440"></canvas><canvas id="b5" width="2560" height="1440"></canvas><canvas id="b6" width="2560" height="1440"></canvas><canvas id="b7" width="2560" height="1440"></canvas><canvas id="b8" width="2560" height="1440"></canvas><canvas id="b9" width="2560" height="1440"></canvas>
 <script src="../personajes/stickman.js"></script><script src="fondos.js"></script><script src="fondos_paris.js"></script>
 <script>
 // Marca del canal con BOB (el que muere en cada vídeo). 3 fotos de perfil + 2 banners para elegir.
@@ -86,5 +86,44 @@ function titulo(c, x, y, al = 'left', col = INK, sub = 'HISTORY, YEAR BY YEAR') 
   const x = 1650, y = 925, w = 210, h = 290; c.fillStyle = '#b9b4aa'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(x - w / 2, y); c.lineTo(x - w / 2, y - h + w / 2); c.arc(x, y - h + w / 2, w / 2, Math.PI, 0); c.lineTo(x + w / 2, y); c.closePath(); c.fill(); c.stroke();
   c.fillStyle = INK; c.textAlign = 'center'; c.font = `800 44px ${MONO}`; c.fillText('R.I.P.', x, y - 170); c.font = '900 60px Inter'; c.fillText('BOB', x, y - 105); c.font = `700 22px ${MONO}`; c.fillText('?? – ALWAYS', x, y - 60);
   S.fantasma(c, 1900, 1010, 1.0, 0, 0); })();
+
+// B6: tira de cómic — cuatro viñetas con Bob muriendo en cada época y el título en medio
+(function () { const c = ctx('b6'); c.fillStyle = '#f4efe2'; c.fillRect(0, 0, 2560, 1440);
+  c.fillStyle = 'rgba(29,27,38,.06)'; for (let y = 0; y < 1440; y += 14) for (let x = (y / 14 % 2) * 7; x < 2560; x += 14) { c.beginPath(); c.arc(x, y, 2.5, 0, 7); c.fill(); }
+  const pan = [[665, '#f6c77a', '2560 BC'], [965, '#e9a66b', 'AD 80'], [1595, '#9fb6d6', '1163'], [1895, '#b7d3a8', 'TODAY']];
+  pan.forEach(([x, col, año], i) => { const w = 280, y = 520, h = 400; c.save(); c.beginPath(); c.rect(x - w / 2, y, w, h); c.clip(); c.fillStyle = col; c.fillRect(x - w / 2, y, w, h);
+    c.fillStyle = 'rgba(0,0,0,.12)'; c.fillRect(x - w / 2, y + h - 70, w, 70);
+    const pie = y + h - 40; S.dibujar(c, x + 30, pie, .9, BOB({ mira: -.2, cuerpo: ['#f4efe2', '#8f2b22', '#7d6a4a', '#e07a9a'][i], cuello: ['#d9b44a', '#c9cdd2', '#5e4f36', '#b85c78'][i] }));
+    if (i === 0) { bloque(c, x + 30, y + 30, 130, 60, .2); rayas(c, x + 30, y + 0, 110, 3, 30); }
+    if (i === 1) { c.fillStyle = '#c9a66b'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.arc(x + 30, y + 50, 40, 0, 7); c.fill(); c.stroke(); rayas(c, x + 30, y + 30, 90, 3, 30); }
+    if (i === 2) { c.fillStyle = '#d9cfb8'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.ellipse(x + 30, y + 50, 50, 32, .4, 0, 7); c.fill(); c.stroke(); rayas(c, x + 30, y + 30, 90, 3, 30); }
+    if (i === 3) { piano(c, x + 30, y + 50, .7, -.15); rayas(c, x + 30, y + 30, 100, 3, 30); }
+    c.restore(); c.strokeStyle = INK; c.lineWidth = 8; c.strokeRect(x - w / 2, y, w, h);
+    c.fillStyle = '#fff'; c.fillRect(x - w / 2 + 12, y + 12, 130, 44); c.strokeStyle = INK; c.lineWidth = 4; c.strokeRect(x - w / 2 + 12, y + 12, 130, 44); c.fillStyle = INK; c.font = `800 26px ${MONO}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(año, x - w / 2 + 77, y + 35); });
+  c.textBaseline = 'alphabetic'; c.textAlign = 'center'; c.fillStyle = INK; c.font = `800 26px ${MONO}`; c.fillText('THE LEDGER OF', 1280, 660); c.font = '900 104px Inter'; c.fillText('AGES', 1280, 770);
+  c.fillStyle = '#d4342a'; c.font = `800 20px ${MONO}`; c.fillText('BOB DOESN’T SURVIVE.', 1280, 830); })();
+// B7: cara enorme de Bob asomando por abajo a la derecha, mirando una sombra gigante; noche azul y dorado
+(function () { const c = ctx('b7'); const g = c.createLinearGradient(0, 0, 0, 1440); g.addColorStop(0, '#1c2350'); g.addColorStop(1, '#0d0c1e'); c.fillStyle = g; c.fillRect(0, 0, 2560, 1440);
+  for (let i = 0; i < 160; i++) { c.fillStyle = `rgba(255,255,240,${.2 + (i % 5) * .12})`; c.fillRect((i * 137) % 2560, (i * 89) % 1440, 4, 4); }
+  c.fillStyle = 'rgba(0,0,0,.45)'; c.beginPath(); c.ellipse(1720, 545, 260, 40, 0, 0, 7); c.fill();
+  S.dibujar(c, 1720, 1100, 1.6, BOB({ cara: 'sorpresa', mira: 0, cabeza: -.15 }));
+  c.textAlign = 'left'; c.fillStyle = ORO; c.font = `800 44px ${MONO}`; c.fillText('THE LEDGER OF', 600, 650); c.fillStyle = '#fff'; c.font = '900 190px Inter'; c.fillText('AGES', 592, 820);
+  c.fillStyle = 'rgba(255,255,255,.75)'; c.font = `700 32px ${MONO}`; c.fillText('HISTORY, YEAR BY YEAR', 600, 880); })();
+// B8: página del libro de cuentas (el "Ledger"): la lista de muertes de Bob, apuntadas a mano
+(function () { const c = ctx('b8'); c.fillStyle = '#5a2e1e'; c.fillRect(0, 0, 2560, 1440);
+  c.fillStyle = '#f6ecd4'; c.fillRect(120, 60, 2320, 1320); c.strokeStyle = 'rgba(80,120,170,.35)'; c.lineWidth = 2; for (let y = 140; y < 1380; y += 52) { c.beginPath(); c.moveTo(120, y); c.lineTo(2440, y); c.stroke(); }
+  c.strokeStyle = 'rgba(200,60,60,.5)'; c.lineWidth = 3; c.beginPath(); c.moveTo(560, 60); c.lineTo(560, 1380); c.stroke(); c.beginPath(); c.moveTo(1290, 60); c.lineTo(1290, 1380); c.stroke();
+  c.fillStyle = INK; c.textAlign = 'left'; c.font = `800 40px ${MONO}`; c.fillText('THE LEDGER OF', 600, 600); c.font = '900 160px Inter'; c.fillText('AGES', 592, 750); c.font = `700 30px ${MONO}`; c.fillStyle = '#7a5a2a'; c.fillText('HISTORY, YEAR BY YEAR', 600, 810);
+  const filas = [['2560 BC', 'BOB', 'block (pyramid)'], ['AD 80', 'BOB', 'lion, probably'], ['1163', 'BOB', 'gargoyle'], ['1666', 'BOB', 'fire (London)'], ['TODAY', 'BOB', 'piano']];
+  c.font = `700 30px ${MONO}`; filas.forEach(([a, b, d], i) => { const y = 580 + i * 52; c.fillStyle = '#7a5a2a'; c.fillText(a, 1320, y); c.fillStyle = INK; c.fillText(b, 1500, y); c.fillText(d, 1610, y); c.strokeStyle = '#d4342a'; c.lineWidth = 6; c.beginPath(); c.moveTo(1990, y - 22); c.lineTo(2020, y + 4); c.moveTo(2020, y - 22); c.lineTo(1990, y + 4); c.stroke(); });
+  c.fillStyle = '#d4342a'; c.font = `800 26px ${MONO}`; c.fillText('STATUS: DECEASED (AGAIN)', 1320, 880);
+  S.dibujar(c, 1170, 905, .6, BOB({ mira: .5, cara: 'sorpresa' })); })();
+// B9: minimalista, rojo gorro: título grande blanco y el gorro de Bob encima de la A
+(function () { const c = ctx('b9'); c.fillStyle = '#d4342a'; c.fillRect(0, 0, 2560, 1440);
+  c.fillStyle = 'rgba(0,0,0,.08)'; for (let x = 0; x < 2560; x += 36) c.fillRect(x, 0, 14, 1440);
+  c.textAlign = 'center'; c.fillStyle = '#fff'; c.font = `800 48px ${MONO}`; c.fillText('THE LEDGER OF', 1280, 600); c.font = '900 240px Inter'; c.fillText('AGES', 1280, 820);
+  const m = c.measureText('AGES'), ax = 1280 - m.width / 2 + 82; c.fillStyle = '#fff'; c.beginPath(); c.arc(ax, 612, 26, 0, 7); c.fill(); c.strokeStyle = INK; c.lineWidth = 5; c.stroke();
+  c.fillStyle = '#ff5a4a'; c.beginPath(); c.ellipse(ax, 668, 78, 54, 0, Math.PI, 0); c.fill(); c.stroke(); c.fillStyle = '#fff'; c.beginPath(); c.roundRect(ax - 86, 660, 172, 30, 12); c.fill(); c.stroke();
+  c.fillStyle = 'rgba(255,255,255,.85)'; c.font = `700 32px ${MONO}`; c.fillText('HISTORY, YEAR BY YEAR.  BOB DIES EVERY TIME.', 1280, 900); })();
 window.__ready = true;
 </script></body></html>
