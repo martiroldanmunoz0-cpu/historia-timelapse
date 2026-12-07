@@ -1,0 +1,130 @@
+{
+ "titulo": "The Mona Lisa Was Stolen for 2 Years. Nobody Noticed for a Day.",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Sigue al objeto",
+ "gancho": {
+  "texto": "You'd never know this painting if one man hadn't stolen it in 1911. How did nobody notice for a whole day?",
+  "hookscore": 70
+ },
+ "bucle": "empieza con la multitud de hoy y los móviles ante el cuadro; el final ('…under his smock') vuelve al mismo fotograma y enlaza con 'You'd never know this painting…'",
+ "bob": "Hoy, en la sala: Bob se mete en la multitud para hacerse un selfie y la marea de turistas lo aplasta. Fantasma con aureola (haciéndose un selfie). 'Bob, you absolute idiot.'",
+ "ledger": {
+  "robo": "lunes 21 de agosto de 1911 (el Louvre cerraba los lunes)",
+  "ladrón": "Vincenzo Peruggia, operario italiano que había trabajado en el Louvre (montó vitrinas de cristal)",
+  "descubierto": "martes 22 de agosto (el pintor Louis Béroud preguntó por él); los guardias pensaron que estaba en el fotógrafo",
+  "Picasso": "interrogado; Apollinaire detenido unos días",
+  "escondido": "~28 meses en París (en un baúl en su cuarto)",
+  "Florencia": "diciembre de 1913, el marchante Alfredo Geri y el director de los Uffizi, Giovanni Poggi",
+  "hoy": "~20.000 visitantes al día en la sala (Louvre)",
+  "tamaño": "77 × 53 cm ≈ ~30 × 21 in"
+ },
+ "fuentes": [
+  "https://www.smithsonianmag.com/smart-news/how-the-mona-lisa-became-so-famous-180973923/",
+  "https://www.britannica.com/topic/Mona-Lisa-painting",
+  "https://www.history.com/news/mona-lisa-stolen-louvre-1911",
+  "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+ ],
+ "cola": 0.6,
+ "animacion": "monalisa",
+ "nota": "Short 005 · formato Sigue al objeto: la cámara sigue al cuadro (pared → escalera → calle → baúl → tren → Florencia → Louvre)",
+ "descripcion": "In 1911 a handyman walked out of the Louvre with the Mona Lisa under his smock, and nobody noticed for a day. Two years later it was the most famous painting on Earth. Would you have noticed the empty wall?",
+ "tags": [
+  "mona lisa",
+  "louvre",
+  "art heist",
+  "1911",
+  "vincenzo peruggia",
+  "history",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #monalisa",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/005/voz/01.wav",
+   "texto": "You'd never know this painting if one man hadn't stolen it in 1911. How did nobody notice for a whole day?"
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "rebobina",
+   "audio": "salida/005/voz/02.wav",
+   "texto": "Rewind. Monday, August 21, 1911. The Louvre is closed."
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "ladron",
+   "audio": "salida/005/voz/03.wav",
+   "texto": "A handyman, Vincenzo Peruggia, walks in wearing a white worker's smock. He had helped build this painting's glass case."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "robo",
+   "audio": "salida/005/voz/04.wav",
+   "texto": "He lifts it off the wall, drops the frame in a stairwell, and walks out with it under his smock."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "nadie",
+   "audio": "salida/005/voz/05.wav",
+   "texto": "The next day, the guards saw the empty hooks and shrugged."
+  },
+  {
+   "id": "06",
+   "quien": "GUARD",
+   "escena": "guardia",
+   "audio": "salida/005/voz/06.wav",
+   "texto": "It's at the photographer's. Probably.",
+   "voz": "P02"
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "periodicos",
+   "audio": "salida/005/voz/07.wav",
+   "texto": "Then the world panicked. Front pages everywhere. Police even questioned a young painter called Pablo Picasso."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "baul",
+   "audio": "salida/005/voz/08.wav",
+   "texto": "For two years, it sat in a trunk in Peruggia's room in Paris."
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "florencia",
+   "audio": "salida/005/voz/09.wav",
+   "texto": "In 1913, he tried to sell it in Florence. The art dealer called the police."
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "hoy",
+   "audio": "salida/005/voz/10.wav",
+   "texto": "Today, about 20,000 people a day squeeze in to see it. It's only 30 inches tall."
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/005/voz/11.wav",
+   "texto": "Bob wanted a selfie. So did everyone else. Bob, you absolute idiot."
+  },
+  {
+   "id": "12",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/005/voz/12.wav",
+   "texto": "All because a handyman walked out with it under his smock.",
+   "pausa_antes": 1.2
+  }
+ ]
+}
