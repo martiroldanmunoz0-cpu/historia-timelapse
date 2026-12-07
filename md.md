@@ -111,6 +111,12 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-07:** **Nada de muñequitos de palo cutres** (los del barco en el 1:58 del L01). Si el guion pide gente (barco → capitán y
   tripulación), se crean personajes de verdad con el estilo del canal, con caras y acciones.
 - **2026-12-07:** «Sí, pásalo»: llevar a `main` el control de voz y el sistema de planos para que los usen los próximos vídeos.
+- **2026-12-07:** **Los EJEMPLOS del usuario son REFERENCIAS, no lo único que hay que cambiar.** Si dice «quita los muñequitos del barco»,
+  hay que quitarlos de TODO el vídeo (y de los próximos) y buscar mejoras parecidas por mi cuenta. Aplicar siempre el principio, no solo el caso.
+- **2026-12-07:** En los largos, **estar DENTRO de la acción** (p. ej. a pie de obra con los constructores) en vez de mirar desde fuera,
+  con **muchos más personajes de verdad** en pantalla.
+- **2026-12-07:** Los Shorts publicados tienen **muy poca retención** (salvo uno). **Mejorar los ganchos** con criterio de experto.
+  **Rehacer el Short de mañana y el largo L01** (orden explícita: aquí sí se rehacen vídeos ya hechos).
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
