@@ -1,0 +1,149 @@
+{
+ "titulo": "The Eiffel Tower Was Supposed to Die in 1909. Here's What Saved It.",
+ "total": 47.638,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/008/voz/01.wav",
+   "texto": "The Eiffel Tower was supposed to die in 1909. You know it didn't. But why?",
+   "clave": [
+    "die",
+    "why"
+   ],
+   "inicio": 0.12,
+   "fin": 5.164
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/008/voz/02.wav",
+   "texto": "Guess what saved it. A, B, or C?",
+   "clave": [
+    "guess",
+    "a",
+    "b",
+    "c"
+   ],
+   "inicio": 5.444,
+   "fin": 8.985
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "obra",
+   "audio": "salida/008/voz/03.wav",
+   "texto": "It took 18,000 iron parts and 2.5 million rivets.",
+   "pausa_antes": 2.4,
+   "inicio": 11.665,
+   "fin": 16.36
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "odio",
+   "audio": "salida/008/voz/04.wav",
+   "texto": "And Paris hated it. Top artists called it useless and monstrous.",
+   "clave": [
+    "hated",
+    "useless",
+    "monstrous"
+   ],
+   "inicio": 16.64,
+   "fin": 21.045
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "alto",
+   "audio": "salida/008/voz/05.wav",
+   "texto": "Still, it was the tallest structure on Earth. Almost 1,000 feet.",
+   "clave": [
+    "tallest"
+   ],
+   "inicio": 21.325,
+   "fin": 25.887
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "permiso",
+   "audio": "salida/008/voz/06.wav",
+   "texto": "But it only had a 20-year permit. Then, demolition.",
+   "clave": [
+    "demolition"
+   ],
+   "inicio": 26.167,
+   "fin": 30.072
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "wait",
+   "audio": "salida/008/voz/07.wav",
+   "texto": "Wait. Eiffel had let the army hang a radio antenna on top.",
+   "clave": [
+    "wait",
+    "radio",
+    "antenna"
+   ],
+   "inicio": 30.352,
+   "fin": 33.459
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "radio",
+   "audio": "salida/008/voz/08.wav",
+   "texto": "It became France's key radio station. So the tower stayed.",
+   "clave": [
+    "stayed"
+   ],
+   "inicio": 33.739,
+   "fin": 37.358
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/008/voz/09.wav",
+   "texto": "Bob climbed up to fix the antenna. In a thunderstorm.",
+   "clave": [
+    "thunderstorm"
+   ],
+   "inicio": 37.638,
+   "fin": 40.935
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/008/voz/10.wav",
+   "texto": "Bob, buddy. No.",
+   "clave": [
+    "no"
+   ],
+   "inicio": 41.215,
+   "fin": 42.759
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/008/voz/11.wav",
+   "texto": "Built to die in 1909, saved by a single wire.",
+   "pausa_antes": 0.5,
+   "clave": [
+    "wire"
+   ],
+   "inicio": 43.539,
+   "fin": 46.758
+  }
+ ]
+}
