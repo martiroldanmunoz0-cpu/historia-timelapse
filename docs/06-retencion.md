@@ -20,3 +20,18 @@ duraban más de 60 s. En el feed se decide en el **primer segundo**. A partir de
    - **Que el muerto dure poco**: el fantasma sube en ~1 s y se corta al siguiente plano.
      La pausa antes de la línea siguiente es de 0,4–0,6 s, no de 1,2.
 9. **Bucle:** el final vuelve exactamente al fotograma 0 (el clímax) y la última frase enlaza con la primera.
+
+## Revisión 2026-12-07 (2): lo que dicen las vistas reales
+
+Datos del canal (diagnóstico de la API, 7-12): 001 Gran Incendio **169**, **002 Pirámide 2.158**, 003 Pompeya **272**, 004 Titanic **7**.
+La API no da la retención por segundo, pero sí el patrón: solo funcionó el gancho que es **un dato concreto y raro sobre algo que todos
+conocen y que se ve en pantalla** («todo el mundo entra en la Gran Pirámide por un agujero de ladrones»). Reglas nuevas (prioridad sobre las de arriba):
+
+10. **El gancho tiene que ser un "¿qué?" visual en ≤3 s.** Algo famoso + un detalle que no encaja, y ese detalle **se ve** en el fotograma 0
+    (la pared VACÍA del Louvre con la cola delante; el agujero en la pirámide). Si hay que imaginarlo, no vale.
+11. **Prohibido "Rewind. <fecha>." como segunda frase.** Es una frase muerta justo donde la gente decide quedarse (003 y 004).
+    La segunda frase **ya es acción** y sube la apuesta; la fecha va en el Ledger, no en la voz.
+12. **El rebobinado se ve, no se dice**: el efecto ◀◀ puede ir, pero sin pararse a narrarlo.
+13. **El bucle abierto se paga al final** (la última frase responde al gancho y enlaza con la primera).
+14. **Una idea por frase, ≤12 palabras**, ~110-120 palabras en total (≈40-45 s). Nada de nombres propios que no aporten (fuera "Vincenzo Peruggia" de la voz: va en pantalla).
+15. El hookscore es una ayuda, no la verdad: 003 sacó 76 y fracasó; 002 sacó 56 y funcionó. Manda la regla 10.
