@@ -119,7 +119,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Siguiente:** opinión del usuario sobre el Short 001 (Gran Incendio) y el 002 (Gran Pirámide, produciéndose). Aprobar/publicar desde el panel.
+- [ ] **Siguiente:** producir 003-great-fire-v2 y 004-great-pyramid-v2 (versiones con cold open, ~45 s, `docs/06-retencion.md`) y decidir con el usuario si sustituyen a 001/002 en YouTube.
+- [x] 001 y 002 publicados (0j97Lm9ylu4, 8FbrblKTpWQ); 0–2 vistas → rehechos con las reglas de retención.
 - [ ] Short 003 y siguientes, cada uno con un formato distinto de `docs/05-formatos.md` (quedan: corte transversal, capas bajo tus pies, POV,
       sigue al objeto, un día en…, antes/después) y siempre con la muerte de Bob. Ideas: Pompeya (un día en…), Titanic (corte transversal), Roma bajo tierra (capas).
 - [ ] Opcional: meter a Bob en las dos pruebas (Coliseo, Notre-Dame) si el usuario quiere publicarlas.
@@ -148,3 +149,5 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
   Bob vuela con su casa, balance con "+1", Monumento de 202 ft y bucle). Producido en GitHub (61,6 s).
 - 2026-12-06: **Short 002 Gran Pirámide** (`guiones/shorts/002-great-pyramid.json`, `ep/piramide.js`, recorrido por dentro: corte norte-sur con cámara
   que viaja por el túnel de al-Ma'mun, tapones de granito (Bob aplastado en 2560 a. C.), Gran Galería, Cámara del Rey, grafitis de 1837, vacío de 2017).
+- 2026-12-07: diagnóstico de 001/002 (pocas vistas: canal nuevo, >60 s, primer segundo flojo). Reglas de retención en `docs/06-retencion.md`;
+  guiones v2 (003, 004) con clímax en el frame 0, rebobinado, Bob al ~70 % y bucle al clímax; escenas nuevas en londres1666.js y piramide.js.
