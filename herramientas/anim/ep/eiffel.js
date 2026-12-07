@@ -31,9 +31,9 @@
   const ini = l => l.inicio - .05; // las pausas son de la escena de antes (cuenta atrás del quiz, fantasma de Bob)
   const esc = n => TL.lineas.find(l => l.escena === n);
   window.setTimeline = tl => { TL = tl; // la música: suena a trozos y CALLA justo antes de cada revelación
-    const q = esc('quiz'), o = esc('obra'), w = esc('wait'), r = esc('radio'), b = esc('bob'), f = esc('final'), M = .2;
-    sfx('ritmo', 0, M, q.fin + .15); sfx('subida', ini(o) - 1.5, .5); sfx('ritmo', ini(o), M, ini(w) - ini(o));
-    sfx('subida', ini(w) - 1.5, .5); sfx('ritmo', ini(r) + .1, M, ini(b) - ini(r) - .1); sfx('lluvia', ini(b), .5, f.inicio - ini(b)); sfx('ritmo', ini(f), M, tl.total - ini(f) + .2); };
+    const q = esc('quiz'), o = esc('obra'), w = esc('wait'), r = esc('radio'), b = esc('bob'), f = esc('final'), M = .75;
+    sfx('ritmo', 0, M, q.fin + .15); sfx('subida', ini(o) - 1.5, .9); sfx('ritmo', ini(o), M, ini(w) - ini(o));
+    sfx('subida', ini(w) - 1.5, .9); sfx('ritmo', ini(r) + .1, M, ini(b) - ini(r) - .1); sfx('lluvia', ini(b), .5, f.inicio - ini(b)); sfx('ritmo', ini(f), M, tl.total - ini(f) + .2); };
   const T = (k, v, color) => ({ k, v, color });
 
   // ---------- la torre ----------
@@ -302,7 +302,6 @@
     campos.forEach(f => { if (prevCampos[f.k] !== undefined && prevCampos[f.k] !== f.v && !/^(\d{4}|…)$/.test(f.v)) cambios[f.k] = t; prevCampos[f.k] = f.v; });
     const camb = {}; for (const k in cambios) camb[k] = t - cambios[k];
     C.ledger(c, W, campos, 1, camb);
-    const nv = NIVEL[l.escena] || [.08, .08]; medidor(lerp(nv[0], nv[1], ease(clamp(lt / Math.max(.1, d * .8)))), t);
     if (CHIP.has(l.escena)) chip(t, false); if (CHIP_OK.has(l.escena)) chip(t, true);
     C.subtitulos(c, W, H, t >= l.inicio - .05 && t <= l.fin + .25 ? l : null, t, null, { pop: true });
   };

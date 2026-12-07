@@ -125,6 +125,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   de Bob (sube todo el vídeo), números tragaperras, quiz A/B/C con cuenta atrás (se resuelve más tarde), música sintetizada con subidas
   y cortes, golpes de zoom, freeze «WAIT», subtítulos que saltan en las palabras clave y bucle.
 
+- **2026-12-07:** Short de prueba 008: **NO le gusta la barra de peligro de Bob → fuera** (no usarla más). **No oye la música** → subirla
+  bastante (que se note de fondo bajo la voz).
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.

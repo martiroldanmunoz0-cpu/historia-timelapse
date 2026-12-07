@@ -37,10 +37,10 @@ conocen y que se ve en pantalla** («todo el mundo entra en la Gran Pirámide po
 15. El hookscore es una ayuda, no la verdad: 003 sacó 76 y fracasó; 002 sacó 56 y funcionó. Manda la regla 10.
 
 ## Regla 16 (2026-12-07): recompensas constantes («dopamina») — EN PRUEBA con el Short 008
-- **Barra BOB DANGER** visible todo el vídeo: sube con cada torpeza de Bob y llega al máximo justo antes de su muerte (anticipación).
+- ~~Barra BOB DANGER~~ → **descartada por el usuario** (7-12). Bob sigue apareciendo en varias escenas haciendo tonterías.
 - **Quiz A/B/C** con cuenta atrás 3-2-1 al principio; la respuesta llega a mitad/final (bucle abierto) y un recordatorio «A? B? C?» queda en pantalla.
 - **Números tragaperras** (cifras que ruedan, tics, ding y golpe de zoom al pararse).
-- **Música sintetizada** a 120 ppm que **calla** antes de cada revelación (subida + silencio + golpe).
+- **Música sintetizada** (bien audible: el usuario no la oía a 0,2) a 120 ppm que **calla** antes de cada revelación (subida + silencio + golpe).
 - **Freeze «WAIT.»** con disco rayado para el giro de la historia.
 - **Subtítulos que saltan**: la palabra que se dice crece y las palabras clave (cifras y `clave` del guion) van en amarillo.
 - Destellos suaves y nunca más de ~2 por segundo (fotosensibilidad). Medir la retención del 008 contra 005-007 antes de hacerlo regla fija.
