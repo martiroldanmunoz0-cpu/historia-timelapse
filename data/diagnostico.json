@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-07T08:11:20.734762+00:00",
+ "fecha": "2026-12-07T20:46:23.988818+00:00",
  "canal": {
   "id": "UC895dojq6qGFlkDCxAUxS6g",
   "titulo": "The Ledger of Ages",
   "estadisticas": {
-   "viewCount": "0",
-   "subscriberCount": "0",
+   "viewCount": "1305",
+   "subscriberCount": "8",
    "hiddenSubscriberCount": false,
-   "videoCount": "2"
+   "videoCount": "4"
   },
   "status": {
    "privacyStatus": "public",
@@ -29,8 +29,8 @@
    "duracion": "PT1M4S",
    "publicado": "2026-12-06T18:00:01Z",
    "estadisticas": {
-    "viewCount": "0",
-    "likeCount": "0",
+    "viewCount": "169",
+    "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -73,11 +73,11 @@
    "duracion": "PT1M7S",
    "publicado": "2026-12-06T20:00:33Z",
    "estadisticas": {
-    "viewCount": "2",
-    "likeCount": "0",
+    "viewCount": "2158",
+    "likeCount": "35",
     "dislikeCount": "0",
     "favoriteCount": "0",
-    "commentCount": "0"
+    "commentCount": "3"
    },
    "problemas": [],
    "status_completo": {
@@ -104,6 +104,92 @@
    "categoria": "27",
    "idioma": "en",
    "descripcion": "Tourists still enter the Great Pyramid through a tunnel robbers hacked around AD 820. Inside: granite plugs, the Grand Gallery, an empty granite box, builders' graffiti, and a void found in 2017 that nobody has entered. What do you think is in it?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.pbs.org/wgbh/nova/interactive/explore-ancient-egypt/app/media/popupcontent/360view/khufu_inside_1.html\n- https://www.smithsonianmag.com/travel/inside-the-great-pyramid-75164298/\n- https://arxiv.org/abs/1711.01576\n- https://www.pbs.org/wgbh/nova/article/cosmic-ray-muons-reveal-hidden-void-in-the-great-pyramid\n- https://www.britannica.com/topic/Great-Pyramid-of-Giza\n- https://gizamedia.rc.fas.harvard.edu/documents/wheeler_antiquity_9_2.pdf\n\n#shorts #history #egypt #pyramid"
+  },
+  {
+   "guion": "003-pompeii",
+   "video_id": "v_f0ybhkR2Q",
+   "titulo": "Pompeii Had 18 Hours to Escape. Why Did 1,000 Stay?",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT45S",
+   "publicado": "2026-12-07T14:00:09Z",
+   "estadisticas": {
+    "viewCount": "272",
+    "likeCount": "7",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "ancient rome",
+    "history",
+    "pompeii",
+    "roman history",
+    "the ledger of ages",
+    "vesuvius",
+    "volcano"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "Vesuvius erupted around 1 PM. Pompeii had roughly 18 hours before the deadly cloud arrived, and most people escaped. Over 1,000 didn't. Why do you think they stayed?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.britannica.com/place/Pompeii\n- https://pompeiisites.org/en/\n- https://www.gutenberg.org/ebooks/2811\n- https://www.britishmuseum.org/collection/object/H_1883-0505-1\n- https://en.wikipedia.org/wiki/Panis_quadratus\n- https://www.smithsonianmag.com/history/the-buried-secrets-of-pompeii-122000041/\n\n#shorts #history #pompeii #rome"
+  },
+  {
+   "guion": "004-titanic",
+   "video_id": "xvWK9NvSNNM",
+   "titulo": "Titanic Snapped in 2. Watch How the Water Got In.",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT49S",
+   "publicado": "2026-12-07T20:00:20Z",
+   "estadisticas": {
+    "viewCount": "7",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "1912",
+    "history",
+    "iceberg",
+    "rms titanic",
+    "shipwreck",
+    "the ledger of ages",
+    "titanic"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "Titanic hit the iceberg at 11:40 PM and sank at 2:20 AM. Five compartments opened; it was built to survive four. The water spilled over the walls one by one, like an ice cube tray. Which detail surprised you most?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.britannica.com/topic/Titanic\n- https://www.encyclopedia-titanica.org/titanic-survivor/charles-john-joughin.html\n- https://www.titanicinquiry.org/\n- https://www.rmg.co.uk/stories/topics/rms-titanic-facts\n- https://oceanservice.noaa.gov/facts/titanic.html\n\n#shorts #history #titanic"
   }
  ]
 }
