@@ -93,7 +93,10 @@ jobs:
           [ -n "$ANIM" ] || { echo "::error::el guion no dice qué animación usar (campo \"animacion\")"; exit 1; }
           python3 herramientas/anim/montar.py "$F" "salida/$EP"
           NODE_PATH=$(pwd)/node_modules node herramientas/anim/render.js "salida/$EP" "$ANIM"
-          ffmpeg -v error -y -ss 0.5 -i "salida/$EP/video.mp4" -frames:v 1 -q:v 3 "salida/$EP/portada.jpg"
+          # miniatura propia del episodio (docs/08-miniaturas.md); si no la define, un fotograma del vídeo
+          TAM=$(python3 -c "import json;print('1080x1920' if json.load(open('$F')).get('tipo')=='short' else '1280x720')")
+          NODE_PATH=$(pwd)/node_modules node herramientas/anim/miniatura.js "$ANIM" "salida/$EP/portada.jpg" "$TAM" \
+            || ffmpeg -v error -y -ss 0.5 -i "salida/$EP/video.mp4" -frames:v 1 -q:v 3 "salida/$EP/portada.jpg"
           echo "EP=$EP" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v4
         with: { name: video, path: "salida/${{ env.EP }}/video.mp4" }
