@@ -143,7 +143,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
-- [ ] **Mañana 8-12:** L01-great-pyramid **re-producción en marcha** (voz del narrador regenerada con el control nuevo, más planos, barco con capitán y
+- [ ] **Mañana 8-12:** L01-great-pyramid **re-producido y enviado al usuario (5:50, 90 MB)** (voz del narrador regenerada con el control nuevo, más planos, barco con capitán y
       tripulación; workflow en la rama `claude/blissful-sagan-t27iy0`) + 005-mona-lisa (producido). **Esperar el sí del usuario antes de programarlos.**
 - [x] Cambios de la rama `claude/blissful-sagan-t27iy0` (control de voz, planos) pasados a `main` (7-12, con el sí del usuario).
 - [ ] Próximos largos: usar el sistema de PLANOS (2-3 planos por frase, planos de detalle con personajes nuevos) desde el guion.
@@ -161,6 +161,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-07 (4): L01 re-producido. Timbre del narrador: media 27→18, peor 55→25 (solo el grito de Bob, 32). El vídeo pesaba 119 MB y GitHub lo rechazó en silencio:
+  `producir.yml` ahora recomprime si pasa de 95 MB y falla si no se sube. Todo en `main`.
 - 2026-12-07 (3): voz del L01 «cambiaba» del 1:00 al 3:00 → medido: el timbre de varias frases (10, 17, 22, 28…) se alejaba de la referencia
   (distancia MFCC 32-46 frente a 14-20). `clonar_voz.py` con control estricto + igualado; 16 máquinas. `piramide_largo.js`: PLANOS y VIN (planos de detalle),
   `barcaza()` con capitán, proel y remeros; `stickman.js`: nemes, turbante, gorra. Voces del narrador del L01 borradas y re-producción lanzada.
