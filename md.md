@@ -103,6 +103,13 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-07:** La muerte de Bob tiene que **entenderse**: se ve el peligro y la tontería que hace antes de morir.
   Ejemplo malo: Mona Lisa, donde la gente le cae encima sin contexto. Además, **menos rato con el muerto en pantalla**
   (el fantasma sube en ~1 s y la pausa es de 0,4–0,6 s). Detalle en `docs/06-retencion.md`, punto 8. Se aplica desde el 008.
+- **2026-12-07:** **La voz del narrador tiene que ser SIEMPRE la misma** de principio a fin (en el L01 cambiaba del minuto 1 al 3).
+  Causa: cada frase se clonaba por separado y el control dejaba pasar tonos hasta un 40 % distintos. Ahora: control estricto
+  (tono ±10 % + timbre) y ajuste final de tono y volumen a la referencia. Ver `herramientas/voz/clonar_voz.py`.
+- **2026-12-07:** **Vídeos largos con MÁS escenas** (había muy pocas: un plano por frase). Ahora cada frase larga se parte en
+  2-3 planos (cortes de cámara + planos de detalle con personajes), un cambio visual cada ~3 s.
+- **2026-12-07:** **Nada de muñequitos de palo cutres** (los del barco en el 1:58 del L01). Si el guion pide gente (barco → capitán y
+  tripulación), se crean personajes de verdad con el estilo del canal, con caras y acciones.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
