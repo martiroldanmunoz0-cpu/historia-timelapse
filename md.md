@@ -99,6 +99,11 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   solo para esa vez). Producir sí; publicar/programar, solo tras su «sí». (003 y 004 quedaron programados por error; el usuario lo da por bueno.)
 - **2026-12-07:** **Nada de tarea programada diaria** por ahora (costaría más gasto de API de Claude).
 
+- **2026-12-07:** **Cuando el usuario propone un cambio, NO rehacer los vídeos ya hechos**: son ideas para los PRÓXIMOS.
+- **2026-12-07:** La muerte de Bob tiene que **entenderse**: se ve el peligro y la tontería que hace antes de morir.
+  Ejemplo malo: Mona Lisa, donde la gente le cae encima sin contexto. Además, **menos rato con el muerto en pantalla**
+  (el fantasma sube en ~1 s y la pausa es de 0,4–0,6 s). Detalle en `docs/06-retencion.md`, punto 8. Se aplica desde el 008.
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.

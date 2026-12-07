@@ -12,4 +12,11 @@ duraban más de 60 s. En el feed se decide en el **primer segundo**. A partir de
 6. **Duración ~40-45 s.** Una idea por frase, nada de relleno.
 7. **Cambio visual cada ≤ 2 s** (corte, zoom, texto nuevo, personaje).
 8. **Bob** muere hacia el 70 % del vídeo: "…Bob, you absolute idiot."
+   - **Que se entienda por qué muere** (2026-12-07): antes de morir hay que ver la causa y su decisión tonta.
+     Primero un plano que **plantea el peligro**: se ve lo que le va a caer, la multitud que se acerca o la pared socavada.
+     Luego **Bob hace la tontería**, mirando a cámara o con un texto corto que la explique («SELFIE?» o «SHORTCUT»).
+     Por último, **causa → muerte**, con la causa dentro del plano.
+     Lo que no vale: que le caiga algo que no se ha visto venir (como la gente encima en la Mona Lisa, que no se entendía).
+   - **Que el muerto dure poco**: el fantasma sube en ~1 s y se corta al siguiente plano.
+     La pausa antes de la línea siguiente es de 0,4–0,6 s, no de 1,2.
 9. **Bucle:** el final vuelve exactamente al fotograma 0 (el clímax) y la última frase enlaza con la primera.
