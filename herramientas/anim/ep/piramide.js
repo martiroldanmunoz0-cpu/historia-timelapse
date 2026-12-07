@@ -95,6 +95,12 @@
     for (let i = 0; i < 7; i++) { const sx = x0 + .3 + i * 1.3, sh = MAMUN_H - i; c.fillRect(X(sx), Y(sh), 1.4 * Z, (sh) * Z + 2); c.strokeRect(X(sx), Y(sh), 1.4 * Z, (sh) * Z + 2); }
     for (let i = 0; i < 5; i++) { const sx = x0 + 1 + i * 1.3 + ((t * .25) % 1.3), sh = MAMUN_H - Math.floor(i + (t * .25) % 1.3 / 1.3); gente(sx, Math.max(0, sh), { ...TURISTAS[i % 3], t: t + i, anda: (t + i) * .4, dir: -1, mira: -.4 }); } }
 
+  function vacioBrilla(t, v) { // el Gran Vacío: muones cayendo, contorno a rayas, "?" que late
+    c.strokeStyle = 'rgba(120,220,255,.75)'; c.lineWidth = 2; for (let i = 0; i < 30; i++) { const f = (t * 1.3 + rnd(i)) % 1, x = X(-20 + rnd(i + 5) * 70) + f * 200, y = -200 + f * (H + 400); c.beginPath(); c.moveTo(x, y); c.lineTo(x - 30, y - 140); c.stroke(); }
+    c.save(); c.globalAlpha = v; const g = c.createRadialGradient(X(23), Y(63), 10, X(23), Y(63), 18 * Z); g.addColorStop(0, `rgba(255,210,63,${.45 + .15 * Math.sin(t * 4)})`); g.addColorStop(1, 'rgba(255,210,63,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    c.setLineDash([16, 10]); c.lineDashOffset = -t * 40; c.strokeStyle = '#ffd23f'; c.lineWidth = 6; c.fillStyle = 'rgba(255,210,63,.22)';
+    c.beginPath(); c.moveTo(X(VOID[0][0]), Y(VOID[0][1])); c.lineTo(X(VOID[1][0]), Y(VOID[1][1])); c.lineTo(X(VOID[1][0]), Y(VOID[1][1] + 7)); c.lineTo(X(VOID[0][0]), Y(VOID[0][1] + 7)); c.closePath(); c.fill(); c.stroke(); c.setLineDash([]);
+    c.fillStyle = '#ffd23f'; c.strokeStyle = INK; c.lineWidth = 8; c.font = `900 ${Math.round(120 * (1 + .06 * Math.sin(t * 5)))}px Inter`; c.textAlign = 'center'; c.textBaseline = 'middle'; const qx = X(23), qy = Y(63.5); c.strokeText('?', qx, qy); c.fillText('?', qx, qy); c.textBaseline = 'alphabetic'; c.restore(); }
   // primer plano (el excavador hablando, con la roca de fondo)
   function primerPlano(t, l, o) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#2a1a12'); g.addColorStop(1, '#4a3020'); c.fillStyle = g; c.fillRect(0, 0, W, H);
     for (let r = 0; r < 14; r++) for (let k = 0; k < 6; k++) { const x = k * 210 + (r % 2) * 105 - 60, y = r * 150; c.fillStyle = o.granito ? `rgba(196,122,110,${.35 + rnd(r * 9 + k) * .2})` : `rgba(210,180,130,${.18 + rnd(r * 9 + k) * .15})`; c.fillRect(x + 4, y + 4, 202, 142); }
@@ -103,6 +109,13 @@
     oscuro([[360, 1100, 900], [760, 1000, 520]], .55); }
 
   const ESC = {
+    gancho(t, lt, d, l) { // apertura en frío: el Gran Vacío brillando dentro de la pirámide, texto grande desde el fotograma 0
+      if (t < .05) { sfx('golpe', 0, .9); sfx('whoosh', 0, .6); sfx('temblor', .1, .35); sfx('viento', 0, .3, d + 1); }
+      const k = clamp(lt / 5); camara([23, 61.5], lerp(11, 12.5, k)); mundo(t, {}); vacioBrilla(t, 1);
+      c.fillStyle = 'rgba(20,10,5,.25)'; c.fillRect(0, 0, W, H);
+      C.grande(c, W, 430, 'NOBODY HAS ENTERED', 1, 1.03 + .03 * Math.sin(t * 5), '#ffd23f'); C.grande(c, W, 560, 'THIS ROOM ↓', 1, .8, '#ffffff');
+      return [T('WHERE', 'GREAT PYRAMID'), T('ROOM', 'SEALED', '#ff9a8a'), T('VISITORS', '0', '#ffd23f')];
+    },
     entrada(t, lt, d, l) { // hoy: turistas haciendo cola ante el agujero de los ladrones; la cámara se aleja y enseña el corte
       const k = ease(clamp((lt - 1.2) / Math.max(1, d - 1.6)));
       camara([lerp(FACE(MAMUN_H) + 4, 30, k), lerp(5.5, 55, k)], Math.exp(lerp(Math.log(70), Math.log(4.4), k)));
@@ -200,7 +213,7 @@
       const v = clamp((lt - d * .3) * 1.5); if (v > 0) { c.save(); c.globalAlpha = v; c.setLineDash([16, 10]); c.lineDashOffset = -t * 40; c.strokeStyle = '#ffd23f'; c.lineWidth = 6; c.fillStyle = 'rgba(255,210,63,.18)';
         c.beginPath(); c.moveTo(X(VOID[0][0]), Y(VOID[0][1])); c.lineTo(X(VOID[1][0]), Y(VOID[1][1])); c.lineTo(X(VOID[1][0]), Y(VOID[1][1] + 7)); c.lineTo(X(VOID[0][0]), Y(VOID[0][1] + 7)); c.closePath(); c.fill(); c.stroke(); c.setLineDash([]);
         c.fillStyle = '#ffd23f'; c.strokeStyle = INK; c.lineWidth = 8; c.font = '900 120px Inter'; c.textAlign = 'center'; const qx = X(23), qy = Y(66); c.strokeText('?', qx, qy); c.fillText('?', qx, qy); c.restore(); }
-      C.grande(c, W, 420, 'THE BIG VOID', v, .9, '#ffd23f');
+      C.grande(c, W, 420, lt > d * .55 && TL.lineas[0].escena === 'gancho' ? '~6,000,000 TONS' : 'THE BIG VOID', v, .9, '#ffd23f');
       return [T('YEAR', 'AD 2017'), T('VOID', '≥ ~100 FT', '#ffd23f'), T('GOLD FOUND', '0')];
     },
     final(t, lt, d, l) { // vuelta a la entrada de los ladrones, hoy
@@ -210,8 +223,8 @@
     },
   };
 
-  function vuelta(t, k, l, lt, d, v0) { const tf = t - TL.total; const campos = ESC.entrada(tf, 0, 1, TL.lineas[0]);
-    const a = ease(clamp(k / .6)); if (a < 1) { enCapa(() => ESC.final(t, lt, d, l)); c.globalAlpha = 1 - a; c.drawImage(oc, 0, 0); c.globalAlpha = 1; } return campos; }
+  function vuelta(t, k, l, lt, d, v0) { const tf = t - TL.total; const campos = (ESC[TL.lineas[0].escena] || ESC.entrada)(tf, 0, 1, TL.lineas[0]);
+    const a = ease(clamp(k / .6)); if (a < 1) { enCapa(() => (ESC[l.escena] || ESC.final)(t, lt, d, l)); c.globalAlpha = 1 - a; c.drawImage(oc, 0, 0); c.globalAlpha = 1; } return campos; }
 
   let prevCampos = {}, cambios = {};
   window.render = function (t) {

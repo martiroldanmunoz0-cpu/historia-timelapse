@@ -83,7 +83,7 @@
       if (o.reconstruye) { const a = clamp((o.reconstruye - rnd(k.x * 3 + k.y)) * 3); if (k.ti < 96 && a < 1) { c.fillStyle = '#3a3330'; c.fillRect(k.x, k.y, k.w, k.h); } if (k.ti >= 96 || a > 0) { c.save(); if (k.ti < 96) c.globalAlpha = a; techo(k, k.ti < 96 ? '#a8543a' : TEJAS[k.s]); c.restore(); } continue; }
       const voló = k.vuela && h >= k.vuela;
       if (voló) { c.fillStyle = '#d9c9a4'; c.fillRect(k.x - 2, k.y - 2, k.w + 4, k.h + 4); for (let j = 0; j < 4; j++) { c.fillStyle = '#8a7a64'; c.fillRect(k.x + rnd(j + k.x) * k.w, k.y + rnd(j + k.y) * k.h, 5, 4); } continue; }
-      const e = h - k.ti;
+      let e = h - k.ti; if (o.todoArde && k.ti < 64) e = rnd(k.x * 1.7 + k.y) * 5.5; // clímax: todo el centro en llamas a la vez
       if (e < 0) { techo(k, TEJAS[k.s]); continue; }
       if (e < 7) { const f = 1 - e / 7; c.fillStyle = mixC('#ff6a2a', '#5a2a1a', e / 7); c.fillRect(k.x, k.y, k.w, k.h); llama(k.x + k.w / 2, k.y + k.h / 2, 16 * (.5 + f), t + k.x); continue; }
       c.fillStyle = '#2e2826'; c.fillRect(k.x, k.y, k.w, k.h); c.fillStyle = 'rgba(255,120,60,' + (.35 * clamp(1 - (e - 7) / 6)) + ')'; c.fillRect(k.x + 4, k.y + 4, k.w - 8, k.h - 8);
@@ -123,7 +123,35 @@
     c.fillStyle = 'rgba(255,140,60,.12)'; c.fillRect(0, B, W, H - B);
   }
 
+  // ---------- apertura en frío (v2): el fotograma 0 es el clímax ----------
+  const CLIMAX_H = 46, camClimax = lt => [1.32 + .1 * clamp(lt / 5), 470, 760];
+  const camIni = [2.6, PANAD.x, PANAD.y - 40];
+  const camMix = (a, b, k) => a.map((v, i) => lerp(v, b[i], k));
+  function brasas(t, a = 1) { for (let i = 0; i < 40; i++) { const f = (t * .35 + rnd(i)) % 1; c.fillStyle = `rgba(255,${180 + (i % 3) * 25},80,${a * (1 - f)})`; c.fillRect(rnd(i + 7) * W + Math.sin(t * 2 + i) * 30, H - f * H * 1.1, 5, 5); } }
+  function mapaCam(cm, t, h, o = {}) { c.save(); cam(cm[0], cm[1], cm[2]); mapa(t, h, o); c.restore(); }
+  const ledgerClimax = () => [T('DATE', 'SEP 2-6, 1666'), T('DAYS', '4', '#ffd23f'), T('HOUSES BURNED', '~13,200', '#ff9a7a')];
+  function climax(t, lt) { mapaCam(camClimax(lt), t, CLIMAX_H, { todoArde: true }); c.save(); c.globalCompositeOperation = 'lighter'; for (const [x, y, r] of [[300, 900, 520], [760, 820, 480], [540, 1150, 420]]) { const g = c.createRadialGradient(x, y, 20, x, y, r); g.addColorStop(0, `rgba(255,120,30,${.32 + .05 * Math.sin(t * 7 + x)})`); g.addColorStop(1, 'rgba(255,80,20,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H); } c.restore(); brasas(t);
+    const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(255,90,30,.18)'); g.addColorStop(.5, 'rgba(255,90,30,0)'); g.addColorStop(1, 'rgba(255,90,30,.22)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    C.grande(c, W, 430, '13,000 HOUSES', 1, 1.05 + .03 * Math.sin(t * 6), '#ffd23f'); C.grande(c, W, 560, 'IN 4 DAYS', 1, .75, '#ffffff'); }
   const ESC = {
+    gancho(t, lt, d, l) { // clímax: la City ardiendo de noche, ya en movimiento, con el texto grande desde el fotograma 0
+      if (t < .05) { sfx('golpe', 0, .9); sfx('whoosh', 0, .6); sfx('fuego', 0, .5, d + 1); sfx('gritos', .3, .25, 3); }
+      climax(t, lt);
+      if (lt > d * .7) C.grande(c, W, 690, 'WHY GO BACK TO BED?', clamp((lt - d * .7) * 5), .7, '#ff9a8a');
+      return ledgerClimax();
+    },
+    rebobina(t, lt, d, l) { // ◀◀ del infierno a la llamita de la panadería
+      const k = clamp(lt / Math.min(d * .55, 2.2)), e = ease(k), h = lerp(CLIMAX_H, 0, e);
+      if (lt < .05) sfx('rebobina', ini(l), .6, 1.6);
+      if (k < 1) { mapaCam(camMix(camClimax(0), camIni, e), t, h); const fz = clamp(1 - k / .2); if (fz > 0) { enCapa(() => mapaCam(camClimax(0), t, CLIMAX_H, { todoArde: true })); c.globalAlpha = fz; c.drawImage(oc, 0, 0); c.globalAlpha = 1; } } else ESC.inicio(t, 99, 1, l);
+      if (k < 1) { c.fillStyle = 'rgba(0,0,0,.14)'; for (let y = 0; y < H; y += 6) c.fillRect(0, y + (t * 300) % 6, W, 2); C.grande(c, W, 430, '◀◀ REWIND', 1, 1, '#ffffff'); }
+      else C.grande(c, W, 430, '1 AM · PUDDING LANE', clamp((lt - d * .55) * 5), .8, '#ffd23f');
+      return k < 1 ? [T('DATE', fecha(h)), T('TIME', hora(h)), T('HOUSES BURNED', h < .5 ? '0' : '~' + fmt(Math.round(casasEn(h) / 10) * 10), '#ff9a7a')] : ledgerMapa(0);
+    },
+    horno(t, lt, d, l) { // el final: la llamita, "solo un horno pequeño"
+      ESC.inicio(t, 99, 1, l); C.grande(c, W, 430, 'ONE SMALL OVEN', clamp(lt * 4), 1, '#ffd23f');
+      return ledgerMapa(0);
+    },
     inicio(t, lt, d, l) { // la llamita en Pudding Lane: el primer y el último fotograma del vídeo
       const h = 0;
       c.save(); cam(2.6, PANAD.x, PANAD.y - 40); mapa(t, h); llama(PANAD.x + 13, PANAD.y + 8, 22 + Math.sin(t * 3) * 3, t);
@@ -313,6 +341,13 @@
 
   // final en bucle: rebobinado de 1677 a la llamita de 1666 (el último fotograma es el primero)
   function vuelta(t, k, l, lt, d, v0) {
+    if (TL.lineas[0].escena === 'gancho') { // ▶▶ de la llamita al clímax: el último fotograma es el primero
+      const tf = t - TL.total, kk = clamp(k / .8), e = ease(kk);
+      if (k < .03) sfx('whoosh', v0, .5);
+      if (kk < 1) { mapaCam(camMix(camIni, camClimax(0), e), t, lerp(0, CLIMAX_H, e)); brasas(t, e); c.fillStyle = `rgba(0,0,0,${.14})`; for (let y = 0; y < H; y += 6) c.fillRect(0, y + (t * 300) % 6, W, 2); const fz = clamp((kk - .75) / .25); if (fz > 0) { enCapa(() => climax(tf, 0)); c.globalAlpha = fz; c.drawImage(oc, 0, 0); c.globalAlpha = 1; } C.grande(c, W, 430, '▶▶ 4 DAYS', 1 - fz, 1, '#ffffff');
+        const hh = lerp(0, CLIMAX_H, e); return [T('DATE', fecha(hh)), T('TIME', hora(hh)), T('HOUSES BURNED', hh < .5 ? '0' : '~' + fmt(Math.round(casasEn(hh) / 10) * 10), '#ff9a7a')]; }
+      climax(tf, 0); return ledgerClimax();
+    }
     if (k < .03) sfx('rebobina', v0, .5, 1.4);
     const tf = t - TL.total; const campos = ESC.inicio(tf, Math.max(0, tf - 0), 1, TL.lineas[0]);
     const a = ease(clamp(k / .6)); if (a < 1) { enCapa(() => ESC.monumento(t, lt, d, l)); c.globalAlpha = 1 - a; c.drawImage(oc, 0, 0); c.globalAlpha = 1; }
