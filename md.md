@@ -124,7 +124,10 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Siguiente:** 2 Shorts nuevos para hoy 7-12 (003, 004), miniaturas, y el primer largo para mañana 8-12 (+1 Short).
+- [ ] **Hoy 7-12:** producir y programar 003-pompeii (15:00) y 004-titanic (21:00) cuando acaben las voces.
+- [ ] **Mañana 8-12:** largo L01-great-pyramid (19:00, voces en marcha, animación `piramide_largo.js` lista) + 1 Short nuevo (005) a las 15:00.
+- [ ] Mantener el calendario de `docs/07-calendario.md` (cada día un tema y un formato nuevos; Bob muere en todos).
+- [ ] Usuario: **verificar el canal por teléfono** (youtube.com/verify) para que YouTube acepte miniaturas propias.
 - [x] 001 y 002 publicados (0j97Lm9ylu4, 8FbrblKTpWQ); 0–2 vistas → rehechos con las reglas de retención.
 - [ ] Short 003 y siguientes, cada uno con un formato distinto de `docs/05-formatos.md` (quedan: corte transversal, capas bajo tus pies, POV,
       sigue al objeto, un día en…, antes/después) y siempre con la muerte de Bob. Ideas: Pompeya (un día en…), Titanic (corte transversal), Roma bajo tierra (capas).
@@ -156,3 +159,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
   que viaja por el túnel de al-Ma'mun, tapones de granito (Bob aplastado en 2560 a. C.), Gran Galería, Cámara del Rey, grafitis de 1837, vacío de 2017).
 - 2026-12-07: diagnóstico de 001/002 (pocas vistas: canal nuevo, >60 s, primer segundo flojo). Reglas de retención en `docs/06-retencion.md`;
   guiones v2 (003, 004) con clímax en el frame 0, rebobinado, Bob al ~70 % y bucle al clímax; escenas nuevas en londres1666.js y piramide.js.
+- 2026-12-07 (2): v2 descartadas. Shorts nuevos 003 Pompeya («Un día en…», `pompeya.js`) y 004 Titanic (corte transversal, `titanic.js`).
+  Miniaturas: análisis de las 60 más vistas de historia (`docs/08-miniaturas.md`, workflow «Referencias de miniaturas»), `miniatura.js`
+  y `window.miniatura` en cada episodio; `producir.yml` la usa como portada. Calendario `docs/07-calendario.md`.
+  Motor con lienzo horizontal 1920x1080 para largos; narrador clonado en 8 máquinas. Largo L01 (Gran Pirámide año a año, ~7 min).
