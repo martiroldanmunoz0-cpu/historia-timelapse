@@ -69,12 +69,10 @@
    "quien": "narrador",
    "escena": "quiz",
    "audio": "salida/008/voz/02.wav",
-   "texto": "Guess what saved it. A, B, or C?",
+   "texto": "Guess what saved it. You've got three seconds.",
    "clave": [
     "guess",
-    "a",
-    "b",
-    "c"
+    "three"
    ]
   },
   {
