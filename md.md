@@ -170,7 +170,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - 2026-12-07 (5): vistas reales (diagnóstico): 001=169, 002=2.158, 003=272, 004=7. Reglas de gancho nuevas (`docs/06-retencion.md`, 10-15).
   **005 Mona Lisa rehecho** (v2, `monalisa2.js`): gancho «You'd never queue to see an empty wall…» con la pared vacía en el fotograma 0, sin «Rewind», ~42 s,
   muerte de Bob con causa visible (cristal antibalas). v1 en `guiones/descartados/`. **L01 rehecho**: sin muñequitos de palo en todo el vídeo
-  (`hombre()` = personajes de verdad), planos «a pie de obra» (VIN.tajo) con ~15 personajes. Ambos en producción en GitHub.
+  (`hombre()` = personajes de verdad), planos «a pie de obra» (VIN.tajo) con ~15 personajes. Ambos producidos (005: 44,5 s; L01: 5:50) y enviados al usuario. **Pendiente su sí para programarlos.**
 - 2026-12-07 (4): L01 re-producido. Timbre del narrador: media 27→18, peor 55→25 (solo el grito de Bob, 32). El vídeo pesaba 119 MB y GitHub lo rechazó en silencio:
   `producir.yml` ahora recomprime si pasa de 95 MB y falla si no se sube. Todo en `main`.
 - 2026-12-07 (3): voz del L01 «cambiaba» del 1:00 al 3:00 → medido: el timbre de varias frases (10, 17, 22, 28…) se alejaba de la referencia
