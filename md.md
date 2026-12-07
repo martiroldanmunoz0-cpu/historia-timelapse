@@ -118,6 +118,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-07:** Los Shorts publicados tienen **muy poca retención** (salvo uno). **Mejorar los ganchos** con criterio de experto.
   **Rehacer el Short de mañana y el largo L01** (orden explícita: aquí sí se rehacen vídeos ya hechos).
 
+- **2026-12-07:** Los próximos Shorts tienen que tener **cosas que den "dopamina"** para que la gente se quede y vuelva (más adictivos).
+  Los próximos vídeos que pida son **de prueba**. Primero **darle ideas**, y después hacer los vídeos de prueba con las que elija.
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
