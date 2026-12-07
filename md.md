@@ -110,6 +110,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   2-3 planos (cortes de cámara + planos de detalle con personajes), un cambio visual cada ~3 s.
 - **2026-12-07:** **Nada de muñequitos de palo cutres** (los del barco en el 1:58 del L01). Si el guion pide gente (barco → capitán y
   tripulación), se crean personajes de verdad con el estilo del canal, con caras y acciones.
+- **2026-12-07:** «Sí, pásalo»: llevar a `main` el control de voz y el sistema de planos para que los usen los próximos vídeos.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -144,7 +145,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
 - [ ] **Mañana 8-12:** L01-great-pyramid **re-producción en marcha** (voz del narrador regenerada con el control nuevo, más planos, barco con capitán y
       tripulación; workflow en la rama `claude/blissful-sagan-t27iy0`) + 005-mona-lisa (producido). **Esperar el sí del usuario antes de programarlos.**
-- [ ] Llevar a `main` los cambios de la rama `claude/blissful-sagan-t27iy0` (control de voz, planos) para que los próximos vídeos los usen.
+- [x] Cambios de la rama `claude/blissful-sagan-t27iy0` (control de voz, planos) pasados a `main` (7-12, con el sí del usuario).
 - [ ] Próximos largos: usar el sistema de PLANOS (2-3 planos por frase, planos de detalle con personajes nuevos) desde el guion.
 - [ ] **9-12:** Shorts 006-troy (15:00, Capas bajo tus pies) y 007-lindisfarne (21:00, POV): guiones y animaciones listos, voces en marcha.
 - [ ] **10-12:** 2 Shorts nuevos (formato que queda: Antes/después con deslizador + uno repetido con otro tema). **11-12:** largo L02 + 1 Short.
