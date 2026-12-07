@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-07T08:10:29.337273+00:00",
+ "fecha": "2026-12-07T08:11:20.734762+00:00",
  "canal": {
   "id": "UC895dojq6qGFlkDCxAUxS6g",
   "titulo": "The Ledger of Ages",
@@ -29,13 +29,37 @@
    "duracion": "PT1M4S",
    "publicado": "2026-12-06T18:00:01Z",
    "estadisticas": {
-    "viewCount": "1",
+    "viewCount": "0",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
    },
-   "problemas": []
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "1666",
+    "great fire of london",
+    "history",
+    "london history",
+    "pudding lane",
+    "samuel pepys",
+    "st pauls cathedral",
+    "the ledger of ages"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "September 2, 1666: a bakery oven on Pudding Lane. The mayor went back to bed. Four days later, ~13,200 houses were gone, St Paul's lead roof ran down the streets, Pepys buried his parmesan, and gunpowder finally stopped it. Would you have blown up your own street?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/\n- https://www.rmg.co.uk/stories/topics/great-fire-london\n- https://www.history.ox.ac.uk/node/121506\n- https://www.gutenberg.org/ebooks/4167.html.noimages\n- https://www.britannica.com/topic/The-Monument\n- https://en.wikipedia.org/wiki/Great_Fire_of_London\n\n#shorts #history #london #greatfireoflondon"
   },
   {
    "guion": "002-great-pyramid",
@@ -55,7 +79,31 @@
     "favoriteCount": "0",
     "commentCount": "0"
    },
-   "problemas": []
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "ancient egypt",
+    "grand gallery",
+    "great pyramid",
+    "history",
+    "khufu",
+    "pyramid of giza",
+    "scanpyramids",
+    "the ledger of ages"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "Tourists still enter the Great Pyramid through a tunnel robbers hacked around AD 820. Inside: granite plugs, the Grand Gallery, an empty granite box, builders' graffiti, and a void found in 2017 that nobody has entered. What do you think is in it?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.pbs.org/wgbh/nova/interactive/explore-ancient-egypt/app/media/popupcontent/360view/khufu_inside_1.html\n- https://www.smithsonianmag.com/travel/inside-the-great-pyramid-75164298/\n- https://arxiv.org/abs/1711.01576\n- https://www.pbs.org/wgbh/nova/article/cosmic-ray-muons-reveal-hidden-void-in-the-great-pyramid\n- https://www.britannica.com/topic/Great-Pyramid-of-Giza\n- https://gizamedia.rc.fas.harvard.edu/documents/wheeler_antiquity_9_2.pdf\n\n#shorts #history #egypt #pyramid"
   }
  ]
 }
