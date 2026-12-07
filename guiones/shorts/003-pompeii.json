@@ -1,0 +1,118 @@
+{
+ "titulo": "Pompeii Had 18 Hours to Escape. Why Did 1,000 Stay?",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Un día en…",
+ "gancho": {
+  "texto": "You had 18 hours to escape Pompeii before it killed you. Most ran. Why did 1,000 stay?",
+  "hookscore": 76
+ },
+ "bucle": "empieza en el clímax (7 de la mañana: la nube ardiente bajando del Vesubio); el ▶▶ final del reloj vuelve a ese fotograma, y 'still waiting' enlaza con 'Pompeii had about 18 hours…'",
+ "bob": "Bob vuelve a la panadería a por el pan mientras llueve piedra pómez; el tejado se le cae encima. Fantasma con aureola. Remate: 'Bob, you absolute idiot.' En 1863 su molde de yeso sale con gorro y una barra de pan.",
+ "ledger": {
+  "año": "79 d. C. (el día exacto se discute: 24 de agosto u octubre)",
+  "erupción": "~1 de la tarde (Plinio el Joven, cartas 6.16 y 6.20)",
+  "columna": "~33 km ≈ ~20 millas de alto (estimación vulcanológica)",
+  "pómez": "~2,8 m ≈ ~9 ft en Pompeya",
+  "nube ardiente": "~6:30-7:30 de la mañana siguiente → ~18 h desde el inicio",
+  "víctimas halladas": "~1.150 restos en Pompeya (más de 1.000); la mayoría de ~11.000-15.000 habitantes huyó",
+  "panes": "81 panes carbonizados en la panadería de Modesto",
+  "moldes": "Giuseppe Fiorelli, 1863"
+ },
+ "fuentes": [
+  "https://www.britannica.com/place/Pompeii",
+  "https://pompeiisites.org/en/",
+  "https://www.gutenberg.org/ebooks/2811",
+  "https://www.britishmuseum.org/collection/object/H_1883-0505-1",
+  "https://en.wikipedia.org/wiki/Panis_quadratus",
+  "https://www.smithsonianmag.com/history/the-buried-secrets-of-pompeii-122000041/"
+ ],
+ "cola": 0.6,
+ "animacion": "pompeya",
+ "nota": "Short 003 · formato Un día en…: un día en Pompeya con el reloj del Ledger hora a hora",
+ "descripcion": "Vesuvius erupted around 1 PM. Pompeii had roughly 18 hours before the deadly cloud arrived, and most people escaped. Over 1,000 didn't. Why do you think they stayed?",
+ "tags": [
+  "pompeii",
+  "vesuvius",
+  "ancient rome",
+  "roman history",
+  "history",
+  "volcano",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #pompeii #rome",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/003/voz/01.wav",
+   "texto": "You had 18 hours to escape Pompeii before it killed you. Most ran. Why did 1,000 stay?"
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "rebobina",
+   "audio": "salida/003/voz/02.wav",
+   "texto": "Rewind. Morning, AD 79. Bread in the ovens, wine on the counters."
+  },
+  {
+   "id": "03",
+   "quien": "BAKER",
+   "escena": "panadero",
+   "audio": "salida/003/voz/03.wav",
+   "texto": "Eighty-one loaves. Fresh by lunch!",
+   "voz": "P01"
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "erupcion",
+   "audio": "salida/003/voz/04.wav",
+   "texto": "At about 1 PM, Vesuvius exploded. Ash and stone shot 20 miles into the sky."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "piedras",
+   "audio": "salida/003/voz/05.wav",
+   "texto": "Then it rained stones. All afternoon. All night. Roofs started to give way."
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "huyen",
+   "audio": "salida/003/voz/06.wav",
+   "texto": "Most people ran for the roads and the sea."
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/003/voz/07.wav",
+   "texto": "Bob ran back. For the bread. Bob, you absolute idiot."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "nube",
+   "audio": "salida/003/voz/08.wav",
+   "texto": "At dawn, a cloud of burning gas and ash poured down the mountain at highway speed.",
+   "pausa_antes": 1.2
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "moldes",
+   "audio": "salida/003/voz/09.wav",
+   "texto": "Centuries later, diggers poured plaster into the hollows people left in the ash."
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "horno",
+   "audio": "salida/003/voz/10.wav",
+   "texto": "And in one oven: 81 loaves of bread, still waiting."
+  }
+ ]
+}

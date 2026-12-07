@@ -1,0 +1,117 @@
+{
+ "titulo": "Titanic Snapped in 2. Watch How the Water Got In.",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Corte transversal (casa de muñecas)",
+ "gancho": {
+  "texto": "You could watch Titanic sink for 2 hours 40 minutes before it snapped in 2. Watch the water get in.",
+  "hookscore": 62
+ },
+ "bucle": "empieza en el clímax (la popa vertical, el barco partido); el final (pecio en el fondo) hace ▶▶ y vuelve a ese fotograma; 'found 73 years later' enlaza con 'This ship snapped in 2'",
+ "bob": "Bob intenta achicar el agua de un compartimento inundado con un cubo; el agua le pasa por encima. Su fantasma sube atravesando las cubiertas. Remate: 'Bob, you absolute idiot.'",
+ "ledger": {
+  "choque": "11:40 p. m., 14 de abril de 1912",
+  "hundimiento": "2:20 a. m., 15 de abril → ~2 h 40 min",
+  "compartimentos": "abiertos los 5 primeros (y algo el 6.º); diseñado para flotar con 4 inundados",
+  "mamparos": "no llegaban arriba: el agua pasaba por encima de uno a otro",
+  "botes": "20 botes, ~1.178 plazas para ~2.224 personas; el bote 7 salió con ~28 de 65",
+  "muertos": "~1.500 (cifras entre ~1.490 y ~1.517 según la investigación)",
+  "panadero": "Charles Joughin, jefe de panaderos: bebió whisky, bajó con la popa y aguantó ~2 h en el agua; sobrevivió",
+  "pecio": "hallado en 1985 (Ballard), en dos partes → 73 años después"
+ },
+ "fuentes": [
+  "https://www.britannica.com/topic/Titanic",
+  "https://www.encyclopedia-titanica.org/titanic-survivor/charles-john-joughin.html",
+  "https://www.titanicinquiry.org/",
+  "https://www.rmg.co.uk/stories/topics/rms-titanic-facts",
+  "https://oceanservice.noaa.gov/facts/titanic.html"
+ ],
+ "cola": 0.6,
+ "animacion": "titanic",
+ "nota": "Short 004 · formato Corte transversal: el Titanic cortado como una casa de muñecas, compartimento a compartimento",
+ "descripcion": "Titanic hit the iceberg at 11:40 PM and sank at 2:20 AM. Five compartments opened; it was built to survive four. The water spilled over the walls one by one, like an ice cube tray. Which detail surprised you most?",
+ "tags": [
+  "titanic",
+  "rms titanic",
+  "1912",
+  "shipwreck",
+  "history",
+  "iceberg",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #titanic",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/004/voz/01.wav",
+   "texto": "You could watch Titanic sink for 2 hours 40 minutes before it snapped in 2. Watch the water get in."
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "rebobina",
+   "audio": "salida/004/voz/02.wav",
+   "texto": "Rewind. 11:40 PM, April 14, 1912."
+  },
+  {
+   "id": "03",
+   "quien": "LOOKOUT",
+   "escena": "vigia",
+   "audio": "salida/004/voz/03.wav",
+   "texto": "Iceberg, right ahead!",
+   "voz": "P03"
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "compartimentos",
+   "audio": "salida/004/voz/04.wav",
+   "texto": "The ice opened the first 5 compartments. Titanic was built to survive 4."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "agua",
+   "audio": "salida/004/voz/05.wav",
+   "texto": "The walls didn't reach the top, so water spilled into the next one. Like an ice cube tray."
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "botes",
+   "audio": "salida/004/voz/06.wav",
+   "texto": "There were lifeboats for about half the people on board. The first one left half empty."
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/004/voz/07.wav",
+   "texto": "Bob tried to bail it out. With a bucket. Bob, you absolute idiot."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "panadero",
+   "audio": "salida/004/voz/08.wav",
+   "texto": "The chief baker drank whisky, rode the stern down, and survived about 2 hours in the freezing water.",
+   "pausa_antes": 1.2
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "parte",
+   "audio": "salida/004/voz/09.wav",
+   "texto": "At 2:20 AM, the lights went out, the ship split, and it was gone."
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/004/voz/10.wav",
+   "texto": "About 1,500 people died. The wreck was found 73 years later."
+  }
+ ]
+}
