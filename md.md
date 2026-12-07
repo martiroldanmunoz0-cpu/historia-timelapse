@@ -124,8 +124,11 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Hoy 7-12:** producir y programar 003-pompeii (15:00) y 004-titanic (21:00) cuando acaben las voces.
-- [ ] **Mañana 8-12:** largo L01-great-pyramid (19:00, voces en marcha, animación `piramide_largo.js` lista) + 1 Short nuevo (005) a las 15:00.
+- [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
+- [ ] **Hoy 7-12:** 004-titanic (21:00): producción en marcha; programar cuando acabe.
+- [ ] **Mañana 8-12:** largo L01-great-pyramid (19:00, voz del narrador en marcha) + Short 005-mona-lisa (15:00, producción en marcha).
+- [ ] **9-12:** Shorts 006-troy (15:00, Capas bajo tus pies) y 007-lindisfarne (21:00, POV): guiones y animaciones listos, voces en marcha.
+- [ ] **10-12:** 2 Shorts nuevos (formato que queda: Antes/después con deslizador + uno repetido con otro tema). **11-12:** largo L02 + 1 Short.
 - [ ] Mantener el calendario de `docs/07-calendario.md` (cada día un tema y un formato nuevos; Bob muere en todos).
 - [ ] Usuario: **verificar el canal por teléfono** (youtube.com/verify) para que YouTube acepte miniaturas propias.
 - [x] 001 y 002 publicados (0j97Lm9ylu4, 8FbrblKTpWQ); 0–2 vistas → rehechos con las reglas de retención.
@@ -138,6 +141,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-07: 003 Pompeya producido y programado (15:00). Animaciones nuevas: monalisa.js (005), troya.js (006, Capas bajo tus pies), lindisfarne.js (007, POV), con miniatura. Guiones 006 y 007 (gancho 68 y 64).
 - 2026-12-06: análisis del nicho, algoritmo, sello del canal, 3 guiones de Short (ES + voz EN), 11 skills instaladas,
   `hookscore_es.py`, repo privado creado y subido.
 - 2026-12-06: creada esta memoria (`md.md` + `CLAUDE.md`).
