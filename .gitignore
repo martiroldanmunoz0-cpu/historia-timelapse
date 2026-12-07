@@ -11,3 +11,6 @@ salida/*/audio.wav
 salida/*/foto_*.jpg
 salida/*/hoja.jpg
 salida/*/mudo.mp4
+
+# pruebas locales con timeline falso
+salida/*f/
