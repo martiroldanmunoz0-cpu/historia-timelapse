@@ -1,0 +1,365 @@
+// Largo L01: la Gran Pirámide, año a año (16:9, 1920x1080). Formato SAME SPOT: la meseta de Guiza siempre desde el mismo punto,
+// con cortes a la cantera, el Nilo, el Diario de Merer, el pueblo de los obreros, el interior y Bob.
+(function () {
+  const cv = document.getElementById('c'), W = cv.width, H = cv.height, S = Stickman, C = Capa;
+  const c0 = cv.getContext('2d'); let c = c0;
+  const oc = document.createElement('canvas'); oc.width = W; oc.height = H; const octx = oc.getContext('2d');
+  const enCapa = fn => { const prev = c; c = octx; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H); const r = fn(); c = prev; return r; };
+  const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), lerp = (a, b, k) => a + (b - a) * k;
+  const ease = k => { k = clamp(k); return k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; };
+  const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+  const mixC = (a, b, k) => { const p = x => [1, 3, 5].map(i => parseInt(x.slice(i, i + 2), 16)), A = p(a), Bc = p(b); return '#' + A.map((v, i) => Math.round(v + (Bc[i] - v) * clamp(k)).toString(16).padStart(2, '0')).join(''); };
+  const INK = '#1d1b26', G = 840, PX = 1180, BW = 1000, HP = 637; // suelo, centro y tamaño de la pirámide (proporción real 146,6/230,3)
+  const grande = (txt, y = 330, sc = 1, col = '#ffd23f', a = 1) => C.grande(c, W, y, txt, a, sc * .8, col);
+
+  // ---------- reparto (Egipto, ~2560 a. C.) ----------
+  const EG = o => S.nuevo({ cuerpo: '#f4efe2', cuello: '#d9b44a', pelo: 'corto', colorPelo: '#1a1a1a', ...o });
+  const PJ = {
+    ARCHITECT: { nombre: 'ARCHITECT · 2560 BC', color: '#ffd35a', ropa: EG({ cuerpo: '#efe6d2', cuello: '#3a6a8a', cinto: '#d9b44a', prop: 'pergamino' }) },
+    QUARRYMAN: { nombre: 'QUARRYMAN · 2560 BC', color: '#ffb38a', ropa: EG({ cuello: '#8a5a2b', prop: 'martillo', propAng: -.4 }) },
+    MERER: { nombre: 'MERER · INSPECTOR', color: '#9ad0ff', ropa: EG({ cuello: '#2a6a5a', cinto: '#d9b44a' }) },
+    BAKER: { nombre: 'BAKER · GIZA', color: '#ffd35a', ropa: EG({ cuerpo: '#efe6d2', cofia: '#1a1a1a', pelo: 'mono' }) },
+  };
+  const OBREROS = [EG({}), EG({ cuello: '#a33a2a' }), EG({ cuello: '#2a6a5a', barba: '#1a1a1a' }), EG({ cuello: '#8a5a2b' })];
+  const BOB = { ...S.BOB, cuerpo: '#f4efe2', cuello: '#e8e0cf' };
+
+  let TL = null; const SFX = [], vistos = new Set();
+  window.__sfx = SFX;
+  const sfx = (s, t, v = 1, d) => { const k = s + ':' + Math.round(t * 30); if (vistos.has(k) || t < 0) return; vistos.add(k); SFX.push({ s, t: +t.toFixed(3), v, d }); };
+  window.setTimeline = tl => { TL = tl; };
+  const hablaDe = (l, t) => { if (!l || !l.env || t < l.inicio || t > l.fin) return 0; const j = Math.floor((t - l.inicio) * 30); return l.env[Math.min(j, l.env.length - 1)] || 0; };
+  const ini = l => l.inicio - (l.escena === 'ano20' ? 0 : (l.pausa_antes || 0)) - .05; // la pausa antes del año 20 es del fantasma de Bob
+  const T = (k, v, color) => ({ k, v, color });
+
+  // ---------- el año de obra → piedra puesta y altura (a ritmo constante: volumen lineal, altura = 1-(1-v)^(1/3)) ----------
+  const vol = y => clamp(y / 20), alto = y => 1 - Math.pow(1 - vol(y), 1 / 3);
+  const fmt = n => n.toLocaleString('en-US');
+  const ledgerAño = (y, extra) => [T('YEAR', y <= 0 ? '~2560 BC' : 'YEAR ' + Math.min(20, Math.ceil(y)), '#ffd23f'), T('BLOCKS', y <= 0 ? '0' : '~' + fmt(Math.round(vol(y) * 2300) * 1000)),
+    extra || T('HEIGHT', '~' + Math.round(alto(y) * 481) + ' FT', alto(y) >= 1 ? '#9dff9d' : '#fff')];
+
+  // ---------- el plano fijo: cielo, Nilo, meseta, cantera y pirámide ----------
+  function cielo(t, o = {}) {
+    const tarde = o.tarde || 0, g = c.createLinearGradient(0, 0, 0, G);
+    g.addColorStop(0, mixC('#5fa3dc', '#3a2a5a', tarde)); g.addColorStop(.75, mixC('#cfe3ef', '#f08a4a', tarde)); g.addColorStop(1, mixC('#f6e7c6', '#ffc07a', tarde)); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    const sx = lerp(300, 260, tarde), sy = lerp(170, 560, tarde), sg = c.createRadialGradient(sx, sy, 10, sx, sy, 260); sg.addColorStop(0, 'rgba(255,250,220,1)'); sg.addColorStop(.25, 'rgba(255,240,190,.55)'); sg.addColorStop(1, 'rgba(255,240,190,0)'); c.fillStyle = sg; c.fillRect(0, 0, W, G);
+    for (let i = 0; i < 3; i++) { const x = ((i * 700 + t * (10 + i * 4)) % (W + 400)) - 200, y = 150 + i * 60; c.fillStyle = tarde ? 'rgba(255,190,150,.6)' : 'rgba(255,255,255,.7)'; c.beginPath(); c.ellipse(x, y, 110, 26, 0, 0, 7); c.ellipse(x + 60, y - 16, 70, 26, 0, 0, 7); c.fill(); }
+  }
+  function nilo(t, crecida = 0) { // el río al fondo, con palmeras; en la crecida el agua llega casi a la meseta
+    const y0 = 700 - crecida * 20, y1 = 735 + crecida * 70;
+    c.fillStyle = '#6a8a4a'; c.fillRect(0, 680, W, 70);
+    c.fillStyle = '#4f86a8'; c.fillRect(0, y0, W, y1 - y0); c.strokeStyle = 'rgba(255,255,255,.35)'; c.lineWidth = 2; for (let i = 0; i < 14; i++) { const x = ((rnd(i) * W + t * 30) % W); c.beginPath(); c.moveTo(x, y0 + 8 + (i % 3) * 10); c.lineTo(x + 40, y0 + 8 + (i % 3) * 10); c.stroke(); }
+    for (let i = 0; i < 18; i++) { const x = 40 + i * 110 + rnd(i) * 40, y = y0 - 4; c.strokeStyle = '#6b4a2b'; c.lineWidth = 5; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + 6, y - 30, x + 2, y - 58); c.stroke();
+      c.fillStyle = '#3f6a32'; for (let k = 0; k < 5; k++) { c.beginPath(); c.ellipse(x + 2 + Math.cos(k * 1.3) * 16, y - 60 + Math.sin(k * 1.3) * 5, 20, 6, k * 1.3, 0, 7); c.fill(); } }
+    if (crecida > .3) for (let i = 0; i < 3; i++) barco(((i * 640 + t * 26) % (W + 300)) - 150, y1 - 20, .55, t + i, true);
+  }
+  function meseta(t, o = {}) {
+    const g = c.createLinearGradient(0, 750, 0, H); g.addColorStop(0, '#e2c88e'); g.addColorStop(1, '#c9a86a'); c.fillStyle = g; c.beginPath(); c.moveTo(0, 760); c.quadraticCurveTo(W / 2, 735, W, 760); c.lineTo(W, H); c.lineTo(0, H); c.fill();
+    c.fillStyle = 'rgba(150,110,60,.18)'; for (let i = 0; i < 60; i++) c.fillRect(rnd(i) * W, 790 + rnd(i + 1) * 280, 40 + rnd(i + 2) * 60, 5);
+    if (o.cantera !== false) { c.fillStyle = '#b8955a'; c.beginPath(); c.moveTo(60, 900); c.lineTo(110, 980); c.lineTo(470, 985); c.lineTo(540, 905); c.closePath(); c.fill(); c.strokeStyle = 'rgba(29,27,38,.5)'; c.lineWidth = 3; c.stroke();
+      for (let k = 0; k < 3; k++) { c.strokeStyle = 'rgba(29,27,38,.3)'; c.beginPath(); c.moveTo(100 + k * 20, 925 + k * 20); c.lineTo(500 - k * 20, 925 + k * 20); c.stroke(); } }
+  }
+  const mitad = h => BW / 2 * (1 - h / HP); // media anchura de la pirámide a la altura h
+  function piramide(t, f, o = {}) { // f = fracción de altura construida; o.revest = revestimiento blanco (0..1 desde arriba); o.pelada = la de hoy
+    const top = HP * f, yt = G - top;
+    c.save(); c.beginPath(); c.moveTo(PX - BW / 2, G); c.lineTo(PX - mitad(top), yt); c.lineTo(PX + mitad(top), yt); c.lineTo(PX + BW / 2, G); c.closePath();
+    const g = c.createLinearGradient(PX - BW / 2, 0, PX + BW / 2, 0); g.addColorStop(0, '#e8cf98'); g.addColorStop(.5, '#d9bb80'); g.addColorStop(.5, '#c9a66b'); g.addColorStop(1, '#b8955a'); c.fillStyle = g; c.fill(); c.clip();
+    c.strokeStyle = 'rgba(80,60,30,.35)'; c.lineWidth = 1.5; for (let h = 0; h < top; h += 9) { const y = G - h; c.beginPath(); c.moveTo(PX - BW / 2, y); c.lineTo(PX + BW / 2, y); c.stroke();
+      for (let x = PX - mitad(h) + ((h / 9) % 2) * 9; x < PX + mitad(h); x += 18) { c.beginPath(); c.moveTo(x, y); c.lineTo(x, y - 9); c.stroke(); } }
+    c.fillStyle = 'rgba(0,0,0,.1)'; c.fillRect(PX, 0, BW, G); // la cara en sombra
+    if (o.revest > 0) { const hr = top * (1 - o.revest); c.fillStyle = '#f4efe2'; c.beginPath(); c.moveTo(PX - mitad(hr), G - hr); c.lineTo(PX - mitad(top), yt); c.lineTo(PX + mitad(top), yt); c.lineTo(PX + mitad(hr), G - hr); c.closePath(); c.fill();
+      c.fillStyle = 'rgba(0,0,0,.08)'; c.fillRect(PX, 0, BW, G); const sh = c.createLinearGradient(PX - 300, yt, PX + 100, G); sh.addColorStop(0, 'rgba(255,255,255,0)'); sh.addColorStop(.5 + .1 * Math.sin(t), 'rgba(255,255,255,.55)'); sh.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = sh; c.fillRect(PX - BW, yt, BW * 2, G - yt); }
+    c.restore();
+    c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(PX - BW / 2, G); c.lineTo(PX - mitad(top), yt); c.lineTo(PX + mitad(top), yt); c.lineTo(PX + BW / 2, G); c.stroke();
+    if (o.pelada) { c.fillStyle = '#f4efe2'; for (let k = 0; k < 9; k++) c.fillRect(PX - BW / 2 + 40 + k * 60, G - 18, 50, 18); }
+    if (f > .02 && f < .995 && !o.sinGente) { for (let i = 0; i < 12; i++) hombre(PX - mitad(top) + 20 + ((i * 53 + t * 18 * (i % 2 ? 1 : -1)) % (2 * mitad(top) - 40 + 1) + 2 * mitad(top)) % (2 * mitad(top) - 40 + 1), yt, .9, t * 3 + i); }
+  }
+  function hombre(x, y, s, fase, col = '#f4efe2') { // obrero diminuto para los planos generales
+    c.save(); c.translate(x, y); c.scale(s, s); c.strokeStyle = INK; c.lineWidth = 2.2; const p = Math.sin(fase) * 4;
+    c.beginPath(); c.moveTo(0, -14); c.lineTo(-3 + p, 0); c.moveTo(0, -14); c.lineTo(3 - p, 0); c.moveTo(0, -24); c.lineTo(0, -14); c.moveTo(0, -21); c.lineTo(-5, -15 + p); c.moveTo(0, -21); c.lineTo(5, -15 - p); c.stroke();
+    c.fillStyle = col; c.fillRect(-3, -20, 6, 7); c.fillStyle = '#f6e2c8'; c.beginPath(); c.arc(0, -28, 4.5, 0, 7); c.fill(); c.stroke(); c.restore(); }
+  function barco(x, y, s, t, carga, granito) { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#8a5a2b'; c.strokeStyle = INK; c.lineWidth = 3;
+    c.beginPath(); c.moveTo(-160, -20); c.quadraticCurveTo(-120, 30, 0, 30); c.quadraticCurveTo(120, 30, 170, -30); c.lineTo(140, -10); c.lineTo(-130, -6); c.closePath(); c.fill(); c.stroke();
+    c.beginPath(); c.moveTo(0, -10); c.lineTo(0, -170); c.stroke(); c.fillStyle = '#efe6d2'; c.beginPath(); c.moveTo(4, -165); c.lineTo(80, -150); c.lineTo(76, -40); c.lineTo(4, -30); c.closePath(); c.fill(); c.stroke();
+    if (carga) { c.fillStyle = granito ? '#c97a7a' : '#efe8da'; if (granito) { c.fillRect(-140, -46, 260, 34); c.strokeRect(-140, -46, 260, 34); c.fillStyle = 'rgba(0,0,0,.25)'; for (let i = 0; i < 20; i++) c.fillRect(-130 + i * 13, -40 + (i % 3) * 8, 4, 4); } else for (let i = 0; i < 4; i++) { c.fillRect(-120 + i * 55, -40, 48, 28); c.strokeRect(-120 + i * 55, -40, 48, 28); } }
+    for (let i = 0; i < 3; i++) hombre(-110 + i * 50, granito ? -46 : -40, 1.3, t * 2 + i); c.restore(); }
+  function trineo(x, y, s, t, o = {}) { // bloque en trineo, la cuerda, los que tiran y el que echa agua delante
+    c.save(); c.translate(x, y); c.scale(s, s);
+    c.fillStyle = '#8a5a2b'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(-110, 0); c.lineTo(110, 0); c.quadraticCurveTo(140, 0, 145, -22); c.lineTo(110, -12); c.lineTo(-110, -12); c.closePath(); c.fill(); c.stroke();
+    S.PROPS.bloque(c, 0, -52, 0, 190, 80);
+    c.strokeStyle = '#b39a6a'; c.lineWidth = 4; c.beginPath(); c.moveTo(130, -14); c.lineTo(560, -70); c.stroke();
+    const n = o.n || 4; for (let i = 0; i < n; i++) { const hx = 230 + i * 85; S.dibujar(c, hx, 0, .55, { ...OBREROS[i % 4], anda: t * 1.2 + i * .7, inclina: .28, manoD: [-60, -150], manoT: [-40, -150], cara: 'esfuerzo', t }); }
+    if (o.agua !== false) { const ax = 170; S.dibujar(c, ax, 0, .55, { ...OBREROS[2], manoD: [40, -170], manoT: [10, -190], codoD: -1, cara: 'serio', mira: -.5, t, dir: -1 });
+      c.save(); c.translate(ax - 30, -98); c.rotate(-.9); c.fillStyle = '#b5552e'; c.beginPath(); c.ellipse(0, 0, 14, 20, 0, 0, 7); c.fill(); c.stroke(); c.restore();
+      c.strokeStyle = 'rgba(120,190,255,.9)'; c.lineWidth = 5; c.beginPath(); c.moveTo(ax - 45, -100); c.quadraticCurveTo(ax - 70, -60, ax - 60, -4); c.stroke(); c.fillStyle = 'rgba(110,90,60,.6)'; c.beginPath(); c.ellipse(ax - 70, 2, 50, 8, 0, 0, 7); c.fill(); }
+    c.restore(); }
+  function obra(t, y, o = {}) { cielo(t, o); nilo(t, o.crecida || 0); meseta(t, o);
+    piramide(t, o.f ?? alto(y), o);
+    if (!o.vacia && y > 0 && y < 20) for (let i = 0; i < 3; i++) { const k = ((t * .04 + i / 3) % 1); trineo(lerp(1900, PX - BW / 2 - 60, k) + 120, 1000 - i * 50, .32, t + i, { n: 3 }); }
+    if (o.rampa) rampa(t, o.rampa, o.f ?? alto(y)); }
+  function rampa(t, tipo, f) { const top = HP * f, yt = G - top;
+    c.save(); c.fillStyle = 'rgba(150,100,60,.85)'; c.strokeStyle = INK; c.lineWidth = 3;
+    if (tipo === 1) { c.beginPath(); c.moveTo(PX - mitad(top) - 10, yt); c.lineTo(PX - mitad(top) + 40, yt); c.lineTo(PX - BW / 2 + 60, G); c.lineTo(20, G + 10); c.closePath(); c.fill(); c.stroke(); }
+    if (tipo === 2) { for (let k = 0; k < 4; k++) { const h0 = top * k / 4, h1 = top * (k + 1) / 4, izq = k % 2 === 0; c.beginPath();
+        const a0 = izq ? PX - mitad(h0) : PX + mitad(h0), a1 = izq ? PX + mitad(h1) * .2 : PX - mitad(h1) * .2; c.moveTo(a0, G - h0); c.lineTo(a1, G - h1); c.lineTo(a1, G - h1 + 22); c.lineTo(a0, G - h0 + 22); c.closePath(); c.fill(); c.stroke(); } }
+    if (tipo === 3) { c.setLineDash([16, 10]); c.strokeStyle = '#ffd23f'; c.lineWidth = 6; c.beginPath(); for (let k = 0; k <= 4; k++) { const h = top * k / 4, s = k % 2 ? 1 : -1; c.lineTo(PX + s * mitad(h) * .75, G - h - 10); } c.stroke(); c.setLineDash([]); }
+    c.restore(); }
+  function corteInterior(t, o = {}) { // la pirámide terminada, en corte: pasajes, galería, cámaras, el túnel de los ladrones y el gran vacío
+    const P = (x, h) => [PX + x * BW / 230, G - h * HP / 146.6]; // metros → píxeles
+    c.save(); c.globalAlpha = o.a ?? 1; c.fillStyle = 'rgba(40,30,20,.55)'; c.beginPath(); c.moveTo(...P(-115, 0)); c.lineTo(...P(0, 146.6)); c.lineTo(...P(115, 0)); c.closePath(); c.fill();
+    c.strokeStyle = '#1a1210'; c.lineCap = 'round';
+    const seg = (a, b, w, col = '#1a1210') => { c.strokeStyle = col; c.lineWidth = w; c.beginPath(); c.moveTo(...P(...a)); c.lineTo(...P(...b)); c.stroke(); };
+    seg([-76.6 * .62, 17], [-10, -30], 5); seg([-27.5, 4.5], [-10, 21.6], 5); seg([-10, 21.6], [0, 21.6], 5); seg([-10, 21.6], [0, 42.3], 14, '#2a1c14'); // pasajes y Gran Galería
+    c.fillStyle = '#c97a7a'; const [kx, ky] = P(0, 43), [kx2, ky2] = P(10.5, 49); c.fillRect(kx, ky2, kx2 - kx, ky - ky2); for (let i = 0; i < 5; i++) c.fillRect(kx, ky2 - 8 - i * 11, kx2 - kx, 7); // cámara del rey y cámaras de descarga
+    c.fillStyle = '#5a4a3e'; const [qx, qy] = P(-3, 21.6); c.fillRect(qx, qy - 14, 22, 14); // cámara de la reina
+    if (o.tunel) seg([-115 + 7 * .8, 7], [-28, 6], 7, '#4a3a2e');
+    if (o.vacio) { const [vx, vy] = P(-8, 62), [vx2] = P(20, 62); c.save(); c.globalAlpha *= .6 + .3 * Math.sin(t * 3); c.fillStyle = '#ffd23f'; c.fillRect(vx, vy - 12, vx2 - vx, 18); c.restore();
+      c.strokeStyle = 'rgba(160,220,255,.6)'; c.lineWidth = 2; for (let i = 0; i < 8; i++) { const x0 = PX - 400 + i * 110 + ((t * 120) % 110); c.beginPath(); c.moveTo(x0, 0); c.lineTo(x0 + 60, G + 60); c.stroke(); }
+      const [nx, ny] = P(-82, 23); c.fillStyle = '#ffd23f'; c.fillRect(nx, ny, 40, 6); }
+    c.restore(); }
+  function hoja(x, y, w, h, k) { // papiro que se desenrolla
+    c.save(); c.translate(x, y); const ww = w * ease(k); c.fillStyle = '#e8d6a8'; c.fillRect(-ww / 2, -h / 2, ww, h); c.strokeStyle = '#8a6a3a'; c.lineWidth = 3; c.strokeRect(-ww / 2, -h / 2, ww, h);
+    c.strokeStyle = '#2a1a10'; c.lineWidth = 3; for (let r = 0; r < 8; r++) for (let i = 0; i < 14; i++) { const gx = -w / 2 + 40 + i * (w - 80) / 14; if (gx > ww / 2 - 20 || gx < -ww / 2 + 10) continue; const gy = -h / 2 + 40 + r * (h - 70) / 8;
+      c.beginPath(); c.moveTo(gx, gy); c.quadraticCurveTo(gx + 10, gy - 12 * rnd(r * 14 + i), gx + 20, gy + 4); c.stroke(); }
+    c.fillStyle = '#d9c08a'; c.beginPath(); c.ellipse(ww / 2, 0, 16, h / 2 + 6, 0, 0, 7); c.fill(); c.stroke(); c.restore(); }
+  function primerPlano(t, y, o = {}) { cielo(t, o); nilo(t, 0); c.save(); c.translate(-PX * 1.2 + W * .75, -G * 1.2 + G * 1.05); c.scale(1.2, 1.2); meseta(t); piramide(t, alto(y), o); c.restore(); c.fillStyle = 'rgba(226,200,142,.95)'; c.fillRect(0, 900, W, H); }
+
+  const ESC = {
+    gancho(t, lt, d, l) { // fotograma 0: la pirámide terminada, blanca, y el texto ya en pantalla
+      if (t < .05) { sfx('golpe', 0, .9); sfx('whoosh', 0, .6); sfx('viento', 0, .3, d); }
+      const z = 1 + .05 * clamp(lt / d); c.save(); c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-W / 2, -H / 2); obra(t, 20, { revest: 1, vacia: true }); c.restore();
+      const k = lt / d; grande(k < .3 ? 'SLAVES?' : 'NO SLAVES.', 300, 1.3, k < .3 ? '#ffffff' : '#ffd23f');
+      if (k > .3 && k < .34) sfx('golpe', t, .7);
+      [['20,000 WORKERS', .45], ['2.3M BLOCKS', .6], ['20 YEARS', .74]].forEach(([s, a], i) => { if (k > a) { c.save(); c.globalAlpha = clamp((k - a) * 8); c.fillStyle = 'rgba(16,15,22,.85)'; c.beginPath(); c.roundRect(60, 470 + i * 110, 520, 90, 18); c.fill(); c.fillStyle = '#ffd23f'; c.font = '900 52px Inter'; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText(s, 90, 517 + i * 110); c.restore(); if (k - a < .02) sfx('clink', t, .4); } });
+      return ledgerAño(20, T('BUILT BY', k < .3 ? '?' : 'WORKERS', '#9dff9d'));
+    },
+    gancho2(t, lt, d, l) { // ◀◀ desmontada hasta la meseta vacía
+      const k = clamp(lt / Math.min(d * .55, 2.4)), y = lerp(20, 0, ease(k));
+      if (lt < .05) sfx('rebobina', ini(l), .6, 1.6);
+      obra(t, y, { revest: clamp(1 - k * 3), vacia: true });
+      if (k < 1) { c.fillStyle = 'rgba(0,0,0,.12)'; for (let yy = 0; yy < H; yy += 6) c.fillRect(0, yy + (t * 300) % 6, W, 2); grande('◀◀ YEAR ' + Math.ceil(y), 300, 1.2, '#ffffff'); }
+      else grande('SAME SPOT · YEAR BY YEAR', 300, 1, '#ffd23f', clamp((lt - d * .55) * 4));
+      return ledgerAño(y);
+    },
+    titulo(t, lt, d, l) { obra(t, 0, { vacia: true }); grande('THE GREAT PYRAMID', 300, 1.3, '#ffd23f'); grande('YEAR BY YEAR', 430, .8, '#ffffff', clamp(lt * 3));
+      return ledgerAño(0, T('PHARAOH', 'KHUFU', '#ffd23f')); },
+    nivelar(t, lt, d, l) { const k = clamp(lt / d); obra(t, .5 * k, { vacia: true, f: 0 });
+      c.strokeStyle = 'rgba(80,140,200,.8)'; c.lineWidth = 4; for (let i = 0; i <= 10; i++) { const x = PX - BW / 2 + i * BW / 10; c.beginPath(); c.moveTo(x, G - 4); c.lineTo(x, G + 40 * k); c.stroke(); }
+      c.fillStyle = 'rgba(80,140,200,.7)'; c.fillRect(PX - BW / 2, G - 6, BW * ease(k), 10);
+      for (let i = 0; i < 10; i++) hombre(PX - BW / 2 + 50 + i * 95, G + 30, 1.6, t * 2 + i);
+      grande('~2 CM OFF', 300, 1.2, '#ffd23f'); grande('ACROSS 13 ACRES', 420, .7, '#ffffff', clamp((k - .4) * 4));
+      return ledgerAño(1, T('LEVEL', '±~2 CM', '#9dff9d')); },
+    orientar(t, lt, d, l) { const k = clamp(lt / d); // vista de arriba, de noche: el cuadrado mirando al norte
+      c.fillStyle = '#0d1230'; c.fillRect(0, 0, W, H); for (let i = 0; i < 160; i++) { c.fillStyle = `rgba(255,255,240,${.3 + .5 * rnd(i)})`; c.fillRect(rnd(i + 1) * W, rnd(i + 2) * H, 2.5, 2.5); }
+      c.save(); c.translate(W * .62, H * .58); c.rotate(lerp(.3, -.001, ease(k))); c.strokeStyle = '#ffd23f'; c.lineWidth = 6; c.strokeRect(-230, -230, 460, 460); c.beginPath(); c.moveTo(-230, -230); c.lineTo(230, 230); c.moveTo(230, -230); c.lineTo(-230, 230); c.stroke(); c.restore();
+      c.strokeStyle = '#ffffff'; c.lineWidth = 5; c.beginPath(); c.moveTo(W * .62, H * .58); c.lineTo(W * .62, 60); c.stroke(); c.fillStyle = '#ffffff'; c.font = '900 60px Inter'; c.textAlign = 'center'; c.fillText('N', W * .62, 50);
+      grande('1/15 OF A DEGREE', 300, 1, '#ffd23f'); grande('NO COMPASS', 420, .7, '#ffffff', clamp((k - .5) * 4));
+      return ledgerAño(1, T('NORTH', '~1/15°', '#9dff9d')); },
+    arquitecto(t, lt, d, l) { primerPlano(t, 1); const hb = hablaDe(l, t);
+      S.dibujar(c, 620, 1040, 1.6, { ...PJ.ARCHITECT.ropa, manoD: [110, -200], manoT: [-60, -150], codoD: -1, cara: 'enfadado', mira: .6, habla: hb, t, inclina: .05 * Math.sin(t * 3) });
+      c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(620 + 1.6 * 110, 1040 - 1.6 * 200); c.lineTo(620 + 1.6 * 110, 1040 - 1.6 * 80); c.stroke(); c.fillStyle = '#c9a23a'; c.beginPath(); c.moveTo(620 + 1.6 * 110 - 12, 1040 - 1.6 * 80); c.lineTo(620 + 1.6 * 110 + 12, 1040 - 1.6 * 80); c.lineTo(620 + 1.6 * 110, 1040 - 1.6 * 60); c.fill(); // plomada
+      S.dibujar(c, 1180, 1040, 1.4, { ...OBREROS[1], cara: 'miedo', mira: -.7, t, manoD: [40, -100], manoT: [-40, -100], dir: -1 });
+      return ledgerAño(1, T('ERROR', '0 FINGERS', '#ffd23f')); },
+    cantera(t, lt, d, l) { cantera(t, lt, false); grande('QUARRY: RIGHT HERE', 300, 1, '#ffd23f'); return ledgerAño(2, T('STONE', 'LOCAL LIMESTONE')); },
+    cantero(t, lt, d, l) { cantera(t, lt, true, hablaDe(l, t)); grande('BLUNT. AGAIN.', 300, 1.1, '#ffb38a'); return ledgerAño(2, T('TOOLS', 'COPPER', '#ffb38a')); },
+    cantera2(t, lt, d, l) { cantera(t, lt, false); // la fragua: afilar sin parar
+      const fx = 1450, fy = 960; c.fillStyle = '#5a4a3e'; c.beginPath(); c.ellipse(fx, fy, 120, 40, 0, 0, 7); c.fill(); for (let i = 0; i < 5; i++) { const f = (t * 1.5 + i / 5) % 1; c.fillStyle = `rgba(255,${150 + i * 20},60,${1 - f})`; c.beginPath(); c.arc(fx + (rnd(i) - .5) * 80, fy - 20 - f * 120, 18 * (1 - f) + 6, 0, 7); c.fill(); }
+      S.dibujar(c, fx - 220, 1040, 1.2, { ...OBREROS[3], manoD: [90, -120 + Math.abs(Math.sin(t * 8)) * 60], manoT: [70, -80], codoD: 1, prop: 'martillo', propAng: .8, cara: 'esfuerzo', t }); if (Math.sin(t * 8) > .95) sfx('clink', t, .25);
+      grande('SHARPEN. REPEAT.', 300, 1, '#ffd23f'); return ledgerAño(2, T('SMITHS', 'NONSTOP', '#ffb38a')); },
+    bloques(t, lt, d, l) { const k = clamp(lt / d); cielo(t); meseta(t, { cantera: false });
+      S.PROPS.bloque(c, 620, 860, 0, 380, 220); c.fillStyle = INK; c.font = '900 48px Inter'; c.textAlign = 'center'; c.fillText('~2.5 TONS', 620, 870);
+      coche(1240, 960, 1.4); grande('=', 860, 2, '#ffffff');
+      if (k > .55) { grande('× 2,300,000', 300, 1.2, '#ffd23f', clamp((k - .55) * 5)); if (k - .55 < .02) sfx('golpe', t, .6); } else grande('ONE BLOCK ≈ ONE CAR', 300, 1, '#ffd23f');
+      return ledgerAño(3, T('AVG BLOCK', '~2.5 T')); },
+    cuentas(t, lt, d, l) { const k = clamp(lt / d); obra(t, lerp(3, 4, k));
+      c.fillStyle = 'rgba(16,15,22,.8)'; c.fillRect(0, 0, W, H); const cx = 520, cy = 620, r = 230; c.fillStyle = '#f4efe2'; c.beginPath(); c.arc(cx, cy, r, 0, 7); c.fill(); c.strokeStyle = INK; c.lineWidth = 10; c.stroke();
+      for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; c.fillStyle = INK; c.fillRect(cx + Math.cos(a) * (r - 30) - 5, cy + Math.sin(a) * (r - 30) - 5, 10, 10); }
+      const a = t * 3; c.strokeStyle = '#d4342a'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(cx, cy); c.lineTo(cx + Math.cos(a) * (r - 50), cy + Math.sin(a) * (r - 50)); c.stroke();
+      const n = Math.floor(t * 3 / 6.283); S.PROPS.bloque(c, 1250, 640 - (lt * 3 % 6.283) * 10, 0, 200, 110); c.fillStyle = '#ffd23f'; c.font = '900 90px Inter'; c.textAlign = 'center'; c.fillText(fmt(31 * (n % 300)) + ' / DAY?', 1300, 900);
+      grande('1 BLOCK EVERY ~2 MIN', 300, 1.05, '#ffd23f'); return ledgerAño(4, T('PACE', '~1 / 2 MIN', '#ffd23f')); },
+    trineo(t, lt, d, l) { const k = clamp(lt / d); cielo(t); nilo(t); meseta(t, { cantera: false });
+      trineo(lerp(250, 520, k), 1010, 1.15, t); if (lt < .05) sfx('escribe', ini(l), .2, d);
+      grande('NO WHEELS', 300, 1.1, '#ffd23f'); if (k > .6) grande('…JUST WATER', 420, .75, '#9ad0ff', clamp((k - .6) * 5)); return ledgerAño(4, T('WHEELS', '0', '#ff9a7a')); },
+    agua(t, lt, d, l) { const k = clamp(lt / d); cielo(t); nilo(t); meseta(t, { cantera: false }); trineo(400, 1010, 1.15, t);
+      // la gráfica: fuerza con arena seca vs mojada
+      const bx = 1400, by = 760; c.fillStyle = 'rgba(16,15,22,.85)'; c.beginPath(); c.roundRect(bx - 60, by - 430, 480, 520, 24); c.fill();
+      c.fillStyle = '#e8c15a'; c.fillRect(bx, by, 140, -380); c.fillStyle = '#4f9ad8'; c.fillRect(bx + 220, by, 140, -380 * lerp(1, .5, ease(clamp((k - .2) * 2)))); c.fillStyle = '#fff'; c.font = '800 32px Inter'; c.textAlign = 'center'; c.fillText('DRY', bx + 70, by + 50); c.fillText('WET', bx + 290, by + 50);
+      grande('½ THE FORCE', 300, 1.2, '#9ad0ff'); return [T('YEAR', '2014 STUDY', '#9ad0ff'), T('WET SAND', '~50% FORCE', '#9dff9d'), T('SOURCE', 'PHYS. REV. LETT.')]; },
+    pintura(t, lt, d, l) { // estilo pintura de tumba (Djehutihotep, ~1900 a. C.)
+      c.fillStyle = '#e8cf98'; c.fillRect(0, 0, W, H); c.fillStyle = 'rgba(150,100,50,.15)'; for (let i = 0; i < 300; i++) c.fillRect(rnd(i) * W, rnd(i + 1) * H, 6, 3);
+      c.fillStyle = '#2a6a8a'; c.fillRect(0, 150, W, 14); c.fillRect(0, 960, W, 14); c.fillStyle = '#a33a2a'; c.fillRect(0, 170, W, 8); c.fillRect(0, 950, W, 8);
+      c.save(); c.translate(560, 900); c.fillStyle = '#c9a66b'; c.fillRect(-120, -560, 240, 560); c.fillStyle = '#a33a2a'; c.beginPath(); c.arc(0, -500, 70, 0, 7); c.fill(); c.fillStyle = '#e8e0cf'; c.fillRect(-120, -380, 240, 300); c.restore(); // la estatua
+      c.fillStyle = '#8a5a2b'; c.fillRect(380, 900, 420, 30); c.strokeStyle = '#a33a2a'; c.lineWidth = 6; c.beginPath(); c.moveTo(800, 905); c.lineTo(1880, 860); c.stroke();
+      for (let i = 0; i < 10; i++) eg(1000 + i * 90, 940, .9, t, i);
+      eg(840, 940, 1, t, 99, true); c.strokeStyle = '#4f86a8'; c.lineWidth = 7; c.beginPath(); c.moveTo(820, 820); c.quadraticCurveTo(800, 870, 805, 930); c.stroke();
+      c.strokeStyle = '#ff3b30'; c.lineWidth = 10; c.beginPath(); c.ellipse(830, 860, 90, 120, 0, 0, 7); c.stroke();
+      grande('~1900 BC', 290, .9, '#ffffff'); return [T('YEAR', '~1900 BC'), T('TOMB', 'DJEHUTIHOTEP'), T('DETAIL', 'WATER!', '#9ad0ff')]; },
+    ano5(t, lt, d, l) { const y = lerp(4.5, 5.5, clamp(lt / d)); obra(t, y); grande('YEAR 5', 300, 1.3, '#ffd23f'); return ledgerAño(y); },
+    granito(t, lt, d, l) { const k = clamp(lt / d); mapa(t, k); grande('~500 MILES', 300, 1.1, '#ffd23f'); return ledgerAño(6, T('GRANITE', 'ASWAN', '#ff9a8a')); },
+    barcos(t, lt, d, l) { rio(t); barco(lerp(1500, 600, clamp(lt / d)), 760, 2.4, t, true, true); grande('UP TO ~80 TONS', 300, 1.1, '#ffd23f'); return ledgerAño(6, T('BEAMS', '~25-80 T', '#ff9a8a')); },
+    canal(t, lt, d, l) { obra(t, 7, { crecida: 1 }); grande('THE FLOOD = A HIGHWAY', 300, 1, '#9ad0ff'); return ledgerAño(7, T('NILE', 'FLOODING', '#9ad0ff')); },
+    merer_intro(t, lt, d, l) { c.fillStyle = '#2a2030'; c.fillRect(0, 0, W, H); hoja(W / 2, 620, 1300, 520, clamp(lt / 1.5)); grande('THE OLDEST PAPYRI', 220, 1.1, '#ffd23f');
+      if (lt < .05) sfx('escribe', ini(l), .25, 2); return [T('FOUND', '2013'), T('WHERE', 'WADI AL-JARF'), T('WHAT', 'A LOGBOOK', '#ffd23f')]; },
+    merer(t, lt, d, l) { rio(t, true); const k = clamp(lt / d); barco(lerp(1500, 420, k), 760, 1.8, t, true, false);
+      c.fillStyle = '#fff'; c.font = '900 48px Inter'; c.textAlign = 'center'; c.fillText('TURA →', 1700, 620); c.fillText('→ GIZA', 220, 620);
+      grande('MERER: ~40 MEN', 300, 1.1, '#ffd23f'); return [T('INSPECTOR', 'MERER', '#9ad0ff'), T('CREW', '~40'), T('CARGO', 'TURA LIMESTONE')]; },
+    merer_voz(t, lt, d, l) { c.fillStyle = '#3a2a1e'; c.fillRect(0, 0, W, H); hoja(1250, 560, 900, 420, 1); const hb = hablaDe(l, t);
+      S.dibujar(c, 520, 1060, 1.7, { ...PJ.MERER.ropa, manoD: [120, -170 + Math.sin(t * 10) * 5], manoT: [60, -150], codoD: 1, cara: 'serio', mira: .7, habla: hb, t });
+      return [T('DIARY', 'OF MERER', '#9ad0ff'), T('REIGN', 'KHUFU, LATE'), T('ENTRY', 'DAILY')]; },
+    merer2(t, lt, d, l) { const k = clamp(lt / d); obra(t, 19.5, { revest: lerp(0, .25, k) }); grande('THE WHITE CASING', 300, 1, '#ffffff'); return ledgerAño(19.5, T('CASING', 'TURA STONE')); },
+    ano10(t, lt, d, l) { const y = lerp(9.5, 10.5, clamp(lt / d)); obra(t, y); barras(t, vol(y), alto(y)); grande('YEAR 10', 300, 1.3, '#ffd23f'); return ledgerAño(y); },
+    rampa(t, lt, d, l) { obra(t, 12); grande('HOW?', 300, 1.6, '#ffd23f'); c.fillStyle = '#ffd23f'; c.font = '900 200px Inter'; c.textAlign = 'center'; c.fillText('?', PX, G - HP * alto(12) - 40 + Math.sin(t * 4) * 10); return ledgerAño(12, T('RAMP', '???', '#ff9a8a')); },
+    rampa1(t, lt, d, l) { obra(t, 12, { rampa: 1 }); grande('1 · STRAIGHT', 300, 1.2, '#ffd23f'); return ledgerAño(12, T('RAMP', 'STRAIGHT?')); },
+    rampa2(t, lt, d, l) { obra(t, 12, { rampa: 2 }); grande('2 · SPIRAL', 300, 1.2, '#ffd23f'); return ledgerAño(12, T('RAMP', 'SPIRAL?')); },
+    rampa3(t, lt, d, l) { obra(t, 12, { rampa: 3 }); grande('3 · INSIDE', 300, 1.2, '#ffd23f'); return ledgerAño(12, T('RAMP', 'INTERNAL?')); },
+    hatnub(t, lt, d, l) { cielo(t); c.fillStyle = '#c9b48a'; c.fillRect(0, 700, W, H); // rampa empinada con escaleras y agujeros para postes
+      c.save(); c.translate(960, 1000); c.rotate(-.35); c.fillStyle = '#a8875a'; c.fillRect(-700, -120, 1400, 240); c.strokeStyle = INK; c.lineWidth = 4; c.strokeRect(-700, -120, 1400, 240);
+      for (let x = -680; x < 700; x += 40) { c.fillStyle = '#8a6a3a'; c.fillRect(x, -120, 30, 30); c.fillRect(x, 90, 30, 30); } for (let x = -600; x < 700; x += 180) { c.fillStyle = '#2a1a10'; c.beginPath(); c.arc(x, 0, 16, 0, 7); c.fill(); }
+      S.PROPS.bloque(c, lerp(-500, 300, (t * .05) % 1), -10, 0, 170, 90); c.restore();
+      grande('2018 · A STEEP RAMP', 300, 1, '#ffd23f'); return [T('FOUND', '2018'), T('WHERE', 'HATNUB QUARRY'), T('DATE', "KHUFU'S TIME", '#9dff9d')]; },
+    comentario(t, lt, d, l) { c.fillStyle = '#1e1a26'; c.fillRect(0, 0, W, H);
+      [1, 2, 3].forEach((n, i) => { c.save(); c.translate(80 + i * 600, 260); c.scale(.3, .3); c.beginPath(); c.rect(0, 0, W, H); c.clip(); c.translate(-PX + W / 2, -60); obra(t, 12, { rampa: n }); c.restore();
+        c.strokeStyle = '#ffd23f'; c.lineWidth = 6; c.strokeRect(80 + i * 600, 260, W * .3, H * .3); c.fillStyle = '#ffd23f'; c.font = '900 90px Inter'; c.textAlign = 'center'; c.fillText(String(n), 80 + i * 600 + W * .15, 700); });
+      grande('WHICH ONE? TELL ME 👇', 880, 1.1, '#ffffff'); return [T('THEORIES', '3'), T('PROVEN', '0', '#ff9a7a'), T('YOUR VOTE', '?', '#ffd23f')]; },
+    pueblo(t, lt, d, l) { cielo(t); nilo(t); meseta(t, { cantera: false }); c.save(); c.translate(560, 60); c.scale(.55, .55); piramide(t, alto(13), {}); c.restore(); pueblo(t);
+      grande("THE BUILDERS' TOWN", 300, 1, '#ffd23f'); return ledgerAño(13, T('TOWN', 'FOUND', '#9dff9d')); },
+    pan(t, lt, d, l) { panaderia(t); grande('BREAD + MEAT', 300, 1.2, '#ffd23f'); return ledgerAño(13, T('MENU', 'BREAD, BEER, MEAT', '#ffd23f')); },
+    panadera(t, lt, d, l) { panaderia(t); const hb = hablaDe(l, t);
+      S.dibujar(c, 1300, 1060, 1.8, { ...PJ.BAKER.ropa, manoD: [100, -230], manoT: [-60, -160], codoD: -1, cara: 'feliz', mira: -.4, habla: hb, t, dir: -1 }); pan(1300 - 1.8 * 100, 1060 - 1.8 * 240);
+      return ledgerAño(13, T('CREW', 'FRIENDS OF KHUFU', '#ffd23f')); },
+    tumbas(t, lt, d, l) { cielo(t, { tarde: .4 }); meseta(t, { cantera: false }); c.save(); c.translate(700, 40); c.scale(.6, .6); piramide(t, alto(14), {}); c.restore();
+      for (let i = 0; i < 7; i++) { const x = 140 + i * 250, s = .8 + rnd(i) * .5; c.fillStyle = '#a8875a'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(x - 70 * s, 980); c.lineTo(x, 980 - 120 * s); c.lineTo(x + 70 * s, 980); c.closePath(); c.fill(); c.stroke();
+        c.fillStyle = '#b5552e'; c.beginPath(); c.ellipse(x + 90 * s, 970, 16, 24, 0, 0, 7); c.fill(); c.stroke(); pan(x - 90 * s, 975, 18); }
+      grande('BURIED WITH HONOR', 300, 1, '#ffd23f'); return ledgerAño(14, T('SLAVES?', 'NO', '#9dff9d')); },
+    medico(t, lt, d, l) { c.fillStyle = '#0d1a2a'; c.fillRect(0, 0, W, H); rayosX(t); grande('HEALED BONES', 300, 1.1, '#9dff9d'); return ledgerAño(14, T('MEDICAL CARE', 'YES', '#9dff9d')); },
+    equipos(t, lt, d, l) { obra(t, 14); for (let g = 0; g < 4; g++) { const x = ((t * 40 + g * 480) % (W + 300)) - 150; c.fillStyle = ['#a33a2a', '#2a6a8a', '#d9a441', '#2a6a5a'][g]; c.fillRect(x - 4, 900, 8, -90); c.fillRect(x, 812, 80, 40);
+        for (let i = 0; i < 8; i++) hombre(x - 20 - (i % 4) * 22, 1000 + Math.floor(i / 4) * 30, 1.4, t * 3 + i); }
+      grande('~20,000 · IN SHIFTS', 300, 1, '#ffd23f'); return ledgerAño(14, T('WORKERS', '~20,000', '#ffd23f')); },
+    ano15(t, lt, d, l) { const y = lerp(14.5, 15.5, clamp(lt / d)); obra(t, y); c.save(); c.beginPath(); c.rect(0, G - HP * alto(y), W, H); c.clip(); corteInterior(t, { a: .8 }); c.restore(); grande('YEAR 15', 300, 1.3, '#ffd23f'); return ledgerAño(y); },
+    galeria(t, lt, d, l) { galeria(t, lt); grande('~28 FT HIGH', 300, 1.1, '#ffd23f'); return [T('YEAR', 'YEAR 15'), T('GRAND GALLERY', '~28 FT', '#ffd23f'), T('ROOF', 'STEPPED')]; },
+    camara(t, lt, d, l) { camaraRey(t, lt, d, false); grande("THE KING'S CHAMBER", 300, 1, '#ff9a8a'); return [T('YEAR', 'YEAR 16'), T('STONE', 'GRANITE', '#ff9a8a'), T('GAPS ABOVE', '5')]; },
+    grafiti(t, lt, d, l) { camaraRey(t, lt, d, true); grande('"FRIENDS OF KHUFU"', 300, 1, '#ff6a5a'); return [T('PAINT', 'RED OCHRE', '#ff6a5a'), T('FOUND', '1837'), T('AUTHORS', 'THE CREWS', '#9dff9d')]; },
+    bob_intro(t, lt, d, l) { obraBob(t, 0, -1); grande('NOT EVERYONE WAS A GENIUS', 300, .9, '#ffffff'); return ledgerAño(16, T('BOB', 'ON SITE', '#ffd23f')); },
+    bob(t, lt, d, l) { obraBob(t, lt, -1); grande(lt > d * .5 ? 'SO BOB STOOD THERE.' : 'RULE #1', 300, 1, lt > d * .5 ? '#ffd23f' : '#ff9a8a'); return ledgerAño(16, T('BOB', 'UNDER THE BLOCK', '#ff9a8a')); },
+    bob2(t, lt, d, l) { const tf = lt - .15; if (Math.abs(tf) < .02) { sfx('golpe', t, 1); sfx('derrumbe', t, .9); sfx('temblor', t, .6); } obraBob(t, lt, tf); grande('BOB, YOU IDIOT.', 300, 1.3, '#ff9a8a'); return ledgerAño(16, T('BOB', tf > 1 ? 'GHOST' : '!!!', '#c9c4ff')); },
+    ano20(t, lt, d, l) { const y = lerp(19, 20, clamp(lt / d)); obra(t, y); grande('YEAR 20', 300, 1.3, '#ffd23f'); return ledgerAño(y); },
+    piramidion(t, lt, d, l) { const k = clamp(lt / d); obra(t, 20, { revest: ease(k), vacia: true }); grande('SMOOTH AS GLASS', 300, 1, '#ffffff'); return ledgerAño(20, T('CASING', Math.round(k * 100) + '%', '#ffffff')); },
+    brillo(t, lt, d, l) { const k = clamp(lt / d); obra(t, 20, { revest: 1, vacia: true }); c.fillStyle = `rgba(255,255,240,${.25 + .1 * Math.sin(t * 4)})`; c.fillRect(0, 0, W, H);
+      c.fillStyle = 'rgba(16,15,22,.85)'; c.beginPath(); c.roundRect(60, 430, 640, 230, 20); c.fill(); c.fillStyle = '#ffd23f'; c.font = '900 120px Inter'; c.textAlign = 'center'; c.fillText(fmt(Math.round(lerp(0, 3800, ease(k)))), 380, 570); c.fillStyle = '#fff'; c.font = '800 40px Inter'; c.fillText('YEARS AS #1', 380, 630);
+      grande('TALLEST ON EARTH', 300, 1.1, '#ffd23f'); return [T('HEIGHT', '~481 FT', '#9dff9d'), T('RECORD', '~3,800 YEARS', '#ffd23f'), T('BEATEN BY', 'LINCOLN, ~1311')]; },
+    hoy_intro(t, lt, d, l) { obra(t, 20, { pelada: true, vacia: true }); turistas(t); grande('WHY THE STAIRS?', 300, 1.2, '#ffd23f'); return [T('YEAR', 'TODAY'), T('HEIGHT', '~455 FT'), T('CASING', 'GONE', '#ff9a7a')]; },
+    terremoto(t, lt, d, l) { const k = clamp(lt / d), sac = k < .6 ? 14 * (1 - k / .6) : 0; if (lt < .05) { sfx('temblor', ini(l), 1, 3); sfx('derrumbe', ini(l) + .4, .8); }
+      c.save(); c.translate(Math.sin(t * 60) * sac, Math.cos(t * 55) * sac); obra(t, 20, { revest: lerp(1, .7, k), vacia: true });
+      for (let i = 0; i < 20; i++) { const f = clamp(k * 2 - rnd(i)); if (f <= 0) continue; const x = PX - 400 + rnd(i + 3) * 800, y = lerp(300 + rnd(i) * 300, G + 30, f); S.PROPS.bloque(c, x, y, f * 4 * rnd(i), 50, 24); } c.restore();
+      grande('1303: EARTHQUAKE', 300, 1.1, '#ff9a7a'); return [T('YEAR', 'AD 1303', '#ff9a7a'), T('CASING', 'LOOSE', '#ff9a7a'), T('HEIGHT', '~481 FT')]; },
+    cairo(t, lt, d, l) { const k = clamp(lt / d); obra(t, 20, { revest: lerp(.7, 0, k), pelada: k > .8, vacia: true }); ciudadCairo(t);
+      for (let i = 0; i < 5; i++) { const f = (t * .06 + i / 5) % 1; const x = lerp(PX - 300, 260, f); camello(x, 1000 + (i % 2) * 30, .9, t + i); }
+      grande('THE PYRAMID BECAME A QUARRY', 300, .9, '#ffd23f'); return [T('YEAR', '~AD 1300s'), T('CASING', Math.round(lerp(70, 0, k)) + '%', '#ff9a7a'), T('DESTINATION', 'CAIRO')]; },
+    base(t, lt, d, l) { cielo(t); c.fillStyle = '#c9a86a'; c.fillRect(0, 760, W, H); // la base de hoy: núcleo escalonado y algunos bloques de revestimiento
+      for (let r = 0; r < 8; r++) for (let x = -1; x < 12; x++) { const y = 760 - r * 90, xx = x * 180 + (r % 2) * 90 - r * 40; if (xx > W) continue; c.fillStyle = mixC('#d9bb80', '#b8955a', rnd(x + r * 13)); c.fillRect(xx, y - 88, 176, 88); c.strokeStyle = 'rgba(29,27,38,.5)'; c.lineWidth = 2; c.strokeRect(xx, y - 88, 176, 88); }
+      c.fillStyle = '#f4efe2'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(300, 860); c.lineTo(1500, 860); c.lineTo(1300, 700); c.lineTo(500, 700); c.closePath(); c.fill(); c.stroke();
+      c.strokeStyle = '#ff3b30'; c.lineWidth = 10; c.beginPath(); c.ellipse(900, 780, 640, 130, 0, 0, 7); c.stroke(); turistas(t, 980);
+      grande('THE ORIGINAL SKIN', 300, 1.1, '#ffffff'); return [T('YEAR', 'TODAY'), T('CASING LEFT', 'A FEW STONES', '#ff9a7a'), T('WHERE', 'THE BASE')]; },
+    robo(t, lt, d, l) { obra(t, 20, { pelada: true, vacia: true }); corteInterior(t, { tunel: true }); grande("AD 820: THE ROBBERS' TUNNEL", 300, .9, '#ffd23f'); return [T('YEAR', 'AD 820'), T('GOLD FOUND', '0'), T('TUNNEL', 'STILL USED', '#9dff9d')]; },
+    vacio(t, lt, d, l) { obra(t, 20, { pelada: true, vacia: true, tarde: .5 }); corteInterior(t, { vacio: true }); grande(lt > d * .5 ? '2023: A HIDDEN CORRIDOR' : '2017: THE BIG VOID', 300, 1, '#ffd23f'); return [T('YEAR', lt > d * .5 ? '2023' : '2017'), T('VOID', '≥ ~100 FT', '#ffd23f'), T('ENTERED', 'NEVER', '#ff9a7a')]; },
+    final(t, lt, d, l) { obra(t, 20, { pelada: true, vacia: true, tarde: .8 }); corteInterior(t, { vacio: true, a: .7 }); grande('NOBODY HAS ENTERED', 300, 1.1, '#ffd23f'); return [T('AGE', '~4,500 YEARS'), T('SECRETS', 'STILL INSIDE', '#ffd23f'), T('BOB', 'GHOST', '#c9c4ff')]; },
+    cierre(t, lt, d, l) { obra(t, 20, { revest: 1, vacia: true, tarde: .6 }); const k = clamp(lt / 1.2); S.fantasma(c, 420, 980, 1.6, .05, t);
+      c.save(); c.globalAlpha = k; c.translate(420, 470); c.rotate(-.06); c.fillStyle = '#d4342a'; c.beginPath(); c.roundRect(-210, -60, 420, 120, 20); c.fill(); c.fillStyle = '#fff'; c.font = '900 64px Inter'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('SUBSCRIBE', 0, 4); c.restore();
+      grande('BOB DOESN\'T SURVIVE', 300, 1, '#ffffff'); return [T('NEXT', 'NEW ERA', '#ffd23f'), T('BOB', 'GHOST', '#c9c4ff'), T('CHANNEL', 'THE LEDGER OF AGES')]; },
+  };
+
+  // ---------- planos sueltos ----------
+  function cantera(t, lt, habla, hb = 0) { cielo(t); c.fillStyle = '#d9bb80'; c.fillRect(0, 380, W, H); c.strokeStyle = 'rgba(80,60,30,.45)'; c.lineWidth = 4;
+    for (let r = 0; r < 5; r++) for (let x = 0; x < W; x += 260) c.strokeRect(x + (r % 2) * 130, 380 + r * 130, 260, 130);
+    c.fillStyle = '#b8955a'; c.fillRect(0, 1000, W, 80);
+    for (let i = 0; i < 3; i++) { const x = 300 + i * 520, golpe = Math.abs(Math.sin(t * 6 + i)); S.dibujar(c, x, 1040, 1.15, { ...OBREROS[i], manoD: [110, -150 - golpe * 70], manoT: [120, -110], codoD: 1, prop: 'martillo', propAng: -.6 + golpe, cara: 'esfuerzo', t }); if (golpe > .98) sfx('clink', t, .2); }
+    if (habla) S.dibujar(c, 1500, 1060, 1.7, { ...PJ.QUARRYMAN.ropa, manoD: [80, -230], manoT: [-60, -120], codoD: -1, cara: 'enfadado', mira: -.4, habla: hb, t, dir: -1 }); }
+  function coche(x, y, s) { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#3a6ad8'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.roundRect(-170, -90, 340, 70, 20); c.fill(); c.stroke();
+    c.beginPath(); c.moveTo(-100, -90); c.lineTo(-60, -150); c.lineTo(70, -150); c.lineTo(110, -90); c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#bfe3ff'; c.fillRect(-55, -140, 55, 44); c.fillRect(10, -140, 55, 44);
+    for (const wx of [-100, 100]) { c.fillStyle = INK; c.beginPath(); c.arc(wx, -18, 34, 0, 7); c.fill(); c.fillStyle = '#9a9aa2'; c.beginPath(); c.arc(wx, -18, 14, 0, 7); c.fill(); } c.restore(); }
+  function eg(x, y, s, t, i, agua) { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#a8643a'; c.strokeStyle = INK; c.lineWidth = 3; // figura de pintura egipcia, de perfil
+    c.beginPath(); c.arc(0, -150, 22, 0, 7); c.fill(); c.fillStyle = '#1a1a1a'; c.beginPath(); c.arc(-4, -156, 23, Math.PI * .9, Math.PI * 2.1); c.fill(); c.fillStyle = '#a8643a'; c.fillRect(-12, -128, 24, 60); c.fillStyle = '#f4efe2'; c.fillRect(-16, -72, 32, 34);
+    c.strokeStyle = '#a8643a'; c.lineWidth = 8; const p = Math.sin(t * 3 + i) * 6; c.beginPath(); c.moveTo(-6, -40); c.lineTo(-14 + p, 0); c.moveTo(6, -40); c.lineTo(16 - p, 0); c.moveTo(0, -116); c.lineTo(agua ? -24 : 30, agua ? -130 : -100); c.stroke();
+    if (agua) { c.fillStyle = '#b5552e'; c.beginPath(); c.ellipse(-30, -136, 12, 18, -.6, 0, 7); c.fill(); } c.restore(); }
+  function mapa(t, k) { c.fillStyle = '#e8d6a8'; c.fillRect(0, 0, W, H); c.fillStyle = '#cfe0e8'; c.fillRect(0, 0, W, 120); // el Nilo de Asuán (sur, derecha) a Guiza (norte, izquierda)
+    c.strokeStyle = '#4f86a8'; c.lineWidth = 18; c.lineCap = 'round'; c.beginPath(); c.moveTo(1780, 900); c.bezierCurveTo(1400, 700, 1200, 980, 900, 760); c.bezierCurveTo(600, 560, 400, 700, 200, 380); c.lineTo(120, 150); c.stroke();
+    c.fillStyle = '#6a8a4a'; c.globalAlpha = .4; c.lineWidth = 60; c.strokeStyle = '#6a8a4a'; c.stroke(); c.globalAlpha = 1;
+    const pts = [[1780, 900], [1400, 760], [900, 760], [500, 600], [200, 380]], i = Math.min(3, Math.floor(k * 4)), f = k * 4 - i, a = pts[i], b = pts[i + 1]; barco(lerp(a[0], b[0], f), lerp(a[1], b[1], f) - 10, .35, t, true, true);
+    c.fillStyle = INK; c.font = '900 46px Inter'; c.textAlign = 'center'; c.fillText('ASWAN', 1780, 990); c.fillText('GIZA', 200, 470); c.fillStyle = '#a33a2a'; c.beginPath(); c.arc(1780, 900, 16, 0, 7); c.arc(200, 380, 16, 0, 7); c.fill(); }
+  function rio(t, orillas) { cielo(t); c.fillStyle = '#6a8a4a'; c.fillRect(0, 560, W, 80); c.fillStyle = '#4f86a8'; c.fillRect(0, 640, W, H); c.strokeStyle = 'rgba(255,255,255,.35)'; c.lineWidth = 3;
+    for (let i = 0; i < 40; i++) { const x = ((rnd(i) * W + t * 60) % W), y = 660 + rnd(i + 1) * 400; c.beginPath(); c.moveTo(x, y); c.lineTo(x + 60, y); c.stroke(); }
+    if (orillas) { c.save(); c.translate(-200, -180); c.scale(.3, .3); c.restore(); } }
+  function barras(t, v, h) { c.fillStyle = 'rgba(16,15,22,.85)'; c.beginPath(); c.roundRect(60, 430, 560, 300, 20); c.fill(); c.font = '800 36px Inter'; c.textAlign = 'left'; c.fillStyle = '#fff';
+    c.fillText('STONE', 90, 500); c.fillText('HEIGHT', 90, 640); c.fillStyle = '#ffd23f'; c.fillRect(260, 470, 320 * v, 50); c.fillStyle = '#9ad0ff'; c.fillRect(260, 610, 320 * h, 50);
+    c.fillStyle = '#fff'; c.font = '900 34px Inter'; c.fillText(Math.round(v * 100) + '%', 270 + 320 * v, 500); c.fillText('~' + Math.round(h * 100) + '%', 270 + 320 * h, 640); }
+  function pueblo(t) { for (let r = 0; r < 3; r++) for (let i = 0; i < 9; i++) { const x = 80 + i * 200 + r * 60, y = 880 + r * 70; c.fillStyle = mixC('#b98a5a', '#a8784a', rnd(i + r)); c.strokeStyle = INK; c.lineWidth = 3; c.fillRect(x, y - 70, 160, 70); c.strokeRect(x, y - 70, 160, 70); c.fillStyle = '#2a1c14'; c.fillRect(x + 60, y - 40, 26, 40);
+      if ((i + r) % 3 === 0) for (let k = 0; k < 3; k++) { const f = (t * .3 + k / 3) % 1; c.fillStyle = `rgba(200,200,200,${.5 * (1 - f)})`; c.beginPath(); c.arc(x + 130 + f * 20, y - 80 - f * 120, 12 + f * 20, 0, 7); c.fill(); } }
+    for (let i = 0; i < 10; i++) hombre(((t * 30 * (i % 2 ? 1 : -1) + i * 197) % W + W) % W, 1050, 1.5, t * 3 + i); }
+  function pan(x, y, r = 28) { c.fillStyle = '#c98a3a'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(x - r, y + r * .4); c.quadraticCurveTo(x, y - r * 1.6, x + r, y + r * .4); c.closePath(); c.fill(); c.stroke(); }
+  function panaderia(t) { c.fillStyle = '#c9a070'; c.fillRect(0, 0, W, H); c.fillStyle = '#a8784a'; c.fillRect(0, 820, W, H);
+    for (let i = 0; i < 12; i++) { const x = 120 + i * 140, y = 860; c.fillStyle = '#b5552e'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(x - 30, y); c.lineTo(x - 18, y - 110); c.lineTo(x + 18, y - 110); c.lineTo(x + 30, y); c.closePath(); c.fill(); c.stroke(); } // moldes de pan
+    for (let i = 0; i < 10; i++) { const f = (t * .8 + i / 10) % 1, x = 140 + i * 160; c.fillStyle = `rgba(255,${120 + i * 8},40,${.8 * (1 - f)})`; c.beginPath(); c.arc(x, 880 - f * 60, 30 * (1 - f) + 8, 0, 7); c.fill(); }
+    c.fillStyle = '#efe6d2'; for (let i = 0; i < 18; i++) { c.save(); c.translate(1500 + (i % 6) * 50, 1000 - Math.floor(i / 6) * 26); c.rotate(rnd(i) * 3); c.fillRect(-26, -6, 52, 12); c.beginPath(); c.arc(-26, 0, 9, 0, 7); c.arc(26, 0, 9, 0, 7); c.fill(); c.restore(); } // huesos de vaca y oveja
+    c.fillStyle = INK; c.font = '800 34px Inter'; c.textAlign = 'center'; c.fillText('BREAD MOULDS', 700, 980); c.fillText('CATTLE · SHEEP · GOAT BONES', 1620, 1060); }
+  function rayosX(t) { c.save(); c.translate(W / 2, H / 2 + 60); c.strokeStyle = 'rgba(200,230,255,.9)'; c.lineWidth = 26; c.lineCap = 'round'; c.shadowColor = '#9ad0ff'; c.shadowBlur = 30;
+    c.beginPath(); c.moveTo(-500, 0); c.lineTo(-40, 0); c.moveTo(40, 0); c.lineTo(500, 0); c.stroke(); for (const s of [-1, 1]) { c.beginPath(); c.arc(s * 520, -14, 24, 0, 7); c.arc(s * 520, 14, 24, 0, 7); c.fillStyle = 'rgba(200,230,255,.9)'; c.fill(); }
+    c.shadowBlur = 0; c.strokeStyle = '#9dff9d'; c.lineWidth = 10; c.beginPath(); c.ellipse(0, 0, 70, 46, 0, 0, 7); c.stroke(); c.fillStyle = 'rgba(157,255,157,.25)'; c.fill();
+    c.fillStyle = '#9dff9d'; c.font = '800 36px Inter'; c.textAlign = 'center'; c.fillText('HEALED FRACTURE', 0, 110); c.restore(); }
+  function galeria(t, lt) { c.fillStyle = '#1a1210'; c.fillRect(0, 0, W, H); const cx = W / 2; // muros que se cierran hacia arriba, escalón a escalón
+    for (let k = 0; k < 8; k++) { const w = 620 - k * 40, y = 1000 - k * 100; c.fillStyle = mixC('#c9a66b', '#8a6a44', k / 8); c.fillRect(cx - w, y - 100, w - 200 + k * 25, 100); c.fillRect(cx + 200 - k * 25, y - 100, w - 200 + k * 25, 100); }
+    const g = c.createRadialGradient(cx - 200, 860, 20, cx - 200, 860, 600); g.addColorStop(0, 'rgba(255,190,80,.35)'); g.addColorStop(1, 'rgba(0,0,0,.6)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    S.dibujar(c, cx - 200, 1040, .9, { ...OBREROS[0], prop: 'antorcha', manoD: [40, -200], cara: 'sorpresa', mira: .2, cabeza: -.3, t });
+    c.strokeStyle = '#ffd23f'; c.lineWidth = 5; c.beginPath(); c.moveTo(cx + 420, 1000); c.lineTo(cx + 420, 200); c.stroke(); for (const y of [1000, 200]) { c.beginPath(); c.moveTo(cx + 400, y); c.lineTo(cx + 440, y); c.stroke(); } }
+  function camaraRey(t, lt, d, zoom) { c.fillStyle = '#2a1c14'; c.fillRect(0, 0, W, H); const x0 = 460, x1 = 1460;
+    c.fillStyle = '#b86a6a'; c.fillRect(x0, 640, x1 - x0, 360); c.strokeStyle = INK; c.lineWidth = 4; c.strokeRect(x0, 640, x1 - x0, 360);
+    for (let i = 0; i < 5; i++) { const y = 600 - i * 95; for (let b = 0; b < 9; b++) { c.fillStyle = mixC('#c97a7a', '#a05a5a', rnd(b + i)); c.fillRect(x0 + b * 111, y - 30, 108, 30); c.strokeRect(x0 + b * 111, y - 30, 108, 30); } if (i < 4) { c.fillStyle = '#1a1210'; c.fillRect(x0 + 10, y - 95, x1 - x0 - 20, 60); } }
+    c.fillStyle = '#8a4a4a'; c.fillRect(1100, 880, 260, 120); c.strokeRect(1100, 880, 260, 120); // el sarcófago vacío
+    if (zoom) { const k = clamp(lt / 1.5); c.fillStyle = `rgba(214,58,40,${k})`; c.font = '900 40px Inter'; c.textAlign = 'center'; c.fillText('𓋹 FRIENDS OF KHUFU 𓋹', W / 2, 545); c.strokeStyle = '#ff3b30'; c.lineWidth = 8; c.beginPath(); c.ellipse(W / 2, 532, 340, 50, 0, 0, 7); c.stroke(); } }
+  function obraBob(t, lt, tf) { // la cumbre de la obra con un bloque colgando de cuerdas... y Bob debajo
+    cielo(t); c.fillStyle = '#c9a66b'; c.fillRect(0, 760, W, H); c.strokeStyle = 'rgba(80,60,30,.35)'; for (let x = 0; x < W; x += 120) for (let y = 760; y < H; y += 60) c.strokeRect(x + (y / 60 % 2) * 60, y, 120, 60);
+    c.strokeStyle = '#8a5a2b'; c.lineWidth = 18; c.beginPath(); c.moveTo(500, 760); c.lineTo(960, 220); c.lineTo(1420, 760); c.stroke(); // trípode de madera
+    const cae = tf < 0 ? 0 : clamp(tf / .25), by = tf < 0 ? 420 + Math.sin(t * 2) * 8 : lerp(420, 890, cae * cae);
+    if (tf < 0 || cae < 1) { c.strokeStyle = '#b39a6a'; c.lineWidth = 5; c.beginPath(); c.moveTo(960, 230); c.lineTo(960, by - 70); c.stroke(); }
+    if (tf >= 0 && tf < .3) { c.strokeStyle = '#b39a6a'; c.lineWidth = 5; c.beginPath(); c.moveTo(960, 230); c.lineTo(940 + Math.sin(t * 30) * 30, 330); c.stroke(); }
+    S.PROPS.bloque(c, 960, by, 0, 280, 150);
+    // el cartel de la obra
+    c.save(); c.translate(1580, 840); c.rotate(.04); c.fillStyle = '#f4efe2'; c.fillRect(-170, -150, 340, 160); c.strokeStyle = INK; c.lineWidth = 5; c.strokeRect(-170, -150, 340, 160); c.fillStyle = '#d4342a'; c.font = '900 40px Inter'; c.textAlign = 'center'; c.fillText('RULE #1', 0, -95); c.fillStyle = INK; c.font = '800 26px Inter'; c.fillText("DON'T STAND UNDER", 0, -50); c.fillText('LIFTED BLOCKS', 0, -18); c.fillStyle = '#6b4a2b'; c.fillRect(-8, 10, 16, 120); c.restore();
+    for (let i = 0; i < 2; i++) S.dibujar(c, 360 + i * 1080, 1040, 1.1, { ...OBREROS[i], manoD: [60, -250], manoT: [20, -250], codoD: -1, cara: tf > 0 ? 'sorpresa' : 'esfuerzo', mira: i ? -1 : 1, t, dir: i ? -1 : 1 });
+    if (tf < 0) { const llega = lt; S.dibujar(c, Math.min(960, 200 + llega * 380), 1040, 1.3, { ...BOB, anda: llega < 1.9 ? t * 1.5 : null, cara: 'feliz', mira: .3, t, manoD: [60, -90], manoT: [-60, -90] }); if (lt > 2) { c.fillStyle = '#fff'; c.font = '900 60px Inter'; c.textAlign = 'center'; c.fillText('♪', 1040, 760 - (t * 40 % 40)); } }
+    else { if (cae >= 1) { S.aplastado(c, 900, 1050, 1.6, BOB); S.PROPS.bloque(c, 960, 965, 0, 280, 150); } if (tf > .6) S.fantasma(c, 960, 960, 1.5, clamp((tf - .6) / 2.6), t); if (tf < .2) { c.fillStyle = `rgba(255,250,220,${1 - tf / .2})`; c.fillRect(0, 0, W, H); } } }
+  function turistas(t, y = 1020) { for (let i = 0; i < 9; i++) { const x = ((i * 213 + t * 20 * (i % 2 ? 1 : -1)) % W + W) % W; hombre(x, y + (i % 3) * 20, 1.8, t * 3 + i, ['#d4342a', '#3a6ad8', '#2a8a5a', '#ffd23f'][i % 4]); } }
+  function ciudadCairo(t) { for (let i = 0; i < 6; i++) { const x = 20 + i * 90; c.fillStyle = '#e2d2b0'; c.strokeStyle = INK; c.lineWidth = 3; c.fillRect(x, 760 - 90 - (i % 3) * 30, 80, 90 + (i % 3) * 30); c.strokeRect(x, 760 - 90 - (i % 3) * 30, 80, 90 + (i % 3) * 30); }
+    c.fillStyle = '#e2d2b0'; c.fillRect(250, 520, 26, 240); c.strokeRect(250, 520, 26, 240); c.beginPath(); c.arc(263, 520, 22, Math.PI, 0); c.fill(); c.stroke(); c.beginPath(); c.arc(140, 690, 70, Math.PI, 0); c.fill(); c.stroke(); } // minarete y cúpula
+  function camello(x, y, s, t) { c.save(); c.translate(x, y); c.scale(-s, s); c.fillStyle = '#c9a06a'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.ellipse(0, -70, 60, 30, 0, 0, 7); c.fill(); c.stroke(); c.beginPath(); c.arc(-10, -96, 22, Math.PI, 0); c.fill(); c.stroke();
+    c.beginPath(); c.moveTo(50, -80); c.lineTo(80, -130); c.lineTo(100, -126); c.stroke(); c.lineWidth = 6; const p = Math.sin(t * 4) * 8; for (const lx of [-40, -20, 20, 40]) { c.beginPath(); c.moveTo(lx, -50); c.lineTo(lx + (lx > 0 ? p : -p), 0); c.stroke(); }
+    c.fillStyle = '#f4efe2'; c.fillRect(-40, -130, 60, 30); c.strokeRect(-40, -130, 60, 30); c.restore(); }
+
+  // miniatura (docs/08-miniaturas.md): Bob aterrado bajo un bloque colgando, la pirámide a medias detrás con su rampa, flecha roja
+  window.miniatura = function (cx, MW, MH) {
+    const prev = c; c = cx; c.save(); c.scale(MW / 1280, MH / 720); c.save(); c.scale(1280 / W, 720 / H);
+    obra(2, 12, { rampa: 1 }); c.fillStyle = 'rgba(255,120,40,.12)'; c.fillRect(0, 0, W, H);
+    c.strokeStyle = '#b39a6a'; c.lineWidth = 8; c.beginPath(); c.moveTo(380, 0); c.lineTo(380, 250); c.stroke(); S.PROPS.bloque(c, 380, 330, .08, 380, 170);
+    S.dibujar(c, 380, 1080, 1.75, { ...BOB, cara: 'miedo', mira: .2, cabeza: -.35, t: 1, manoD: [70, -300], manoT: [-70, -300], codoD: -1, codoT: 1 });
+    c.restore();
+    c.save(); c.translate(330, 0); C.grande(c, 1080, 140, 'NO SLAVES?', 1, .9, '#ffd23f'); c.restore();
+    c.strokeStyle = '#ff3b30'; c.lineWidth = 14; c.lineCap = 'round'; c.beginPath(); c.moveTo(640, 250); c.lineTo(400, 230); c.stroke(); c.fillStyle = '#ff3b30'; c.beginPath(); const an = Math.atan2(-20, -240); c.moveTo(400 + Math.cos(an) * 18, 230 + Math.sin(an) * 18); c.lineTo(400 + Math.cos(an + 2.5) * 46, 230 + Math.sin(an + 2.5) * 46); c.lineTo(400 + Math.cos(an - 2.5) * 46, 230 + Math.sin(an - 2.5) * 46); c.fill();
+    const g = c.createRadialGradient(640, 360, 250, 640, 360, 800); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.5)'); c.fillStyle = g; c.fillRect(0, 0, 1280, 720);
+    c.restore(); c = prev;
+  };
+
+  let prevCampos = {}, cambios = {};
+  window.render = function (t) {
+    const L = TL.lineas; let i = 0;
+    for (let j = 0; j < L.length; j++) if (t >= ini(L[j])) i = j;
+    const l = L[i], s0 = i === 0 ? 0 : ini(l), s1 = i + 1 < L.length ? ini(L[i + 1]) : TL.total, lt = t - s0, d = s1 - s0;
+    c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H);
+    const campos = (ESC[l.escena] || ESC.titulo)(t, lt, d, l);
+    if (i > 0 && L[i - 1].escena !== l.escena && lt < .12) { c.fillStyle = `rgba(255,255,255,${.4 * (1 - lt / .12)})`; c.fillRect(0, 0, W, H); if (lt < .04) sfx('whoosh', t, .35); }
+    campos.forEach(f => { if (prevCampos[f.k] !== undefined && prevCampos[f.k] !== f.v && !/^(YEAR \d+|~[\d,]+.*|\d+%)$/.test(f.v)) cambios[f.k] = t; prevCampos[f.k] = f.v; });
+    const camb = {}; for (const k in cambios) camb[k] = t - cambios[k];
+    C.ledger(c, W, campos, 1, camb);
+    const q = PJ[l.quien];
+    if (q) C.etiqueta(c, W, H, q.nombre, q.color, clamp((t - l.inicio + .1) * 5) * clamp((l.fin + .2 - t) * 5));
+    C.subtitulos(c, W, H, t >= l.inicio - .05 && t <= l.fin + .25 ? l : null, t, q ? q.color : null);
+  };
+  window.__ready = true;
+})();

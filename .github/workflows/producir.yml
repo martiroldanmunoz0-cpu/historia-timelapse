@@ -95,7 +95,8 @@ jobs:
           NODE_PATH=$(pwd)/node_modules node herramientas/anim/render.js "salida/$EP" "$ANIM"
           # miniatura propia del episodio (docs/08-miniaturas.md); si no la define, un fotograma del vídeo
           TAM=$(python3 -c "import json;print('1080x1920' if json.load(open('$F')).get('tipo')=='short' else '1280x720')")
-          NODE_PATH=$(pwd)/node_modules node herramientas/anim/miniatura.js "$ANIM" "salida/$EP/portada.jpg" "$TAM" \
+          LZ=$(python3 -c "import json;print('x'.join(map(str,json.load(open('$F')).get('lienzo',[1080,1920]))))")
+          NODE_PATH=$(pwd)/node_modules node herramientas/anim/miniatura.js "$ANIM" "salida/$EP/portada.jpg" "$TAM" "$LZ" \
             || ffmpeg -v error -y -ss 0.5 -i "salida/$EP/video.mp4" -frames:v 1 -q:v 3 "salida/$EP/portada.jpg"
           echo "EP=$EP" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v4
