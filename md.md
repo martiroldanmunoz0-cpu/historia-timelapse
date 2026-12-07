@@ -142,7 +142,10 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
-- [ ] **Mañana 8-12:** L01-great-pyramid (producción en marcha) + 005-mona-lisa (producido). **Esperar el sí del usuario antes de programarlos.**
+- [ ] **Mañana 8-12:** L01-great-pyramid **re-producción en marcha** (voz del narrador regenerada con el control nuevo, más planos, barco con capitán y
+      tripulación; workflow en la rama `claude/blissful-sagan-t27iy0`) + 005-mona-lisa (producido). **Esperar el sí del usuario antes de programarlos.**
+- [ ] Llevar a `main` los cambios de la rama `claude/blissful-sagan-t27iy0` (control de voz, planos) para que los próximos vídeos los usen.
+- [ ] Próximos largos: usar el sistema de PLANOS (2-3 planos por frase, planos de detalle con personajes nuevos) desde el guion.
 - [ ] **9-12:** Shorts 006-troy (15:00, Capas bajo tus pies) y 007-lindisfarne (21:00, POV): guiones y animaciones listos, voces en marcha.
 - [ ] **10-12:** 2 Shorts nuevos (formato que queda: Antes/después con deslizador + uno repetido con otro tema). **11-12:** largo L02 + 1 Short.
 - [ ] Mantener el calendario de `docs/07-calendario.md` (cada día un tema y un formato nuevos; Bob muere en todos).
@@ -157,6 +160,9 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-07 (3): voz del L01 «cambiaba» del 1:00 al 3:00 → medido: el timbre de varias frases (10, 17, 22, 28…) se alejaba de la referencia
+  (distancia MFCC 32-46 frente a 14-20). `clonar_voz.py` con control estricto + igualado; 16 máquinas. `piramide_largo.js`: PLANOS y VIN (planos de detalle),
+  `barcaza()` con capitán, proel y remeros; `stickman.js`: nemes, turbante, gorra. Voces del narrador del L01 borradas y re-producción lanzada.
 - 2026-12-07: 003 Pompeya producido y programado (15:00). Animaciones nuevas: monalisa.js (005), troya.js (006, Capas bajo tus pies), lindisfarne.js (007, POV), con miniatura. Guiones 006 y 007 (gancho 68 y 64).
 - 2026-12-06: análisis del nicho, algoritmo, sello del canal, 3 guiones de Short (ES + voz EN), 11 skills instaladas,
   `hookscore_es.py`, repo privado creado y subido.
