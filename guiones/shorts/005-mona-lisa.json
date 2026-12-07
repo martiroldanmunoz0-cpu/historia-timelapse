@@ -52,21 +52,21 @@
    "quien": "narrador",
    "escena": "rebobina",
    "audio": "salida/005/voz/02.wav",
-   "texto": "Rewind. Monday, August 21, 1911. The Louvre is closed."
+   "texto": "Rewind. August 21, 1911."
   },
   {
    "id": "03",
    "quien": "narrador",
    "escena": "ladron",
    "audio": "salida/005/voz/03.wav",
-   "texto": "A handyman, Vincenzo Peruggia, walks in wearing a white worker's smock. He had helped build this painting's glass case."
+   "texto": "A handyman, Vincenzo Peruggia, walks in wearing a worker's smock. He'd helped build its glass case."
   },
   {
    "id": "04",
    "quien": "narrador",
    "escena": "robo",
    "audio": "salida/005/voz/04.wav",
-   "texto": "He lifts it off the wall, drops the frame in a stairwell, and walks out with it under his smock."
+   "texto": "He lifts it off the wall and walks out with it under his smock."
   },
   {
    "id": "05",
@@ -88,28 +88,28 @@
    "quien": "narrador",
    "escena": "periodicos",
    "audio": "salida/005/voz/07.wav",
-   "texto": "Then the world panicked. Front pages everywhere. Police even questioned a young painter called Pablo Picasso."
+   "texto": "Then the world panicked. Police even questioned Pablo Picasso."
   },
   {
    "id": "08",
    "quien": "narrador",
    "escena": "baul",
    "audio": "salida/005/voz/08.wav",
-   "texto": "For two years, it sat in a trunk in Peruggia's room in Paris."
+   "texto": "For 2 years, it hid in a trunk in Peruggia's room."
   },
   {
    "id": "09",
    "quien": "narrador",
    "escena": "florencia",
    "audio": "salida/005/voz/09.wav",
-   "texto": "In 1913, he tried to sell it in Florence. The art dealer called the police."
+   "texto": "In 1913, he tried to sell it in Florence. The dealer called the police."
   },
   {
    "id": "10",
    "quien": "narrador",
    "escena": "hoy",
    "audio": "salida/005/voz/10.wav",
-   "texto": "Today, about 20,000 people a day squeeze in to see it. It's only 30 inches tall."
+   "texto": "Today, 20,000 people a day come to see it. It's only 30 inches tall."
   },
   {
    "id": "11",
@@ -123,7 +123,7 @@
    "quien": "narrador",
    "escena": "final",
    "audio": "salida/005/voz/12.wav",
-   "texto": "All because a handyman walked out with it under his smock.",
+   "texto": "All because one handyman walked out with it.",
    "pausa_antes": 1.2
   }
  ]
