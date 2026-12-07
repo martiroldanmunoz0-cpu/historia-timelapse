@@ -6,8 +6,11 @@ Mismo método que el repo Youtube-auto (pipeline/voxtts.py):
   Si falta el .txt, se transcribe solo con Whisper y se guarda.
 - Cada frase se genera "continuando" la referencia → imita timbre y forma de narrar.
   Si la referencia está en otro idioma que el guion, solo se usa como timbre (sin continuar el texto).
-- Whisper escucha cada toma: si no dice el texto o el tono se aleja >40 % del original, se repite
-  (hasta 3 intentos) y se queda la mejor.
+- Whisper escucha cada toma y se mide la VOZ: tono (±12 % de la referencia) y timbre (distancia de MFCC ≤24). Si no dice el texto o no suena igual que la referencia, se repite
+  (hasta 5 intentos, con tope de tiempo) y se queda la toma más parecida.
+- Después, TODAS las tomas se igualan a la referencia: timbre (ecualización a la curva media de la
+  referencia) y volumen. Así el narrador suena igual en todo el vídeo
+  (2026-12-07: en el L01 la voz "cambiaba" porque el control dejaba pasar tomas con otro timbre).
 
 Uso (lo ejecuta el workflow .github/workflows/voz.yml, necesita ~5 GB de modelo):
     python herramientas/clonar_voz.py guiones/shorts/001-kola-superdeep.json salida/001
@@ -54,9 +57,45 @@ def similarity(target: str, heard: str) -> float:
 def median_pitch(wav: np.ndarray, sr: int) -> float | None:
     import librosa
     y = librosa.resample(np.asarray(wav, dtype=np.float32), orig_sr=sr, target_sr=16000)
-    f0, _, _ = librosa.pyin(y, fmin=60, fmax=400, sr=16000)
-    f0 = f0[~np.isnan(f0)]
+    f0 = librosa.yin(y, fmin=60, fmax=300, sr=16000, frame_length=1024, hop_length=256)
+    r = librosa.feature.rms(y=y, frame_length=1024, hop_length=256)[0]
+    m = min(len(f0), len(r)); f0 = f0[:m][r[:m] > np.percentile(r[:m], 50)]
     return float(np.median(f0)) if len(f0) > 10 else None
+
+
+def timbre(wav: np.ndarray, sr: int) -> np.ndarray:
+    """Huella del timbre: MFCC medios (sin el 0, que es el volumen). Distancia a la referencia: 14-20 = igual,
+    >30 = "otra voz" (medido en el L01: las frases que se oían distintas daban 32-55)."""
+    import librosa
+    y = librosa.resample(np.asarray(wav, dtype=np.float32), orig_sr=sr, target_sr=16000)
+    return librosa.feature.mfcc(y=y, sr=16000, n_mfcc=20)[1:].mean(1)
+
+
+def ltas(wav: np.ndarray, n_fft: int = 2048) -> np.ndarray:
+    import librosa
+    S = np.abs(librosa.stft(np.asarray(wav, dtype=np.float32), n_fft=n_fft, hop_length=n_fft // 4)) ** 2
+    e = S.sum(0); S = S[:, e > np.percentile(e, 30)]  # solo los trozos con voz
+    return S.mean(1) + 1e-10
+
+
+def igualar(wav: np.ndarray, sr: int, ref: np.ndarray, rsr: int, ref_p: float | None) -> np.ndarray:
+    """Timbre (ecualización) y volumen de la toma → los de la referencia. El tono no se toca: corregirlo metía errores."""
+    import librosa
+    y = np.asarray(wav, dtype=np.float32)
+    r = librosa.resample(ref, orig_sr=rsr, target_sr=sr) if rsr != sr else ref
+    # ecualización: curva media de la toma → curva de la referencia (suavizada, ±6 dB como mucho)
+    n_fft = 2048
+    g = np.sqrt(ltas(r, n_fft) / ltas(y, n_fft))
+    k = 9; g = np.convolve(np.pad(g, k, mode="edge"), np.ones(2 * k + 1) / (2 * k + 1), mode="same")[k:-k]
+    g = np.clip(g, 0.5, 2.0)
+    D = librosa.stft(y, n_fft=n_fft, hop_length=n_fft // 4)
+    y = librosa.istft(D * g[:, None], hop_length=n_fft // 4, length=len(y))
+    # volumen (RMS de las partes con voz) como la referencia, sin pasar de -1 dBFS
+    def rms(x):
+        f = librosa.feature.rms(y=x)[0]; return float(np.sqrt(np.mean(f[f > np.percentile(f, 40)] ** 2)) + 1e-9)
+    y = y * (rms(r) / rms(y))
+    pk = np.max(np.abs(y)) + 1e-9
+    return (y * min(1.0, 0.89 / pk)).astype(np.float32)
 
 
 def transcribe(asr, wav, sr, lang=None):
@@ -98,6 +137,7 @@ def main() -> int:
     model = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False, optimize=False, device="cpu")
     sr = model.tts_model.sample_rate
 
+    ref_m = timbre(ref, rsr)
     informe = []
     narr = [ln for ln in ep["lineas"] if ln.get("quien", "narrador") == "narrador"]  # los personajes van con Kokoro
     for k, ln in enumerate(narr):
@@ -105,7 +145,7 @@ def main() -> int:
             continue
         text, best = ln["texto"], None
         t0 = time.time()
-        for i in range(3):
+        for i in range(5):
             kw = dict(text=text, cfg_value=2.0, inference_timesteps=10, max_len=1200, retry_badcase=False,
                       reference_wav_path=str(REF_WAV))
             if continuar:
@@ -114,16 +154,22 @@ def main() -> int:
             heard, _ = transcribe(asr, wav, sr, lang)
             score = similarity(text, heard)
             p = median_pitch(wav, sr)
-            same = not ref_p or not p or abs(p - ref_p) / ref_p <= 0.40
-            rank = score if same else score - 1
+            dp = abs(p - ref_p) / ref_p if ref_p and p else 0.0
+            sim = float(np.linalg.norm(timbre(wav, sr) - ref_m))  # distancia de timbre (menos = más parecido)
+            same = dp <= 0.12 and sim <= 24
+            # la toma buena: dice el texto Y suena como la referencia; si ninguna, la más parecida
+            rank = score - sim / 40 - 2 * dp - (0 if same else 1)
             if best is None or rank > best[0]:
-                best = (rank, score, same, wav, heard)
+                best = (rank, score, same, wav, heard, dp, sim)
             if score >= 0.92 and same:
                 break
-            print(f"  reintento {ln['id']} ({score:.0%}{'' if same else ', tono distinto'})", flush=True)
-        _, score, same, wav, heard = best
-        sf.write(str(out / "voz" / f"{ln['id']}.wav"), np.asarray(wav, dtype=np.float32), sr)
-        linea = f"{ln['id']}  {score:.0%}{'' if same else '  TONO DISTINTO'}  {time.time() - t0:.0f}s  «{heard.strip()}»"
+            print(f"  reintento {ln['id']} (texto {score:.0%}, tono {dp:+.0%}, timbre {sim:.0f})", flush=True)
+            if time.time() - t0 > 900:
+                break
+        _, score, same, wav, heard, dp, sim = best
+        wav = igualar(np.asarray(wav, dtype=np.float32), sr, ref, rsr, ref_p)
+        sf.write(str(out / "voz" / f"{ln['id']}.wav"), wav, sr)
+        linea = f"{ln['id']}  {score:.0%}  tono {dp:.0%}  timbre {sim:.0f}{'' if same else '  VOZ DISTINTA'}  {time.time() - t0:.0f}s  «{heard.strip()}»"
         print(linea, flush=True)
         informe.append(linea)
     (out / "voz" / ("informe.txt" if partes == 1 else f"informe-{parte:02d}.txt")).write_text("\n".join(informe) + "\n", encoding="utf-8")

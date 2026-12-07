@@ -10,7 +10,8 @@
   const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
   const mixC = (a, b, k) => { const p = x => [1, 3, 5].map(i => parseInt(x.slice(i, i + 2), 16)), A = p(a), Bc = p(b); return '#' + A.map((v, i) => Math.round(v + (Bc[i] - v) * clamp(k)).toString(16).padStart(2, '0')).join(''); };
   const INK = '#1d1b26', G = 840, PX = 1180, BW = 1000, HP = 637; // suelo, centro y tamaño de la pirámide (proporción real 146,6/230,3)
-  const grande = (txt, y = 330, sc = 1, col = '#ffd23f', a = 1) => C.grande(c, W, y, txt, a, sc * .8, col);
+  let TXT = null; // durante el render, los textos grandes se guardan y se pintan al final, encima y sin el zoom de la cámara
+  const grande = (txt, y = 330, sc = 1, col = '#ffd23f', a = 1) => TXT ? TXT.push([txt, y, sc, col, a]) : C.grande(c, W, y, txt, a, sc * .8, col);
 
   // ---------- reparto (Egipto, ~2560 a. C.) ----------
   const EG = o => S.nuevo({ cuerpo: '#f4efe2', cuello: '#d9b44a', pelo: 'corto', colorPelo: '#1a1a1a', ...o });
@@ -195,12 +196,11 @@
       grande('~1900 BC', 290, .9, '#ffffff'); return [T('YEAR', '~1900 BC'), T('TOMB', 'DJEHUTIHOTEP'), T('DETAIL', 'WATER!', '#9ad0ff')]; },
     ano5(t, lt, d, l) { const y = lerp(4.5, 5.5, clamp(lt / d)); obra(t, y); grande('YEAR 5', 300, 1.3, '#ffd23f'); return ledgerAño(y); },
     granito(t, lt, d, l) { const k = clamp(lt / d); mapa(t, k); grande('~500 MILES', 300, 1.1, '#ffd23f'); return ledgerAño(6, T('GRANITE', 'ASWAN', '#ff9a8a')); },
-    barcos(t, lt, d, l) { rio(t); barco(lerp(1500, 600, clamp(lt / d)), 760, 2.4, t, true, true); grande('UP TO ~80 TONS', 300, 1.1, '#ffd23f'); return ledgerAño(6, T('BEAMS', '~25-80 T', '#ff9a8a')); },
+    barcos(t, lt, d, l) { rio(t); barcaza(bxBarco(lt, d), 690, .85, t, { carga: 'granito', grita: 'STROKE!' }); grande('UP TO ~80 TONS', 300, 1.1, '#ffd23f'); return ledgerAño(6, T('BEAMS', '~25-80 T', '#ff9a8a')); },
     canal(t, lt, d, l) { obra(t, 7, { crecida: 1 }); grande('THE FLOOD = A HIGHWAY', 300, 1, '#9ad0ff'); return ledgerAño(7, T('NILE', 'FLOODING', '#9ad0ff')); },
     merer_intro(t, lt, d, l) { c.fillStyle = '#2a2030'; c.fillRect(0, 0, W, H); hoja(W / 2, 620, 1300, 520, clamp(lt / 1.5)); grande('THE OLDEST PAPYRI', 220, 1.1, '#ffd23f');
       if (lt < .05) sfx('escribe', ini(l), .25, 2); return [T('FOUND', '2013'), T('WHERE', 'WADI AL-JARF'), T('WHAT', 'A LOGBOOK', '#ffd23f')]; },
-    merer(t, lt, d, l) { rio(t, true); const k = clamp(lt / d); barco(lerp(1500, 420, k), 760, 1.8, t, true, false);
-      c.fillStyle = '#fff'; c.font = '900 48px Inter'; c.textAlign = 'center'; c.fillText('TURA →', 1700, 620); c.fillText('→ GIZA', 220, 620);
+    merer(t, lt, d, l) { rio(t, true); const k = clamp(lt / d); barcaza(lerp(1450, 650, k), 690, .8, t, { carga: 'caliza', merer: true, grita: 'GIZA!' });
       grande('MERER: ~40 MEN', 300, 1.1, '#ffd23f'); return [T('INSPECTOR', 'MERER', '#9ad0ff'), T('CREW', '~40'), T('CARGO', 'TURA LIMESTONE')]; },
     merer_voz(t, lt, d, l) { c.fillStyle = '#3a2a1e'; c.fillRect(0, 0, W, H); hoja(1250, 560, 900, 420, 1); const hb = hablaDe(l, t);
       S.dibujar(c, 520, 1060, 1.7, { ...PJ.MERER.ropa, manoD: [120, -170 + Math.sin(t * 10) * 5], manoT: [60, -150], codoD: 1, cara: 'serio', mira: .7, habla: hb, t });
@@ -334,6 +334,181 @@
     c.fillStyle = '#f4efe2'; c.fillRect(-40, -130, 60, 30); c.strokeRect(-40, -130, 60, 30); c.restore(); }
 
   // miniatura (docs/08-miniaturas.md): Bob aterrado bajo un bloque colgando, la pirámide a medias detrás con su rampa, flecha roja
+  // ---------- 2026-12-07: gente de verdad en los barcos y planos de detalle (más escenas por frase) ----------
+  // Reparto nuevo de este guion: la tripulación del barco del granito y la gente de los planos de detalle.
+  const TRIP = {
+    CAPITAN: EG({ cuerpo: '#efe6d2', cuello: '#a33a2a', cinto: '#d9b44a', barba: '#1a1a1a', cinta: '#a33a2a' }),
+    PROEL: EG({ cuello: '#2a6a5a', cinta: '#ffd23f' }),
+    REMEROS: [EG({ cuello: '#4f86a8' }), EG({ cuello: '#c98a3a', pelo: 'calvo' }), EG({ cuello: '#6a8a4a', barba: '#1a1a1a' }), EG({ cuello: '#4f86a8', pelo: 'despeinado', colorPelo: '#1a1a1a' }), EG({ cuello: '#c98a3a' })],
+  };
+  const DET = {
+    KHUFU: EG({ cuerpo: '#f4efe2', cuello: '#2a4a9b', cinto: '#d9b44a', nemes: '#2a4a9b', pelo: null }),
+    ESCRIBA: EG({ cuerpo: '#efe6d2', cuello: '#8a5a2b', pelo: 'calvo', prop: 'pergamino' }),
+    CAPATAZ: EG({ cuerpo: '#e8dcc0', cuello: '#a33a2a', cinto: '#5b3a1e', barba: '#1a1a1a' }),
+    PALANCA: [EG({ cuello: '#2a6a8a' }), EG({ cuello: '#a33a2a', pelo: 'despeinado', colorPelo: '#1a1a1a' })],
+    AGUADOR: EG({ cuello: '#6a8a4a', cinta: '#4f86a8' }),
+    MEDIDOR: [EG({ cuello: '#3a6a8a', cinta: '#d9b44a' }), EG({ cuello: '#8a5a2b', pelo: 'calvo' })],
+    CUADRILLA: [EG({ cuello: '#d9a441' }), EG({ cuello: '#d9a441', barba: '#1a1a1a' }), EG({ cuello: '#d9a441', pelo: 'calvo' }), EG({ cuello: '#d9a441', cinta: '#a33a2a' })],
+    CANTERO_CAIRO: S.nuevo({ cuerpo: '#5a6a8a', cuello: '#3d4a66', cinto: '#8a5a2b', turbante: '#efe6d2', barba: '#3b2a1e' }),
+    ARRIERO: S.nuevo({ cuerpo: '#a8643a', cuello: '#7a4426', turbante: '#d4342a', barba: '#1a1a1a' }),
+    TURISTA: S.nuevo({ cuerpo: '#3a6ad8', cuello: '#ffffff', gorra: '#d4342a', pantalon: true }),
+    GUIA: S.nuevo({ cuerpo: '#efe6d2', cuello: '#2a8a5a', pelo: 'corto', colorPelo: '#1a1a1a', pantalon: true, gafas: true }),
+  };
+  function rotulo(x, y, txt, col = '#ffd23f') { c.save(); c.font = '800 30px Inter'; const w = c.measureText(txt).width + 30; x = W - 60 - w / 2; y = 92; /* arriba a la derecha: no tapa subtítulos ni Ledger */ c.fillStyle = 'rgba(16,15,22,.85)'; c.beginPath(); c.roundRect(x - w / 2, y - 24, w, 48, 12); c.fill();
+    c.fillStyle = col; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(txt, x, y + 1); c.restore(); }
+  function bocadillo(x, y, txt, a = 1) { if (a <= 0) return; c.save(); c.globalAlpha = clamp(a); c.font = '900 40px Inter'; const w = c.measureText(txt).width + 44;
+    c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.roundRect(x - w / 2, y - 36, w, 72, 30); c.moveTo(x - 10, y + 34); c.lineTo(x + 18, y + 70); c.lineTo(x + 24, y + 34); c.fill(); c.stroke();
+    c.fillStyle = INK; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(txt, x, y + 2); c.restore(); }
+
+  // Barcaza del Nilo, río abajo a remo (el mástil va bajado): proa a la izquierda. (x, y) = cubierta en el centro.
+  // o.carga: 'granito' | 'caliza'; o.merer: el inspector va a bordo escribiendo el diario; o.grita: lo que grita el capitán.
+  function barcaza(x, y, s, t, o = {}) {
+    c.save(); c.translate(x, y); c.scale(s, s);
+    // remos de la banda de atrás (asoman por detrás del casco)
+    const remeros = [-560, -470, -380, 400, 490], P = 1.6;
+    const fase = i => (t / P + i * .04) % 1, tir = k => k < .55 ? ease(k / .55) : 1 - ease((k - .55) / .45); // tirón y vuelta
+    remeros.forEach((rx, i) => { const k = tir(fase(i)); c.strokeStyle = '#6b4a2b'; c.lineWidth = 6; c.beginPath(); c.moveTo(rx + .55 * lerp(115, 45, k) + 14, -.55 * 128 - 4); c.lineTo(rx - 170 + 90 * k + 14, 92); c.stroke(); });
+    // el casco: cuerpo largo y bajo, proa y popa levantadas en forma de haz de papiro
+    c.fillStyle = '#9a6a35'; c.strokeStyle = INK; c.lineWidth = 4;
+    c.beginPath(); c.moveTo(-800, -110); c.quadraticCurveTo(-720, 70, -560, 70); c.lineTo(560, 70); c.quadraticCurveTo(740, 60, 820, -130);
+    c.lineTo(795, -128); c.quadraticCurveTo(720, -8, 580, 0); c.lineTo(-580, 0); c.quadraticCurveTo(-720, -5, -775, -105); c.closePath(); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(29,27,38,.35)'; c.lineWidth = 3; for (const yy of [22, 44]) { c.beginPath(); c.moveTo(-660, yy); c.lineTo(660, yy); c.stroke(); }
+    for (const [ex, ey, sg] of [[-800, -110, -1], [820, -130, 1]]) { c.fillStyle = '#d9b44a'; c.beginPath(); c.moveTo(ex, ey); c.lineTo(ex + sg * 34, ey - 40); c.lineTo(ex + sg * 4, ey - 46); c.lineTo(ex - sg * 22, ey - 34); c.closePath(); c.fill(); c.strokeStyle = INK; c.lineWidth = 3; c.stroke(); }
+    c.fillStyle = '#7a5228'; c.fillRect(-640, -8, 1280, 10); // la borda
+    // el mástil, bajado y atado sobre la carga
+    c.save(); c.translate(-300, -110); c.rotate(.04); c.fillStyle = '#8a5a2b'; c.fillRect(-20, -8, 640, 14); c.strokeStyle = INK; c.lineWidth = 3; c.strokeRect(-20, -8, 640, 14); c.restore();
+    // la carga
+    if (o.carga === 'granito') { c.fillStyle = '#c97a7a'; c.fillRect(-330, -96, 660, 96); c.strokeStyle = INK; c.lineWidth = 4; c.strokeRect(-330, -96, 660, 96);
+      c.fillStyle = 'rgba(40,20,20,.35)'; for (let i = 0; i < 70; i++) c.fillRect(-320 + rnd(i) * 640, -90 + rnd(i + 7) * 84, 5, 5);
+      c.fillStyle = 'rgba(255,255,255,.25)'; for (let i = 0; i < 40; i++) c.fillRect(-320 + rnd(i + 50) * 640, -90 + rnd(i + 90) * 84, 4, 4);
+      c.strokeStyle = '#b39a6a'; c.lineWidth = 6; for (const rx of [-240, 0, 240]) { c.beginPath(); c.moveTo(rx, -98); c.lineTo(rx + 10, 0); c.stroke(); }
+      c.save(); c.translate(0, -48); c.rotate(-.03); c.fillStyle = 'rgba(16,15,22,.8)'; c.beginPath(); c.roundRect(-120, -26, 240, 52, 12); c.fill(); c.fillStyle = '#ffd23f'; c.font = '900 36px Inter'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('~80 T', 0, 2); c.restore(); }
+    else { for (let i = 0; i < 6; i++) S.PROPS.bloque(c, -280 + i * 112, -42 - (i % 2) * 0, 0, 104, 84); S.PROPS.bloque(c, -224, -126, 0, 104, 84); S.PROPS.bloque(c, 0, -126, 0, 104, 84); S.PROPS.bloque(c, 224, -126, 0, 104, 84); }
+    // remeros: tiran a la vez (la boga), con cara de esfuerzo; el remo de su banda delante
+    remeros.forEach((rx, i) => { const k = tir(fase(i));
+      S.dibujar(c, rx, 0, .55, { ...TRIP.REMEROS[i % 5], manoD: [lerp(115, 45, k), -128], manoT: [lerp(100, 32, k), -120], codoD: 1, codoT: 1, inclina: lerp(.28, -.12, k), cara: k > .4 && k < .7 ? 'esfuerzo' : 'serio', mira: .3, t: t + i });
+      c.strokeStyle = '#7a5228'; c.lineWidth = 8; c.lineCap = 'round'; const hx = rx + .55 * lerp(115, 45, k), hy = -.55 * 128; c.beginPath(); c.moveTo(hx, hy); c.lineTo(rx - 190 + 100 * k, 110); c.stroke();
+      c.fillStyle = '#7a5228'; c.save(); c.translate(rx - 190 + 100 * k, 110); c.rotate(-.9); c.beginPath(); c.ellipse(0, 0, 14, 34, 0, 0, 7); c.fill(); c.strokeStyle = INK; c.lineWidth = 2.5; c.stroke(); c.restore();
+      if (k > .5 && k < .53) sfx('rio', t, .08, .6); });
+    // el proel, en la proa: sonda el fondo con una pértiga (el Nilo tiene bancos de arena)
+    { const sube = (Math.sin(t * 1.3) + 1) / 2, px = -690, py = -60; S.dibujar(c, px, py, .55, { ...TRIP.PROEL, dir: -1, manoD: [80, -150 + sube * 40], manoT: [40, -110 + sube * 40], codoD: -1, inclina: .15, cara: 'serio', mira: .8, t });
+      c.strokeStyle = '#8a5a2b'; c.lineWidth = 7; c.beginPath(); c.moveTo(px - 30, py - 140 + sube * 30); c.lineTo(px - 190, py + 200 + sube * 30); c.stroke(); }
+    // el capitán, en la popa: el remo-timón en la mano de atrás y señala adelante
+    { const cx = 640, cy = -70, sen = (t % 3) < 1.4, gr = o.grita;
+      c.strokeStyle = '#6b4a2b'; c.lineWidth = 12; c.beginPath(); c.moveTo(cx + 40, cy - 70); c.lineTo(cx + 330, cy + 220); c.stroke(); c.fillStyle = '#6b4a2b'; c.save(); c.translate(cx + 330, cy + 220); c.rotate(-.8); c.beginPath(); c.ellipse(0, 0, 22, 60, 0, 0, 7); c.fill(); c.strokeStyle = INK; c.lineWidth = 3; c.stroke(); c.restore();
+      S.dibujar(c, cx, cy, .62, { ...TRIP.CAPITAN, dir: -1, manoT: [-70, -115], manoD: sen ? [120, -235] : [40, -110], codoD: -1, cara: sen ? 'enfadado' : 'serio', mira: .6, habla: sen && gr ? .5 + .5 * Math.sin(t * 18) : 0, t });
+      if (gr && sen) bocadillo(cx - 40, cy - 300, gr, clamp((t % 3) * 6)); }
+    // Merer a bordo: apunta la jornada en su papiro
+    if (o.merer) S.dibujar(c, 230, -96, .6, { ...PJ.MERER.ropa, dir: -1, prop: 'pergamino', manoD: [60, -120], manoT: [50, -128 + Math.sin(t * 9) * 4], codoD: 1, cara: 'serio', mira: .5, cabeza: .12, t });
+    // el agua por delante del casco (lo hunde un poco) y la espuma de la proa
+    c.fillStyle = 'rgba(79,134,168,.92)'; c.fillRect(-1600, 52, 3200, 600); c.strokeStyle = 'rgba(255,255,255,.55)'; c.lineWidth = 4;
+    for (let i = 0; i < 16; i++) { const xx = -900 + ((i * 137 + t * 120) % 1800), yy = 66 + (i % 4) * 26; c.beginPath(); c.moveTo(xx, yy); c.lineTo(xx + 70, yy); c.stroke(); }
+    c.restore();
+  }
+
+  // ---------- planos de detalle (se intercalan dentro de las frases largas) ----------
+  function suelo(col = '#e2c88e', y = 860) { const g = c.createLinearGradient(0, y, 0, H); g.addColorStop(0, col); g.addColorStop(1, mixC(col, '#8a6a3a', .35)); c.fillStyle = g; c.fillRect(0, y, W, H - y); }
+  const VIN = {
+    khufu(t) { cielo(t); nilo(t); meseta(t, { cantera: false }); c.fillStyle = 'rgba(255,240,200,.18)'; c.fillRect(0, 0, W, H);
+      c.fillStyle = '#d9c39a'; c.fillRect(1150, 700, 900, 400); c.strokeStyle = INK; c.lineWidth = 4; c.strokeRect(1150, 700, 900, 400); // la terraza del palacio
+      for (let i = 0; i < 2; i++) { const x = 1250 + i * 560; c.fillStyle = '#e8dcc0'; c.fillRect(x - 30, 160, 60, 540); c.strokeRect(x - 30, 160, 60, 540); c.fillStyle = '#6a9a4a'; c.beginPath(); c.ellipse(x, 160, 70, 34, 0, 0, 7); c.fill(); c.stroke(); }
+      S.dibujar(c, 1420, 1040, 1.75, { ...DET.KHUFU, dir: -1, manoD: [140, -250], manoT: [30, -140], codoD: -1, cara: 'orgulloso', mira: .9, t, respira: true });
+      c.strokeStyle = '#d9b44a'; c.lineWidth = 9; c.beginPath(); c.moveTo(1420 - 1.75 * 25, 1040 - 1.75 * 140); c.lineTo(1420 - 1.75 * 25, 1040 - 1.75 * 30); c.stroke(); c.beginPath(); c.arc(1420 - 1.75 * 25 - 16, 1040 - 1.75 * 140, 16, 0, Math.PI, true); c.stroke(); // el cayado
+      S.dibujar(c, 1760, 1040, 1.3, { ...DET.ESCRIBA, dir: -1, agacha: .6, manoD: [70, -110], manoT: [40, -120 + Math.sin(t * 9) * 4], cara: 'serio', mira: .4, cabeza: .1, t });
+      rotulo(1420, 1080 - 60, 'KHUFU · PHARAOH'); },
+    medir(t) { cielo(t); nilo(t); meseta(t, { cantera: false }); // la zanja con agua: la regla para nivelar
+      c.fillStyle = '#4f86a8'; c.fillRect(0, 930, W, 26); c.strokeStyle = INK; c.lineWidth = 3; c.strokeRect(-4, 930, W + 8, 26); c.strokeStyle = 'rgba(255,255,255,.5)'; for (let i = 0; i < 10; i++) { const x = (i * 210 + t * 40) % W; c.beginPath(); c.moveTo(x, 940); c.lineTo(x + 50, 940); c.stroke(); }
+      const rx = 1200; c.fillStyle = '#efe6d2'; c.fillRect(rx - 10, 560, 20, 380); c.strokeRect(rx - 10, 560, 20, 380); for (let k = 0; k < 9; k++) { c.fillStyle = k % 2 ? '#a33a2a' : INK; c.fillRect(rx - 10, 580 + k * 40, 20, 8); }
+      S.dibujar(c, rx + 110, 1060, 1.3, { ...DET.MEDIDOR[0], dir: -1, manoD: [80, -200], manoT: [70, -150], cara: 'serio', mira: .8, t });
+      S.dibujar(c, 600, 1060, 1.3, { ...DET.MEDIDOR[1], agacha: .9, inclina: .35, manoD: [120, -70], manoT: [90, -60], cara: 'serio', mira: .9, cabeza: .25, t });
+      c.strokeStyle = 'rgba(255,60,48,.9)'; c.lineWidth = 4; c.setLineDash([16, 12]); c.beginPath(); c.moveTo(640, 900 - 150 * 1.3 + 80); c.lineTo(rx, 680 + 40 * Math.round((Math.sin(t) + 1) * 2)); c.stroke(); c.setLineDash([]);
+      rotulo(rx + 110, 1020, 'SURVEYORS'); },
+    tajo(t) { cielo(t); c.fillStyle = '#d9bb80'; c.fillRect(0, 760, W, H); // arriba, en la hilada que se está poniendo
+      for (let r = 0; r < 3; r++) for (let x = -90 + (r % 2) * 90; x < W + 90; x += 180) S.PROPS.bloque(c, x, 840 + r * 84, 0, 178, 82);
+      c.fillStyle = 'rgba(0,0,0,.08)'; c.fillRect(0, 798, W, H);
+      const k = (Math.sin(t * 3) + 1) / 2, bx = 960, by = 712; // dos con la palanca levantan el bloque
+      c.save(); c.translate(bx, by); c.rotate(-.05 * k); S.PROPS.bloque(c, 0, 0, 0, 260, 150); c.restore();
+      c.strokeStyle = '#8a5a2b'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(bx - 140, by + 70); c.lineTo(bx - 430, by - 30 + 70 * k); c.stroke();
+      DET.PALANCA.forEach((P, i) => S.dibujar(c, bx - 470 - i * 120, 800, 1, { ...P, manoD: [70 + i * 40, -150 + 70 * k], manoT: [50 + i * 40, -140 + 70 * k], codoD: 1, inclina: .25 + .15 * k, cara: 'esfuerzo', mira: .5, t: t + i }));
+      { const A = S.accion('martillar', t + .3, { cara: 'esfuerzo' }); S.dibujar(c, 1480, 800, 1, { ...OBREROS[3], ...A, t }); S.PROPS.bloque(c, 1590, 760, 0, 120, 70); if (A.golpe) sfx('clink', t, .2); }
+      S.dibujar(c, 360, 800, 1.05, { ...DET.CAPATAZ, manoD: [120, -210 + 10 * Math.sin(t * 5)], manoT: [-30, -150], codoD: -1, prop: 'pergamino', cara: 'serio', mira: .7, t });
+      { const ax = ((t * 90) % (W + 400)) - 200; S.dibujar(c, ax, 1040, 1.1, { ...DET.AGUADOR, anda: t * 1.3, manoD: [20, -250], manoT: [-20, -250], codoD: -1, codoT: -1, cara: 'cansado', t });
+        c.fillStyle = '#b5552e'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.ellipse(ax, 1040 - 1.1 * 290, 34, 40, 0, 0, 7); c.fill(); c.stroke(); } },
+    arrastre(t) { cielo(t); c.fillStyle = '#e2c88e'; c.fillRect(0, 820, W, H); // la rampa: una cuadrilla sube un bloque en trineo
+      c.save(); c.translate(-100, 1080); c.rotate(-.14); c.fillStyle = '#a8875a'; c.fillRect(0, -40, W + 400, 400); c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(0, -40); c.lineTo(W + 400, -40); c.stroke();
+      c.fillStyle = 'rgba(120,90,50,.4)'; for (let x = 0; x < W + 400; x += 120) c.fillRect(x + ((t * 25) % 120), -30, 60, 8);
+      trineo(330, -40, 1.6, t, { n: 4 }); c.restore();
+      S.dibujar(c, 1740, 820, 1, { ...DET.CAPATAZ, dir: -1, manoD: [40, -130 + 40 * Math.abs(Math.sin(t * 5))], manoT: [60, -130 + 40 * Math.abs(Math.sin(t * 5))], cara: 'contento', habla: .5 + .5 * Math.sin(t * 10), mira: .4, t }); // marca el ritmo
+      bocadillo(1650, 470, (t % 1.2) < .6 ? 'PULL!' : 'AND…', 1); },
+    puerto(t) { cielo(t); c.fillStyle = '#4f86a8'; c.fillRect(0, 620, W, H); // el puerto de Guiza en la crecida
+      c.fillStyle = '#c9b48a'; c.fillRect(0, 720, 520, H); c.strokeStyle = INK; c.lineWidth = 4; c.strokeRect(-4, 720, 524, H); for (let r = 0; r < 4; r++) for (let x = 0; x < 520; x += 130) c.strokeRect(x + (r % 2) * 65, 720 + r * 90, 130, 90);
+      c.save(); c.translate(0, 0); barcaza(1250, 820, .72, t, { carga: 'caliza', grita: 'EASY…' }); c.restore();
+      for (let i = 0; i < 3; i++) { const x = 160 + i * 120; S.dibujar(c, x, 720, .9, { ...OBREROS[i], dir: -1, manoD: [-70, -120], manoT: [-40, -125], inclina: -.25, cara: 'esfuerzo', t: t + i }); }
+      c.strokeStyle = '#b39a6a'; c.lineWidth = 5; c.beginPath(); c.moveTo(160 + 60, 720 - 110); c.lineTo(1250 - 560 * .72, 820 - 80); c.stroke(); },
+    cuadrilla(t) { cielo(t); meseta(t, { cantera: false }); c.save(); c.translate(900, 60); c.scale(.45, .45); piramide(t, alto(14), { sinGente: true }); c.restore();
+      const x0 = ((t * 70) % 500) + 300; c.fillStyle = '#6b4a2b'; c.fillRect(x0 + 470, 600, 10, 440); c.fillStyle = '#d9a441'; c.strokeStyle = INK; c.lineWidth = 3; c.fillRect(x0 + 480, 600, 170, 100); c.strokeRect(x0 + 480, 600, 170, 100);
+      c.fillStyle = INK; c.font = '900 28px Inter'; c.textAlign = 'center'; c.fillText('FRIENDS', x0 + 565, 645); c.fillText('OF KHUFU', x0 + 565, 680);
+      DET.CUADRILLA.forEach((P, i) => S.dibujar(c, x0 + i * 130, 1050, 1.1, { ...P, anda: t * 1.4 + i * .3, manoD: i === 3 ? [70, -170] : [60, -60], cara: i % 2 ? 'feliz' : 'contento', habla: i === 1 ? .4 + .4 * Math.sin(t * 9) : 0, t: t + i }));
+      rotulo(x0 + 200, 1060 - 0, 'CREW · ~20 MEN', '#ffd23f'); },
+    cairoCantero(t) { cielo(t, { tarde: .2 }); suelo('#d9bb80', 900); // la cara de la pirámide de cerca: le arrancan el revestimiento
+      c.save(); c.beginPath(); c.moveTo(0, 900); c.lineTo(1400, 900); c.lineTo(0, -500); c.closePath(); c.clip();
+      for (let r = 0; r < 16; r++) for (let x = -200; x < 1600; x += 160) { c.fillStyle = mixC('#d9bb80', '#b8955a', rnd(x + r * 7)); c.fillRect(x + (r % 2) * 80, 900 - (r + 1) * 72, 158, 70); }
+      c.fillStyle = '#f4efe2'; c.beginPath(); c.moveTo(700, 900); c.lineTo(1400, 900); c.lineTo(400, -100); c.lineTo(250, 50); c.closePath(); c.fill(); c.restore();
+      c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(1400, 900); c.lineTo(0, -500); c.stroke();
+      const k = Math.abs(Math.sin(t * 2.4)); c.save(); c.translate(1060, 830); c.rotate(-.1 * k); S.PROPS.bloque(c, 0, 0, 0, 200, 110); c.restore(); // el bloque de revestimiento que sale
+      c.strokeStyle = '#6f6f72'; c.lineWidth = 10; c.lineCap = 'round'; c.beginPath(); c.moveTo(1170, 820); c.lineTo(1330, 640 + 50 * k); c.stroke();
+      S.dibujar(c, 1420, 1000, 1.25, { ...DET.CANTERO_CAIRO, dir: -1, manoD: [80, -200 + 60 * k], manoT: [50, -190 + 60 * k], codoD: -1, inclina: .2 * k, cara: 'esfuerzo', mira: .5, t });
+      S.dibujar(c, 1700, 1050, 1.1, { ...DET.ARRIERO, prop: 'cuerda', dir: -1, manoD: [60, -120], cara: 'pillo', mira: .3, t, respira: true });
+      rotulo(1420, 1040, 'CAIRO · ~AD 1300s'); },
+    turista(t) { cielo(t); suelo('#d9bb80', 880); c.save(); c.translate(-200, 0); for (let r = 0; r < 9; r++) for (let x = 0; x < 1300 - r * 120; x += 170) { c.fillStyle = mixC('#d9bb80', '#b8955a', rnd(x + r * 11)); c.fillRect(x + r * 60, 880 - (r + 1) * 84, 166, 82); c.strokeStyle = 'rgba(29,27,38,.45)'; c.lineWidth = 2; c.strokeRect(x + r * 60, 880 - (r + 1) * 84, 166, 82); } c.restore();
+      S.dibujar(c, 1300, 1050, 1.5, { ...DET.TURISTA, dir: -1, manoD: [140, -250], manoT: [-40, -120], codoD: -1, cara: 'feliz', mira: .2, t });
+      c.fillStyle = '#1d1b26'; c.save(); c.translate(1300 - 1.5 * 150, 1050 - 1.5 * 262); c.rotate(.2); c.fillRect(-18, -32, 36, 64); c.restore(); // el móvil (selfie)
+      if ((t % 2.5) < .08) { c.fillStyle = 'rgba(255,255,255,.6)'; c.fillRect(0, 0, W, H); }
+      S.dibujar(c, 1620, 1050, 1.35, { ...DET.GUIA, dir: -1, manoD: [130, -230], manoT: [40, -120], prop: 'libro', cara: 'contento', habla: .4 + .4 * Math.sin(t * 9), mira: .7, t });
+      bocadillo(1560, 560, 'ORIGINAL CASING!', 1); rotulo(1300, 1040, 'TODAY'); },
+  };
+  // planos de cada escena: {z, fx, fy} = cámara (zoom al punto) · {v} = plano de detalle · función = cámara que sigue algo.
+  // Sin entrada = un solo plano. Cada frase se reparte a partes iguales entre sus planos (un cambio cada ~2-4 s).
+  const bxBarco = (lt, d) => lerp(1250, 780, clamp(lt / d));
+  const PLANOS = {
+    titulo: [{ z: 1 }, { v: 'khufu' }, { z: 1.35, fx: PX, fy: G - 60 }],
+    nivelar: [{ z: 1 }, { v: 'medir' }, { z: 1.3, fx: PX, fy: G }],
+    cantera: [{ z: 1 }, { z: 1.7, fx: 820, fy: 840 }],
+    cantera2: [{ z: 1 }, { z: 1.6, fx: 1350, fy: 860 }],
+    cuentas: [{ z: 1 }, { v: 'tajo' }, { z: 1 }],
+    trineo: [{ z: 1 }, (lt, d) => ({ z: 1.7, fx: lerp(250, 520, clamp(lt / d)) + 330, fy: 880 }), { v: 'arrastre' }],
+    pintura: [{ z: 1 }, { z: 1.8, fx: 840, fy: 820 }],
+    ano5: [{ z: 1 }, { v: 'tajo' }],
+    barcos: [{ z: 1 }, (lt, d) => ({ z: 2.3, fx: bxBarco(lt, d) + 470, fy: 560 }), (lt, d) => ({ z: 1.75, fx: bxBarco(lt, d) - 360, fy: 520 })],
+    canal: [{ z: 1 }, { v: 'puerto' }],
+    merer: [{ z: 1 }, (lt, d) => ({ z: 2.1, fx: lerp(1450, 650, clamp(lt / d)) + 160, fy: 560 }), (lt, d) => ({ z: 1.8, fx: lerp(1450, 650, clamp(lt / d)) + 520, fy: 600 })],
+    merer2: [{ z: 1 }, { z: 1.6, fx: PX, fy: G - HP * alto(19.5) + 120 }],
+    ano10: [{ z: 1 }, { v: 'tajo' }, { z: 1 }],
+    rampa: [{ z: 1 }, { z: 1.4, fx: PX, fy: G - 230 }],
+    rampa1: [{ z: 1 }, { v: 'arrastre' }, { z: 1.3, fx: PX - 300, fy: G - 150 }],
+    rampa2: [{ z: 1 }, { v: 'arrastre' }, { z: 1.3, fx: PX + 200, fy: G - 200 }],
+    rampa3: [{ z: 1 }, { z: 1.5, fx: PX, fy: G - 200 }],
+    pueblo: [{ z: 1 }, { z: 1.6, fx: 900, fy: 880 }],
+    pan: [{ z: 1 }, { z: 1.6, fx: 700, fy: 820 }, { z: 1.6, fx: 1600, fy: 960 }],
+    tumbas: [{ z: 1 }, { z: 1.6, fx: 700, fy: 920 }],
+    equipos: [{ z: 1 }, { v: 'cuadrilla' }],
+    ano15: [{ z: 1 }, { v: 'tajo' }],
+    galeria: [{ z: 1 }, { z: 1.35, fx: W / 2, fy: H * .45 }],
+    camara: [{ z: 1 }, { z: 1.4, fx: W / 2, fy: H * .4 }],
+    ano20: [{ z: 1 }, { v: 'tajo' }],
+    piramidion: [{ z: 1 }, { z: 1.7, fx: PX, fy: G - HP + 140 }],
+    cairo: [{ z: 1 }, { v: 'cairoCantero' }],
+    base: [{ z: 1 }, { v: 'turista' }],
+    robo: [{ z: 1 }, { z: 1.5, fx: PX - 150, fy: G - 150 }, { z: 1 }],
+    vacio: [{ z: 1 }, { z: 1.6, fx: PX, fy: G - 330 }, { z: 1.25, fx: PX, fy: G - 250 }],
+  };
+  function plano(esc, lt, d) { const L = PLANOS[esc]; if (!L) return { p: { z: 1 }, j: 0, lp: lt };
+    const n = L.length, j = Math.min(n - 1, Math.floor(lt / d * n)), sp = L[j], lp = lt - j * d / n;
+    return { p: typeof sp === 'function' ? sp(lt, d) : sp, j, lp, dp: d / n }; }
+  function camara(p, lp, dp) { const z = (p.z || 1) * (1 + .05 * clamp(lp / (dp || 4))); // cada plano empuja un poco hacia dentro
+    const hw = W / 2 / z, hh = H / 2 / z, fx = clamp(p.fx ?? W / 2, hw, W - hw), fy = clamp(p.fy ?? H / 2, hh, H - hh);
+    c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-fx, -fy); }
+
   window.miniatura = function (cx, MW, MH) {
     const prev = c; c = cx; c.save(); c.scale(MW / 1280, MH / 720); c.save(); c.scale(1280 / W, 720 / H);
     obra(2, 12, { rampa: 1 }); c.fillStyle = 'rgba(255,120,40,.12)'; c.fillRect(0, 0, W, H);
@@ -352,7 +527,12 @@
     for (let j = 0; j < L.length; j++) if (t >= ini(L[j])) i = j;
     const l = L[i], s0 = i === 0 ? 0 : ini(l), s1 = i + 1 < L.length ? ini(L[i + 1]) : TL.total, lt = t - s0, d = s1 - s0;
     c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H);
-    const campos = (ESC[l.escena] || ESC.titulo)(t, lt, d, l);
+    const esc = ESC[l.escena] || ESC.titulo, pl = plano(l.escena, lt, d); TXT = [];
+    let campos;
+    if (pl.p.v) { campos = enCapa(() => esc(t, lt, d, l)); VIN[pl.p.v](t, pl.lp); } // plano de detalle: la escena solo da el Ledger, los sonidos y el texto
+    else { c.save(); camara(pl.p, pl.lp, pl.dp); campos = esc(t, lt, d, l); c.restore(); }
+    c.setTransform(1, 0, 0, 1, 0, 0); const txt = TXT; TXT = null; txt.forEach(([s, y, sc, col, a]) => grande(s, y, sc, col, a));
+    if (pl.j > 0 && pl.lp < .06) { c.fillStyle = `rgba(255,255,255,${.18 * (1 - pl.lp / .06)})`; c.fillRect(0, 0, W, H); } // corte de plano
     if (i > 0 && L[i - 1].escena !== l.escena && lt < .12) { c.fillStyle = `rgba(255,255,255,${.4 * (1 - lt / .12)})`; c.fillRect(0, 0, W, H); if (lt < .04) sfx('whoosh', t, .35); }
     campos.forEach(f => { if (prevCampos[f.k] !== undefined && prevCampos[f.k] !== f.v && !/^(YEAR \d+|~[\d,]+.*|\d+%)$/.test(f.v)) cambios[f.k] = t; prevCampos[f.k] = f.v; });
     const camb = {}; for (const k in cambios) camb[k] = t - cambios[k];
