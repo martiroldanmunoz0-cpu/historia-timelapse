@@ -121,6 +121,10 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-07:** Los próximos Shorts tienen que tener **cosas que den "dopamina"** para que la gente se quede y vuelva (más adictivos).
   Los próximos vídeos que pida son **de prueba**. Primero **darle ideas**, y después hacer los vídeos de prueba con las que elija.
 
+- **2026-12-07:** «Agrega los que creas más convenientes y hacemos el Short de prueba» → Short de prueba **008-eiffel** con: barra de peligro
+  de Bob (sube todo el vídeo), números tragaperras, quiz A/B/C con cuenta atrás (se resuelve más tarde), música sintetizada con subidas
+  y cortes, golpes de zoom, freeze «WAIT», subtítulos que saltan en las palabras clave y bucle.
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
