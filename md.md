@@ -162,6 +162,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] **Mañana 8-12:** L01-great-pyramid **re-producido y enviado al usuario (5:50, 90 MB)** (voz del narrador regenerada con el control nuevo, más planos, barco con capitán y
       tripulación; workflow en la rama `claude/blissful-sagan-t27iy0`) + 005-mona-lisa (producido). **Esperar el sí del usuario antes de programarlos.**
 - [x] Cambios de la rama `claude/blissful-sagan-t27iy0` (control de voz, planos) pasados a `main` (7-12, con el sí del usuario).
+- [ ] **008-eiffel (prueba):** enviado; esperar opinión (voz de las frases 2, 7, 8; música) y su sí antes de programar.
 - [ ] Próximos largos: usar el sistema de PLANOS (2-3 planos por frase, planos de detalle con personajes nuevos) desde el guion.
 - [ ] **9-12:** Shorts 006-troy (15:00, Capas bajo tus pies) y 007-lindisfarne (21:00, POV): guiones y animaciones listos, voces en marcha.
 - [ ] **10-12:** 2 Shorts nuevos (formato que queda: Antes/después con deslizador + uno repetido con otro tema). **11-12:** largo L02 + 1 Short.
@@ -177,6 +178,9 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-07 (6): **Short de PRUEBA 008-eiffel** (47 s) con recompensas: quiz A/B/C con cuenta atrás, números tragaperras, música sintetizada
+  (ritmo + subidas + cortes; nuevos sonidos en `render.js`), freeze WAIT, golpes de zoom, subtítulos que saltan (`capa.js`, opción `pop`).
+  Barra de Bob quitada a petición del usuario. Frases 02/07/08 del narrador siguen marcadas por el control de timbre (posible falsa alarma). Enviado; **esperar su opinión y su sí**.
 - 2026-12-07 (5): vistas reales (diagnóstico): 001=169, 002=2.158, 003=272, 004=7. Reglas de gancho nuevas (`docs/06-retencion.md`, 10-15).
   **005 Mona Lisa rehecho** (v2, `monalisa2.js`): gancho «You'd never queue to see an empty wall…» con la pared vacía en el fotograma 0, sin «Rewind», ~42 s,
   muerte de Bob con causa visible (cristal antibalas). v1 en `guiones/descartados/`. **L01 rehecho**: sin muñequitos de palo en todo el vídeo
