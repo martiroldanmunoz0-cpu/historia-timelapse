@@ -24,21 +24,27 @@
 
   // subtítulos palabra a palabra en caja oscura; color según quién habla
   const COLOR = { narrador: '#c9c4ff' };
-  function subtitulos(c, W, H, line, t, colorQuien) {
+  function subtitulos(c, W, H, line, t, colorQuien, o = {}) { // o.pop: la palabra que se dice salta y las palabras clave (cifras, line.clave) van en amarillo
     if (!line || t < line.inicio - .05 || t > line.fin + .25) return;
     const words = line.texto.split(' '), lt = clamp((t - line.inicio) / Math.max(.1, line.fin - line.inicio), 0, 1);
     const lens = words.map(w => w.length + 2), tot = lens.reduce((a, b) => a + b, 0);
-    let acc = 0, cur = 0; for (let i = 0; i < words.length; i++) { if (lt * tot >= acc) cur = i; acc += lens[i]; }
+    let acc = 0, cur = 0, curIni = 0; for (let i = 0; i < words.length; i++) { if (lt * tot >= acc) { cur = i; curIni = acc / tot; } acc += lens[i]; }
+    const desde = (lt - curIni) * Math.max(.1, line.fin - line.inicio), clave = new Set((line.clave || []).map(x => x.toLowerCase()));
+    const esClave = wd => /\d/.test(wd) || clave.has(wd.toLowerCase().replace(/[^a-z0-9']/g, ''));
     c.save(); c.font = W > H ? '800 54px Inter' : '800 64px Inter'; c.textBaseline = 'middle';
     const chunks = []; let ch = [], w = 0;
     words.forEach((wd, i) => { const ww = c.measureText(wd + ' ').width; if (ch.length && (ch.length >= 4 || w + ww > W * .78)) { chunks.push(ch); ch = []; w = 0; } ch.push(i); w += ww; });
     if (ch.length) chunks.push(ch);
     const shown = chunks.find(x => x.includes(cur)) || chunks[0];
-    const ws = shown.map(i => c.measureText(words[i] + ' ').width), total = ws.reduce((a, b) => a + b, 0) - c.measureText(' ').width;
+    const ws = shown.map(i => c.measureText(words[i] + ' ').width + (o.pop ? 18 : 0)), total = ws.reduce((a, b) => a + b, 0) - c.measureText(' ').width;
     const y = W > H ? H - 120 : H - 420, bx = W / 2 - total / 2 - 34;
     c.fillStyle = 'rgba(15,15,20,.9)'; c.fillRect(bx, y - 52, total + 68, 104);
     let x = W / 2 - total / 2; const col = colorQuien || COLOR.narrador;
-    shown.forEach((i, k) => { c.fillStyle = i === cur ? '#ffffff' : col; c.textAlign = 'left'; c.fillText(words[i], x, y + 2); x += ws[k]; });
+    shown.forEach((i, k) => { c.textAlign = 'left';
+      if (o.pop) { const key = esClave(words[i]), sc = i === cur ? 1 + (key ? .22 : .12) * Math.max(0, 1 - desde * 5) : 1, wd = c.measureText(words[i]).width;
+        c.save(); c.translate(x + wd / 2, y + 2); c.scale(sc, sc); c.fillStyle = key ? (i <= cur ? '#ffd23f' : '#c9a84a') : i === cur ? '#ffffff' : col; c.fillText(words[i], -wd / 2, 0); c.restore(); }
+      else { c.fillStyle = i === cur ? '#ffffff' : col; c.fillText(words[i], x, y + 2); }
+      x += ws[k]; });
     c.restore();
   }
   // nombre de quien habla, encima de los subtítulos (pequeño)

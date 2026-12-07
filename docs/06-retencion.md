@@ -35,3 +35,12 @@ conocen y que se ve en pantalla** («todo el mundo entra en la Gran Pirámide po
 13. **El bucle abierto se paga al final** (la última frase responde al gancho y enlaza con la primera).
 14. **Una idea por frase, ≤12 palabras**, ~110-120 palabras en total (≈40-45 s). Nada de nombres propios que no aporten (fuera "Vincenzo Peruggia" de la voz: va en pantalla).
 15. El hookscore es una ayuda, no la verdad: 003 sacó 76 y fracasó; 002 sacó 56 y funcionó. Manda la regla 10.
+
+## Regla 16 (2026-12-07): recompensas constantes («dopamina») — EN PRUEBA con el Short 008
+- **Barra BOB DANGER** visible todo el vídeo: sube con cada torpeza de Bob y llega al máximo justo antes de su muerte (anticipación).
+- **Quiz A/B/C** con cuenta atrás 3-2-1 al principio; la respuesta llega a mitad/final (bucle abierto) y un recordatorio «A? B? C?» queda en pantalla.
+- **Números tragaperras** (cifras que ruedan, tics, ding y golpe de zoom al pararse).
+- **Música sintetizada** a 120 ppm que **calla** antes de cada revelación (subida + silencio + golpe).
+- **Freeze «WAIT.»** con disco rayado para el giro de la historia.
+- **Subtítulos que saltan**: la palabra que se dice crece y las palabras clave (cifras y `clave` del guion) van en amarillo.
+- Destellos suaves y nunca más de ~2 por segundo (fotosensibilidad). Medir la retención del 008 contra 005-007 antes de hacerlo regla fija.

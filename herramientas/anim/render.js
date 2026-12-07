@@ -26,6 +26,21 @@ const SONIDOS = {
   pajaros: [[E('aevalsrc=0.18*sin(2*PI*(3200+1400*sin(2*PI*9*t))*t)*lt(mod(t,0.7),0.16):d=5')], 'afade=t=in:d=0.5,afade=t=out:st=4:d=1', 5],
   ciudad: [['anoisesrc=d=6:c=brown:a=0.7', 'anoisesrc=d=6:c=pink:a=0.25'], 'lowpass=f=500,afade=t=in:d=0.8,afade=t=out:st=5:d=1', 6],
   gallina: [[E('aevalsrc=0.3*sin(2*PI*(900+300*sin(2*PI*14*t))*t)*exp(-7*mod(t,0.22)):d=0.7')], 'highpass=f=400', .7],
+  // recompensas (Short de prueba 008): tics de tragaperras, ding, boom, subida, disco rayado, trueno, chispazo, pop y música de fondo
+  tic: [['sine=f=1250:d=0.09'], 'afade=t=out:st=0.01:d=0.08,volume=3', .09],
+  tics: [[E('aevalsrc=0.6*sin(2*PI*2600*t)*exp(-150*mod(t,0.06)):d=1')], 'highpass=f=800', 1],
+  ding: [['sine=f=1568:d=0.9', 'sine=f=2349:d=0.9', 'sine=f=3136:d=0.9'], 'volume=1.6,afade=t=out:st=0:d=0.9', .9],
+  boom: [['sine=f=46:d=1', 'anoisesrc=d=1:c=brown:a=1'], 'lowpass=f=260,volume=3,afade=t=out:st=0.05:d=0.9', 1],
+  subida: [[E('aevalsrc=0.28*sin(2*PI*(180*t+260*t*t))*t/1.5:d=1.5'), 'anoisesrc=d=1.5:c=white:a=0.25'], 'highpass=f=150,afade=t=in:d=1.4', 1.5],
+  rayado: [[E('aevalsrc=0.5*sin(2*PI*(500+380*sin(2*PI*7*t))*t)*exp(-4*t):d=0.45'), 'anoisesrc=d=0.45:c=pink:a=0.4'], 'highpass=f=300,volume=1.6', .45],
+  trueno: [['anoisesrc=d=3:c=white:a=1', 'anoisesrc=d=3:c=brown:a=1'], 'lowpass=f=900,volume=3,afade=t=out:st=0.08:d=2.9', 3],
+  chispazo: [[E('aevalsrc=0.4*sgn(sin(2*PI*110*t))*(0.6+0.4*random(0)):d=1.1')], 'lowpass=f=4000,tremolo=f=28:d=0.8,afade=t=out:st=0.6:d=0.5', 1.1],
+  pop: [[E('aevalsrc=0.6*sin(2*PI*(500*t+3500*t*t))*exp(-22*t):d=0.18')], 'volume=1', .18],
+  // música de fondo: 120 ppm, bombo + charles a contratiempo + bajo y arpegio (A–F–C–G). Se pide en trozos (corta antes de cada revelación).
+  ritmo: [[E('aevalsrc=0.9*sin(2*PI*48*t+5*exp(-28*mod(t,0.5)))*exp(-7*mod(t,0.5))+0.18*(random(0)*2-1)*exp(-60*mod(t+0.25,0.5))'
+    + '+0.22*sin(2*PI*if(lt(mod(t,8),2),55,if(lt(mod(t,8),4),43.65,if(lt(mod(t,8),6),65.41,49)))*t)*(1-exp(-40*mod(t,0.25)))*exp(-5*mod(t,0.25))'
+    + '+0.07*sin(2*PI*4*if(lt(mod(t,8),2),55,if(lt(mod(t,8),4),43.65,if(lt(mod(t,8),6),65.41,49)))*if(lt(mod(t,0.5),0.125),1,if(lt(mod(t,0.5),0.25),1.5,if(lt(mod(t,0.5),0.375),2,1.5)))*t)*(1-exp(-200*mod(t,0.125)))*exp(-10*mod(t,0.125)):d=8')],
+    'lowpass=f=6000,afade=t=in:d=0.05,afade=t=out:st=@FIN:d=0.1', 8],
 };
 (async () => {
   const [dir, ep] = process.argv.slice(2), tl = JSON.parse(fs.readFileSync(path.join(dir, 'timeline.json'), 'utf8'));
@@ -49,7 +64,7 @@ const SONIDOS = {
   SONIDOS.viento = [[`anoisesrc=d=${tl.total}:c=brown:a=0.5`], 'lowpass=f=400,highpass=f=60', tl.total];
   ev.forEach((e, k) => { const [fuentes, flt, dd] = SONIDOS[e.s]; const d = e.d || dd, f = path.join(tmp, `${k}.wav`);
     const src = []; fuentes.forEach(x => src.push('-f', 'lavfi', '-t', String(d), '-i', x.replace(/d=[\d.]+/, 'd=' + d)));
-    const g = fuentes.length > 1 ? fuentes.map((_, i) => `[${i}]`).join('') + `amix=inputs=${fuentes.length}:normalize=0,${flt}` : `[0]${flt}`;
+    const fl = flt.replace(/@FIN/g, Math.max(0, d - .1).toFixed(2)), g = fuentes.length > 1 ? fuentes.map((_, i) => `[${i}]`).join('') + `amix=inputs=${fuentes.length}:normalize=0,${fl}` : `[0]${fl}`;
     execFileSync('ffmpeg', ['-v', 'error', '-y', ...src, '-filter_complex', g + `,volume=${e.v}[o]`, '-map', '[o]', '-ar', '48000', '-ac', '2', f]);
     ins.push('-i', f); const ms = Math.max(0, Math.round(e.t * 1000)); fc.push(`[${k + 1}]adelay=${ms}|${ms}[s${k}]`); });
   fc.push(ev.map((_, k) => `[s${k}]`).join('') + `amix=inputs=${ev.length}:normalize=0,volume=0.6[fx]`, `[0][fx]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11[a]`);

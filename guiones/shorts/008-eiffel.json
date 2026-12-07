@@ -1,0 +1,174 @@
+{
+ "titulo": "The Eiffel Tower Was Supposed to Die in 1909. Here's What Saved It.",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "PRUEBA de recompensas (dopamina): quiz A/B/C, barra de peligro de Bob, números tragaperras, música con subidas, WAIT",
+ "prueba": true,
+ "gancho": {
+  "texto": "The Eiffel Tower was supposed to die in 1909. You know it didn't. But why?",
+  "hookscore": 61,
+  "por_que": "Algo que todo el mundo conoce + dato raro (iba a morir en 1909); se VE en el fotograma 0 (la torre con el sello DEMOLISH 1909 y la bola de derribo). El quiz de la línea 2 abre un bucle que se paga en la línea 7 (WAIT)."
+ },
+ "bucle": "El fotograma 0 es la torre con el sello DEMOLISH 1909; la última frase ('Built to die in 1909…') enlaza con 'The Eiffel Tower was supposed to die in 1909'.",
+ "bob": "Bob está en todo el vídeo y la barra BOB DANGER sube: coge remaches al rojo (obra), se asoma arriba (alto), se pone bajo la bola de derribo (permiso), sube a arreglar la antena en plena tormenta y le cae un rayo (causa visible). Fantasma ~1 s, pausa 0,5 s.",
+ "recompensas": [
+  "quiz A/B/C con cuenta atrás 3-2-1 (respuesta en la línea 7)",
+  "barra BOB DANGER",
+  "números que ruedan (18,038 / 2,500,000 / 984 FT / 1889→1909) con tics y ding",
+  "música sintetizada: ritmo + subida antes de cada revelación + corte en seco",
+  "golpes de zoom con boom",
+  "freeze WAIT con disco rayado y círculo",
+  "subtítulos: la palabra clave salta en amarillo",
+  "la torre se construye por completo (satisfacción)",
+  "bucle"
+ ],
+ "ledger": {
+  "obra": "enero 1887 – marzo 1889 (~2 años y 2 meses) para la Exposición Universal de 1889",
+  "piezas": "~18.038 piezas de hierro y ~2,5 millones de remaches (web oficial de la Torre Eiffel)",
+  "remaches": "se calentaban en forjas y se lanzaban al rojo a los que los colocaban (web oficial)",
+  "protesta": "febrero 1887, 'Protesta contra la torre del señor Eiffel' en Le Temps: Maupassant, Gounod, Garnier… 'inútil y monstruosa'",
+  "altura": "~300 m (~984 ft; 312 m con el mástil en 1889), la estructura más alta del mundo hasta 1930 (Chrysler)",
+  "permiso": "concesión de ~20 años: en 1909 pasaba a la ciudad de París, que podía desmontarla",
+  "radio": "Eiffel ofreció la torre para experimentos; desde ~1903-1904 el capitán Ferrié (ejército) tendió antenas de radiotelegrafía desde la cima",
+  "salvada": "la utilidad militar de la radio la salvó; la concesión se renovó en ~1910 (~70 años)"
+ },
+ "fuentes": [
+  "https://www.toureiffel.paris/en/the-monument/history",
+  "https://www.toureiffel.paris/en/the-monument/key-figures",
+  "https://www.britannica.com/topic/Eiffel-Tower-Paris-France",
+  "https://en.wikipedia.org/wiki/Eiffel_Tower"
+ ],
+ "cola": 0.6,
+ "animacion": "eiffel",
+ "nota": "Short 008 · PRUEBA de elementos de recompensa (ver docs/06-retencion.md, regla 16)",
+ "descripcion": "The Eiffel Tower only had a 20-year permit. In 1909 Paris could tear it down. One thing saved it, and it wasn't the tourists. Did you guess right?",
+ "tags": [
+  "eiffel tower",
+  "paris",
+  "1889",
+  "gustave eiffel",
+  "history",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #eiffeltower",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/008/voz/01.wav",
+   "texto": "The Eiffel Tower was supposed to die in 1909. You know it didn't. But why?",
+   "clave": [
+    "die",
+    "why"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/008/voz/02.wav",
+   "texto": "Guess what saved it. A, B, or C?",
+   "clave": [
+    "guess",
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "obra",
+   "audio": "salida/008/voz/03.wav",
+   "texto": "It took 18,000 iron parts and 2.5 million rivets.",
+   "pausa_antes": 2.4
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "odio",
+   "audio": "salida/008/voz/04.wav",
+   "texto": "And Paris hated it. Top artists called it useless and monstrous.",
+   "clave": [
+    "hated",
+    "useless",
+    "monstrous"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "alto",
+   "audio": "salida/008/voz/05.wav",
+   "texto": "Still, it was the tallest structure on Earth. Almost 1,000 feet.",
+   "clave": [
+    "tallest"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "permiso",
+   "audio": "salida/008/voz/06.wav",
+   "texto": "But it only had a 20-year permit. Then, demolition.",
+   "clave": [
+    "demolition"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "wait",
+   "audio": "salida/008/voz/07.wav",
+   "texto": "Wait. Eiffel had let the army hang a radio antenna on top.",
+   "clave": [
+    "wait",
+    "radio",
+    "antenna"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "radio",
+   "audio": "salida/008/voz/08.wav",
+   "texto": "It became France's key radio station. So the tower stayed.",
+   "clave": [
+    "stayed"
+   ]
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/008/voz/09.wav",
+   "texto": "Bob climbed up to fix the antenna. In a thunderstorm.",
+   "clave": [
+    "thunderstorm"
+   ]
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/008/voz/10.wav",
+   "texto": "Bob, buddy. No.",
+   "clave": [
+    "no"
+   ]
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/008/voz/11.wav",
+   "texto": "Built to die in 1909, saved by a single wire.",
+   "pausa_antes": 0.5,
+   "clave": [
+    "wire"
+   ]
+  }
+ ]
+}
