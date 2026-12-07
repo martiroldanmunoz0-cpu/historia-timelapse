@@ -1,0 +1,446 @@
+{
+ "titulo": "How the Great Pyramid Was Built, Year by Year (No Slaves)",
+ "tipo": "largo",
+ "idioma": "en",
+ "formato": "Same Spot año a año (16:9)",
+ "lienzo": [
+  1920,
+  1080
+ ],
+ "gancho": {
+  "texto": "You'd lose this bet: slaves built the Great Pyramid. They didn't. 20,000 workers, 2.3 million blocks, 20 years. Here's how.",
+  "hookscore": 62
+ },
+ "miniatura": {
+  "texto": "NO SLAVES?",
+  "idea": "Bob aterrado bajo un bloque que cuelga; la pirámide a medias detrás con su rampa; flecha roja al bloque"
+ },
+ "bob": "Bob se pone debajo de un bloque que están subiendo (la regla número uno de la obra). Fantasma con aureola. 'Bob, you absolute idiot.' (~75 %)",
+ "ledger": {
+  "altura": "~146,6 m ≈ ~481 ft original (hoy ~138,5 m)",
+  "bloques": "~2,3 millones (estimación estándar), ~2,5 t de media",
+  "años": "~20 (Heródoto; egiptología actual), ~2560 a. C. (Keops)",
+  "obreros": "~20.000 a la vez en turnos (Lehner, Hawass: 20-30 mil)",
+  "nivel de la base": "~2 cm en ~13 acres (~5,3 ha)",
+  "orientación": "~3-4 minutos de arco del norte (~1/15 de grado)",
+  "arena mojada": "Fall et al., Physical Review Letters 2014 (Univ. Ámsterdam): ~la mitad de fuerza",
+  "Djehutihotep": "tumba de Deir el-Bersha, ~1900 a. C.",
+  "granito": "Asuán, ~800 km ≈ ~500 mi; vigas de ~25-80 t",
+  "Diario de Merer": "papiros de Wadi al-Jarf, hallados en 2013 (Pierre Tallet), años finales de Keops, ~40 hombres, caliza de Tura",
+  "70 %": "volumen bajo 1/3 de la altura = 1-(2/3)^3 ≈ 70 %",
+  "rampa interna": "Jean-Pierre Houdin, 2007",
+  "Hatnub": "rampa con escaleras y agujeros de postes, 2018 (IFAO/Liverpool), época de Keops",
+  "pueblo": "Heit el-Ghurab (Lehner, AERA) y cementerio de obreros (Hawass, 1990)",
+  "huesos": "fracturas soldadas y amputaciones curadas (Hawass)",
+  "Gran Galería": "~8,6 m ≈ ~28 ft de alto",
+  "cámaras de descarga": "5, grafitis de cuadrillas (Vyse, 1837)",
+  "más alto": "~3.800 años, hasta la aguja de la catedral de Lincoln (~1311)",
+  "terremoto": "1303",
+  "Al-Ma'mun": "~820 d. C.",
+  "Gran Vacío": "ScanPyramids 2017 (Nature); corredor de la cara norte confirmado con endoscopio en 2023 (Nature Communications)"
+ },
+ "fuentes": [
+  "https://www.britannica.com/topic/Great-Pyramid-of-Giza",
+  "https://www.aeraweb.org/projects/lost-city/",
+  "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.175502",
+  "https://www.smithsonianmag.com/history/the-oldest-papyrus-ever-found-reveals-how-the-great-pyramid-was-built-180962813/",
+  "https://www.nature.com/articles/nature24647",
+  "https://www.nature.com/articles/s41467-023-36351-0",
+  "https://www.livescience.com/62133-ancient-egypt-ramp-pyramids.html",
+  "https://www.pbs.org/wgbh/nova/pyramid/explore/builders.html",
+  "https://www.gutenberg.org/ebooks/2707"
+ ],
+ "cola": 2.0,
+ "animacion": "piramide_largo",
+ "nota": "Largo L01 · Same Spot: la meseta de Guiza desde el mismo punto, año a año (16:9)",
+ "descripcion": "How was the Great Pyramid actually built? We build it year by year from the same spot: the quarry, the wet sand, the granite boats, the Diary of Merer, the workers' town and tombs, the ramp debate, and the hidden void found in 2017. Which ramp theory do you believe?",
+ "tags": [
+  "great pyramid",
+  "how the pyramids were built",
+  "ancient egypt",
+  "khufu",
+  "pyramid of giza",
+  "diary of merer",
+  "history documentary",
+  "the ledger of ages"
+ ],
+ "hashtags": "#history #egypt #pyramid",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/L01/voz/01.wav",
+   "texto": "You'd lose this bet: slaves built the Great Pyramid. They didn't. 20,000 workers, 2.3 million blocks, 20 years. Here's how."
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/L01/voz/02.wav",
+   "texto": "Let's build it, year by year, from this exact spot, using only what archaeologists have actually found."
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "titulo",
+   "audio": "salida/L01/voz/03.wav",
+   "texto": "Around 2560 BC. Pharaoh Khufu has just taken the throne. This is the Giza plateau: bare rock, sand, and the Nile in the distance."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "nivelar",
+   "audio": "salida/L01/voz/04.wav",
+   "texto": "Year 1. Before a single block goes up, they flatten the ground. The finished base is level to within about 2 centimeters, less than an inch, across 13 acres."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "orientar",
+   "audio": "salida/L01/voz/05.wav",
+   "texto": "And it faces true north almost perfectly. Off by about one fifteenth of a degree. With no compass."
+  },
+  {
+   "id": "06",
+   "quien": "ARCHITECT",
+   "escena": "arquitecto",
+   "audio": "salida/L01/voz/06.wav",
+   "texto": "Not one finger out of line. Do it again.",
+   "voz": "P02"
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "cantera",
+   "audio": "salida/L01/voz/07.wav",
+   "texto": "Most of the stone comes from right here. Just south of the pyramid, they cut a quarry, with copper chisels, stone hammers and wooden wedges."
+  },
+  {
+   "id": "08",
+   "quien": "QUARRYMAN",
+   "escena": "cantero",
+   "audio": "salida/L01/voz/08.wav",
+   "texto": "Copper chisel. Blunt again!",
+   "voz": "P03"
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "cantera2",
+   "audio": "salida/L01/voz/09.wav",
+   "texto": "Copper is soft. Chisels went blunt fast, so smiths worked nonstop just to keep them sharp."
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "bloques",
+   "audio": "salida/L01/voz/10.wav",
+   "texto": "The average block weighs about two and a half tons. About as much as a car. And they need around 2.3 million of them."
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "cuentas",
+   "audio": "salida/L01/voz/11.wav",
+   "texto": "Do the math. 20 years, 10 hours a day, every day: that's one block set in place about every 2 minutes. For 20 years."
+  },
+  {
+   "id": "12",
+   "quien": "narrador",
+   "escena": "trineo",
+   "audio": "salida/L01/voz/12.wav",
+   "texto": "No wheels. Blocks rode on wooden sledges, dragged by teams of men. And someone walked in front, pouring water on the sand."
+  },
+  {
+   "id": "13",
+   "quien": "narrador",
+   "escena": "agua",
+   "audio": "salida/L01/voz/13.wav",
+   "texto": "That's not a ritual. In 2014, physicists tested it: sand with just the right amount of water cuts the pulling force roughly in half."
+  },
+  {
+   "id": "14",
+   "quien": "narrador",
+   "escena": "pintura",
+   "audio": "salida/L01/voz/14.wav",
+   "texto": "The Egyptians even painted it. In a tomb from around 1900 BC: a giant statue on a sledge, and a man pouring water at the front."
+  },
+  {
+   "id": "15",
+   "quien": "narrador",
+   "escena": "ano5",
+   "audio": "salida/L01/voz/15.wav",
+   "texto": "Year 5. The first layers are down. The pyramid is still a low, wide platform."
+  },
+  {
+   "id": "16",
+   "quien": "narrador",
+   "escena": "granito",
+   "audio": "salida/L01/voz/16.wav",
+   "texto": "But some stone can't come from here. The King's Chamber needs granite, and the nearest granite is at Aswan, about 500 miles up the Nile."
+  },
+  {
+   "id": "17",
+   "quien": "narrador",
+   "escena": "barcos",
+   "audio": "salida/L01/voz/17.wav",
+   "texto": "So they floated it. Granite beams weighing up to roughly 80 tons came down the river on boats."
+  },
+  {
+   "id": "18",
+   "quien": "narrador",
+   "escena": "canal",
+   "audio": "salida/L01/voz/18.wav",
+   "texto": "During the yearly flood, canals and a harbor brought the water almost to the foot of the plateau."
+  },
+  {
+   "id": "19",
+   "quien": "narrador",
+   "escena": "merer_intro",
+   "audio": "salida/L01/voz/19.wav",
+   "texto": "How do we know? Because in 2013, archaeologists found the oldest inscribed papyri ever discovered. A logbook."
+  },
+  {
+   "id": "20",
+   "quien": "narrador",
+   "escena": "merer",
+   "audio": "salida/L01/voz/20.wav",
+   "texto": "Its author was an inspector called Merer. His team of about 40 men shipped white limestone from the Tura quarries, across the Nile, to Giza."
+  },
+  {
+   "id": "21",
+   "quien": "MERER",
+   "escena": "merer_voz",
+   "audio": "salida/L01/voz/21.wav",
+   "texto": "Spent the day at Tura. Loaded the stone. Sailed for Giza.",
+   "voz": "P05"
+  },
+  {
+   "id": "22",
+   "quien": "narrador",
+   "escena": "merer2",
+   "audio": "salida/L01/voz/22.wav",
+   "texto": "Those entries come from the last years of Khufu's reign. The fine white stone was for the outer casing."
+  },
+  {
+   "id": "23",
+   "quien": "narrador",
+   "escena": "ano10",
+   "audio": "salida/L01/voz/23.wav",
+   "texto": "Year 10. Only a third of the way up, and yet about 70 percent of all the stone is already in place. That's the magic of a pyramid's shape."
+  },
+  {
+   "id": "24",
+   "quien": "narrador",
+   "escena": "rampa",
+   "audio": "salida/L01/voz/24.wav",
+   "texto": "Now the big question: how did the blocks get up there? Nobody knows for sure. There are three main ideas."
+  },
+  {
+   "id": "25",
+   "quien": "narrador",
+   "escena": "rampa1",
+   "audio": "salida/L01/voz/25.wav",
+   "texto": "One: a long, straight ramp. Simple, but to reach the top it would have to be enormous, almost a second pyramid."
+  },
+  {
+   "id": "26",
+   "quien": "narrador",
+   "escena": "rampa2",
+   "audio": "salida/L01/voz/26.wav",
+   "texto": "Two: a ramp spiraling around the outside. Less material, but it would cover the corners the builders needed to measure from."
+  },
+  {
+   "id": "27",
+   "quien": "narrador",
+   "escena": "rampa3",
+   "audio": "salida/L01/voz/27.wav",
+   "texto": "Three: a ramp hidden inside the pyramid itself. A clever theory from 2007, still unproven."
+  },
+  {
+   "id": "28",
+   "quien": "narrador",
+   "escena": "hatnub",
+   "audio": "salida/L01/voz/28.wav",
+   "texto": "And in 2018, at an ancient quarry, archaeologists found a steep ramp with stairs on both sides and post holes for hauling ropes. It dates to Khufu's time."
+  },
+  {
+   "id": "29",
+   "quien": "narrador",
+   "escena": "comentario",
+   "audio": "salida/L01/voz/29.wav",
+   "texto": "Which one do you think it was? Tell me in the comments, because the experts are still arguing."
+  },
+  {
+   "id": "30",
+   "quien": "narrador",
+   "escena": "pueblo",
+   "audio": "salida/L01/voz/30.wav",
+   "texto": "Now, the workers. For centuries, people said slaves. Then archaeologists found the town where the builders actually lived."
+  },
+  {
+   "id": "31",
+   "quien": "narrador",
+   "escena": "pan",
+   "audio": "salida/L01/voz/31.wav",
+   "texto": "Bakeries. Big ones. Rows of bread moulds, and enough cattle, sheep and goat bones to feed thousands of people meat."
+  },
+  {
+   "id": "32",
+   "quien": "BAKER",
+   "escena": "panadera",
+   "audio": "salida/L01/voz/32.wav",
+   "texto": "Bread for the Friends of Khufu! Next!",
+   "voz": "P07"
+  },
+  {
+   "id": "33",
+   "quien": "narrador",
+   "escena": "tumbas",
+   "audio": "salida/L01/voz/33.wav",
+   "texto": "And next to the pyramid, their own tombs, with bread and beer for the afterlife, close to their king. You don't bury slaves like that."
+  },
+  {
+   "id": "34",
+   "quien": "narrador",
+   "escena": "medico",
+   "audio": "salida/L01/voz/34.wav",
+   "texto": "Their skeletons show broken bones that healed, and even amputations that healed. Someone gave these people medical care."
+  },
+  {
+   "id": "35",
+   "quien": "narrador",
+   "escena": "equipos",
+   "audio": "salida/L01/voz/35.wav",
+   "texto": "They worked in rotating crews, maybe 20,000 people at a time. And the crews had names. We know, because they wrote them inside the pyramid."
+  },
+  {
+   "id": "36",
+   "quien": "narrador",
+   "escena": "ano15",
+   "audio": "salida/L01/voz/36.wav",
+   "texto": "Year 15. The pyramid passes halfway. Inside, the hardest part: the chambers."
+  },
+  {
+   "id": "37",
+   "quien": "narrador",
+   "escena": "galeria",
+   "audio": "salida/L01/voz/37.wav",
+   "texto": "The Grand Gallery: a corridor about 28 feet high, its roof stepped inward like an upside-down staircase."
+  },
+  {
+   "id": "38",
+   "quien": "narrador",
+   "escena": "camara",
+   "audio": "salida/L01/voz/38.wav",
+   "texto": "Then the King's Chamber, made of granite. Above it, five stacked gaps, to take the weight off the ceiling."
+  },
+  {
+   "id": "39",
+   "quien": "narrador",
+   "escena": "grafiti",
+   "audio": "salida/L01/voz/39.wav",
+   "texto": "Inside those gaps, painted in red, the builders left their crew names. One of them: the Friends of Khufu."
+  },
+  {
+   "id": "40",
+   "quien": "narrador",
+   "escena": "bob_intro",
+   "audio": "salida/L01/voz/40.wav",
+   "texto": "Of course, not every builder was a genius."
+  },
+  {
+   "id": "41",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/L01/voz/41.wav",
+   "texto": "Rule number one on site: never stand under a block that's being lifted. So Bob stood under a block that was being lifted."
+  },
+  {
+   "id": "42",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/L01/voz/42.wav",
+   "texto": "Bob, you absolute idiot."
+  },
+  {
+   "id": "43",
+   "quien": "narrador",
+   "escena": "ano20",
+   "audio": "salida/L01/voz/43.wav",
+   "texto": "Year 20. The last courses go on, almost 481 feet above the ground.",
+   "pausa_antes": 1.2
+  },
+  {
+   "id": "44",
+   "quien": "narrador",
+   "escena": "piramidion",
+   "audio": "salida/L01/voz/44.wav",
+   "texto": "And then the casing: polished white limestone, smooth as glass. In the desert sun, it must have been dazzling."
+  },
+  {
+   "id": "45",
+   "quien": "narrador",
+   "escena": "brillo",
+   "audio": "salida/L01/voz/45.wav",
+   "texto": "For about 3,800 years, nothing humans built was taller. Not until a cathedral spire in England, in the 1300s."
+  },
+  {
+   "id": "46",
+   "quien": "narrador",
+   "escena": "hoy_intro",
+   "audio": "salida/L01/voz/46.wav",
+   "texto": "So why does it look like a giant staircase today?"
+  },
+  {
+   "id": "47",
+   "quien": "narrador",
+   "escena": "terremoto",
+   "audio": "salida/L01/voz/47.wav",
+   "texto": "In 1303, a massive earthquake shook Egypt, and loosened the casing stones."
+  },
+  {
+   "id": "48",
+   "quien": "narrador",
+   "escena": "cairo",
+   "audio": "salida/L01/voz/48.wav",
+   "texto": "Builders in medieval Cairo carted them away for their own buildings. The pyramid became a quarry."
+  },
+  {
+   "id": "49",
+   "quien": "narrador",
+   "escena": "base",
+   "audio": "salida/L01/voz/49.wav",
+   "texto": "Only a few casing stones survive, at the base. That smooth white skin is what the whole pyramid once wore."
+  },
+  {
+   "id": "50",
+   "quien": "narrador",
+   "escena": "robo",
+   "audio": "salida/L01/voz/50.wav",
+   "texto": "And the inside is empty. Robbers got in long ago. In AD 820, a caliph's men dug straight in, and tourists still walk through their tunnel today."
+  },
+  {
+   "id": "51",
+   "quien": "narrador",
+   "escena": "vacio",
+   "audio": "salida/L01/voz/51.wav",
+   "texto": "But in 2017, scientists using particles from space detected a huge hidden space above the Grand Gallery. In 2023, a camera confirmed a sealed corridor behind the entrance."
+  },
+  {
+   "id": "52",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/L01/voz/52.wav",
+   "texto": "4,500 years later, the Great Pyramid still has rooms that nobody has ever entered."
+  },
+  {
+   "id": "53",
+   "quien": "narrador",
+   "escena": "cierre",
+   "audio": "salida/L01/voz/53.wav",
+   "texto": "We built it year by year. Bob didn't make it. Subscribe to see what Bob doesn't survive next."
+  }
+ ]
+}
