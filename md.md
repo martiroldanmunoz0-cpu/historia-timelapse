@@ -125,7 +125,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 
 ## Pendiente
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
-- [ ] **Hoy 7-12:** 004-titanic (21:00): producción en marcha; programar cuando acabe.
+- [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
 - [ ] **Mañana 8-12:** largo L01-great-pyramid (19:00, voz del narrador en marcha) + Short 005-mona-lisa (15:00, producción en marcha).
 - [ ] **9-12:** Shorts 006-troy (15:00, Capas bajo tus pies) y 007-lindisfarne (21:00, POV): guiones y animaciones listos, voces en marcha.
 - [ ] **10-12:** 2 Shorts nuevos (formato que queda: Antes/después con deslizador + uno repetido con otro tema). **11-12:** largo L02 + 1 Short.
