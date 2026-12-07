@@ -1,6 +1,6 @@
 {
  "titulo": "The Eiffel Tower Was Supposed to Die in 1909. Here's What Saved It.",
- "total": 47.638,
+ "total": 47.522,
  "lienzo": [
   1080,
   1920
@@ -24,15 +24,13 @@
    "quien": "narrador",
    "escena": "quiz",
    "audio": "salida/008/voz/02.wav",
-   "texto": "Guess what saved it. A, B, or C?",
+   "texto": "Guess what saved it. You've got three seconds.",
    "clave": [
     "guess",
-    "a",
-    "b",
-    "c"
+    "three"
    ],
    "inicio": 5.444,
-   "fin": 8.985
+   "fin": 8.097
   },
   {
    "id": "03",
@@ -41,8 +39,8 @@
    "audio": "salida/008/voz/03.wav",
    "texto": "It took 18,000 iron parts and 2.5 million rivets.",
    "pausa_antes": 2.4,
-   "inicio": 11.665,
-   "fin": 16.36
+   "inicio": 10.777,
+   "fin": 15.472
   },
   {
    "id": "04",
@@ -55,8 +53,8 @@
     "useless",
     "monstrous"
    ],
-   "inicio": 16.64,
-   "fin": 21.045
+   "inicio": 15.752,
+   "fin": 20.157
   },
   {
    "id": "05",
@@ -67,8 +65,8 @@
    "clave": [
     "tallest"
    ],
-   "inicio": 21.325,
-   "fin": 25.887
+   "inicio": 20.437,
+   "fin": 24.999
   },
   {
    "id": "06",
@@ -79,8 +77,8 @@
    "clave": [
     "demolition"
    ],
-   "inicio": 26.167,
-   "fin": 30.072
+   "inicio": 25.279,
+   "fin": 28.083
   },
   {
    "id": "07",
@@ -93,8 +91,8 @@
     "radio",
     "antenna"
    ],
-   "inicio": 30.352,
-   "fin": 33.459
+   "inicio": 28.363,
+   "fin": 32.491
   },
   {
    "id": "08",
@@ -105,8 +103,8 @@
    "clave": [
     "stayed"
    ],
-   "inicio": 33.739,
-   "fin": 37.358
+   "inicio": 32.771,
+   "fin": 37.243
   },
   {
    "id": "09",
@@ -117,8 +115,8 @@
    "clave": [
     "thunderstorm"
    ],
-   "inicio": 37.638,
-   "fin": 40.935
+   "inicio": 37.523,
+   "fin": 40.82
   },
   {
    "id": "10",
@@ -129,8 +127,8 @@
    "clave": [
     "no"
    ],
-   "inicio": 41.215,
-   "fin": 42.759
+   "inicio": 41.1,
+   "fin": 42.644
   },
   {
    "id": "11",
@@ -142,8 +140,8 @@
    "clave": [
     "wire"
    ],
-   "inicio": 43.539,
-   "fin": 46.758
+   "inicio": 43.424,
+   "fin": 46.642
   }
  ]
 }
