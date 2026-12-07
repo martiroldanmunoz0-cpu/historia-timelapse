@@ -95,6 +95,10 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   **mañana 8-12 sí**, luego 11, 14, 17, 20, 23… Días **sin largo: 2 Shorts**. Días **con largo: 1 Short + 1 largo**. Ver `docs/07-calendario.md`.
 - 2026-12-07: **Todo vídeo lleva miniatura**, hecha **analizando las mejores miniaturas** del nicho e imitando sus características (no copiándolas). Ver `docs/08-miniaturas.md`.
 
+- **2026-12-07:** **Nunca publicar ni programar un vídeo sin que el usuario lo apruebe** (la subida automática del 002 fue una excepción
+  solo para esa vez). Producir sí; publicar/programar, solo tras su «sí». (003 y 004 quedaron programados por error; el usuario lo da por bueno.)
+- **2026-12-07:** **Nada de tarea programada diaria** por ahora (costaría más gasto de API de Claude).
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
@@ -126,7 +130,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
-- [ ] **Mañana 8-12:** largo L01-great-pyramid (19:00, voz del narrador en marcha) + Short 005-mona-lisa (15:00, producción en marcha).
+- [ ] **Mañana 8-12:** L01-great-pyramid (producción en marcha) + 005-mona-lisa (producido). **Esperar el sí del usuario antes de programarlos.**
 - [ ] **9-12:** Shorts 006-troy (15:00, Capas bajo tus pies) y 007-lindisfarne (21:00, POV): guiones y animaciones listos, voces en marcha.
 - [ ] **10-12:** 2 Shorts nuevos (formato que queda: Antes/después con deslizador + uno repetido con otro tema). **11-12:** largo L02 + 1 Short.
 - [ ] Mantener el calendario de `docs/07-calendario.md` (cada día un tema y un formato nuevos; Bob muere en todos).
