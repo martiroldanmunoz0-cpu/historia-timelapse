@@ -89,6 +89,11 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   Reglas nuevas para TODOS los Shorts (`docs/06-retencion.md`): apertura en frío con el clímax en movimiento en el fotograma 0, texto grande desde el
   fotograma 0, golpe de sonido en t=0, gancho hablado desde t=0 y ≥60 en hookscore, ~40-45 s, cambio visual cada ≤2 s, y el bucle vuelve al clímax.
   v2: 003 (Gran Incendio) y 004 (Pirámide). Los originales no se borran sin que el usuario lo diga.
+- 2026-12-07: **NO rehacer los vídeos ya hechos** (las v2 de 001/002 quedan descartadas en `guiones/descartados/`): en su lugar, **2 Shorts nuevos y distintos**
+  (con las reglas de retención de `docs/06-retencion.md`).
+- 2026-12-07: **Calendario fijo:** un **vídeo largo cada 3 días** (2 días sin largo, el 3.º con largo → 2 o 3 largos por semana). Hoy lunes 7-12 sin largo;
+  **mañana 8-12 sí**, luego 11, 14, 17, 20, 23… Días **sin largo: 2 Shorts**. Días **con largo: 1 Short + 1 largo**. Ver `docs/07-calendario.md`.
+- 2026-12-07: **Todo vídeo lleva miniatura**, hecha **analizando las mejores miniaturas** del nicho e imitando sus características (no copiándolas). Ver `docs/08-miniaturas.md`.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -119,7 +124,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Siguiente:** producir 003-great-fire-v2 y 004-great-pyramid-v2 (versiones con cold open, ~45 s, `docs/06-retencion.md`) y decidir con el usuario si sustituyen a 001/002 en YouTube.
+- [ ] **Siguiente:** 2 Shorts nuevos para hoy 7-12 (003, 004), miniaturas, y el primer largo para mañana 8-12 (+1 Short).
 - [x] 001 y 002 publicados (0j97Lm9ylu4, 8FbrblKTpWQ); 0–2 vistas → rehechos con las reglas de retención.
 - [ ] Short 003 y siguientes, cada uno con un formato distinto de `docs/05-formatos.md` (quedan: corte transversal, capas bajo tus pies, POV,
       sigue al objeto, un día en…, antes/después) y siempre con la muerte de Bob. Ideas: Pompeya (un día en…), Titanic (corte transversal), Roma bajo tierra (capas).
