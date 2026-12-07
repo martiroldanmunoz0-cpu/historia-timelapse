@@ -1,0 +1,115 @@
+{
+ "titulo": "He Dug Through 9 Cities to Find Troy. He Destroyed It Instead.",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Capas bajo tus pies",
+ "gancho": {
+  "texto": "You'd dig straight through Troy and never see it. One man did, and found gold 1,000 years too old. How?",
+  "hookscore": 68
+ },
+ "bucle": "empieza con el corte de la colina de Hisarlik: 9 capas y la zanja de Schliemann atravesándolas; el final ('…the dirt he threw away') vuelve al mismo corte y enlaza con 'You'd dig straight through Troy…'",
+ "bob": "Bob, peón de la excavación, cava bajo la pared de la zanja para llegar antes; la pared se le cae encima (aplastado). Fantasma con aureola y pala. 'Bob, you absolute idiot.'",
+ "ledger": {
+  "lugar": "colina de Hisarlik, Turquía",
+  "capas": "~9 ciudades (Troya I–IX), de ~3000 a.C. a ~500 d.C.",
+  "excavación": "Heinrich Schliemann, desde 1871; zanja norte-sur",
+  "tesoro": "'Tesoro de Príamo', 1873, en Troya II (~2500–2200 a.C.)",
+  "guerra de Troya": "~1200 a.C. (Troya VI/VIIa)",
+  "diferencia": "~1.000 años",
+  "destino": "Berlín → desaparece en 1945 → Museo Pushkin de Moscú (se reconoce en 1993)"
+ },
+ "fuentes": [
+  "https://whc.unesco.org/en/list/849",
+  "https://www.britannica.com/place/Troy-ancient-city-Turkey",
+  "https://www.britannica.com/biography/Heinrich-Schliemann",
+  "https://www.smithsonianmag.com/history/the-true-history-of-troy-180964209/"
+ ],
+ "cola": 0.6,
+ "animacion": "troya",
+ "nota": "Short 006 · formato Capas bajo tus pies: la cámara baja por un corte de la colina, cada capa es una ciudad",
+ "descripcion": "Troy wasn't one city. It was 9, stacked on top of each other for about 4,000 years. In the 1870s Heinrich Schliemann dug a giant trench through all of them, found gold, and called it King Priam's. It was 1,000 years too old. Would you have stopped digging?",
+ "tags": [
+  "troy",
+  "schliemann",
+  "archaeology",
+  "trojan war",
+  "priam's treasure",
+  "history",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #troy",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/006/voz/01.wav",
+   "texto": "You'd dig straight through Troy and never see it. One man did, and found gold 1,000 years too old. How?"
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "rebobina",
+   "audio": "salida/006/voz/02.wav",
+   "texto": "Rewind. Turkey, 1871."
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "schliemann",
+   "audio": "salida/006/voz/03.wav",
+   "texto": "A rich businessman, Heinrich Schliemann, believed Homer's Troy was real. So he dug straight down."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "capas",
+   "audio": "salida/006/voz/04.wav",
+   "texto": "Every layer is a city that burned or fell and got built over. 9 cities, about 4,000 years."
+  },
+  {
+   "id": "05",
+   "quien": "SCHLIEMANN",
+   "escena": "oro",
+   "audio": "salida/006/voz/05.wav",
+   "texto": "Gold! The treasure of King Priam!",
+   "voz": "P04"
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "error",
+   "audio": "salida/006/voz/06.wav",
+   "texto": "Wrong king. That gold was about 1,000 years too old for the Trojan War."
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "troya",
+   "audio": "salida/006/voz/07.wav",
+   "texto": "The layers that fit Homer's Troy were higher up. His trench cut right through them."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/006/voz/08.wav",
+   "texto": "Bob dug under the trench wall to get there faster. Bob, you absolute idiot."
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "moscu",
+   "audio": "salida/006/voz/09.wav",
+   "texto": "The gold went to Berlin, vanished in 1945, and turned up in Moscow in 1993.",
+   "pausa_antes": 1.2
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/006/voz/10.wav",
+   "texto": "And Troy? Partly in the dirt he threw away."
+  }
+ ]
+}
