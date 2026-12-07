@@ -85,6 +85,10 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-06: Short 002 = Gran Pirámide (recorrido por dentro). Bob muere en cada Short (001: cortafuegos de pólvora; 002: tapones de granito).
 - 2026-12-06: Cuando muere Bob, el narrador lo **nombra y lo insulta** (gracioso, apto para YouTube): remate fijo del canal **"Bob, you absolute idiot."** (p. ej. "Almost everybody. Except Bob. Bob, you absolute idiot."). Rehacer 001 y 002 con esto.
 - 2026-12-06: **Solo esta vez:** cuando acabe el 002, programarlo en YouTube para las **21:00 hora española** (2026-12-06T21:00+01:00). No es una regla fija.
+- 2026-12-07: 001 y 002 salieron públicos a su hora pero con 0-2 vistas. El usuario: **arreglar la retención, sobre todo los primeros segundos, que sean muy buenos.**
+  Reglas nuevas para TODOS los Shorts (`docs/06-retencion.md`): apertura en frío con el clímax en movimiento en el fotograma 0, texto grande desde el
+  fotograma 0, golpe de sonido en t=0, gancho hablado desde t=0 y ≥60 en hookscore, ~40-45 s, cambio visual cada ≤2 s, y el bucle vuelve al clímax.
+  v2: 003 (Gran Incendio) y 004 (Pirámide). Los originales no se borran sin que el usuario lo diga.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,

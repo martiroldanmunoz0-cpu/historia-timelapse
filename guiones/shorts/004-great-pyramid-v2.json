@@ -1,0 +1,114 @@
+{
+ "titulo": "Nobody Has Ever Entered This Room in the Great Pyramid",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Recorrido por dentro",
+ "gancho": {
+  "texto": "You could never walk into this room in the Great Pyramid. Nobody has. Why not?",
+  "hookscore": 61
+ },
+ "bucle": "fotograma 0 = el Gran Vacío brillando con '?'; la última frase acaba en el mismo plano y enlaza con 'You could never walk into this room...'",
+ "bob": "Bob es un obrero de 2560 a. C. que suelta los tapones de granito... y se queda debajo. Fantasma con aureola. Remate fijo: 'Not Bob. Bob, you absolute idiot.'",
+ "ledger": {
+  "construida": "~2560 a. C. (Keops)",
+  "túnel de los ladrones": "~820 d. C. (califa al-Ma'mun)",
+  "tapones": "3 bloques de granito en el pasaje ascendente",
+  "Gran Galería": "~154 ft de largo, ~29 ft de alto (PBS NOVA)",
+  "granito": "de Asuán, ~800 km (~500 mi) Nilo arriba",
+  "grafitis": "nombres de cuadrillas en las cámaras de descarga (Vyse, 1837)",
+  "Gran Vacío": "2017, muones, ≥30 m, encima de la Gran Galería (ScanPyramids)",
+  "masa": "~6 millones de toneladas (Britannica)"
+ },
+ "fuentes": [
+  "https://www.pbs.org/wgbh/nova/interactive/explore-ancient-egypt/app/media/popupcontent/360view/khufu_inside_1.html",
+  "https://www.smithsonianmag.com/travel/inside-the-great-pyramid-75164298/",
+  "https://arxiv.org/abs/1711.01576",
+  "https://www.pbs.org/wgbh/nova/article/cosmic-ray-muons-reveal-hidden-void-in-the-great-pyramid",
+  "https://www.britannica.com/topic/Great-Pyramid-of-Giza",
+  "https://gizamedia.rc.fas.harvard.edu/documents/wheeler_antiquity_9_2.pdf"
+ ],
+ "cola": 0.6,
+ "animacion": "piramide",
+ "nota": "Short 004 · v2 de la Gran Pirámide con apertura en frío (el vacío primero) y ~45 s",
+ "descripcion": "Tourists still enter the Great Pyramid through a tunnel robbers hacked around AD 820. Inside: granite plugs, the Grand Gallery, an empty granite box, builders' graffiti, and a void found in 2017 that nobody has entered. What do you think is in it?",
+ "tags": [
+  "great pyramid",
+  "pyramid of giza",
+  "khufu",
+  "ancient egypt",
+  "scanpyramids",
+  "grand gallery",
+  "history",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #egypt #pyramid",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/004/voz/01.wav",
+   "texto": "You could never walk into this room in the Great Pyramid. Nobody has. Why not?"
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "tunel",
+   "audio": "salida/004/voz/02.wav",
+   "texto": "Today you get in through a hole robbers dug in AD 820."
+  },
+  {
+   "id": "03",
+   "quien": "DIGGER",
+   "escena": "excavador",
+   "audio": "salida/004/voz/03.wav",
+   "texto": "Boss. Behind this rock... more rock.",
+   "voz": "P01"
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "tapones",
+   "audio": "salida/004/voz/04.wav",
+   "texto": "They hit three granite plugs, and dug around them."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/004/voz/05.wav",
+   "texto": "Forty-five centuries earlier, someone slid those plugs down. Bob was underneath. Bob, you absolute idiot."
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "galeria",
+   "audio": "salida/004/voz/06.wav",
+   "texto": "Up the Grand Gallery, twenty-nine feet high,",
+   "pausa_antes": 1.0
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "camara",
+   "audio": "salida/004/voz/07.wav",
+   "texto": "to the King's Chamber. Inside? One empty stone box."
+  },
+  {
+   "id": "08",
+   "quien": "DIGGER",
+   "escena": "decepcion",
+   "audio": "salida/004/voz/08.wav",
+   "texto": "Where's the gold?!",
+   "voz": "P01"
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "vacio",
+   "audio": "salida/004/voz/09.wav",
+   "texto": "In 2017, particles from space revealed a huge space above it. It's sealed inside six million tons of stone, and nobody wants to drill the Great Pyramid."
+  }
+ ],
+ "retencion": "apertura en frío: el misterio primero + texto grande desde el fotograma 0; cambios cada ≤2 s"
+}

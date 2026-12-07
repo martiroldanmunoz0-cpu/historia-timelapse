@@ -1,0 +1,137 @@
+{
+ "titulo": "The Mayor Saw This Fire Start and Went Back to Bed",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Mapa vivo (desde arriba)",
+ "gancho": {
+  "texto": "Before you blame the mayor: this fire ate thirteen thousand houses in four days. Why did he go back to bed?",
+  "hookscore": 73,
+  "nota": "puntuado con cifras (13,000 / 4); la voz lo dice en letra"
+ },
+ "bucle": "fotograma 0 = el clímax (la City ardiendo de noche, '13,000 HOUSES'); el final es ▶▶ desde la llamita hasta ese mismo plano.",
+ "bob": "Bob duerme en la casa que los soldados vuelan con pólvora; sale su fantasma con aureola. En el balance, 'OFFICIALLY: 6' y el fantasma de Bob levanta un cartel '+1'. Remate fijo del canal: el narrador lo nombra y lo insulta con cariño: 'Bob, you absolute idiot.'",
+ "ledger": {
+  "inicio": "2 sep 1666, ~1 h, panadería de Thomas Farriner, Pudding Lane",
+  "duración": "~4 días (2-6 sep)",
+  "casas a la mañana": "~300 (diario de Pepys)",
+  "casas": "~13.200",
+  "iglesias": "87 parroquias + catedral de St Paul's",
+  "sin hogar": "~70.000-80.000 (Oxford); otras fuentes ~100.000 → decimos 'about seventy thousand'",
+  "muertos oficiales": "~6 conocidos (RMG); muchos sin registrar",
+  "Monumento": "202 ft (~61 m), a 202 ft de la panadería; construido 1671-1677"
+ },
+ "fuentes": [
+  "https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/",
+  "https://www.rmg.co.uk/stories/topics/great-fire-london",
+  "https://www.history.ox.ac.uk/node/121506",
+  "https://www.gutenberg.org/ebooks/4167.html.noimages",
+  "https://www.britannica.com/topic/The-Monument",
+  "https://en.wikipedia.org/wiki/Great_Fire_of_London"
+ ],
+ "cola": 0.6,
+ "animacion": "londres1666",
+ "nota": "Short 003 · v2 del Gran Incendio con apertura en frío (clímax primero) y ~40 s, para retener los primeros segundos",
+ "descripcion": "September 2, 1666: a bakery oven on Pudding Lane. The mayor went back to bed. Four days later, ~13,200 houses were gone, St Paul's lead roof ran down the streets, Pepys buried his parmesan, and gunpowder finally stopped it. Would you have blown up your own street?",
+ "tags": [
+  "great fire of london",
+  "1666",
+  "london history",
+  "samuel pepys",
+  "pudding lane",
+  "st pauls cathedral",
+  "history",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #london #greatfireoflondon",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/003/voz/01.wav",
+   "texto": "Before you blame the mayor: this fire ate thirteen thousand houses in four days. Why did he go back to bed?"
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "rebobina",
+   "audio": "salida/003/voz/02.wav",
+   "texto": "Rewind. One AM, Pudding Lane. A tiny fire in a bakery."
+  },
+  {
+   "id": "03",
+   "quien": "MAYOR",
+   "escena": "alcalde",
+   "audio": "salida/003/voz/03.wav",
+   "texto": "Pish! A woman could put that out.",
+   "voz": "P03"
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "extiende",
+   "audio": "salida/003/voz/04.wav",
+   "texto": "By sunrise, three hundred houses were gone."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "queso",
+   "audio": "salida/003/voz/05.wav",
+   "texto": "Samuel Pepys buried his wine. And his parmesan."
+  },
+  {
+   "id": "06",
+   "quien": "PEPYS",
+   "escena": "queso",
+   "audio": "salida/003/voz/06.wav",
+   "texto": "Not the parmesan!",
+   "voz": "P06"
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "paul",
+   "audio": "salida/003/voz/07.wav",
+   "texto": "Saint Paul's lead roof melted and ran down the streets."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "polvora",
+   "audio": "salida/003/voz/08.wav",
+   "texto": "So they blew up houses with gunpowder, to starve the fire."
+  },
+  {
+   "id": "09",
+   "quien": "SOLDIER",
+   "escena": "soldado",
+   "audio": "salida/003/voz/09.wav",
+   "texto": "Everybody out!",
+   "voz": "P09"
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/003/voz/10.wav",
+   "texto": "Everybody got out. Except Bob. Bob, you absolute idiot."
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "balance",
+   "audio": "salida/003/voz/11.wav",
+   "texto": "Officially? Six deaths.",
+   "pausa_antes": 1.2
+  },
+  {
+   "id": "12",
+   "quien": "narrador",
+   "escena": "horno",
+   "audio": "salida/003/voz/12.wav",
+   "texto": "He thought it was just one small oven."
+  }
+ ],
+ "retencion": "apertura en frío: clímax en movimiento + texto grande desde el fotograma 0 + golpe de sonido; rebobinado al origen; cambios cada ≤2 s"
+}
