@@ -1,14 +1,15 @@
 {
- "titulo": "The Mona Lisa Was Stolen for 2 Years. Nobody Noticed for a Day.",
+ "titulo": "People Queued to Stare at an Empty Wall. Here's Why.",
  "tipo": "short",
  "idioma": "en",
- "formato": "Sigue al objeto",
+ "formato": "Sigue al objeto (v2: gancho rehecho)",
  "gancho": {
-  "texto": "You'd never know this painting if one man hadn't stolen it in 1911. How did nobody notice for a whole day?",
-  "hookscore": 70
+  "texto": "You'd never queue to see an empty wall. In 1911, crowds did. Why?",
+  "hookscore": 67,
+  "por_que": "Dato concreto y raro sobre algo que todos conocen (como el 002, el único Short que funcionó); se VE en el fotograma 0 (la cola ante la pared vacía); 3 s; la 2.ª frase ya es la acción del robo (nada de 'Rewind. Fecha.')."
  },
- "bucle": "empieza con la multitud de hoy y los móviles ante el cuadro; el final ('…under his smock') vuelve al mismo fotograma y enlaza con 'You'd never know this painting…'",
- "bob": "Hoy, en la sala: Bob se mete en la multitud para hacerse un selfie y la marea de turistas lo aplasta. Fantasma con aureola (haciéndose un selfie). 'Bob, you absolute idiot.'",
+ "bucle": "El fotograma 0 es la cola de 1911 ante la pared vacía; la última frase ('…queued for the hole he left') enlaza con 'You'd never queue to see an empty wall'.",
+ "bob": "Hoy: Bob ve el cristal antibalas, decide 'si un operario pudo, yo también' (texto HOW HARD CAN IT BE?), salta el cordón y tira del cristal; la plancha se le cae encima (la causa se ve en el plano). Fantasma ~1 s, pausa 0,5 s.",
  "ledger": {
   "robo": "lunes 21 de agosto de 1911 (el Louvre cerraba los lunes)",
   "ladrón": "Vincenzo Peruggia, operario italiano que había trabajado en el Louvre (montó vitrinas de cristal)",
@@ -17,7 +18,9 @@
   "escondido": "~28 meses en París (en un baúl en su cuarto)",
   "Florencia": "diciembre de 1913, el marchante Alfredo Geri y el director de los Uffizi, Giovanni Poggi",
   "hoy": "~20.000 visitantes al día en la sala (Louvre)",
-  "tamaño": "77 × 53 cm ≈ ~30 × 21 in"
+  "tamaño": "77 × 53 cm ≈ ~30 × 21 in",
+  "cola": "multitudes ante el hueco vacío al reabrir el Louvre (Smithsonian; Kafka y Max Brod fueron a verlo)",
+  "cristal": "cristal antibalas desde ~2005 (Louvre)"
  },
  "fuentes": [
   "https://www.smithsonianmag.com/smart-news/how-the-mona-lisa-became-so-famous-180973923/",
@@ -26,9 +29,9 @@
   "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
  ],
  "cola": 0.6,
- "animacion": "monalisa",
+ "animacion": "monalisa2",
  "nota": "Short 005 · formato Sigue al objeto: la cámara sigue al cuadro (pared → escalera → calle → baúl → tren → Florencia → Louvre)",
- "descripcion": "In 1911 a handyman walked out of the Louvre with the Mona Lisa under his smock, and nobody noticed for a day. Two years later it was the most famous painting on Earth. Would you have noticed the empty wall?",
+ "descripcion": "In 1911 a handyman walked out of the Louvre with the Mona Lisa under his smock. Nobody noticed for a day, and then crowds queued to stare at the empty wall. Would you have queued?",
  "tags": [
   "mona lisa",
   "louvre",
@@ -45,86 +48,93 @@
    "quien": "narrador",
    "escena": "gancho",
    "audio": "salida/005/voz/01.wav",
-   "texto": "You'd never know this painting if one man hadn't stolen it in 1911. How did nobody notice for a whole day?"
+   "texto": "You'd never queue to see an empty wall. In 1911, crowds did. Why?"
   },
   {
    "id": "02",
    "quien": "narrador",
-   "escena": "rebobina",
+   "escena": "descuelga",
    "audio": "salida/005/voz/02.wav",
-   "texto": "Rewind. August 21, 1911."
+   "texto": "One Monday, with the Louvre closed, a handyman lifted it off the wall."
   },
   {
    "id": "03",
    "quien": "narrador",
-   "escena": "ladron",
+   "escena": "sale",
    "audio": "salida/005/voz/03.wav",
-   "texto": "A handyman, Vincenzo Peruggia, walks in wearing a worker's smock. He'd helped build its glass case."
+   "texto": "He hid it under his smock and walked out."
   },
   {
    "id": "04",
    "quien": "narrador",
-   "escena": "robo",
+   "escena": "nadie",
    "audio": "salida/005/voz/04.wav",
-   "texto": "He lifts it off the wall and walks out with it under his smock."
+   "texto": "Nobody noticed for a whole day."
   },
   {
    "id": "05",
-   "quien": "narrador",
-   "escena": "nadie",
-   "audio": "salida/005/voz/05.wav",
-   "texto": "The next day, the guards saw the empty hooks and shrugged."
-  },
-  {
-   "id": "06",
    "quien": "GUARD",
    "escena": "guardia",
-   "audio": "salida/005/voz/06.wav",
+   "audio": "salida/005/voz/05.wav",
    "texto": "It's at the photographer's. Probably.",
    "voz": "P02"
   },
   {
-   "id": "07",
+   "id": "06",
    "quien": "narrador",
    "escena": "periodicos",
+   "audio": "salida/005/voz/06.wav",
+   "texto": "Then the world panicked. Police even questioned Picasso."
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "cola",
    "audio": "salida/005/voz/07.wav",
-   "texto": "Then the world panicked. Police even questioned Pablo Picasso."
+   "texto": "And crowds queued to stare at four empty hooks."
   },
   {
    "id": "08",
    "quien": "narrador",
    "escena": "baul",
    "audio": "salida/005/voz/08.wav",
-   "texto": "For 2 years, it hid in a trunk in Peruggia's room."
+   "texto": "The painting spent 2 years in a trunk."
   },
   {
    "id": "09",
    "quien": "narrador",
    "escena": "florencia",
    "audio": "salida/005/voz/09.wav",
-   "texto": "In 1913, he tried to sell it in Florence. The dealer called the police."
+   "texto": "Then he tried to sell it. The dealer called the police."
   },
   {
    "id": "10",
    "quien": "narrador",
    "escena": "hoy",
    "audio": "salida/005/voz/10.wav",
-   "texto": "Today, 20,000 people a day come to see it. It's only 30 inches tall."
+   "texto": "Now it hangs behind bulletproof glass."
   },
   {
    "id": "11",
    "quien": "narrador",
    "escena": "bob",
    "audio": "salida/005/voz/11.wav",
-   "texto": "Bob wanted a selfie. So did everyone else. Bob, you absolute idiot."
+   "texto": "Bob figured if a handyman could do it, so could he."
   },
   {
    "id": "12",
    "quien": "narrador",
-   "escena": "final",
+   "escena": "bob2",
    "audio": "salida/005/voz/12.wav",
-   "texto": "All because one handyman walked out with it.",
-   "pausa_antes": 1.2
+   "texto": "Bob, you absolute idiot."
+  },
+  {
+   "id": "13",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/005/voz/13.wav",
+   "texto": "One handyman, and the world queued for the hole he left.",
+   "pausa_antes": 0.5
   }
  ]
 }
