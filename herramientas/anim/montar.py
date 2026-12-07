@@ -61,7 +61,7 @@ def main():
         open(lista, "w").writelines(f"file '{x}'\n" for x in piezas)
         run("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "2", os.path.join(out, "voz.wav"))
     total = round(t + ep.get("cola", 0.8), 3)
-    json.dump({"titulo": ep["titulo"], "total": total, "lineas": tl}, open(os.path.join(out, "timeline.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"titulo": ep["titulo"], "total": total, "lienzo": ep.get("lienzo", [1080, 1920]), "lineas": tl}, open(os.path.join(out, "timeline.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for x in tl:
         print(f"{x['inicio']:6.2f}-{x['fin']:6.2f} {x.get('quien', 'narrador'):9} {x['texto'][:70]}")
     print(f"total {total:.1f} s")

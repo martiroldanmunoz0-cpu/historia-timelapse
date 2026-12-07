@@ -7,7 +7,7 @@
   // campos: [{k:'YEAR', v:'AD 72'}, ...]; a = opacidad
   function ledger(c, W, campos, a = 1, cambio = {}) {
     if (a <= 0) return; c.save(); c.globalAlpha = a;
-    const x = 40, y = 110, w = W - 80, h = 168;
+    const hz = W > c.canvas.height, x = 40, y = hz ? 36 : 110, w = hz ? 900 : W - 80, h = 168;
     c.fillStyle = 'rgba(16,15,22,.82)'; c.beginPath(); c.roundRect(x, y, w, h, 22); c.fill();
     c.strokeStyle = 'rgba(232,193,90,.7)'; c.lineWidth = 2.5; c.stroke();
     c.fillStyle = ORO; c.font = `800 24px ${MONO}`; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText('THE LEDGER', x + 26, y + 34);
@@ -29,13 +29,13 @@
     const words = line.texto.split(' '), lt = clamp((t - line.inicio) / Math.max(.1, line.fin - line.inicio), 0, 1);
     const lens = words.map(w => w.length + 2), tot = lens.reduce((a, b) => a + b, 0);
     let acc = 0, cur = 0; for (let i = 0; i < words.length; i++) { if (lt * tot >= acc) cur = i; acc += lens[i]; }
-    c.save(); c.font = '800 64px Inter'; c.textBaseline = 'middle';
+    c.save(); c.font = W > H ? '800 54px Inter' : '800 64px Inter'; c.textBaseline = 'middle';
     const chunks = []; let ch = [], w = 0;
     words.forEach((wd, i) => { const ww = c.measureText(wd + ' ').width; if (ch.length && (ch.length >= 4 || w + ww > W * .78)) { chunks.push(ch); ch = []; w = 0; } ch.push(i); w += ww; });
     if (ch.length) chunks.push(ch);
     const shown = chunks.find(x => x.includes(cur)) || chunks[0];
     const ws = shown.map(i => c.measureText(words[i] + ' ').width), total = ws.reduce((a, b) => a + b, 0) - c.measureText(' ').width;
-    const y = H - 420, bx = W / 2 - total / 2 - 34;
+    const y = W > H ? H - 120 : H - 420, bx = W / 2 - total / 2 - 34;
     c.fillStyle = 'rgba(15,15,20,.9)'; c.fillRect(bx, y - 52, total + 68, 104);
     let x = W / 2 - total / 2; const col = colorQuien || COLOR.narrador;
     shown.forEach((i, k) => { c.fillStyle = i === cur ? '#ffffff' : col; c.textAlign = 'left'; c.fillText(words[i], x, y + 2); x += ws[k]; });
@@ -44,7 +44,7 @@
   // nombre de quien habla, encima de los subtítulos (pequeño)
   function etiqueta(c, W, H, nombre, color, a) {
     if (!nombre || a <= 0) return; c.save(); c.globalAlpha = a; c.font = '800 30px Inter'; const w = c.measureText(nombre).width + 34;
-    c.fillStyle = color; c.beginPath(); c.roundRect(W / 2 - w / 2, H - 520, w, 46, 12); c.fill(); c.fillStyle = INK; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(nombre, W / 2, H - 496); c.restore();
+    const ey = W > H ? H - 210 : H - 520; c.fillStyle = color; c.beginPath(); c.roundRect(W / 2 - w / 2, ey, w, 46, 12); c.fill(); c.fillStyle = INK; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(nombre, W / 2, ey + 24); c.restore();
   }
   function grande(c, W, y, txt, a = 1, sc = 1, col = '#ffd23f') {
     if (a <= 0) return; c.save(); c.globalAlpha = clamp(a); c.translate(W / 2, y); c.scale(sc, sc); c.rotate(-.03);

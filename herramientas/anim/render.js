@@ -1,4 +1,4 @@
-// Renderiza un vídeo vertical (1080x1920, 30 fps) a partir de salida/<NNN>/timeline.json + voz.wav.
+// Renderiza un vídeo (vertical 1080x1920 o, si timeline.lienzo lo dice, horizontal 1920x1080; 30 fps) a partir de salida/<NNN>/timeline.json + voz.wav.
 //   node herramientas/anim/render.js salida/902 coliseo_prueba            → salida/902/video.mp4
 //   node herramientas/anim/render.js salida/902 coliseo_prueba --fotos 1,5,9   → fotogramas sueltos (revisión)
 // Los efectos de sonido los pide la propia escena (window.__sfx) y se sintetizan aquí con ffmpeg (sin derechos).
@@ -29,9 +29,10 @@ const SONIDOS = {
 };
 (async () => {
   const [dir, ep] = process.argv.slice(2), tl = JSON.parse(fs.readFileSync(path.join(dir, 'timeline.json'), 'utf8'));
-  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+  const [LW, LH] = tl.lienzo || [1080, 1920]; // vertical (Shorts) u horizontal (largos: 1920x1080)
+  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: LW, height: LH } });
   p.on('pageerror', e => { console.error('JS:', e.message); process.exit(1); });
-  await p.goto('file://' + path.join(__dirname, 'index.html') + '?ep=' + ep);
+  await p.goto('file://' + path.join(__dirname, 'index.html') + `?ep=${ep}&w=${LW}&h=${LH}`);
   await p.waitForFunction(() => window.__ready === true); await p.evaluate(tl => window.setTimeline(tl), tl);
   await p.evaluate(() => Promise.all([document.fonts.load('800 64px Inter'), document.fonts.load('900 120px Inter')]));
   const frame = async t => Buffer.from((await p.evaluate(t => { render(t); return document.getElementById('c').toDataURL('image/jpeg', .93); }, t)).split(',')[1], 'base64');
