@@ -50,7 +50,9 @@ for r in reg:
                           "uploadStatus": st.get("uploadStatus"), "madeForKids": st.get("madeForKids"),
                           "embeddable": st.get("embeddable"), "duracion": v["contentDetails"].get("duration"),
                           "publicado": v["snippet"].get("publishedAt"), "estadisticas": v.get("statistics"),
-                          "problemas": problemas})
+                          "problemas": problemas, "status_completo": st, "region": v["contentDetails"].get("regionRestriction"),
+                          "contentRating": v["contentDetails"].get("contentRating"), "tags": v["snippet"].get("tags"), "categoria": v["snippet"].get("categoryId"),
+                          "idioma": v["snippet"].get("defaultAudioLanguage"), "descripcion": v["snippet"].get("description")})
 p = ROOT / "data/diagnostico.json"
 p.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(p.read_text())
