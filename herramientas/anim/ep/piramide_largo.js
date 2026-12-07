@@ -74,10 +74,15 @@
     if (o.pelada) { c.fillStyle = '#f4efe2'; for (let k = 0; k < 9; k++) c.fillRect(PX - BW / 2 + 40 + k * 60, G - 18, 50, 18); }
     if (f > .02 && f < .995 && !o.sinGente) { for (let i = 0; i < 12; i++) hombre(PX - mitad(top) + 20 + ((i * 53 + t * 18 * (i % 2 ? 1 : -1)) % (2 * mitad(top) - 40 + 1) + 2 * mitad(top)) % (2 * mitad(top) - 40 + 1), yt, .9, t * 3 + i); }
   }
-  function hombre(x, y, s, fase, col = '#f4efe2') { // obrero diminuto para los planos generales
-    c.save(); c.translate(x, y); c.scale(s, s); c.strokeStyle = INK; c.lineWidth = 2.2; const p = Math.sin(fase) * 4;
-    c.beginPath(); c.moveTo(0, -14); c.lineTo(-3 + p, 0); c.moveTo(0, -14); c.lineTo(3 - p, 0); c.moveTo(0, -24); c.lineTo(0, -14); c.moveTo(0, -21); c.lineTo(-5, -15 + p); c.moveTo(0, -21); c.lineTo(5, -15 - p); c.stroke();
-    c.fillStyle = col; c.fillRect(-3, -20, 6, 7); c.fillStyle = '#f6e2c8'; c.beginPath(); c.arc(0, -28, 4.5, 0, 7); c.fill(); c.stroke(); c.restore(); }
+  // 2026-12-07: fuera los muñequitos de palo. Hasta la gente diminuta de los planos generales son personajes de verdad
+  // (cabeza redonda, cuerpo de judía, caras), cada uno distinto: el orden de dibujo es fijo, así que cada uno conserva su ropa.
+  let nHombre = 0;
+  const GENTE = [EG({}), EG({ cuello: '#a33a2a' }), EG({ cuello: '#2a6a5a', barba: '#1a1a1a' }), EG({ cuello: '#8a5a2b' }), EG({ cuello: '#4f86a8', pelo: 'calvo' }),
+    EG({ cuello: '#c98a3a', cinta: '#a33a2a' }), EG({ cuello: '#6a8a4a', pelo: 'despeinado', colorPelo: '#1a1a1a' }), EG({ cuello: '#d9a441', barba: '#1a1a1a', cinta: '#2a6a8a' })];
+  function hombre(x, y, s, fase, col = '#f4efe2') {
+    const i = nHombre++, P = col === '#f4efe2' ? GENTE[i % GENTE.length] : S.nuevo({ cuerpo: col, cuello: '#f4efe2', pelo: ['corto', 'mono', 'lado'][i % 3], colorPelo: ['#3b2414', '#1a1a1a', '#c9a23a'][i % 3], pantalon: true });
+    S.dibujar(c, x, y, s * .115, { ...P, anda: fase * .3, cara: i % 4 === 0 ? 'esfuerzo' : i % 4 === 1 ? 'contento' : 'serio', mira: .4, t: fase });
+  }
   function barco(x, y, s, t, carga, granito) { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#8a5a2b'; c.strokeStyle = INK; c.lineWidth = 3;
     c.beginPath(); c.moveTo(-160, -20); c.quadraticCurveTo(-120, 30, 0, 30); c.quadraticCurveTo(120, 30, 170, -30); c.lineTo(140, -10); c.lineTo(-130, -6); c.closePath(); c.fill(); c.stroke();
     c.beginPath(); c.moveTo(0, -10); c.lineTo(0, -170); c.stroke(); c.fillStyle = '#efe6d2'; c.beginPath(); c.moveTo(4, -165); c.lineTo(80, -150); c.lineTo(76, -40); c.lineTo(4, -30); c.closePath(); c.fill(); c.stroke();
@@ -423,17 +428,41 @@
       S.dibujar(c, 600, 1060, 1.3, { ...DET.MEDIDOR[1], agacha: .9, inclina: .35, manoD: [120, -70], manoT: [90, -60], cara: 'serio', mira: .9, cabeza: .25, t });
       c.strokeStyle = 'rgba(255,60,48,.9)'; c.lineWidth = 4; c.setLineDash([16, 12]); c.beginPath(); c.moveTo(640, 900 - 150 * 1.3 + 80); c.lineTo(rx, 680 + 40 * Math.round((Math.sin(t) + 1) * 2)); c.stroke(); c.setLineDash([]);
       rotulo(rx + 110, 1020, 'SURVEYORS'); },
-    tajo(t) { cielo(t); c.fillStyle = '#d9bb80'; c.fillRect(0, 760, W, H); // arriba, en la hilada que se está poniendo
-      for (let r = 0; r < 3; r++) for (let x = -90 + (r % 2) * 90; x < W + 90; x += 180) S.PROPS.bloque(c, x, 840 + r * 84, 0, 178, 82);
-      c.fillStyle = 'rgba(0,0,0,.08)'; c.fillRect(0, 798, W, H);
-      const k = (Math.sin(t * 3) + 1) / 2, bx = 960, by = 712; // dos con la palanca levantan el bloque
-      c.save(); c.translate(bx, by); c.rotate(-.05 * k); S.PROPS.bloque(c, 0, 0, 0, 260, 150); c.restore();
-      c.strokeStyle = '#8a5a2b'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(bx - 140, by + 70); c.lineTo(bx - 430, by - 30 + 70 * k); c.stroke();
-      DET.PALANCA.forEach((P, i) => S.dibujar(c, bx - 470 - i * 120, 800, 1, { ...P, manoD: [70 + i * 40, -150 + 70 * k], manoT: [50 + i * 40, -140 + 70 * k], codoD: 1, inclina: .25 + .15 * k, cara: 'esfuerzo', mira: .5, t: t + i }));
-      { const A = S.accion('martillar', t + .3, { cara: 'esfuerzo' }); S.dibujar(c, 1480, 800, 1, { ...OBREROS[3], ...A, t }); S.PROPS.bloque(c, 1590, 760, 0, 120, 70); if (A.golpe) sfx('clink', t, .2); }
-      S.dibujar(c, 360, 800, 1.05, { ...DET.CAPATAZ, manoD: [120, -210 + 10 * Math.sin(t * 5)], manoT: [-30, -150], codoD: -1, prop: 'pergamino', cara: 'serio', mira: .7, t });
-      { const ax = ((t * 90) % (W + 400)) - 200; S.dibujar(c, ax, 1040, 1.1, { ...DET.AGUADOR, anda: t * 1.3, manoD: [20, -250], manoT: [-20, -250], codoD: -1, codoT: -1, cara: 'cansado', t });
-        c.fillStyle = '#b5552e'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.ellipse(ax, 1040 - 1.1 * 290, 34, 40, 0, 0, 7); c.fill(); c.stroke(); } },
+    tajo(t, lp = 0, p = {}) { // A PIE DE OBRA: dentro de la hilada que se está poniendo, con la cuadrilla entera trabajando
+      const y = p.y ?? 10, alt = alto(y), pan = -lp * 18; cielo(t);
+      const hz = lerp(560, 790, alt); c.fillStyle = '#e2c88e'; c.fillRect(0, hz, W, H);
+      for (let i = 0; i < 14; i++) { const px = 950 + i * 75, py = hz + 4, sc = lerp(1, .35, alt); c.strokeStyle = '#6b4a2b'; c.lineWidth = 3 * sc; c.beginPath(); c.moveTo(px, py); c.lineTo(px + 2, py - 40 * sc); c.stroke(); c.fillStyle = '#3f6a32'; c.beginPath(); c.ellipse(px + 2, py - 40 * sc, 16 * sc, 6 * sc, 0, 0, 7); c.fill(); }
+      if (alt > .3) { c.fillStyle = `rgba(255,255,255,${.25 * alt})`; c.fillRect(0, 0, W, hz); } // a esta altura, el suelo queda lejos y con bruma // abajo, lejos: el desierto y el Nilo (más lejos cuanto más alta va la obra)
+      c.fillStyle = '#4f86a8'; c.fillRect(0, hz + 14, W, 10 + 18 * (1 - alt)); c.fillStyle = '#6a8a4a'; c.fillRect(0, hz + 6, W, 8);
+      c.save(); c.translate(pan, 0);
+      // la hilada de atrás (un escalón más arriba), a medio poner, con su gente
+      for (let x = -200; x < 900; x += 170) S.PROPS.bloque(c, x, 690, 0, 168, 74);
+      c.fillStyle = 'rgba(0,0,0,.06)'; c.fillRect(-200, 653, 1100, 74);
+      for (let i = 0; i < 4; i++) { const x = 160 + i * 230 + Math.sin(t * .7 + i) * 20; S.dibujar(c, x, 653, .5, { ...GENTE[(i + 3) % 8], anda: i % 2 ? t * 1.2 : null, inclina: i % 2 ? 0 : .3,
+        manoD: i % 2 ? [40, -250] : [80, -120], manoT: i % 2 ? [-10, -250] : [70, -110], carga: i % 2 ? 'bloque' : null, cara: i % 2 ? 'cansado' : 'esfuerzo', mira: .4, t: t + i }); }
+      S.PROPS.bloque(c, 1300, 640, 0, 168, 74);
+      // la hilada donde estamos
+      for (let r = 0; r < 4; r++) for (let x = -290 + (r % 2) * 90; x < W + 300; x += 180) S.PROPS.bloque(c, x, 840 + r * 84, 0, 178, 82);
+      c.fillStyle = 'rgba(0,0,0,.08)'; c.fillRect(-300, 798, W + 600, H);
+      // 1) la cuadrilla que llega por la rampa con el bloque en trineo (cuerda, agua delante)
+      trineo(lerp(-120, 60, (t * .05) % 1), 800, .78, t, { n: 4 });
+      // 2) los de la palanca encajan un bloque
+      const k = (Math.sin(t * 3) + 1) / 2, bx = 1120, by = 712; c.save(); c.translate(bx, by); c.rotate(-.05 * k); S.PROPS.bloque(c, 0, 0, 0, 260, 150); c.restore();
+      c.strokeStyle = '#8a5a2b'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(bx - 140, by + 70); c.lineTo(bx - 400, by - 30 + 70 * k); c.stroke();
+      DET.PALANCA.forEach((P, i) => S.dibujar(c, bx - 440 - i * 110, 800, .95, { ...P, manoD: [70 + i * 40, -150 + 70 * k], manoT: [50 + i * 40, -140 + 70 * k], codoD: 1, inclina: .25 + .15 * k, cara: 'esfuerzo', mira: .5, t: t + i }));
+      // 3) el cantero que afina la cara del bloque
+      { const A = S.accion('martillar', t + .3, { cara: 'esfuerzo' }); S.dibujar(c, 1560, 800, .95, { ...OBREROS[3], ...A, t }); S.PROPS.bloque(c, 1665, 762, 0, 120, 70); if (A.golpe && p.v) sfx('clink', t, .15); }
+      // 4) el capataz con el papiro, señalando
+      S.dibujar(c, 1380, 800, 1, { ...DET.CAPATAZ, dir: -1, manoD: [130, -220 + 10 * Math.sin(t * 5)], manoT: [-30, -150], codoD: -1, prop: 'pergamino', cara: 'serio', habla: .3 + .3 * Math.sin(t * 7), mira: .7, t });
+      // 5) el escriba que cuenta bloques (palotes que van subiendo)
+      { const ex = 1800; S.dibujar(c, ex, 820, .9, { ...DET.ESCRIBA, dir: -1, agacha: .7, manoD: [60, -90], manoT: [40, -100 + Math.sin(t * 9) * 4], cara: 'serio', mira: .5, cabeza: .15, t });
+        c.fillStyle = '#efe0b8'; c.fillRect(ex - 170, 690, 110, 80); c.strokeStyle = INK; c.lineWidth = 3; c.strokeRect(ex - 170, 690, 110, 80); c.strokeStyle = '#a33a2a';
+        const n = 3 + Math.floor((t * .8) % 12); for (let i = 0; i < n; i++) { c.beginPath(); c.moveTo(ex - 160 + i * 8, 700); c.lineTo(ex - 160 + i * 8, 724); c.stroke(); } }
+      c.restore();
+      // 6) el aguador que cruza por delante (fuera del paneo, más cerca)
+      { const ax = ((t * 90) % (W + 400)) - 200; S.dibujar(c, ax, 1075, 1.15, { ...DET.AGUADOR, anda: t * 1.3, manoD: [20, -250], manoT: [-20, -250], codoD: -1, codoT: -1, cara: 'cansado', t });
+        c.fillStyle = '#b5552e'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.ellipse(ax, 1075 - 1.15 * 290, 34, 40, 0, 0, 7); c.fill(); c.stroke(); }
+      rotulo(0, 0, 'ON SITE · YEAR ' + Math.max(1, Math.round(y))); },
     arrastre(t) { cielo(t); c.fillStyle = '#e2c88e'; c.fillRect(0, 820, W, H); // la rampa: una cuadrilla sube un bloque en trineo
       c.save(); c.translate(-100, 1080); c.rotate(-.14); c.fillStyle = '#a8875a'; c.fillRect(0, -40, W + 400, 400); c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(0, -40); c.lineTo(W + 400, -40); c.stroke();
       c.fillStyle = 'rgba(120,90,50,.4)'; for (let x = 0; x < W + 400; x += 120) c.fillRect(x + ((t * 25) % 120), -30, 60, 8);
@@ -448,6 +477,7 @@
     cuadrilla(t) { cielo(t); meseta(t, { cantera: false }); c.save(); c.translate(900, 60); c.scale(.45, .45); piramide(t, alto(14), { sinGente: true }); c.restore();
       const x0 = ((t * 70) % 500) + 300; c.fillStyle = '#6b4a2b'; c.fillRect(x0 + 470, 600, 10, 440); c.fillStyle = '#d9a441'; c.strokeStyle = INK; c.lineWidth = 3; c.fillRect(x0 + 480, 600, 170, 100); c.strokeRect(x0 + 480, 600, 170, 100);
       c.fillStyle = INK; c.font = '900 28px Inter'; c.textAlign = 'center'; c.fillText('FRIENDS', x0 + 565, 645); c.fillText('OF KHUFU', x0 + 565, 680);
+      for (let g = 0; g < 2; g++) for (let i = 0; i < 6; i++) { const xx = ((t * 45 + g * 700 + i * 80) % (W + 300)) - 150; S.dibujar(c, xx, 900 + g * 40, .55, { ...GENTE[(i + g * 3) % 8], anda: t * 1.4 + i * .3, carga: i % 3 === 0 ? 'bloque' : null, manoD: i % 3 === 0 ? [40, -250] : null, manoT: i % 3 === 0 ? [-10, -250] : null, cara: i % 2 ? 'contento' : 'cansado', t: t + i }); }
       DET.CUADRILLA.forEach((P, i) => S.dibujar(c, x0 + i * 130, 1050, 1.1, { ...P, anda: t * 1.4 + i * .3, manoD: i === 3 ? [70, -170] : [60, -60], cara: i % 2 ? 'feliz' : 'contento', habla: i === 1 ? .4 + .4 * Math.sin(t * 9) : 0, t: t + i }));
       rotulo(x0 + 200, 1060 - 0, 'CREW · ~20 MEN', '#ffd23f'); },
     cairoCantero(t) { cielo(t, { tarde: .2 }); suelo('#d9bb80', 900); // la cara de la pirámide de cerca: le arrancan el revestimiento
@@ -475,27 +505,27 @@
     nivelar: [{ z: 1 }, { v: 'medir' }, { z: 1.3, fx: PX, fy: G }],
     cantera: [{ z: 1 }, { z: 1.7, fx: 820, fy: 840 }],
     cantera2: [{ z: 1 }, { z: 1.6, fx: 1350, fy: 860 }],
-    cuentas: [{ z: 1 }, { v: 'tajo' }, { z: 1 }],
+    cuentas: [{ z: 1 }, { v: 'tajo', y: 4 }, { z: 1 }],
     trineo: [{ z: 1 }, (lt, d) => ({ z: 1.7, fx: lerp(250, 520, clamp(lt / d)) + 330, fy: 880 }), { v: 'arrastre' }],
     pintura: [{ z: 1 }, { z: 1.8, fx: 840, fy: 820 }],
-    ano5: [{ z: 1 }, { v: 'tajo' }],
+    ano5: [{ z: 1 }, { v: 'tajo', y: 5 }],
     barcos: [{ z: 1 }, (lt, d) => ({ z: 2.3, fx: bxBarco(lt, d) + 470, fy: 560 }), (lt, d) => ({ z: 1.75, fx: bxBarco(lt, d) - 360, fy: 520 })],
     canal: [{ z: 1 }, { v: 'puerto' }],
     merer: [{ z: 1 }, (lt, d) => ({ z: 2.1, fx: lerp(1450, 650, clamp(lt / d)) + 160, fy: 560 }), (lt, d) => ({ z: 1.8, fx: lerp(1450, 650, clamp(lt / d)) + 520, fy: 600 })],
     merer2: [{ z: 1 }, { z: 1.6, fx: PX, fy: G - HP * alto(19.5) + 120 }],
-    ano10: [{ z: 1 }, { v: 'tajo' }, { z: 1 }],
-    rampa: [{ z: 1 }, { z: 1.4, fx: PX, fy: G - 230 }],
+    ano10: [{ z: 1 }, { v: 'tajo', y: 10 }, { v: 'arrastre' }],
+    rampa: [{ z: 1 }, { v: 'arrastre' }],
     rampa1: [{ z: 1 }, { v: 'arrastre' }, { z: 1.3, fx: PX - 300, fy: G - 150 }],
     rampa2: [{ z: 1 }, { v: 'arrastre' }, { z: 1.3, fx: PX + 200, fy: G - 200 }],
-    rampa3: [{ z: 1 }, { z: 1.5, fx: PX, fy: G - 200 }],
+    rampa3: [{ z: 1 }, { v: 'tajo', y: 12 }, { z: 1.5, fx: PX, fy: G - 200 }],
     pueblo: [{ z: 1 }, { z: 1.6, fx: 900, fy: 880 }],
     pan: [{ z: 1 }, { z: 1.6, fx: 700, fy: 820 }, { z: 1.6, fx: 1600, fy: 960 }],
     tumbas: [{ z: 1 }, { z: 1.6, fx: 700, fy: 920 }],
-    equipos: [{ z: 1 }, { v: 'cuadrilla' }],
-    ano15: [{ z: 1 }, { v: 'tajo' }],
+    equipos: [{ z: 1 }, { v: 'cuadrilla' }, { v: 'tajo', y: 14 }],
+    ano15: [{ z: 1 }, { v: 'tajo', y: 15 }],
     galeria: [{ z: 1 }, { z: 1.35, fx: W / 2, fy: H * .45 }],
     camara: [{ z: 1 }, { z: 1.4, fx: W / 2, fy: H * .4 }],
-    ano20: [{ z: 1 }, { v: 'tajo' }],
+    ano20: [{ z: 1 }, { v: 'tajo', y: 20 }],
     piramidion: [{ z: 1 }, { z: 1.7, fx: PX, fy: G - HP + 140 }],
     cairo: [{ z: 1 }, { v: 'cairoCantero' }],
     base: [{ z: 1 }, { v: 'turista' }],
@@ -526,10 +556,10 @@
     const L = TL.lineas; let i = 0;
     for (let j = 0; j < L.length; j++) if (t >= ini(L[j])) i = j;
     const l = L[i], s0 = i === 0 ? 0 : ini(l), s1 = i + 1 < L.length ? ini(L[i + 1]) : TL.total, lt = t - s0, d = s1 - s0;
-    c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H);
+    c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H); nHombre = 0;
     const esc = ESC[l.escena] || ESC.titulo, pl = plano(l.escena, lt, d); TXT = [];
     let campos;
-    if (pl.p.v) { campos = enCapa(() => esc(t, lt, d, l)); VIN[pl.p.v](t, pl.lp); } // plano de detalle: la escena solo da el Ledger, los sonidos y el texto
+    if (pl.p.v) { campos = enCapa(() => esc(t, lt, d, l)); VIN[pl.p.v](t, pl.lp, pl.p); } // plano de detalle: la escena solo da el Ledger, los sonidos y el texto
     else { c.save(); camara(pl.p, pl.lp, pl.dp); campos = esc(t, lt, d, l); c.restore(); }
     c.setTransform(1, 0, 0, 1, 0, 0); const txt = TXT; TXT = null; txt.forEach(([s, y, sc, col, a]) => grande(s, y, sc, col, a));
     if (pl.j > 0 && pl.lp < .06) { c.fillStyle = `rgba(255,255,255,${.18 * (1 - pl.lp / .06)})`; c.fillRect(0, 0, W, H); } // corte de plano
