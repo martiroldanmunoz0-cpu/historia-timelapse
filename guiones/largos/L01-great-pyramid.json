@@ -27,7 +27,7 @@
   "Djehutihotep": "tumba de Deir el-Bersha, ~1900 a. C.",
   "granito": "Asuán, ~800 km ≈ ~500 mi; vigas de ~25-80 t",
   "Diario de Merer": "papiros de Wadi al-Jarf, hallados en 2013 (Pierre Tallet), años finales de Keops, ~40 hombres, caliza de Tura",
-  "70 %": "volumen bajo 1/3 de la altura = 1-(2/3)^3 ≈ 70 %",
+  "70 %": "a ritmo constante: mitad del volumen → altura 1-(1/2)^(1/3) ≈ 21 % (~1/5); 3/4 del volumen en el año 15",
   "rampa interna": "Jean-Pierre Houdin, 2007",
   "Hatnub": "rampa con escaleras y agujeros de postes, 2018 (IFAO/Liverpool), época de Keops",
   "pueblo": "Heit el-Ghurab (Lehner, AERA) y cementerio de obreros (Hawass, 1990)",
@@ -228,7 +228,7 @@
    "quien": "narrador",
    "escena": "ano10",
    "audio": "salida/L01/voz/23.wav",
-   "texto": "Year 10. Only a third of the way up, and yet about 70 percent of all the stone is already in place. That's the magic of a pyramid's shape."
+   "texto": "Year 10. At a steady pace, half the stone is in place, but the pyramid is only about a fifth of its final height. That's the trick of a pyramid's shape."
   },
   {
    "id": "24",
@@ -320,7 +320,7 @@
    "quien": "narrador",
    "escena": "ano15",
    "audio": "salida/L01/voz/36.wav",
-   "texto": "Year 15. The pyramid passes halfway. Inside, the hardest part: the chambers."
+   "texto": "Year 15. Three quarters of the stone is in place. And inside, the hardest part: the chambers."
   },
   {
    "id": "37",
