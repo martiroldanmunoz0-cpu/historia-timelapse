@@ -47,7 +47,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix: { parte: [0, 1, 2] }
+      matrix: { parte: [0, 1, 2, 3, 4, 5, 6, 7] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -57,7 +57,7 @@ jobs:
         run: |
           F=$(ls guiones/*/"$GUION".json | head -1); EP=$(echo "$GUION" | cut -d- -f1)
           echo "EP=$EP" >> "$GITHUB_ENV"; echo "F=$F" >> "$GITHUB_ENV"
-          python3 -c "import json,os,sys;e=json.load(open('$F'));n=[l for l in e['lineas'] if l.get('quien','narrador')=='narrador'];sys.exit(0 if any(k%3==${{ matrix.parte }} and not os.path.exists(f'salida/$EP/voz/{l[\"id\"]}.wav') for k,l in enumerate(n)) else 1)" && echo "falta=1" >> "$GITHUB_OUTPUT" || echo "parte ya hecha"
+          python3 -c "import json,os,sys;e=json.load(open('$F'));n=[l for l in e['lineas'] if l.get('quien','narrador')=='narrador'];sys.exit(0 if any(k%8==${{ matrix.parte }} and not os.path.exists(f'salida/$EP/voz/{l[\"id\"]}.wav') for k,l in enumerate(n)) else 1)" && echo "falta=1" >> "$GITHUB_OUTPUT" || echo "parte ya hecha"
       - if: steps.f.outputs.falta == '1'
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
@@ -67,7 +67,7 @@ jobs:
         uses: actions/cache@v4
         with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
       - if: steps.f.outputs.falta == '1'
-        run: python herramientas/voz/clonar_voz.py "$F" "salida/$EP" --parte ${{ matrix.parte }}/3
+        run: python herramientas/voz/clonar_voz.py "$F" "salida/$EP" --parte ${{ matrix.parte }}/8
       - uses: actions/upload-artifact@v4
         with: { name: "voz-narrador-${{ matrix.parte }}", path: "salida/*/voz/", if-no-files-found: ignore }
 

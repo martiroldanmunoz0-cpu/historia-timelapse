@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix: { parte: [0, 1, 2] }   # 3 máquinas a la vez: cada una clona 1 de cada 3 frases
+      matrix: { parte: [0, 1, 2, 3, 4, 5, 6, 7] }   # 8 máquinas a la vez: cada una clona 1 de cada 8 frases
     steps:
       - uses: actions/checkout@v4
       - name: Memoria extra solo si el runner es pequeño
@@ -39,7 +39,7 @@ jobs:
         env: { GUION: "${{ github.event.inputs.guion }}" }
         run: |
           F=$(ls guiones/*/"$GUION".json | head -1); EP=$(echo "$GUION" | cut -d- -f1)
-          python herramientas/voz/clonar_voz.py "$F" "salida/$EP" --parte ${{ matrix.parte }}/3
+          python herramientas/voz/clonar_voz.py "$F" "salida/$EP" --parte ${{ matrix.parte }}/8
           echo "EP=$EP" >> "$GITHUB_ENV"
       - name: Subir audios
         run: |
