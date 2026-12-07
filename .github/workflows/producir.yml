@@ -98,6 +98,15 @@ jobs:
           LZ=$(python3 -c "import json;print('x'.join(map(str,json.load(open('$F')).get('lienzo',[1080,1920]))))")
           NODE_PATH=$(pwd)/node_modules node herramientas/anim/miniatura.js "$ANIM" "salida/$EP/portada.jpg" "$TAM" "$LZ" \
             || ffmpeg -v error -y -ss 0.5 -i "salida/$EP/video.mp4" -frames:v 1 -q:v 3 "salida/$EP/portada.jpg"
+          # GitHub no acepta archivos de más de 100 MB (el L01 con más planos pesaba 119 MB): si pasa de 95 MB, se recomprime
+          TAMANO=$(stat -c %s "salida/$EP/video.mp4")
+          if [ "$TAMANO" -gt 95000000 ]; then
+            DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "salida/$EP/video.mp4")
+            KB=$(python3 -c "print(int(88e6*8/float('$DUR')/1000) - 192)")
+            echo "vídeo de $((TAMANO/1000000)) MB → recomprimido a ~${KB} kb/s"
+            ffmpeg -v error -y -i "salida/$EP/video.mp4" -c:v libx264 -preset slow -b:v ${KB}k -maxrate $((KB*2))k -bufsize $((KB*4))k -pix_fmt yuv420p -c:a copy -movflags +faststart "salida/$EP/v2.mp4"
+            mv "salida/$EP/v2.mp4" "salida/$EP/video.mp4"; ls -la "salida/$EP/video.mp4"
+          fi
           echo "EP=$EP" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v4
         with: { name: video, path: "salida/${{ env.EP }}/video.mp4" }
@@ -110,7 +119,8 @@ jobs:
           if git fetch -q origin gh-pages; then git switch -q -c gh-pages --track origin/gh-pages; else git switch -q --orphan gh-pages; fi
           mkdir -p videos && cp /tmp/v.mp4 "videos/$GUION.mp4" && cp /tmp/v.jpg "videos/$GUION.jpg"
           git add "videos/$GUION.mp4" "videos/$GUION.jpg" && git commit -q -m "Vídeo: $GUION"
-          for i in 1 2 3 4 5 6; do git push -q origin gh-pages && break; git pull --rebase -q origin gh-pages; sleep 5; done
+          OK=0; for i in 1 2 3 4 5 6; do git push -q origin gh-pages && { OK=1; break; }; git pull --rebase -q origin gh-pages; sleep 5; done
+          [ "$OK" = 1 ] || { echo "::error::no se pudo subir el vídeo al panel (gh-pages)"; exit 1; }
       - name: Actualizar el panel
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh workflow run pagina.yml --ref main
