@@ -1,0 +1,119 @@
+{
+ "titulo": "This Was Your Food for a WHOLE WEEK in 1940",
+ "total": 32.582,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/014/voz/01.wav",
+   "texto": "You're in Britain, 1940, at war. This is all your food for one week. How much bacon do you get?",
+   "clave": [
+    "1940",
+    "week",
+    "bacon"
+   ],
+   "inicio": 0.12,
+   "fin": 6.232
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "barcos",
+   "audio": "salida/014/voz/02.wav",
+   "texto": "Food came by ship, and German submarines were sinking them.",
+   "clave": [
+    "ship",
+    "submarines"
+   ],
+   "inicio": 6.512,
+   "fin": 9.723
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/014/voz/03.wav",
+   "texto": "Bacon: about four ounces. Four thin slices. For seven days.",
+   "clave": [
+    "four",
+    "slices"
+   ],
+   "pausa_antes": 0.4,
+   "inicio": 10.403,
+   "fin": 14.875
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "resto",
+   "audio": "salida/014/voz/04.wav",
+   "texto": "Eight ounces of sugar. Two of tea.",
+   "clave": [
+    "eight",
+    "two",
+    "tea"
+   ],
+   "inicio": 15.155,
+   "fin": 17.564
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "libre",
+   "audio": "salida/014/voz/05.wav",
+   "texto": "Bread and beer? Never rationed in the war.",
+   "clave": [
+    "bread",
+    "beer",
+    "never"
+   ],
+   "inicio": 17.844,
+   "fin": 20.053
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/014/voz/06.wav",
+   "texto": "Bob ate all his bacon on Monday. On Thursday, he tried to steal a pig.",
+   "clave": [
+    "monday",
+    "pig"
+   ],
+   "inicio": 20.333,
+   "fin": 24.563
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/014/voz/07.wav",
+   "texto": "The pig sat on Bob. Bob did not get up.",
+   "clave": [
+    "pig",
+    "sat"
+   ],
+   "inicio": 24.843,
+   "fin": 28.208
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/014/voz/08.wav",
+   "texto": "Could you live on this for a week? Comment yes or no.",
+   "clave": [
+    "week",
+    "comment"
+   ],
+   "pausa_antes": 0.6,
+   "inicio": 29.088,
+   "fin": 31.702
+  }
+ ]
+}
