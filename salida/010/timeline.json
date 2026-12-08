@@ -1,0 +1,154 @@
+{
+ "titulo": "Using a Roman Toilet Meant 20 Strangers and One Sponge",
+ "total": 39.608,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/010/voz/01.wav",
+   "texto": "This is a public toilet in ancient Rome. You'd share it with 20 strangers.",
+   "clave": [
+    "toilet",
+    "rome",
+    "20"
+   ],
+   "inicio": 0.12,
+   "fin": 4.041
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/010/voz/02.wav",
+   "texto": "So what did you wipe with? Three seconds.",
+   "clave": [
+    "wipe",
+    "three"
+   ],
+   "inicio": 4.321,
+   "fin": 6.357
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "banco",
+   "audio": "salida/010/voz/03.wav",
+   "texto": "It was one long stone bench. No walls. No doors.",
+   "pausa_antes": 2.4,
+   "clave": [
+    "walls",
+    "doors"
+   ],
+   "inicio": 9.037,
+   "fin": 12.622
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "charla",
+   "audio": "salida/010/voz/04.wav",
+   "texto": "You sat hip to hip. People chatted while they went.",
+   "clave": [
+    "hip",
+    "chatted"
+   ],
+   "inicio": 12.902,
+   "fin": 15.794
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "agua",
+   "audio": "salida/010/voz/05.wav",
+   "texto": "Water ran underneath and carried everything to the sewer.",
+   "clave": [
+    "water",
+    "sewer"
+   ],
+   "inicio": 16.074,
+   "fin": 19.447
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "wait",
+   "audio": "salida/010/voz/06.wav",
+   "texto": "Wait. To wipe, you used a sponge on a stick.",
+   "clave": [
+    "wait",
+    "sponge",
+    "stick"
+   ],
+   "inicio": 19.727,
+   "fin": 22.452
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "compartida",
+   "audio": "salida/010/voz/07.wav",
+   "texto": "Then you rinsed it and left it for the next person.",
+   "clave": [
+    "next",
+    "person"
+   ],
+   "inicio": 22.732,
+   "fin": 25.33
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "ratas",
+   "audio": "salida/010/voz/08.wav",
+   "texto": "And sometimes, rats climbed up from below. Or flames burst out.",
+   "clave": [
+    "rats",
+    "flames"
+   ],
+   "inicio": 25.61,
+   "fin": 29.59
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/010/voz/09.wav",
+   "texto": "Bob leaned over the hole to see where it all went.",
+   "clave": [
+    "hole"
+   ],
+   "inicio": 29.87,
+   "fin": 32.213
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/010/voz/10.wav",
+   "texto": "Bob, you absolute idiot.",
+   "clave": [
+    "idiot"
+   ],
+   "inicio": 32.493,
+   "fin": 34.89
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/010/voz/11.wav",
+   "texto": "So enjoy your toilet door. The Romans never had one.",
+   "pausa_antes": 0.5,
+   "clave": [
+    "door"
+   ],
+   "inicio": 35.67,
+   "fin": 38.728
+  }
+ ]
+}
