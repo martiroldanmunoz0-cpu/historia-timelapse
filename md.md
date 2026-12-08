@@ -151,6 +151,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-08:** Hacer un **Short de prueba** analizando qué recomienda YouTube (añadir/quitar lo que haga falta) para buscar **>90 % de retención**, que la gente **comente y dé like**.
 - **2026-12-08:** 011 knocker-upper v1: **«es una mierda, no me gusta nada»**. La idea no está mal, pero: no llegaría ni de broma al 90 %, **falta Bob** (salía 5 s, pequeño) y hay que **currárselo más**. → Bob tiene que ser **protagonista** de la historia, planos grandes y con más movimiento y cortes.
 - **2026-12-08:** **«Si nuestro sello es que Bob muera, tiene que morir.»** Bob muere SIEMPRE; la variedad está en **cómo** muere y en la **frase** (no repetir «Bob, you absolute idiot»).
+- **2026-12-08:** «Rest in peas» se leyó como una falta → **nada de juegos de palabras** en inglés que parezcan errores. Textos en pantalla sin fallos.
+- **2026-12-08:** 011 knocker-upper no le convence; **nuevo Short de prehistoria** ("cómo vivían los trogloditas", algo del pasado lejano y conocido). «Sin errores.»
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
