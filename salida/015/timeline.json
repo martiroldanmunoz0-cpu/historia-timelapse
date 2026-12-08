@@ -1,0 +1,117 @@
+{
+ "titulo": "The Government Said NO. Londoners Slept in the Tube Anyway",
+ "total": 32.775,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/015/voz/01.wav",
+   "texto": "You're in London, 1940. Bombs fall every night. You're told: never hide in the Underground. So what do you do?",
+   "clave": [
+    "london",
+    "1940",
+    "underground"
+   ],
+   "inicio": 0.12,
+   "fin": 6.948
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "miedo",
+   "audio": "salida/015/voz/02.wav",
+   "texto": "The government feared people would never come back up.",
+   "clave": [
+    "never",
+    "back"
+   ],
+   "inicio": 7.228,
+   "fin": 9.479
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "truco",
+   "audio": "salida/015/voz/03.wav",
+   "texto": "So Londoners bought a cheap platform ticket and refused to leave.",
+   "clave": [
+    "ticket",
+    "refused"
+   ],
+   "pausa_antes": 0.4,
+   "inicio": 10.159,
+   "fin": 13.724
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "rinde",
+   "audio": "salida/015/voz/04.wav",
+   "texto": "Within weeks, the government gave up.",
+   "clave": [
+    "gave",
+    "up"
+   ],
+   "inicio": 14.004,
+   "fin": 16.256
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "cifra",
+   "audio": "salida/015/voz/05.wav",
+   "texto": "One night, about 177,000 people slept in the Tube.",
+   "clave": [
+    "177,000",
+    "tube"
+   ],
+   "inicio": 16.536,
+   "fin": 20.806
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/015/voz/06.wav",
+   "texto": "Bob found a great spot. Right on the edge of the platform.",
+   "clave": [
+    "edge",
+    "platform"
+   ],
+   "inicio": 21.086,
+   "fin": 23.991
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/015/voz/07.wav",
+   "texto": "Then he rolled over in his sleep. Onto the electric rail.",
+   "clave": [
+    "rolled",
+    "electric"
+   ],
+   "inicio": 24.271,
+   "fin": 27.334
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/015/voz/08.wav",
+   "texto": "Would you sleep down there with thousands of strangers? Comment below.",
+   "clave": [
+    "strangers",
+    "comment"
+   ],
+   "pausa_antes": 0.6,
+   "inicio": 28.214,
+   "fin": 31.895
+  }
+ ]
+}
