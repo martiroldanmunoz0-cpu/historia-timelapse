@@ -1,0 +1,115 @@
+{
+ "titulo": "Ice Age People Built Houses Out of Mammoth Bones",
+ "total": 33.213,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/012/voz/01.wav",
+   "texto": "Ice Age, 20,000 years ago. You have no cave and no wood. What do you build your house from?",
+   "clave": [
+    "ice",
+    "20,000",
+    "house"
+   ],
+   "inicio": 0.12,
+   "fin": 5.652
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/012/voz/02.wav",
+   "texto": "A, B or C? Three seconds.",
+   "clave": [
+    "three"
+   ],
+   "inicio": 5.932,
+   "fin": 8.411
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "cueva",
+   "audio": "salida/012/voz/03.wav",
+   "texto": "Caves were rare. So were trees. Just frozen grassland.",
+   "clave": [
+    "rare",
+    "trees"
+   ],
+   "pausa_antes": 2.4,
+   "inicio": 11.091,
+   "fin": 15.516
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/012/voz/04.wav",
+   "texto": "So they used B: mammoth bones. Skulls, jaws and tusks.",
+   "clave": [
+    "mammoth",
+    "bones"
+   ],
+   "inicio": 15.796,
+   "fin": 20.481
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "anillo",
+   "audio": "salida/012/voz/05.wav",
+   "texto": "One ring in Russia used bones from at least 60 mammoths.",
+   "clave": [
+    "60",
+    "mammoths"
+   ],
+   "inicio": 20.761,
+   "fin": 24.107
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/012/voz/06.wav",
+   "texto": "Bob wanted one more bone. From a living mammoth.",
+   "clave": [
+    "living",
+    "mammoth"
+   ],
+   "inicio": 24.387,
+   "fin": 27.225
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/012/voz/07.wav",
+   "texto": "Bob is now part of the wall.",
+   "clave": [
+    "wall"
+   ],
+   "inicio": 27.505,
+   "fin": 28.812
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/012/voz/08.wav",
+   "texto": "Would you live in a bone house? Comment below.",
+   "clave": [
+    "bone",
+    "comment"
+   ],
+   "pausa_antes": 0.6,
+   "inicio": 29.692,
+   "fin": 32.333
+  }
+ ]
+}
