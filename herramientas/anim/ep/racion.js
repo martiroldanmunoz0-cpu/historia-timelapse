@@ -80,10 +80,17 @@
       big('7 DAYS ON THIS?', TX, 1.05 + .03 * Math.sin(t * 6), ORO); caja('YES / NO ↓'); return [T('BACON', '~4 OZ', ORO), T('SUGAR', '~8 OZ'), T('YOUR VOTE', '↓', VERDE)]; },
   };
   const GOLPES = { gancho: [0], barcos: [.45], respuesta: [0, .5], resto: [.45, .9], libre: [.1], bob: [.5], bob2: [.08], final: [0] };
-  window.miniatura = function (cx, MW, MH) { const prev = c; c = cx; const v = MW > MH; c.save();
-    const dib = () => { mantel(); plato(540, 1050, 330); for (let i = 0; i < 4; i++) loncha(540, 940 + i * 60, (i - 1.5) * .06, .9); };
-    if (v) { c.scale(MW / 1280, MH / 720); c.save(); c.translate(500, -420); c.scale(.8, .8); dib(); c.restore(); } else { c.scale(MW / W, MH / H); dib(); }
-    c.save(); if (v) c.translate(-300, 0); C.grande(c, 1080, v ? 140 : 330, 'BACON FOR', 1, v ? .8 : .85, '#ffffff'); C.grande(c, 1080, v ? 250 : 460, 'A WHOLE WEEK', 1, v ? .9 : 1, ORO); c.restore();
+  window.miniatura = function (cx, MW, MH) { const prev = c; c = cx; const v = MW > MH; c.save(); const t = 1.3; NOW = t;
+    const dib = () => { const flecha = (x0, y0, x1, y1) => { c.strokeStyle = ROJO; c.fillStyle = ROJO; c.lineWidth = 22; c.lineCap = 'round'; c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo((x0 + x1) / 2 + 80, (y0 + y1) / 2, x1, y1); c.stroke(); const a = Math.atan2(y1 - (y0 + y1) / 2, x1 - (x0 + x1) / 2 - 80); c.save(); c.translate(x1, y1); c.rotate(a); c.beginPath(); c.moveTo(30, 0); c.lineTo(-30, -40); c.lineTo(-30, 40); c.closePath(); c.fill(); c.restore(); };
+    const sudor = (x, y, r) => { c.fillStyle = '#bfe4ff'; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.moveTo(x, y - r * 1.8); c.quadraticCurveTo(x + r, y, x, y + r); c.quadraticCurveTo(x - r, y, x, y - r * 1.8); c.fill(); c.stroke(); };
+      mantel(); plato(700, 860, 250); for (let i = 0; i < 4; i++) loncha(700, 770 + i * 56, (i - 1.5) * .06, .8); cerdo(250, 700, .6, { enfadado: true });
+      etq(720, 1180, '= 7 DAYS', ROJO, 80, -.04);
+      const SB = 3.3, bx = 300, by = 1960 + 40; S.dibujar(c, bx, by, SB, { ...BOB, t, cara: 'triste', habla: 1, mira: .6, cabeza: .1, manoD: [140, -200], manoT: [-120, -280], codoD: 1, codoT: 1 });
+      const hy = by - 220 * SB; c.fillStyle = '#7ac8ff'; for (const sx of [-1, 1]) { c.beginPath(); c.ellipse(bx + sx * 60 + 30, hy + 90, 16, 40, 0, 0, 7); c.fill(); }
+       };
+    if (v) { c.scale(MW / 1280, MH / 720); c.save(); c.translate(100, -700); c.scale(.9, .9); dib(); c.restore(); } else { c.scale(MW / W, MH / H); dib(); }
+    c.save(); if (v) c.translate(-300, -120); C.grande(c, 1080, 330, 'ONE WEEK', 1, 1.15, '#ffffff'); C.grande(c, 1080, 470, 'OF BACON', 1, 1.0, ORO); c.restore();
+    const vg = c.createRadialGradient(MW / 2, MH * .55, Math.min(MW, MH) * .3, MW / 2, MH * .55, Math.max(MW, MH) * .75); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.6)'); c.fillStyle = vg; c.fillRect(0, 0, MW, MH);
     c.restore(); c = prev; };
   function vuelta(t, k, l, lt, d, v0) { const tf = t - TL.total, kk = clamp(k / .8); if (k < .03) sfx('whoosh', v0, .5);
     if (kk < 1) { enCapa(() => gancho0(tf)); ESC.final(t, lt, d, l); c.globalAlpha = ease(kk); c.drawImage(oc, 0, 0); c.globalAlpha = 1; return ledger0(); } gancho0(tf); return ledger0(); }

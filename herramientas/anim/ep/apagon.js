@@ -69,10 +69,17 @@
       big('WALK HOME IN THIS?', TX, 1.0 + .03 * Math.sin(t * 6), ORO); caja('YES / NO ↓'); return [T('WHEN', 'SEPT 1939'), T('ROAD DEATHS', '×2', ROJO), T('YOUR VOTE', '↓', VERDE)]; },
   };
   const GOLPES = { gancho: [0], pista: [.7], respuesta: [0, .6], cifra: [.7], pintura: [.4, .7], bob: [.55], bob2: [0], final: [0] };
-  window.miniatura = function (cx, MW, MH) { const prev = c; c = cx; const v = MW > MH; c.save();
-    const dib = () => { calle(1, 0); farola(820, false); coche(400, 1280, 1, { dir: -1 }); };
-    if (v) { c.scale(MW / 1280, MH / 720); c.save(); c.translate(300, -520); c.scale(.9, .9); dib(); c.restore(); } else { c.scale(MW / W, MH / H); dib(); }
-    c.save(); if (v) c.translate(-300, 0); C.grande(c, 1080, v ? 140 : 330, 'DEADLIER THAN BOMBS', 1, v ? .7 : .75, '#ffffff'); C.grande(c, 1080, v ? 250 : 460, 'THE DARK', 1, v ? .9 : 1.1, ROJO); c.restore();
+  window.miniatura = function (cx, MW, MH) { const prev = c; c = cx; const v = MW > MH; c.save(); const t = 1.3; NOW = t;
+    const dib = () => { const flecha = (x0, y0, x1, y1) => { c.strokeStyle = ROJO; c.fillStyle = ROJO; c.lineWidth = 22; c.lineCap = 'round'; c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo((x0 + x1) / 2 + 80, (y0 + y1) / 2, x1, y1); c.stroke(); const a = Math.atan2(y1 - (y0 + y1) / 2, x1 - (x0 + x1) / 2 - 80); c.save(); c.translate(x1, y1); c.rotate(a); c.beginPath(); c.moveTo(30, 0); c.lineTo(-30, -40); c.lineTo(-30, 40); c.closePath(); c.fill(); c.restore(); };
+    const sudor = (x, y, r) => { c.fillStyle = '#bfe4ff'; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.moveTo(x, y - r * 1.8); c.quadraticCurveTo(x + r, y, x, y + r); c.quadraticCurveTo(x - r, y, x, y - r * 1.8); c.fill(); c.stroke(); };
+      calle(t, 0, { bordillo: 1 }); bus(900, 1290, .9); c.fillStyle = 'rgba(255,233,168,.25)'; c.beginPath(); c.moveTo(600, 1220); c.lineTo(0, 1100); c.lineTo(0, 1300); c.fill();
+      etq(860, 820, 'BUS', '#fff', 70); flecha(960, 640, 900, 900);
+      const SB = 3.2, bx = 330, by = 1960 + 60, hy = by - 220 * SB; const gl = c.createRadialGradient(bx + 230, hy + 20, 10, bx + 230, hy + 20, 420); gl.addColorStop(0, 'rgba(255,190,90,.55)'); gl.addColorStop(1, 'rgba(255,190,90,0)'); c.fillStyle = gl; c.fillRect(0, 600, W, 1400);
+      S.dibujar(c, bx, by, SB, { ...BOB, t, cara: 'feliz', mira: .9, cabeza: .15, manoD: [80, -230], manoT: [-100, -120], codoD: -1 });
+      const mx = bx + 80 * SB, my = by - 230 * SB; c.strokeStyle = '#c9a46a'; c.lineWidth = 10; c.beginPath(); c.moveTo(mx, my); c.lineTo(mx + 20, my - 120); c.stroke(); c.fillStyle = '#ffb02a'; c.beginPath(); c.ellipse(mx + 20, my - 160, 22, 46, 0, 0, 7); c.fill(); c.fillStyle = '#fff3c0'; c.beginPath(); c.ellipse(mx + 20, my - 150, 10, 22, 0, 0, 7); c.fill(); };
+    if (v) { c.scale(MW / 1280, MH / 720); c.save(); c.translate(100, -700); c.scale(.9, .9); dib(); c.restore(); } else { c.scale(MW / W, MH / H); dib(); }
+    c.save(); if (v) c.translate(-300, -120); C.grande(c, 1080, 330, 'DEADLIER', 1, 1.1, '#ffffff'); C.grande(c, 1080, 470, 'THAN BOMBS', 1, 1.05, ROJO); c.restore();
+    const vg = c.createRadialGradient(MW / 2, MH * .55, Math.min(MW, MH) * .3, MW / 2, MH * .55, Math.max(MW, MH) * .75); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.6)'); c.fillStyle = vg; c.fillRect(0, 0, MW, MH);
     c.restore(); c = prev; };
   function vuelta(t, k, l, lt, d, v0) { const tf = t - TL.total, kk = clamp(k / .8); if (k < .03) sfx('whoosh', v0, .5);
     if (kk < 1) { enCapa(() => gancho0(tf)); ESC.final(t, lt, d, l); c.globalAlpha = ease(kk); c.drawImage(oc, 0, 0); c.globalAlpha = 1; return ledger0(); } gancho0(tf); return ledger0(); }

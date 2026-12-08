@@ -83,10 +83,19 @@
       big('IN YOUR HOUSE?', TX, 1.05 + .03 * Math.sin(t * 6), ORO); caja('YES / NO ↓'); return [T('POSTER', 'KEEP CALM', ORO), T('PRINTED', '~2.5M'), T('YOUR VOTE', '↓', VERDE)]; },
   };
   const GOLPES = { gancho: [0, .55], dos: [.45], reserva: [.5], respuesta: [0, .25], hallazgo: [.55], bob2: [0], final: [0] };
-  window.miniatura = function (cx, MW, MH) { const prev = c; c = cx; const v = MW > MH; c.save();
-    if (v) { c.scale(MW / 1280, MH / 720); c.save(); c.translate(380, -330); c.scale(.85, .85); almacen(1); pila(190, SUELO, 60); poster(W / 2, 1000, 1.05, KC); c.restore(); }
-    else { c.scale(MW / W, MH / H); almacen(1); pila(190, SUELO, 60); pila(890, SUELO, 70); poster(W / 2, 1000, 1.05, KC); }
-    c.save(); if (v) c.translate(-300, 0); C.grande(c, 1080, v ? 140 : 330, '2.5 MILLION PRINTED', 1, v ? .7 : .8, '#ffffff'); C.grande(c, 1080, v ? 250 : 460, 'NOBODY SAW IT', 1, v ? .8 : 1, ROJO); c.restore();
+  window.miniatura = function (cx, MW, MH) { const prev = c; c = cx; const v = MW > MH; c.save(); const t = 1.3; NOW = t;
+    const dib = () => { const flecha = (x0, y0, x1, y1) => { c.strokeStyle = ROJO; c.fillStyle = ROJO; c.lineWidth = 22; c.lineCap = 'round'; c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo((x0 + x1) / 2 + 80, (y0 + y1) / 2, x1, y1); c.stroke(); const a = Math.atan2(y1 - (y0 + y1) / 2, x1 - (x0 + x1) / 2 - 80); c.save(); c.translate(x1, y1); c.rotate(a); c.beginPath(); c.moveTo(30, 0); c.lineTo(-30, -40); c.lineTo(-30, 40); c.closePath(); c.fill(); c.restore(); };
+    const sudor = (x, y, r) => { c.fillStyle = '#bfe4ff'; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.moveTo(x, y - r * 1.8); c.quadraticCurveTo(x + r, y, x, y + r); c.quadraticCurveTo(x - r, y, x, y - r * 1.8); c.fill(); c.stroke(); };
+      const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0a0c24'); g.addColorStop(.5, '#6a1a14'); g.addColorStop(1, '#ff7a2a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+      for (let i = 0; i < 4; i++) { c.strokeStyle = 'rgba(220,230,255,.16)'; c.lineWidth = 40; c.beginPath(); c.moveTo(100 + i * 300, H); c.lineTo(i * 300 - 200, 0); c.stroke(); }
+      c.fillStyle = '#3a2420'; c.fillRect(0, 900, W, 1100); poster(760, 1180, 1.0, KC, { rot: .04 });
+      c.save(); c.translate(700, 640); c.rotate(-.2); c.fillStyle = '#121216'; c.strokeStyle = ORO; c.lineWidth = 5; c.beginPath(); c.ellipse(0, 0, 40, 92, 0, 0, 7); c.fill(); c.stroke(); c.fillRect(-14, -140, 28, 56); c.restore(); etq(840, 560, 'WHEEE…', '#fff', 46);
+      flecha(980, 860, 760, 680);
+      const SB = 3.3, bx = 330, by = 1960 + 60; S.dibujar(c, bx, by, SB, { ...BOB, t, cara: 'miedo', habla: 1, mira: .7, cabeza: -.2, manoD: [120, -260], manoT: [-110, -300], codoD: -1, codoT: 1 });
+      const hy = by - 220 * SB; sudor(bx - 200, hy - 40, 24); sudor(bx + 190, hy - 70, 20); sudor(bx + 210, hy + 40, 16); };
+    if (v) { c.scale(MW / 1280, MH / 720); c.save(); c.translate(100, -700); c.scale(.9, .9); dib(); c.restore(); } else { c.scale(MW / W, MH / H); dib(); }
+    c.save(); if (v) c.translate(-300, -120); C.grande(c, 1080, 330, 'KEEP CALM?', 1, 1.15, '#ffffff'); C.grande(c, 1080, 470, 'NOBODY SAW IT', 1, .8, ROJO); c.restore();
+    const vg = c.createRadialGradient(MW / 2, MH * .55, Math.min(MW, MH) * .3, MW / 2, MH * .55, Math.max(MW, MH) * .75); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.6)'); c.fillStyle = vg; c.fillRect(0, 0, MW, MH);
     c.restore(); c = prev; };
   function vuelta(t, k, l, lt, d, v0) { const tf = t - TL.total, kk = clamp(k / .8); if (k < .03) sfx('whoosh', v0, .5);
     if (kk < 1) { enCapa(() => gancho0(tf)); ESC.final(t, lt, d, l); c.globalAlpha = ease(kk); c.drawImage(oc, 0, 0); c.globalAlpha = 1; return ledger0(); } gancho0(tf); return ledger0(); }
