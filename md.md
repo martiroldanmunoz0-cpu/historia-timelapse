@@ -144,6 +144,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   (nada de nombres sin explicar: «Lindisfarne», «Schliemann», «Hisarlik»…). Tema reconocible + contexto claro + dato sorprendente.
   Quiere monetizar: la retención es lo primero. 006/007 v2 **no se publican**; se proponen temas conocidos para sustituirlos.
 
+- **2026-12-08:** «Ok, pero aplícalo en los vídeos» → hacer los Shorts **009 Estatua de la Libertad (no era verde)** y **010 baño romano**
+  con la regla 17 (contexto en 5 s) + estilo de recompensas, para sustituir a 006/007 mañana 9-12. Programar solo con su sí.
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
