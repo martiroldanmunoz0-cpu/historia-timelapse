@@ -14,3 +14,6 @@ salida/*/mudo.mp4
 
 # pruebas locales con timeline falso
 salida/*f/
+
+# vistas previas que se mandan por el chat
+salida/previa/
