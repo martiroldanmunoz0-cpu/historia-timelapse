@@ -135,6 +135,10 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-08:** «Empieza con los 3» → rehacer **006-troy** y **007-lindisfarne** con el estilo de recompensas del 008 y dejar listo el **008-eiffel**
   (calendario: 006 y 007 el 9-12, 008 el 10-12). Programar solo con su sí.
 
+- **2026-12-08:** **Temas: cosas que la gente YA conoce o le interesan** (no temas que nadie sabe qué son, como «Troya» a secas).
+  Mucho **día a día** de la historia (cómo vivía la gente normal: comer, dormir, trabajar, ir al baño, el colegio, el dinero…)
+  y cosas famosas o cotidianas con un dato que sorprenda. Elegir siempre algo que el espectador reconozca en 1 segundo.
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
