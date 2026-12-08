@@ -200,8 +200,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Serie «Bob wakes up in…», ep. 1 Londres 1940:** largo L02 (`blitz.js`, ~6,5 min) + Shorts 013 Keep Calm, 014 raciones, 015 metro,
-      016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados:** 11-12 013 15:00, L02 19:00, 016 21:00; 12-12 014 15:00, 015 21:00. Frase 43 del L02 con voz algo distinta (pendiente de oír).
+- [x] **Serie «Bob wakes up in…», ep. 1 Londres 1940:** largo L02 (`blitz.js`, ~6,5 min) + Shorts 013 Keep Calm, 014 raciones, 015 metro,
+      016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube:** 11-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 12-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
 - [ ] 012-mammoth: esperar el sí y la fecha. 011 descartado.
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
