@@ -1,0 +1,169 @@
+{
+ "titulo": "The Statue of Liberty Wasn't Green. Guess What Color It Was.",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Dato sorprendente de algo conocido + estilo de recompensas (regla 16) + contexto en 5 s (regla 17)",
+ "gancho": {
+  "texto": "You know the Statue of Liberty is green. In 1886, it wasn't. What color was it?",
+  "hookscore": 54,
+  "por_que": "Lo conoce todo el mundo (Estatua de la Libertad, verde) + dato raro (no era verde). Contexto en la 1.ª frase: qué (la estatua), cuándo (1886), qué pasa (cambió de color). En el fotograma 0 se ve la estatua de cobre brillante con un '?'."
+ },
+ "bucle": "El fotograma 0 es la estatua de cobre recién puesta (1886) con 'WASN'T GREEN?'; la última frase ('she stays green') enlaza con 'You know the Statue of Liberty is green'.",
+ "bob": "Bob sube con una brocha y un cubo de pintura marrón para 'arreglarla'; resbala en la pátina verde y cae (el cubo detrás). Fantasma, pausa 0,5 s.",
+ "ledger": {
+  "inauguración": "28 de octubre de 1886 (NPS)",
+  "material": "piel de cobre de ~2,4 mm (~3/32 in), ~31 t de cobre (NPS)",
+  "regalo": "de Francia a EE. UU.; escultor Bartholdi",
+  "esqueleto": "estructura interior de hierro diseñada por Gustave Eiffel (NPS)",
+  "verde": "la pátina (cardenillo) la cubre por completo hacia ~1906 (~20 años)",
+  "pintar": "1906: el Congreso aprueba ~62.800 $ para repararla y pintarla; las protestas lo paran (Copper.org, Mental Floss, History.com)",
+  "pátina": "protege el cobre de la corrosión (History.com)"
+ },
+ "fuentes": [
+  "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+  "https://www.history.com/articles/statue-of-liberty-green-color-change",
+  "https://copper.org/education/liberty/liberty_reclothed1.php",
+  "https://www.mentalfloss.com/history/statue-of-liberty-originally-different-color",
+  "https://www.snopes.com/fact-check/statue-liberty-different-color/"
+ ],
+ "cola": 0.6,
+ "animacion": "estatua",
+ "nota": "Short 009",
+ "descripcion": "The Statue of Liberty was shiny brown copper in 1886. It turned green in about 20 years, and in 1906 the government nearly painted it. Did you guess the color?",
+ "tags": [
+  "statue of liberty",
+  "copper",
+  "1886",
+  "patina",
+  "history facts",
+  "new york",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #statueofliberty",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/009/voz/01.wav",
+   "texto": "You know the Statue of Liberty is green. In 1886, it wasn't. What color was it?",
+   "clave": [
+    "green",
+    "1886",
+    "color"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/009/voz/02.wav",
+   "texto": "Guess. You've got three seconds.",
+   "clave": [
+    "guess",
+    "three"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "cobre",
+   "audio": "salida/009/voz/03.wav",
+   "texto": "Shiny brown! It's made of copper, like a brand new penny.",
+   "pausa_antes": 2.4,
+   "clave": [
+    "brown",
+    "copper",
+    "penny"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "regalo",
+   "audio": "salida/009/voz/04.wav",
+   "texto": "France gave it to America. And its iron skeleton? Built by Gustave Eiffel.",
+   "clave": [
+    "france",
+    "america",
+    "eiffel"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "aire",
+   "audio": "salida/009/voz/05.wav",
+   "texto": "But salty sea air and rain slowly ate at the copper.",
+   "clave": [
+    "salty",
+    "rain"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "verde",
+   "audio": "salida/009/voz/06.wav",
+   "texto": "In about 20 years, she had turned completely green.",
+   "clave": [
+    "green"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "pintar",
+   "audio": "salida/009/voz/07.wav",
+   "texto": "In 1906, the government planned to paint her. People were furious.",
+   "clave": [
+    "paint",
+    "furious"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "wait",
+   "audio": "salida/009/voz/08.wav",
+   "texto": "Wait. That green layer actually protects the copper underneath.",
+   "clave": [
+    "wait",
+    "protects"
+   ]
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/009/voz/09.wav",
+   "texto": "Bob climbed up with a brush to make her brown again.",
+   "clave": [
+    "brush",
+    "brown"
+   ]
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/009/voz/10.wav",
+   "texto": "Bob, you absolute idiot.",
+   "clave": [
+    "idiot"
+   ]
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/009/voz/11.wav",
+   "texto": "So she stays green. And that's why she's still standing.",
+   "pausa_antes": 0.5,
+   "clave": [
+    "green",
+    "standing"
+   ]
+  }
+ ]
+}
