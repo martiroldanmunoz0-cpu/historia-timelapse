@@ -1,0 +1,132 @@
+{
+ "titulo": "Ice Age People Built Houses Out of Mammoth Bones",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Prehistoria conocida (Edad de Hielo / mamuts) + estilo recompensas (16) + contexto 5 s (17) + fórmula 90 % (18): ~33 s, respuesta al ~45 %, número rodando, Bob muere, pregunta final para comentar + bucle. Sin juegos de palabras.",
+ "gancho": {
+  "texto": "Ice Age, 20,000 years ago. You have no cave and no wood. What do you build your house from?",
+  "hookscore": 59,
+  "por_que": "Época en las 2 primeras palabras (Ice Age, 20,000 years ago), el problema (sin cueva ni madera) y pregunta directa al espectador. En el fotograma 0, Bob tiritando en la tundra nevada con mamuts al fondo."
+ },
+ "bucle": "El fotograma 0 es Bob tiritando en la tundra; la pregunta final ('Would you live in a bone house?') vuelve a él.",
+ "bob": "Bob intenta arrancar un colmillo a un mamut vivo; el mamut le pisa y Bob acaba aplastado formando parte de la pared de la choza. Fantasma. Frase: 'Bob is now part of the wall.'",
+ "ledger": {
+  "época": "~20.000 años (Último Máximo Glacial); Mezhyrich ~15.000-18.000 años, Kostenki 11 ~25.000 años",
+  "cuevas": "la mayoría de la gente del Paleolítico no vivía dentro de cuevas: campamentos al aire libre y abrigos rocosos; las cuevas eran escasas (English Heritage, IFLScience)",
+  "sin árboles": "la estepa-tundra de la Edad de Hielo en la llanura rusa/ucraniana tenía muy pocos árboles; por eso se usaba hueso (Exeter/Pryor 2020)",
+  "chozas": "Mezhyrich (Ucrania): 4 chozas de huesos de mamut (cráneos, mandíbulas, colmillos), techadas con pieles (Wikipedia)",
+  "anillo": "Kostenki 11 (Rusia): anillo de 12,5 m con huesos de al menos ~60 mamuts, ~25.000 años (Pryor et al., Antiquity 2020)"
+ },
+ "fuentes": [
+  "https://www.sciencenews.org/article/ice-age-structure-russia-made-mammoth-bones-largest",
+  "https://news-archive.exeter.ac.uk/2020/march/title_782319_en.html",
+  "https://en.wikipedia.org/wiki/Mezhyrich,_Cherkasy_Oblast",
+  "https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/ask-expert-cavemen-actually-live-caves/",
+  "https://www.iflscience.com/did-prehistoric-humans-really-live-in-caves-77699"
+ ],
+ "cola": 0.6,
+ "animacion": "mamut",
+ "nota": "Short 012 (prehistoria)",
+ "descripcion": "20,000 years ago, in the Ice Age, there were few caves and almost no trees. So people built houses out of mammoth bones. Would you live in one?",
+ "tags": [
+  "ice age",
+  "mammoth",
+  "prehistory",
+  "cavemen",
+  "stone age",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #iceage",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/012/voz/01.wav",
+   "texto": "Ice Age, 20,000 years ago. You have no cave and no wood. What do you build your house from?",
+   "clave": [
+    "ice",
+    "20,000",
+    "house"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/012/voz/02.wav",
+   "texto": "A, B or C? Three seconds.",
+   "clave": [
+    "three"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "cueva",
+   "audio": "salida/012/voz/03.wav",
+   "texto": "Caves were rare. So were trees. Just frozen grassland.",
+   "clave": [
+    "rare",
+    "trees"
+   ],
+   "pausa_antes": 2.4
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/012/voz/04.wav",
+   "texto": "So they used B: mammoth bones. Skulls, jaws and tusks.",
+   "clave": [
+    "mammoth",
+    "bones"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "anillo",
+   "audio": "salida/012/voz/05.wav",
+   "texto": "One ring in Russia used bones from at least 60 mammoths.",
+   "clave": [
+    "60",
+    "mammoths"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/012/voz/06.wav",
+   "texto": "Bob wanted one more bone. From a living mammoth.",
+   "clave": [
+    "living",
+    "mammoth"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/012/voz/07.wav",
+   "texto": "Bob is now part of the wall.",
+   "clave": [
+    "wall"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/012/voz/08.wav",
+   "texto": "Would you live in a bone house? Comment below.",
+   "clave": [
+    "bone",
+    "comment"
+   ],
+   "pausa_antes": 0.6
+  }
+ ]
+}
