@@ -128,6 +128,10 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-07:** Short de prueba 008: **NO le gusta la barra de peligro de Bob → fuera** (no usarla más). **No oye la música** → subirla
   bastante (que se note de fondo bajo la voz).
 
+- **2026-12-08:** Short de prueba 008 (sin barra de Bob, música alta): **«me gusta bastante más»** → este estilo de recompensas
+  (quiz A/B/C, números tragaperras, música con subidas y cortes, WAIT, golpes de zoom, subtítulos que saltan, bucle) pasa a ser la **base de los
+  próximos Shorts**. Sin barra de peligro de Bob. (No es un sí para publicar: preguntar antes de programar.)
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
