@@ -2,21 +2,23 @@
  "titulo": "In 1930s London, This Woman Shot Your Window at 5 A.M.",
  "tipo": "short",
  "idioma": "en",
- "formato": "PRUEBA 90 %: ~28 s, respuesta del quiz al ~70 % (no a la mitad), pregunta abierta final para comentarios + bucle. Estilo recompensas (16) + contexto 5 s (17).",
+ "formato": "PRUEBA 90 % v2: Bob protagonista de toda la historia (obrero sin despertador): palo → sigue dormido → Mary y sus guisantes → se traga uno. ~31 s, respuesta al ~60 %, pregunta final para comentar + bucle.",
  "gancho": {
-  "texto": "You live in 1930s London with no alarm clock. At 5 a.m., this woman shoots your window. Why?",
-  "hookscore": 61,
-  "por_que": "'You' + época y lugar en las 4 primeras palabras; imagen rara (una mujer disparando a tu ventana) y pregunta. En el fotograma 0 se ve la calle de noche y la mujer apuntando a la ventana."
+  "texto": "In 1930s London, oversleep and you're fired. No alarm clock? You pay a stranger to wake you. How?",
+  "hookscore": 59,
+  "por_que": "Época y lugar en las 3 primeras palabras, lo que está en juego (te despiden) y pregunta. Bob dormido en primer plano desde el fotograma 0 con el reloj a punto de dar las 6."
  },
  "bucle": "La pregunta final ('Who woke up the knocker-upper?') pide comentar y el fotograma 0 vuelve a la mujer apuntando a la ventana.",
- "bob": "Bob duerme con la boca abierta junto a la ventana; el guisante le entra en la boca. No muere: frase distinta ('Breakfast is served').",
+ "bob": "Bob es el cliente: duerme con la boca abierta y la ventana abierta; un guisante le entra en la boca. No muere.",
  "ledger": {
   "época": "~años 1930 (Mary Smith trabajó ~1900-1930s)",
   "lugar": "Limehouse, East London",
   "oficio": "knocker-up(per): despertador humano pagado por obreros (Wikipedia, Atlas Obscura, Mental Floss)",
   "precio": "~6 peniques (sixpence) a la semana (cifra muy repetida en divulgación; Wikipedia/Mental Floss)",
   "método": "palo largo la mayoría; Mary Smith, cerbatana (peashooter) con guisantes secos (Atlas Obscura, Wikipedia)",
-  "quién la despertaba": "pregunta abierta: no hay respuesta única (dormían de día / trasnochaban)"
+  "quién la despertaba": "pregunta abierta: no hay respuesta única (dormían de día / trasnochaban)",
+  "despido": "llegar tarde podía costar el sueldo del día o el puesto (fábricas y muelles); por eso se pagaba al knocker-up (Wikipedia Knocker-up, Mental Floss)",
+  "bob": "Bob es ficticio (el personaje del canal); Mary Smith es real"
  },
  "fuentes": [
   "https://en.wikipedia.org/wiki/Mary_Smith_(knocker_upper)",
@@ -43,11 +45,11 @@
    "quien": "narrador",
    "escena": "gancho",
    "audio": "salida/011/voz/01.wav",
-   "texto": "You live in 1930s London with no alarm clock. At 5 a.m., this woman shoots your window. Why?",
+   "texto": "In 1930s London, oversleep and you're fired. No alarm clock? You pay a stranger to wake you. How?",
    "clave": [
     "1930s",
     "london",
-    "5"
+    "fired"
    ]
   },
   {
@@ -55,33 +57,30 @@
    "quien": "narrador",
    "escena": "quiz",
    "audio": "salida/011/voz/02.wav",
-   "texto": "With what? A, B or C. Three seconds.",
+   "texto": "A, B or C? Three seconds.",
    "clave": [
-    "what",
     "three"
    ]
   },
   {
    "id": "03",
    "quien": "narrador",
-   "escena": "trabajo",
+   "escena": "palo",
    "audio": "salida/011/voz/03.wav",
-   "texto": "She's a knocker-upper. Workers paid her to wake them.",
+   "texto": "First, Bob tried a man with a long stick.",
    "clave": [
-    "knocker-upper",
-    "paid"
+    "stick"
    ],
    "pausa_antes": 2.4
   },
   {
    "id": "04",
    "quien": "narrador",
-   "escena": "palo",
+   "escena": "duerme",
    "audio": "salida/011/voz/04.wav",
-   "texto": "Most knocker-uppers used a long stick. Mary Smith didn't.",
+   "texto": "Tap, tap, tap. Bob slept right through it.",
    "clave": [
-    "stick",
-    "mary"
+    "slept"
    ]
   },
   {
@@ -89,10 +88,10 @@
    "quien": "narrador",
    "escena": "respuesta",
    "audio": "salida/011/voz/05.wav",
-   "texto": "She used B: a peashooter. Dried peas, sixpence a week.",
+   "texto": "So Bob hired Mary Smith. She shot dried peas at his window.",
    "clave": [
-    "peashooter",
-    "sixpence"
+    "mary",
+    "peas"
    ]
   },
   {
@@ -100,8 +99,9 @@
    "quien": "narrador",
    "escena": "bob",
    "audio": "salida/011/voz/06.wav",
-   "texto": "Bob slept with his mouth open.",
+   "texto": "But one night, Bob slept with the window open. And his mouth.",
    "clave": [
+    "open",
     "mouth"
    ]
   },
@@ -110,7 +110,7 @@
    "quien": "narrador",
    "escena": "bob2",
    "audio": "salida/011/voz/07.wav",
-   "texto": "Breakfast is served.",
+   "texto": "Bob's awake. And he's had breakfast.",
    "clave": [
     "breakfast"
    ]
@@ -120,9 +120,9 @@
    "quien": "narrador",
    "escena": "final",
    "audio": "salida/011/voz/08.wav",
-   "texto": "So who woke up the knocker-upper? Comment below.",
+   "texto": "So who woke up Mary? Comment below.",
    "clave": [
-    "who",
+    "mary",
     "comment"
    ],
    "pausa_antes": 0.4
