@@ -1,0 +1,117 @@
+{
+ "titulo": "In 1939 Britain's Deadliest Danger Wasn't Bombs",
+ "total": 35.902,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/016/voz/01.wav",
+   "texto": "You're in Britain, 1939. War, but no bombs yet. And still people are dying in the streets. What's killing them?",
+   "clave": [
+    "1939",
+    "dying",
+    "streets"
+   ],
+   "inicio": 0.12,
+   "fin": 6.824
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "pista",
+   "audio": "salida/016/voz/02.wav",
+   "texto": "Here's a clue. At night, every light is off.",
+   "clave": [
+    "clue",
+    "light"
+   ],
+   "inicio": 7.104,
+   "fin": 10.385
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/016/voz/03.wav",
+   "texto": "The blackout. No streetlamps, car lights covered. People walked into cars.",
+   "clave": [
+    "blackout",
+    "cars"
+   ],
+   "pausa_antes": 0.4,
+   "inicio": 11.065,
+   "fin": 15.871
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "cifra",
+   "audio": "salida/016/voz/04.wav",
+   "texto": "Road deaths doubled. About 1,130 people killed in one month.",
+   "clave": [
+    "doubled",
+    "1,130"
+   ],
+   "inicio": 16.151,
+   "fin": 20.632
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "pintura",
+   "audio": "salida/016/voz/05.wav",
+   "texto": "So Britain painted kerbs, trees and car bumpers white.",
+   "clave": [
+    "painted",
+    "white"
+   ],
+   "inicio": 20.912,
+   "fin": 23.981
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/016/voz/06.wav",
+   "texto": "Bob had a better idea. He lit a match to see the road.",
+   "clave": [
+    "match",
+    "road"
+   ],
+   "inicio": 24.261,
+   "fin": 27.744
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/016/voz/07.wav",
+   "texto": "Bob was looking at his match. Not at the bus.",
+   "clave": [
+    "match",
+    "bus"
+   ],
+   "inicio": 28.024,
+   "fin": 30.966
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/016/voz/08.wav",
+   "texto": "Would you walk home in the blackout? Comment yes or no.",
+   "clave": [
+    "blackout",
+    "comment"
+   ],
+   "pausa_antes": 0.6,
+   "inicio": 31.846,
+   "fin": 35.022
+  }
+ ]
+}
