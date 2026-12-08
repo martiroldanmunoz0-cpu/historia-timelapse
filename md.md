@@ -153,6 +153,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-08:** **«Si nuestro sello es que Bob muera, tiene que morir.»** Bob muere SIEMPRE; la variedad está en **cómo** muere y en la **frase** (no repetir «Bob, you absolute idiot»).
 - **2026-12-08:** «Rest in peas» se leyó como una falta → **nada de juegos de palabras** en inglés que parezcan errores. Textos en pantalla sin fallos.
 - **2026-12-08:** 011 knocker-upper no le convence; **nuevo Short de prehistoria** ("cómo vivían los trogloditas", algo del pasado lejano y conocido). «Sin errores.»
+- **2026-12-08:** 012 «no está mal». Ojo: **una pregunta/quiz en medio del vídeo puede hacer que la gente no comente** (se queda mirando) → la pregunta para comentar, al final (o pensar dónde ponerla).
+- **2026-12-08:** **Idea nueva de formato:** «cada día te despiertas en una época diferente» (guerra civil, 2.ª Guerra Mundial…). **Vídeos largos** de eso y de ellos **sacar los mejores clips cortos**. Pide ayuda para desarrollar la idea.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
