@@ -1,6 +1,6 @@
 {
  "titulo": "In 1930s London, This Woman Shot Your Window at 5 A.M.",
- "total": 31.17,
+ "total": 34.564,
  "lienzo": [
   1080,
   1920
@@ -11,105 +11,104 @@
    "quien": "narrador",
    "escena": "gancho",
    "audio": "salida/011/voz/01.wav",
-   "texto": "You live in 1930s London with no alarm clock. At 5 a.m., this woman shoots your window. Why?",
+   "texto": "In 1930s London, oversleep and you're fired. No alarm clock? You pay a stranger to wake you. How?",
    "clave": [
     "1930s",
     "london",
-    "5"
+    "fired"
    ],
    "inicio": 0.12,
-   "fin": 5.578
+   "fin": 6.618
   },
   {
    "id": "02",
    "quien": "narrador",
    "escena": "quiz",
    "audio": "salida/011/voz/02.wav",
-   "texto": "With what? A, B or C. Three seconds.",
+   "texto": "A, B or C? Three seconds.",
    "clave": [
-    "what",
     "three"
    ],
-   "inicio": 5.858,
-   "fin": 9.08
+   "inicio": 6.898,
+   "fin": 11.062
   },
   {
    "id": "03",
    "quien": "narrador",
-   "escena": "trabajo",
+   "escena": "palo",
    "audio": "salida/011/voz/03.wav",
-   "texto": "She's a knocker-upper. Workers paid her to wake them.",
+   "texto": "First, Bob tried a man with a long stick.",
    "clave": [
-    "knocker-upper",
-    "paid"
+    "stick"
    ],
    "pausa_antes": 2.4,
-   "inicio": 11.76,
-   "fin": 14.575
+   "inicio": 13.742,
+   "fin": 16.357
   },
   {
    "id": "04",
    "quien": "narrador",
-   "escena": "palo",
+   "escena": "duerme",
    "audio": "salida/011/voz/04.wav",
-   "texto": "Most knocker-uppers used a long stick. Mary Smith didn't.",
+   "texto": "Tap, tap, tap. Bob slept right through it.",
    "clave": [
-    "stick",
-    "mary"
+    "slept"
    ],
-   "inicio": 14.855,
-   "fin": 18.493
+   "inicio": 16.637,
+   "fin": 19.184
   },
   {
    "id": "05",
    "quien": "narrador",
    "escena": "respuesta",
    "audio": "salida/011/voz/05.wav",
-   "texto": "She used B: a peashooter. Dried peas, sixpence a week.",
+   "texto": "So Bob hired Mary Smith. She shot dried peas at his window.",
    "clave": [
-    "peashooter",
-    "sixpence"
+    "mary",
+    "peas"
    ],
-   "inicio": 18.773,
-   "fin": 23.266
+   "inicio": 19.464,
+   "fin": 23.716
   },
   {
    "id": "06",
    "quien": "narrador",
    "escena": "bob",
    "audio": "salida/011/voz/06.wav",
-   "texto": "Bob slept with his mouth open.",
+   "texto": "But one night, Bob slept with the window open. And his mouth.",
    "clave": [
+    "open",
     "mouth"
    ],
-   "inicio": 23.546,
-   "fin": 25.013
+   "inicio": 23.996,
+   "fin": 27.511
   },
   {
    "id": "07",
    "quien": "narrador",
    "escena": "bob2",
    "audio": "salida/011/voz/07.wav",
-   "texto": "Breakfast is served.",
+   "texto": "Bob woke up. Then he choked. Rest in peas.",
    "clave": [
-    "breakfast"
+    "choked",
+    "peas"
    ],
-   "inicio": 25.293,
-   "fin": 26.924
+   "inicio": 27.791,
+   "fin": 30.816
   },
   {
    "id": "08",
    "quien": "narrador",
    "escena": "final",
    "audio": "salida/011/voz/08.wav",
-   "texto": "So who woke up the knocker-upper? Comment below.",
+   "texto": "So who woke up Mary? Comment below.",
    "clave": [
-    "who",
+    "mary",
     "comment"
    ],
-   "pausa_antes": 0.4,
-   "inicio": 27.604,
-   "fin": 30.29
+   "pausa_antes": 0.6,
+   "inicio": 31.696,
+   "fin": 33.684
   }
  ]
 }
