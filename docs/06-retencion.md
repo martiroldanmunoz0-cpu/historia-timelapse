@@ -49,3 +49,10 @@ conocen y que se ve en pantalla** («todo el mundo entra en la Gran Pirámide po
 - El espectador tiene que saber en 5 s **qué está viendo, dónde, cuándo y qué está pasando**, dicho con palabras simples.
 - Nada de nombres propios sin explicar (lugares, personas, ciudades antiguas). Si hace falta un nombre, va con su explicación al lado.
 - Tema que la gente reconozca en 1 segundo (algo famoso o el día a día) + un dato que sorprenda. Lindisfarne v2 y Troya v2 fallaron en esto.
+
+## 18. Fórmula «90 %» (prueba 011, 2026-12-08)
+- **Duración ~25-30 s** (no 40-46): el % visto es lo que más pesa en Shorts, y es mucho más fácil acercarse al 90 % (y pasar del 100 % con bucle) si es corto.
+- **La respuesta del quiz va al ~70 %**, no a la mitad: quien quiere saberla se queda casi hasta el final.
+- **Pregunta abierta al final** (sin respuesta única) + «COMMENT ↓»: da comentarios y enlaza con el fotograma 0 para el bucle.
+- **Bob con frase distinta en cada vídeo** (y no siempre muere). Nada de repetir «Bob, you absolute idiot».
+- Medir en Studio: «Visto frente a deslizado» (objetivo ≥70-80 %) y % medio visto (objetivo ≥90 %). Las cifras de referencia son de blogs de creadores, no oficiales de YouTube.
