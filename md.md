@@ -132,6 +132,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   (quiz A/B/C, números tragaperras, música con subidas y cortes, WAIT, golpes de zoom, subtítulos que saltan, bucle) pasa a ser la **base de los
   próximos Shorts**. Sin barra de peligro de Bob. (No es un sí para publicar: preguntar antes de programar.)
 
+- **2026-12-08:** «Empieza con los 3» → rehacer **006-troy** y **007-lindisfarne** con el estilo de recompensas del 008 y dejar listo el **008-eiffel**
+  (calendario: 006 y 007 el 9-12, 008 el 10-12). Programar solo con su sí.
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
