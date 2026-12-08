@@ -1,8 +1,9 @@
 // Short 006: Troya y la zanja de Schliemann (1871-1873). Formato CAPAS BAJO TUS PIES: un corte de la colina de Hisarlik
 // con 9 ciudades apiladas; la cámara baja capa a capa y la zanja las atraviesa.
-// escenas: gancho | rebobina | schliemann | capas | oro | error | troya | bob | moscu | final  (+ bucle al corte con la zanja)
+// v2 (8-12): estilo de recompensas del 008 (quiz, números que ruedan, WAIT, música, golpes de zoom, subtítulos que saltan).
+// escenas: gancho | quiz | schliemann | capas | oro | wait | troya | bob | bob2 | moscu | final  (+ bucle al corte con la zanja)
 (function () {
-  const W = 1080, H = 1920, S = Stickman, C = Capa;
+  const W = 1080, H = 1920, S = Stickman, C = Capa, R = Recompensas;
   const cv = document.getElementById('c'), c0 = cv.getContext('2d'); let c = c0;
   const oc = document.createElement('canvas'); oc.width = W; oc.height = H; const octx = oc.getContext('2d');
   const enCapa = fn => { const prev = c; c = octx; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H); const r = fn(); c = prev; return r; };
@@ -69,21 +70,23 @@
   function flecha(ax, ay, ex, ey, col = '#ff3b30', w = 14) { c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.beginPath(); c.moveTo(ax, ay); c.lineTo(ex, ey); c.stroke();
     const an = Math.atan2(ey - ay, ex - ax); c.fillStyle = col; c.beginPath(); c.moveTo(ex + Math.cos(an) * 20, ey + Math.sin(an) * 20); c.lineTo(ex + Math.cos(an + 2.5) * 46, ey + Math.sin(an + 2.5) * 46); c.lineTo(ex + Math.cos(an - 2.5) * 46, ey + Math.sin(an - 2.5) * 46); c.fill(); }
 
-  function climax(t, lt) { const z = 1 + .03 * clamp(lt / 5);
+  function climax(t, lt, sinTexto) { const z = 1 + .03 * clamp(lt / 5);
     camara(() => { corte(t, { zanja: 1, marca: 'VII', oro: false, monton: 1 });
       S.dibujar(c, 540, FONDO_ZANJA, 1, { ...SCHL, cara: 'contento', manoD: [110, -200], manoT: [-60, -120], codoD: -1, t, salto: Math.abs(Math.sin(t * 5)) * 8 });
       oroEnMano(650, FONDO_ZANJA - 230 - Math.abs(Math.sin(t * 5)) * 8, t, 1.1);
       c.fillStyle = '#ff9a8a'; c.font = '900 40px Inter'; c.textAlign = 'left'; c.fillText("HOMER'S TROY", 170, Y.VII[0] + 75); }, 1180, 1.35 * z);
     flecha(170, 1330, 400, 1180);
-    C.grande(c, W, 340, 'HE DUG', 1, .9, '#ffffff'); C.grande(c, W, 470, 'THROUGH TROY', 1, 1.1 + .03 * Math.sin(t * 6), '#ffd23f'); }
+    if (sinTexto) return; C.grande(c, W, 400, 'HE FOUND TROY…', 1, .85, '#ffffff'); C.grande(c, W, 520, 'AND DUMPED IT', 1, .93 + .03 * Math.sin(t * 6), '#ffd23f'); }
   const T = (k, v, color) => ({ k, v, color });
   const L1873 = (cap, col) => [T('YEAR', '1873'), T('TRENCH', cap || 'TROY II', col || '#ffd23f'), T('CITIES', '~9')];
 
   let TL = null; const SFX = [], vistos = new Set(); window.__sfx = SFX;
   const sfx = (s, t, v = 1, d) => { const k = s + ':' + Math.round(t * 30); if (vistos.has(k) || t < 0) return; vistos.add(k); SFX.push({ s, t: +t.toFixed(3), v, d }); };
-  window.setTimeline = tl => { TL = tl; };
+  const esc = n => TL.lineas.find(l => l.escena === n);
+  window.setTimeline = tl => { TL = tl; // música: calla en la cuenta atrás, antes del WAIT y en el derrumbe de Bob
+    R.musica(sfx, [[0, esc('quiz').fin + .15], [ini(esc('schliemann')), ini(esc('wait'))], [ini(esc('troya')) + .1, ini(esc('bob2'))], [ini(esc('moscu')), tl.total + .2]]); };
   const hablaDe = (l, t) => { if (!l || !l.env || t < l.inicio || t > l.fin) return 0; const j = Math.floor((t - l.inicio) * 30); return l.env[Math.min(j, l.env.length - 1)] || 0; };
-  const ini = l => l.inicio - (l.escena === 'moscu' ? 0 : (l.pausa_antes || 0)) - .05; // la pausa antes de 'moscu' es del fantasma de Bob
+  const ini = l => l.inicio - .05; // las pausas son de la escena de antes (cuenta atrás del quiz, fantasma de Bob)
 
   const pico = (x, y, s, t, i, ropa) => { const g = Math.sin(t * 6 + i * 1.7); S.dibujar(c, x, y, s, { ...ropa, manoD: [lerp(30, 90, (g + 1) / 2), lerp(-220, -60, (g + 1) / 2)], manoT: [lerp(20, 70, (g + 1) / 2), lerp(-200, -70, (g + 1) / 2)], codoD: 1, codoT: 1, inclina: .2 + .15 * g, cara: 'esfuerzo', t, prop: 'martillo', propAng: 1.6 + g * .4 }); };
 
@@ -113,8 +116,11 @@
       if (lt < .05) sfx('temblor', ini(l), .3, 2);
       camara(() => { corte(t, { zanja: lerp(.15, .85, k), etiquetas: k * 11, oro: false });
         for (let i = 0; i < 2; i++) pico(470 + i * 110, lerp(SUP - 60, FONDO_ZANJA, lerp(.15, .85, k)), .55, t, i, OBREROS[i]); }, cy, 1.45);
-      const nc = Math.min(9, 1 + Math.floor(k * 9.5));
-      C.grande(c, W, 420, k > .6 ? '~4,000 YEARS' : 'CITY ON CITY', 1, 1, '#ffd23f');
+      const nc = Math.min(9, 1 + Math.floor(k * 9.5)), r1 = clamp(k / .45), r2 = clamp((k - .55) / .38);
+      if (lt < .05) sfx('tics', t, .5, .45 * d); if (Math.abs(k - .55) < .02) sfx('tics', t, .5, .38 * d); if (r1 >= 1 && k < .48) sfx('ding', t, 1); if (r2 >= 1 && k < .96) sfx('ding', t, .8);
+      if (k < .55) R.rueda(c, W / 2, 760, 9, r1, { etiqueta: r1 >= 1 ? 'CITIES · ANSWER: C' : 'CITIES', desde: (k - .45) * d }); else R.rueda(c, W / 2, 760, 4000, r2, { prefijo: '~', etiqueta: 'YEARS', desde: (k - .93) * d });
+      R.chispas(c, W / 2, 760, (k - .45) * d / .9, 30, [R.VERDE, '#fff', R.ORO]);
+      C.grande(c, W, 420, k > .55 ? '~4,000 YEARS' : 'CITY ON CITY', 1, 1, '#ffd23f');
       return [T('YEAR', '1872'), T('TRENCH', 'TROY ' + CAPAS[nc - 1][0], '#ffd23f'), T('CITIES', String(nc))];
     },
     oro(t, lt, d, l) { const hb = hablaDe(l, t); if (lt < .05) sfx('clink', ini(l), .7);
@@ -141,7 +147,7 @@
       C.grande(c, W, 420, k > .5 ? 'CUT RIGHT THROUGH' : "HOMER'S TROY", 1, 1, k > .5 ? '#ff9a8a' : '#ffd23f');
       return [T('YEAR', '1873'), T("HOMER'S TROY", k > .5 ? 'IN THE DUMP' : 'TROY VII', '#ff9a8a'), T('CITIES', '~9')];
     },
-    bob(t, lt, d, l) { const tb = d * .42, tf = lt - tb; // Bob socava la pared de la zanja... y la pared se le cae encima
+    bobDibujo(t, lt, d, l, tb, insulto) { const tf = lt - tb; // Bob socava la pared de la zanja... y la pared se le cae encima
       if (Math.abs(tf) < .02) { sfx('derrumbe', t, .9); sfx('golpe', t, .9); sfx('temblor', t, .5); }
       const fz = Y.V[1]; // Bob cava a la altura de Troya V
       camara(() => { corte(t, { zanja: (fz - SUP + 60) / (FONDO_ZANJA - SUP + 60), oro: false });
@@ -150,12 +156,22 @@
         if (tf < 0) S.dibujar(c, ZX0 + 40, fz, .8, { ...BOB, cara: 'feliz', dir: -1, t, manoD: [lerp(40, 110, (Math.sin(t * 8) + 1) / 2), -70], manoT: [30, -80], codoD: 1, inclina: .35, agacha: .4, prop: 'martillo', propAng: 1.6 });
         else { c.save(); c.beginPath(); c.rect(ZX0 - 120, fz - 400, 400, 400); c.clip(); S.aplastado(c, ZX0 + 20, fz, .8, BOB); c.restore();
           c.fillStyle = '#9a7e60'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(ZX0 - 110, fz); c.quadraticCurveTo(ZX0 + 40, fz - 120 * cae, ZX0 + 160, fz); c.fill(); c.stroke();
-          if (tf > .8) S.fantasma(c, ZX0 + 40, fz - 40, .8, clamp((tf - .8) / 2.6), t); } }, fz - 160, 2.4);
+          if (tf > .45) S.fantasma(c, ZX0 + 40, fz - 40, .8, clamp((tf - .45) / 1.5), t); } }, fz - 160, 2.4);
       if (tf > 0 && tf < .15) { c.fillStyle = `rgba(255,255,255,${1 - tf / .15})`; c.fillRect(0, 0, W, H); }
-      const insulto = t > lerp(l.inicio, l.fin, .55);
       C.grande(c, W, 420, insulto ? 'BOB, YOU IDIOT.' : 'SHORTCUT', 1, 1, insulto ? '#ff9a8a' : '#ffd23f');
-      return [T('YEAR', '1873'), T('TRENCH', 'TROY V'), T('BOB', tf > 1 ? 'GHOST' : tf > 0 ? 'BURIED' : 'DIGGING', tf > 1 ? '#c9c4ff' : tf > 0 ? '#ff9a8a' : '#fff')];
+      return [T('YEAR', '1873'), T('TRENCH', 'TROY V'), T('BOB', tf > .6 ? 'GHOST' : tf > 0 ? 'BURIED' : 'DIGGING', tf > 1 ? '#c9c4ff' : tf > 0 ? '#ff9a8a' : '#fff')];
     },
+    bob(t, lt, d, l) { return ESC.bobDibujo(t, lt, d, l, d + .1, false); },
+    bob2(t, lt, d, l) { return ESC.bobDibujo(t, lt + 30, d, l, 30.12, true); },
+    quiz(t, lt, d, l) { enCapa(() => climax(t, 0, true)); c.filter = 'blur(6px) brightness(.5)'; c.drawImage(oc, 0, 0); c.filter = 'none';
+      C.grande(c, W, 420, 'HOW MANY CITIES?', 1, .9, '#ffd23f');
+      R.quiz(c, W, [['A', '1 CITY'], ['B', '3 CITIES'], ['C', '9 CITIES']], t - l.inicio, t - (l.fin + .2), (s, v) => sfx(s, t, v));
+      return [T('YEAR', '1873'), T('HILL', 'HISARLIK'), T('CITIES', '???', '#ffd23f')]; },
+    wait(t, lt, d, l) { const k = clamp(lt / d); if (lt < .05) sfx('rayado', t, 1);
+      if (k < .28) { enCapa(() => camara(() => { corte(t, { zanja: 1, oro: false, etiquetas: true }); S.dibujar(c, 540, FONDO_ZANJA, .8, { ...SCHL, cara: 'contento', manoD: [110, -200], manoT: [-60, -130], codoD: -1, t }); oroEnMano(628, FONDO_ZANJA - 180, t, .9); }, 1420, 2.2)); R.wait(c, W, H, oc, lt); return L1873('GOLD!', '#ffd23f'); }
+      const campos = ESC.error(t, d * (.36 + (k - .28)), d, l), r = clamp((k - .3) / .4);
+      if (Math.abs(k - .3) < .02) sfx('tics', t, .5, .4 * d); if (r >= 1 && k < .73) sfx('ding', t, 1);
+      R.rueda(c, W / 2, 700, 1000, r, { prefijo: '~', etiqueta: 'YEARS TOO OLD', desde: (k - .7) * d }); return campos; },
     moscu(t, lt, d, l) { const k = clamp(lt / d); // el oro viaja: Berlín → desaparece (1945) → Moscú (1993)
       c.fillStyle = '#20222e'; c.fillRect(0, 0, W, H);
       const P3 = [['BERLIN', 1200, '~1881'], ['1945', 0, '???'], ['MOSCOW', 0, '1993']], f = Math.min(2, Math.floor(k * 3)), kk = k * 3 - f;
@@ -190,21 +206,25 @@
     c.restore(); c = prev;
   };
 
+  const GOLPES = { gancho: [0], capas: [.45, .93], oro: [.05], wait: [0, .7], troya: [.5], bob2: [-.12], moscu: [.34, .67] };
   let prevCampos = {}, cambios = {};
   window.render = function (t) {
     const L = TL.lineas; let i = 0;
     for (let j = 0; j < L.length; j++) if (t >= ini(L[j])) i = j;
     const l = L[i], s0 = i === 0 ? 0 : ini(l), s1 = i + 1 < L.length ? ini(L[i + 1]) : TL.total, lt = t - s0, d = s1 - s0;
     c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H);
+    const z = R.zoom(GOLPES[l.escena], lt, d, s0, sfx); c.save(); if (z > 1.001) { c.translate(W / 2, H * .45); c.scale(z, z); c.translate(-W / 2, -H * .45); }
     const v0 = L[L.length - 1].fin + .35;
     const campos = i === L.length - 1 && t > v0 ? vuelta(t, (t - v0) / (TL.total - v0), l, lt, d, v0) : (ESC[l.escena] || ESC.gancho)(t, lt, d, l);
-    if (i > 0 && L[i - 1].escena !== l.escena && lt < .15) { c.fillStyle = `rgba(255,255,255,${.6 * (1 - lt / .15)})`; c.fillRect(0, 0, W, H); if (lt < .04) sfx('whoosh', t, .5); }
+    c.restore();
+    if (l.escena === 'schliemann' || (l.escena === 'capas' && lt < d * .45)) R.chip(c, W, t, 'A?  B?  C?', false); else if (l.escena === 'capas') R.chip(c, W, t, 'C ✓ 9 CITIES', true);
+    if (i > 0 && L[i - 1].escena !== l.escena && l.escena !== 'bob2' && lt < .12) { c.fillStyle = `rgba(255,255,255,${.35 * (1 - lt / .12)})`; c.fillRect(0, 0, W, H); if (lt < .04) sfx('whoosh', t, .5); }
     campos.forEach(f => { if (prevCampos[f.k] !== undefined && prevCampos[f.k] !== f.v && !/^(\d{4}|~?[\d,]+.*)$/.test(f.v)) cambios[f.k] = t; prevCampos[f.k] = f.v; });
     const camb = {}; for (const k in cambios) camb[k] = t - cambios[k];
     C.ledger(c, W, campos, 1, camb);
     const q = PJ[l.quien];
     if (q) C.etiqueta(c, W, H, q.nombre, q.color, clamp((t - l.inicio + .1) * 5) * clamp((l.fin + .2 - t) * 5));
-    C.subtitulos(c, W, H, t >= l.inicio - .05 && t <= l.fin + .25 ? l : null, t, q ? q.color : null);
+    C.subtitulos(c, W, H, t >= l.inicio - .05 && t <= l.fin + .25 ? l : null, t, q ? q.color : null, { pop: true });
   };
   window.__ready = true;
 })();

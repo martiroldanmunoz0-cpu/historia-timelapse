@@ -1,7 +1,8 @@
 // Short 007: Lindisfarne, junio de 793. Formato POV: eres un monje en el scriptorium; ves tus manos, el libro y la ventana al mar.
-// escenas: gancho | rebobina | escribir | dragones | velas | monje | bob | saqueo | libro | final  (+ bucle a los barcos en la ventana)
+// v2 (8-12): estilo de recompensas del 008 (quiz, números que ruedan, WAIT, música, golpes de zoom, subtítulos que saltan).
+// escenas: gancho | quiz | escribir | altar | dragones | velas | monje | bob | bob2 | saqueo | libro | final  (+ bucle a los barcos en la ventana)
 (function () {
-  const W = 1080, H = 1920, S = Stickman, C = Capa;
+  const W = 1080, H = 1920, S = Stickman, C = Capa, R = Recompensas;
   const cv = document.getElementById('c'), c0 = cv.getContext('2d'); let c = c0;
   const oc = document.createElement('canvas'); oc.width = W; oc.height = H; const octx = oc.getContext('2d');
   const enCapa = fn => { const prev = c; c = octx; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H); const r = fn(); c = prev; return r; };
@@ -71,15 +72,17 @@
   const T = (k, v, color) => ({ k, v, color });
   const L793 = (oro, barcos, colB) => [T('DATE', '~JUN 793'), T('ALTAR GOLD', oro || 'SAFE', oro === 'GONE' ? '#ff9a8a' : '#ffd23f'), T('SHIPS', barcos || 'NONE', colB)];
 
-  function climax(t, lt) { const z = 1 + .03 * clamp(lt / 5); c.save(); c.translate(W / 2, 800); c.scale(z, z); c.translate(-W / 2, -800);
+  function climax(t, lt, sinTexto) { const z = 1 + .03 * clamp(lt / 5); c.save(); c.translate(W / 2, 800); c.scale(z, z); c.translate(-W / 2, -800);
     cuarto(t, { barcos: .85 + .02 * Math.sin(t) }); libro(t, .5); manos(t, { miedo: true, px: 700, py: 1400 }); c.restore();
-    C.grande(c, W, 360, 'DAY 1 OF THE', 1, .85, '#ffffff'); C.grande(c, W, 480, 'VIKING AGE', 1, 1.15 + .03 * Math.sin(t * 6), '#ffd23f'); }
+    if (sinTexto) return; C.grande(c, W, 400, 'DAY 1 OF THE', 1, .8, '#ffffff'); C.grande(c, W, 520, 'VIKING AGE', 1, .95 + .03 * Math.sin(t * 6), '#ffd23f'); }
 
   let TL = null; const SFX = [], vistos = new Set(); window.__sfx = SFX;
   const sfx = (s, t, v = 1, d) => { const k = s + ':' + Math.round(t * 30); if (vistos.has(k) || t < 0) return; vistos.add(k); SFX.push({ s, t: +t.toFixed(3), v, d }); };
-  window.setTimeline = tl => { TL = tl; };
+  const esc = n => TL.lineas.find(l => l.escena === n);
+  window.setTimeline = tl => { TL = tl; // música: calla en la cuenta atrás, antes de las velas, en el WAIT de Bob
+    R.musica(sfx, [[0, esc('quiz').fin + .15], [ini(esc('escribir')), ini(esc('velas')) - .2], [ini(esc('velas')) + .05, ini(esc('bob2'))], [ini(esc('saqueo')), tl.total + .2]]); };
   const hablaDe = (l, t) => { if (!l || !l.env || t < l.inicio || t > l.fin) return 0; const j = Math.floor((t - l.inicio) * 30); return l.env[Math.min(j, l.env.length - 1)] || 0; };
-  const ini = l => l.inicio - (l.escena === 'saqueo' ? 0 : (l.pausa_antes || 0)) - .05; // la pausa antes del saqueo es del fantasma de Bob
+  const ini = l => l.inicio - .05; // las pausas son de la escena de antes (cuenta atrás del quiz, fantasma de Bob)
 
   const ESC = {
     gancho(t, lt, d, l) {
@@ -95,10 +98,16 @@
       else { cuarto(t); libro(t, .2); manos(t, { escribe: true }); C.grande(c, W, 420, 'LINDISFARNE', clamp((lt - d * .6) * 5), .95, '#ffd23f'); }
       return L793();
     },
-    escribir(t, lt, d, l) { const k = clamp(lt / d); if (lt < .05) sfx('escribe', ini(l), .35, d);
+    escribir(t, lt, d, l) { const k = clamp(lt / d), r = clamp(k / .5); if (lt < .05) { sfx('escribe', t, .35, d); sfx('tics', t, .5, .5 * d); } if (r >= 1 && k < .53) sfx('ding', t, 1);
+      cuarto(t); libro(t, .1 + .2 * k); manos(t, { escribe: true });
+      if (r < 1) { c.fillStyle = 'rgba(0,0,0,.14)'; for (let y = 0; y < H; y += 6) c.fillRect(0, y + (t * 300) % 6, W, 2); }
+      R.rueda(c, W / 2, 720, 793, r, { año: true, prefijo: r < 1 ? '◀◀ ' : 'AD ', etiqueta: r >= 1 ? 'LINDISFARNE, ENGLAND' : '', desde: (k - .5) * d });
+      C.grande(c, W, 420, r >= 1 ? 'YOU: A MONK' : 'REWIND…', 1, .95, '#ffd23f');
+      return L793(); },
+    altar(t, lt, d, l) { const k = clamp(lt / d);
       cuarto(t); libro(t, .2 + .6 * k); manos(t, { escribe: true });
-      if (k > .3 && k < .7) { c.strokeStyle = '#ff3b30'; c.lineWidth = 10; c.beginPath(); c.ellipse(130, 1320, 150, 150, 0, 0, 7); c.stroke(); }
-      C.grande(c, W, 420, k > .6 ? 'NO WALLS' : 'GOLD ON THE ALTAR', 1, k > .6 ? 1.1 : .85, k > .6 ? '#ff9a8a' : '#ffd23f');
+      if (k < .55) { c.strokeStyle = '#ff3b30'; c.lineWidth = 10; c.beginPath(); c.ellipse(130, 1320, 150, 150, 0, 0, 7); c.stroke(); }
+      C.grande(c, W, 420, k > .55 ? 'NO WALLS' : 'GOLD ON THE ALTAR', 1, k > .55 ? 1 : .85, k > .55 ? '#ff9a8a' : '#ffd23f');
       return L793();
     },
     dragones(t, lt, d, l) { const k = clamp(lt / d); if (lt < .05) sfx('fuego', ini(l), .3, d);
@@ -116,11 +125,13 @@
       cuarto(t, { barcos: .55 }); libro(t, .85);
       S.dibujar(c, 900, 1640, 1.6, { ...MONJE, cara: 'contento', habla: hb, mira: -.4, t, manoD: [90, -280], manoT: [-40, -110], codoD: -1, dir: -1 });
       manos(t, { px: 650, py: 1420 });
-      C.grande(c, W, 420, 'GUESTS?!', 1, 1.2, '#ffd23f');
+      const kc = clamp((lt - .25) / .25); if (kc > 0 && kc < .15) sfx('ding', t, 1);
+      R.tarjeta(c, W, 720, 'C', 'OFFER THEM BREAD', kc, 'ok'); R.chispas(c, W / 2, 720, (lt - .3) / .9, 30, [R.VERDE, '#fff', R.ORO]);
+      C.grande(c, W, 420, 'THEY PICKED C', 1, 1, R.VERDE);
       return L793(null, 'LANDING', '#ff9a8a');
     },
-    bob(t, lt, d, l) { const tb = d * .45, tf = lt - tb; // Bob toca la campana; los vikingos van hacia el ruido y la campana se le cae encima
-      if (lt < .05) sfx('campana', ini(l), .8, 2);
+    bobDibujo(t, lt, d, l, tb, insulto) { const tf = lt - tb; // Bob toca la campana; los vikingos van hacia el ruido y la campana se le cae encima
+      if (lt < .05 && !insulto) sfx('campana', t, .8, 2);
       if (Math.abs(tf) < .02) { sfx('golpe', t, .9); sfx('campana', t, .9, 1.5); sfx('gritos', t, .4, 2); }
       cuarto(t, { barcos: .8, playa: true }); libro(t, .85);
       for (let i = 0; i < 3; i++) { const x = lerp(WX - 200 + i * 120, WX - 60 + i * 60, clamp(lt / d)); c.save(); c.beginPath(); c.rect(WX - WW / 2, WY0, WW, WY1 - WY0); c.clip(); S.dibujar(c, x, WY1 - 30, .35, { ...VIK[i], anda: t * 2 + i, t, cara: 'enfadado' }); c.restore(); }
@@ -132,13 +143,19 @@
         if (cae < 1) S.dibujar(c, bx, by, 1.5, { ...BOB, cara: 'sorpresa', t, manoD: [60, -280], manoT: [-60, -280], codoD: -1, codoT: 1 });
         else S.aplastado(c, bx, by + 10, 1.5, BOB);
         campana(bx + 10, yb, cae < 1 ? .2 : 0);
-        if (tf > .8) S.fantasma(c, bx, by - 160, 1.4, clamp((tf - .8) / 2.6), t);
+        if (tf > .4) S.fantasma(c, bx, by - 160, 1.4, clamp((tf - .4) / 1.6), t);
         if (tf < .15) { c.fillStyle = `rgba(255,255,255,${1 - tf / .15})`; c.fillRect(0, 0, W, H); } }
       manos(t, { px: 600, py: 1430, miedo: true, sinPluma: true });
-      const insulto = t > lerp(l.inicio, l.fin, .55);
-      C.grande(c, W, 420, insulto ? 'BOB, YOU IDIOT.' : 'RING THE BELL!', 1, 1, insulto ? '#ff9a8a' : '#ffd23f');
-      return [T('DATE', '~JUN 793'), T('SHIPS', 'LANDED', '#ff9a8a'), T('BOB', tf > 1 ? 'GHOST' : tf > 0 ? 'BONG' : 'RINGING', tf > 1 ? '#c9c4ff' : tf > 0 ? '#ff9a8a' : '#fff')];
+      C.grande(c, W, 420, insulto ? 'BOB, YOU IDIOT.' : tf > -9 && tb < 9 ? 'THEY HEARD IT' : 'RING THE BELL!', 1, 1, insulto ? '#ff9a8a' : '#ffd23f');
+      return [T('DATE', '~JUN 793'), T('SHIPS', 'LANDED', '#ff9a8a'), T('BOB', tf > .6 ? 'GHOST' : tf > 0 ? 'BONG' : 'RINGING', tf > .6 ? '#c9c4ff' : tf > 0 ? '#ff9a8a' : '#fff')];
     },
+    bob(t, lt, d, l) { return ESC.bobDibujo(t, lt, d, l, 99, false); },
+    bob2(t, lt, d, l) { if (lt < .9) { if (lt < .05) sfx('rayado', t, 1); enCapa(() => ESC.bobDibujo(t, 2, d, l, 99, false)); R.wait(c, W, H, oc, lt); return [T('DATE', '~JUN 793'), T('SHIPS', 'LANDED', '#ff9a8a'), T('BOB', 'RINGING')]; }
+      return ESC.bobDibujo(t, lt, d, l, 2.2, lt > 2.45); },
+    quiz(t, lt, d, l) { enCapa(() => climax(t, 0, true)); c.filter = 'blur(6px) brightness(.5)'; c.drawImage(oc, 0, 0); c.filter = 'none';
+      C.grande(c, W, 420, 'WHAT DO YOU DO?', 1, .9, '#ffd23f');
+      R.quiz(c, W, [['A', 'RUN'], ['B', 'HIDE THE GOLD'], ['C', 'OFFER THEM BREAD']], t - l.inicio, t - (l.fin + .2), (s, v) => sfx(s, t, v));
+      return L793(null, 'COMING', '#ff9a8a'); },
     saqueo(t, lt, d, l) { const k = clamp(lt / d); if (lt < .05) sfx('gritos', ini(l), .5, 2);
       cuarto(t, { barcos: .8, playa: true, sinOro: k > .25 }); libro(t, .85);
       const x = lerp(-150, 380, ease(clamp(k * 1.6))); S.dibujar(c, x, 1400, 1.4, { ...VIK[0], prop: null, anda: t * 1.5, cara: 'pillo', t, carga: k > .25 ? 'bloque' : null, manoD: [74, -150], manoT: [20, -146], codoD: 1, codoT: 1 });
@@ -150,7 +167,9 @@
     libro(t, lt, d, l) { const k = clamp(lt / d); // tus manos cierran el libro y lo abrazan: sobrevivió
       cuarto(t, { barcos: .8, playa: true, sinOro: true }); libro(t, .85, k > .3 ? 1 : 0);
       manos(t, { ix: 360, iy: 1440, px: 720, py: 1440, sinPluma: true });
-      if (k > .55) { c.fillStyle = 'rgba(29,27,38,.85)'; c.beginPath(); c.roundRect(240, 1290, 600, 80, 16); c.fill(); c.fillStyle = '#9dff9d'; c.font = '900 40px Inter'; c.textAlign = 'center'; c.fillText('TODAY: BRITISH LIBRARY', 540, 1344); }
+      if (k > .1) { c.fillStyle = 'rgba(29,27,38,.85)'; c.beginPath(); c.roundRect(240, 1290, 600, 80, 16); c.fill(); c.fillStyle = '#9dff9d'; c.font = '900 40px Inter'; c.textAlign = 'center'; c.fillText('TODAY: BRITISH LIBRARY', 540, 1344); }
+      const r = clamp((k - .35) / .45); if (Math.abs(k - .35) < .02) sfx('tics', t, .5, .45 * d); if (r >= 1 && k < .83) sfx('ding', t, 1);
+      if (k > .3) R.rueda(c, W / 2, 720, 1300, r, { prefijo: '~', etiqueta: 'YEARS OLD', desde: (k - .8) * d });
       C.grande(c, W, 420, 'THE BOOK SURVIVED', 1, .9, '#9dff9d');
       return [T('DATE', '~JUN 793'), T('GOSPELS', 'SAFE', '#9dff9d'), T('TODAY', 'LONDON', '#ffd23f')];
     },
@@ -177,21 +196,25 @@
     c.restore(); c = prev;
   };
 
+  const GOLPES = { gancho: [0], escribir: [.5], altar: [.55], velas: [.3], monje: [-.3], bob2: [-.9, -2.2], saqueo: [.25], libro: [.8] };
   let prevCampos = {}, cambios = {};
   window.render = function (t) {
     const L = TL.lineas; let i = 0;
     for (let j = 0; j < L.length; j++) if (t >= ini(L[j])) i = j;
     const l = L[i], s0 = i === 0 ? 0 : ini(l), s1 = i + 1 < L.length ? ini(L[i + 1]) : TL.total, lt = t - s0, d = s1 - s0;
     c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H);
+    const z = R.zoom(GOLPES[l.escena], lt, d, s0, sfx); c.save(); if (z > 1.001) { c.translate(W / 2, H * .45); c.scale(z, z); c.translate(-W / 2, -H * .45); }
     const v0 = L[L.length - 1].fin + .35;
     const campos = i === L.length - 1 && t > v0 ? vuelta(t, (t - v0) / (TL.total - v0), l, lt, d, v0) : (ESC[l.escena] || ESC.gancho)(t, lt, d, l);
-    if (i > 0 && L[i - 1].escena !== l.escena && lt < .15) { c.fillStyle = `rgba(255,255,255,${.6 * (1 - lt / .15)})`; c.fillRect(0, 0, W, H); if (lt < .04) sfx('whoosh', t, .5); }
+    c.restore();
+    if (['escribir', 'altar', 'dragones', 'velas'].includes(l.escena)) R.chip(c, W, t, 'A?  B?  C?', false); else if (l.escena === 'bob') R.chip(c, W, t, 'C ✓ BREAD', true);
+    if (i > 0 && L[i - 1].escena !== l.escena && l.escena !== 'bob2' && lt < .12) { c.fillStyle = `rgba(255,255,255,${.35 * (1 - lt / .12)})`; c.fillRect(0, 0, W, H); if (lt < .04) sfx('whoosh', t, .5); }
     campos.forEach(f => { if (prevCampos[f.k] !== undefined && prevCampos[f.k] !== f.v && !/^(~?[A-Z]{3} \d{3}|\d{3,4})$/.test(f.v)) cambios[f.k] = t; prevCampos[f.k] = f.v; });
     const camb = {}; for (const k in cambios) camb[k] = t - cambios[k];
     C.ledger(c, W, campos, 1, camb);
     const q = PJ[l.quien];
     if (q) C.etiqueta(c, W, H, q.nombre, q.color, clamp((t - l.inicio + .1) * 5) * clamp((l.fin + .2 - t) * 5));
-    C.subtitulos(c, W, H, t >= l.inicio - .05 && t <= l.fin + .25 ? l : null, t, q ? q.color : null);
+    C.subtitulos(c, W, H, t >= l.inicio - .05 && t <= l.fin + .25 ? l : null, t, q ? q.color : null, { pop: true });
   };
   window.__ready = true;
 })();

@@ -1,0 +1,114 @@
+{
+ "titulo": "You're the First Monk the Vikings Ever Raided",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "POV (primera persona)",
+ "gancho": {
+  "texto": "You have minutes before the Viking Age starts, and you're the monk it starts on. Why your island?",
+  "hookscore": 64
+ },
+ "bucle": "empieza en POV: tus manos sobre el libro iluminado y, por la ventana, las velas con cabeza de dragón; el final ('…right here') vuelve al mismo plano y enlaza con 'You have minutes…'",
+ "bob": "Bob, otro monje, toca la campana para avisar; los vikingos siguen el ruido y la campana se le cae encima. Fantasma con aureola y tonsura. 'Bob, you absolute idiot.'",
+ "ledger": {
+  "fecha": "~8 de junio de 793 (Crónica anglosajona)",
+  "lugar": "Lindisfarne (Holy Island), Northumbria",
+  "presagios": "'dragones de fuego' en el cielo ese año (Crónica anglosajona)",
+  "Alcuino": "carta al rey Æthelred: 'nunca antes había aparecido tal terror en Britania'",
+  "Evangelios": "Evangelios de Lindisfarne (~715–720), hoy en la British Library",
+  "inicio": "fecha habitual del comienzo de la Era vikinga"
+ },
+ "fuentes": [
+  "https://www.britannica.com/place/Lindisfarne",
+  "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history-and-stories/history/",
+  "https://www.bl.uk/collection-items/lindisfarne-gospels",
+  "https://avalon.law.yale.edu/medieval/ang08.asp"
+ ],
+ "cola": 0.6,
+ "animacion": "lindisfarne",
+ "nota": "Short 007 · formato POV: ves tus manos, la mesa del scriptorium y la ventana; la gente te habla a ti",
+ "descripcion": "June 793. You're a monk on Lindisfarne, copying books next to an altar covered in gold, on an island with no walls. Then the dragon ships arrive, and the Viking Age begins. Would you hide the gold or yourself?",
+ "tags": [
+  "vikings",
+  "lindisfarne",
+  "793",
+  "viking age",
+  "monks",
+  "history",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #vikings",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/007/voz/01.wav",
+   "texto": "You have minutes before the Viking Age starts, and you're the monk it starts on. Why your island?"
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "rebobina",
+   "audio": "salida/007/voz/02.wav",
+   "texto": "Rewind. Lindisfarne, England, June 793."
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "escribir",
+   "audio": "salida/007/voz/03.wav",
+   "texto": "You copy holy books by hand. The altar is covered in gold. There are no walls. Why would there be?"
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "dragones",
+   "audio": "salida/007/voz/04.wav",
+   "texto": "That year, the Chronicle says, fiery dragons flew across the sky. Nobody packed."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "velas",
+   "audio": "salida/007/voz/05.wav",
+   "texto": "Then, sails. Dragon heads on the ships."
+  },
+  {
+   "id": "06",
+   "quien": "MONK",
+   "escena": "monje",
+   "audio": "salida/007/voz/06.wav",
+   "texto": "Guests! Someone bring bread!",
+   "voz": "P01"
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/007/voz/07.wav",
+   "texto": "Bob rang the bell to warn everyone. They followed the noise. Bob, you absolute idiot."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "saqueo",
+   "audio": "salida/007/voz/08.wav",
+   "texto": "They took the gold, and some monks as slaves. A scholar wrote: never has such terror appeared in Britain.",
+   "pausa_antes": 1.2
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "libro",
+   "audio": "salida/007/voz/09.wav",
+   "texto": "But the Lindisfarne Gospels survived. They're in London today."
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/007/voz/10.wav",
+   "texto": "Historians start the Viking Age right here."
+  }
+ ]
+}

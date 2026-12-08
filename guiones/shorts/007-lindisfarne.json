@@ -2,20 +2,22 @@
  "titulo": "You're the First Monk the Vikings Ever Raided",
  "tipo": "short",
  "idioma": "en",
- "formato": "POV (primera persona)",
+ "formato": "POV (v2: estilo de recompensas del 008)",
  "gancho": {
-  "texto": "You have minutes before the Viking Age starts, and you're the monk it starts on. Why your island?",
-  "hookscore": 64
+  "texto": "You have minutes before the Viking Age starts. And you're the monk it starts on.",
+  "hookscore": 57,
+  "por_que": "POV: tú eres el monje; se VE en el fotograma 0 (tus manos, el libro y los barcos dragón por la ventana). Sin 'Rewind' (el rebobinado se ve: el año rueda de 2026 a 793). Quiz '¿qué haces?' que se paga cuando el monje elige la C (pan para los 'invitados')."
  },
- "bucle": "empieza en POV: tus manos sobre el libro iluminado y, por la ventana, las velas con cabeza de dragón; el final ('…right here') vuelve al mismo plano y enlaza con 'You have minutes…'",
- "bob": "Bob, otro monje, toca la campana para avisar; los vikingos siguen el ruido y la campana se le cae encima. Fantasma con aureola y tonsura. 'Bob, you absolute idiot.'",
+ "bucle": "El fotograma 0 es la ventana con los barcos llegando; la última frase ('…start the Viking Age right here') enlaza con 'You have minutes before the Viking Age starts'.",
+ "bob": "Bob toca la campana para avisar; WAIT: los vikingos siguen el ruido; la campana se le cae encima. Fantasma, pausa 0,5 s.",
  "ledger": {
   "fecha": "~8 de junio de 793 (Crónica anglosajona)",
   "lugar": "Lindisfarne (Holy Island), Northumbria",
   "presagios": "'dragones de fuego' en el cielo ese año (Crónica anglosajona)",
   "Alcuino": "carta al rey Æthelred: 'nunca antes había aparecido tal terror en Britania'",
   "Evangelios": "Evangelios de Lindisfarne (~715–720), hoy en la British Library",
-  "inicio": "fecha habitual del comienzo de la Era vikinga"
+  "inicio": "fecha habitual del comienzo de la Era vikinga",
+  "Evangelios_edad": "~1.300 años (hechos ~715–720)"
  },
  "fuentes": [
   "https://www.britannica.com/place/Lindisfarne",
@@ -43,72 +45,138 @@
    "quien": "narrador",
    "escena": "gancho",
    "audio": "salida/007/voz/01.wav",
-   "texto": "You have minutes before the Viking Age starts, and you're the monk it starts on. Why your island?"
+   "texto": "You have minutes before the Viking Age starts. And you're the monk it starts on.",
+   "clave": [
+    "minutes",
+    "viking",
+    "monk"
+   ]
   },
   {
    "id": "02",
    "quien": "narrador",
-   "escena": "rebobina",
+   "escena": "quiz",
    "audio": "salida/007/voz/02.wav",
-   "texto": "Rewind. Lindisfarne, England, June 793."
+   "texto": "Ships are coming. What do you do? Three seconds.",
+   "clave": [
+    "ships",
+    "three"
+   ]
   },
   {
    "id": "03",
    "quien": "narrador",
    "escena": "escribir",
    "audio": "salida/007/voz/03.wav",
-   "texto": "You copy holy books by hand. The altar is covered in gold. There are no walls. Why would there be?"
+   "texto": "June 793. You copy holy books by hand.",
+   "pausa_antes": 2.4,
+   "clave": [
+    "holy"
+   ]
   },
   {
    "id": "04",
    "quien": "narrador",
-   "escena": "dragones",
+   "escena": "altar",
    "audio": "salida/007/voz/04.wav",
-   "texto": "That year, the Chronicle says, fiery dragons flew across the sky. Nobody packed."
+   "texto": "The altar is covered in gold. And there are no walls.",
+   "clave": [
+    "gold",
+    "walls"
+   ]
   },
   {
    "id": "05",
    "quien": "narrador",
-   "escena": "velas",
+   "escena": "dragones",
    "audio": "salida/007/voz/05.wav",
-   "texto": "Then, sails. Dragon heads on the ships."
+   "texto": "That year, the Chronicle says, fiery dragons crossed the sky.",
+   "clave": [
+    "dragons"
+   ]
   },
   {
    "id": "06",
+   "quien": "narrador",
+   "escena": "velas",
+   "audio": "salida/007/voz/06.wav",
+   "texto": "Then, sails. Dragon heads on the ships.",
+   "clave": [
+    "sails",
+    "dragon"
+   ]
+  },
+  {
+   "id": "07",
    "quien": "MONK",
    "escena": "monje",
-   "audio": "salida/007/voz/06.wav",
+   "audio": "salida/007/voz/07.wav",
    "texto": "Guests! Someone bring bread!",
    "voz": "P01"
   },
   {
-   "id": "07",
-   "quien": "narrador",
-   "escena": "bob",
-   "audio": "salida/007/voz/07.wav",
-   "texto": "Bob rang the bell to warn everyone. They followed the noise. Bob, you absolute idiot."
-  },
-  {
    "id": "08",
    "quien": "narrador",
-   "escena": "saqueo",
+   "escena": "bob",
    "audio": "salida/007/voz/08.wav",
-   "texto": "They took the gold, and some monks as slaves. A scholar wrote: never has such terror appeared in Britain.",
-   "pausa_antes": 1.2
+   "texto": "Bob rang the bell to warn everyone.",
+   "clave": [
+    "bell"
+   ]
   },
   {
    "id": "09",
    "quien": "narrador",
-   "escena": "libro",
+   "escena": "bob2",
    "audio": "salida/007/voz/09.wav",
-   "texto": "But the Lindisfarne Gospels survived. They're in London today."
+   "texto": "Wait. The Vikings followed the noise. Bob, you absolute idiot.",
+   "clave": [
+    "wait",
+    "noise",
+    "idiot"
+   ]
   },
   {
    "id": "10",
    "quien": "narrador",
-   "escena": "final",
+   "escena": "saqueo",
    "audio": "salida/007/voz/10.wav",
-   "texto": "Historians start the Viking Age right here."
+   "texto": "They took the gold, and monks as slaves.",
+   "pausa_antes": 0.5,
+   "clave": [
+    "gold",
+    "slaves"
+   ]
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "libro",
+   "audio": "salida/007/voz/11.wav",
+   "texto": "But the Gospels survived. They're about 1,300 years old.",
+   "clave": [
+    "survived"
+   ]
+  },
+  {
+   "id": "12",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/007/voz/12.wav",
+   "texto": "Historians start the Viking Age right here.",
+   "clave": [
+    "viking",
+    "here"
+   ]
   }
+ ],
+ "recompensas": [
+  "quiz A/B/C (¿qué haces?) con cuenta atrás; el monje elige la C (pan)",
+  "números que ruedan (el año 2026→793, ~1,300 años)",
+  "freeze WAIT con Bob y la campana",
+  "música con subidas y cortes",
+  "golpes de zoom",
+  "subtítulos que saltan",
+  "bucle"
  ]
 }

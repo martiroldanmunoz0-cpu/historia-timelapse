@@ -2,13 +2,14 @@
  "titulo": "He Dug Through 9 Cities to Find Troy. He Destroyed It Instead.",
  "tipo": "short",
  "idioma": "en",
- "formato": "Capas bajo tus pies",
+ "formato": "Capas bajo tus pies (v2: estilo de recompensas del 008)",
  "gancho": {
-  "texto": "You'd dig straight through Troy and never see it. One man did, and found gold 1,000 years too old. How?",
-  "hookscore": 68
+  "texto": "You'd never throw away Troy. One man did, while digging for it. How?",
+  "hookscore": 59,
+  "por_que": "Algo famoso (Troya) + dato raro (la tiró al buscarla); se VE en el fotograma 0 (Schliemann con el oro en la zanja que corta la Troya de Homero). Sin 'Rewind'. Quiz de ciudades que se paga en la línea 4."
  },
- "bucle": "empieza con el corte de la colina de Hisarlik: 9 capas y la zanja de Schliemann atravesándolas; el final ('…the dirt he threw away') vuelve al mismo corte y enlaza con 'You'd dig straight through Troy…'",
- "bob": "Bob, peón de la excavación, cava bajo la pared de la zanja para llegar antes; la pared se le cae encima (aplastado). Fantasma con aureola y pala. 'Bob, you absolute idiot.'",
+ "bucle": "El fotograma 0 es la zanja con el oro; la última frase ('…in the dirt he threw away') enlaza con 'You'd never throw away Troy'.",
+ "bob": "Bob cava bajo la pared de la zanja para llegar antes; la pared se le cae encima. Fantasma, pausa 0,5 s.",
  "ledger": {
   "lugar": "colina de Hisarlik, Turquía",
   "capas": "~9 ciudades (Troya I–IX), de ~3000 a.C. a ~500 d.C.",
@@ -44,28 +45,45 @@
    "quien": "narrador",
    "escena": "gancho",
    "audio": "salida/006/voz/01.wav",
-   "texto": "You'd dig straight through Troy and never see it. One man did, and found gold 1,000 years too old. How?"
+   "texto": "You'd never throw away Troy. One man did, while digging for it. How?",
+   "clave": [
+    "throw",
+    "troy",
+    "how"
+   ]
   },
   {
    "id": "02",
    "quien": "narrador",
-   "escena": "rebobina",
+   "escena": "quiz",
    "audio": "salida/006/voz/02.wav",
-   "texto": "Rewind. Turkey, 1871."
+   "texto": "Guess how many cities are buried in this hill. Three seconds.",
+   "clave": [
+    "guess",
+    "cities",
+    "three"
+   ]
   },
   {
    "id": "03",
    "quien": "narrador",
    "escena": "schliemann",
    "audio": "salida/006/voz/03.wav",
-   "texto": "A rich businessman, Heinrich Schliemann, believed Homer's Troy was real. So he dug straight down."
+   "texto": "In 1871, a rich businessman named Schliemann dug straight down.",
+   "pausa_antes": 2.4,
+   "clave": [
+    "schliemann"
+   ]
   },
   {
    "id": "04",
    "quien": "narrador",
    "escena": "capas",
    "audio": "salida/006/voz/04.wav",
-   "texto": "Every layer is a city that burned or fell and got built over. 9 cities, about 4,000 years."
+   "texto": "City on city. Nine of them, across about 4,000 years.",
+   "clave": [
+    "nine"
+   ]
   },
   {
    "id": "05",
@@ -78,38 +96,75 @@
   {
    "id": "06",
    "quien": "narrador",
-   "escena": "error",
+   "escena": "wait",
    "audio": "salida/006/voz/06.wav",
-   "texto": "Wrong king. That gold was about 1,000 years too old for the Trojan War."
+   "texto": "Wait. That gold was about 1,000 years too old.",
+   "clave": [
+    "wait",
+    "old"
+   ]
   },
   {
    "id": "07",
    "quien": "narrador",
    "escena": "troya",
    "audio": "salida/006/voz/07.wav",
-   "texto": "The layers that fit Homer's Troy were higher up. His trench cut right through them."
+   "texto": "Homer's Troy was higher up. His trench cut right through it.",
+   "clave": [
+    "homer's",
+    "through"
+   ]
   },
   {
    "id": "08",
    "quien": "narrador",
    "escena": "bob",
    "audio": "salida/006/voz/08.wav",
-   "texto": "Bob dug under the trench wall to get there faster. Bob, you absolute idiot."
+   "texto": "Bob dug under the trench wall to get there faster.",
+   "clave": [
+    "under"
+   ]
   },
   {
    "id": "09",
    "quien": "narrador",
-   "escena": "moscu",
+   "escena": "bob2",
    "audio": "salida/006/voz/09.wav",
-   "texto": "The gold went to Berlin, vanished in 1945, and turned up in Moscow in 1993.",
-   "pausa_antes": 1.2
+   "texto": "Bob, you absolute idiot.",
+   "clave": [
+    "idiot"
+   ]
   },
   {
    "id": "10",
    "quien": "narrador",
-   "escena": "final",
+   "escena": "moscu",
    "audio": "salida/006/voz/10.wav",
-   "texto": "And Troy? Partly in the dirt he threw away."
+   "texto": "The gold vanished in 1945. It turned up in Moscow in 1993.",
+   "pausa_antes": 0.5,
+   "clave": [
+    "vanished",
+    "moscow"
+   ]
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/006/voz/11.wav",
+   "texto": "And Homer's Troy? Partly in the dirt he threw away.",
+   "clave": [
+    "dirt"
+   ]
   }
+ ],
+ "recompensas": [
+  "quiz A/B/C (¿cuántas ciudades?) con cuenta atrás, respuesta en la línea 4",
+  "números que ruedan (1→9 ciudades, ~4,000 años, ~1,000 años, 1945→1993)",
+  "freeze WAIT (el oro es ~1.000 años demasiado viejo)",
+  "música con subidas y cortes",
+  "golpes de zoom",
+  "subtítulos que saltan",
+  "bucle"
  ]
 }
