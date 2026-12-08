@@ -155,6 +155,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-08:** 011 knocker-upper no le convence; **nuevo Short de prehistoria** ("cómo vivían los trogloditas", algo del pasado lejano y conocido). «Sin errores.»
 - **2026-12-08:** 012 «no está mal». Ojo: **una pregunta/quiz en medio del vídeo puede hacer que la gente no comente** (se queda mirando) → la pregunta para comentar, al final (o pensar dónde ponerla).
 - **2026-12-08:** **Idea nueva de formato:** «cada día te despiertas en una época diferente» (guerra civil, 2.ª Guerra Mundial…). **Vídeos largos** de eso y de ellos **sacar los mejores clips cortos**. Pide ayuda para desarrollar la idea.
+- **2026-12-08:** Le gusta mucho la serie **«Bob wakes up in…»** (cada episodio Bob despierta en una época, vive un día hora a hora y muere; piloto propuesto: Londres, Blitz 1940).
+  Los Shorts **no se recortan tal cual del largo: se ADAPTAN a 9:16** (re-encuadrados en vertical, con su gancho y su final). **No subir 8 Shorts el mismo día** → repartirlos.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
