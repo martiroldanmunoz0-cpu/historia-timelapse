@@ -119,7 +119,7 @@
    "quien": "narrador",
    "escena": "bob",
    "audio": "salida/007/voz/08.wav",
-   "texto": "Bob rang the bell to warn everyone.",
+   "texto": "Bob rang the bell. He wanted to warn everyone.",
    "clave": [
     "bell"
    ]
@@ -141,7 +141,7 @@
    "quien": "narrador",
    "escena": "saqueo",
    "audio": "salida/007/voz/10.wav",
-   "texto": "They took the gold, and monks as slaves.",
+   "texto": "They took the gold. They took monks as slaves.",
    "pausa_antes": 0.5,
    "clave": [
     "gold",
