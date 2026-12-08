@@ -146,6 +146,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 
 - **2026-12-08:** «Ok, pero aplícalo en los vídeos» → hacer los Shorts **009 Estatua de la Libertad (no era verde)** y **010 baño romano**
   con la regla 17 (contexto en 5 s) + estilo de recompensas, para sustituir a 006/007 mañana 9-12. Programar solo con su sí.
+- **2026-12-08:** «Ok, súbelos el día y hora que les toquen» → programados: 009 (9-12 15:00, g4-UC3c_gEs), 010 (9-12 21:00, Idw0_N7wu4U), 008 (10-12 15:00, vKc_IiXew38).
+- **2026-12-08:** **No repetir siempre «Bob, you absolute idiot»** cuando muere Bob: quiere **variedad** en la frase final de Bob (para todos los próximos vídeos).
+- **2026-12-08:** Hacer un **Short de prueba** analizando qué recomienda YouTube (añadir/quitar lo que haga falta) para buscar **>90 % de retención**, que la gente **comente y dé like**.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -182,7 +185,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [x] Cambios de la rama `claude/blissful-sagan-t27iy0` (control de voz, planos) pasados a `main` (7-12, con el sí del usuario).
 - [ ] **008-eiffel (prueba):** enviado; esperar opinión (voz de las frases 2, 7, 8; música) y su sí antes de programar.
 - [ ] Próximos largos: usar el sistema de PLANOS (2-3 planos por frase, planos de detalle con personajes nuevos) desde el guion.
-- [ ] **9-12:** 009-statue-of-liberty y 010-roman-toilet (sustituyen a 006/007 v2, descartados por falta de contexto). **Esperar el sí** para programar (y 008-eiffel el 10-12).
+- [x] **9-12:** 009-statue-of-liberty (15:00) y 010-roman-toilet (21:00) programados; **10-12:** 008-eiffel (15:00).
+- [ ] Short de prueba «90 % retención» (análisis de lo que recomienda YouTube). Variar la frase de Bob en cada vídeo.
 - [ ] **10-12:** 2 Shorts nuevos (formato que queda: Antes/después con deslizador + uno repetido con otro tema). **11-12:** largo L02 + 1 Short.
 - [ ] Mantener el calendario de `docs/07-calendario.md` (cada día un tema y un formato nuevos; Bob muere en todos).
 - [ ] Usuario: **verificar el canal por teléfono** (youtube.com/verify) para que YouTube acepte miniaturas propias.
