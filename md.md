@@ -163,8 +163,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
-- [ ] **Mañana 8-12:** L01-great-pyramid **re-producido y enviado al usuario (5:50, 90 MB)** (voz del narrador regenerada con el control nuevo, más planos, barco con capitán y
-      tripulación; workflow en la rama `claude/blissful-sagan-t27iy0`) + 005-mona-lisa (producido). **Esperar el sí del usuario antes de programarlos.**
+- [x] **8-12:** L01-great-pyramid (19:00, VTZ2tiucE7M) y 005-mona-lisa (21:00, q-FLtcHTUE8) ya programados desde el panel por el usuario.
 - [x] Cambios de la rama `claude/blissful-sagan-t27iy0` (control de voz, planos) pasados a `main` (7-12, con el sí del usuario).
 - [ ] **008-eiffel (prueba):** enviado; esperar opinión (voz de las frases 2, 7, 8; música) y su sí antes de programar.
 - [ ] Próximos largos: usar el sistema de PLANOS (2-3 planos por frase, planos de detalle con personajes nuevos) desde el guion.
