@@ -157,6 +157,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-08:** **Idea nueva de formato:** «cada día te despiertas en una época diferente» (guerra civil, 2.ª Guerra Mundial…). **Vídeos largos** de eso y de ellos **sacar los mejores clips cortos**. Pide ayuda para desarrollar la idea.
 - **2026-12-08:** Le gusta mucho la serie **«Bob wakes up in…»** (cada episodio Bob despierta en una época, vive un día hora a hora y muere; piloto propuesto: Londres, Blitz 1940).
   Los Shorts **no se recortan tal cual del largo: se ADAPTAN a 9:16** (re-encuadrados en vertical, con su gancho y su final). **No subir 8 Shorts el mismo día** → repartirlos.
+- **2026-12-08:** Calendario de la serie: **por cada largo, 4 Shorts, 2 al día**. Día 1: largo + 2 Shorts; día 2: 2 Shorts; día 3: episodio nuevo (otra época). Pregunta por qué un largo de 10 min tardaría «varios días».
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
