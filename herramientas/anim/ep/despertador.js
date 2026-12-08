@@ -141,13 +141,19 @@
       if (f < 1) { cuarto(t, { abierta: true, boca: 1, hora: [5, 59], guisante: [lerp(WX, BOCA[0], ease(f)), lerp(WY, PIE[1] - 10, ease(f)) - Math.sin(f * Math.PI) * 160] });
         c.strokeStyle = 'rgba(255,255,255,.5)'; c.lineWidth = 6; for (let i = 1; i < 5; i++) { const g = clamp(f - i * .05); c.beginPath(); c.arc(lerp(WX, BOCA[0], ease(g)), lerp(WY, PIE[1] - 10, ease(g)) - Math.sin(g * Math.PI) * 160, 10 - i * 2, 0, 7); c.stroke(); }
         C.grande(c, W, TX, 'SLOW MOTION…', 1, .9, '#fff'); }
-      else { const q = tf - .55; cuarto(t, { abierta: true, sentado: true, hora: [6, 0], alarma: q < 1 ? q : 0, P: { cara: q < .6 ? 'sorpresa' : 'pillo', salto: q < .4 ? Math.sin(q / .4 * Math.PI) * 60 : 0, manoD: q < .6 ? [60, -300] : [70, -150], manoT: [-40, -110], codoD: -1 } });
-        if (q < .9) { c.fillStyle = `rgba(122,182,72,${.5 * (1 - q / .9)})`; c.beginPath(); c.arc(560, 1250 - 220 * SB, 90, 0, 7); c.fill(); }
-        R.sello(c, 300, 1010, 'GULP!', VERDE, q / .3, -.14); if (q > .5) R.sello(c, 820, 1010, 'AWAKE ✓', VERDE, (q - .5) / .3, .1, 0, 70);
-        C.grande(c, W, TX, 'BREAKFAST!', 1, 1.05, VERDE); }
-      return [T('YEAR', '1930s'), T('BOB', f < 1 ? 'ASLEEP' : 'AWAKE', f < 1 ? '#c9c4ff' : VERDE), T('BREAKFAST', f < 1 ? '—' : '1 PEA', VERDE)]; },
+      else { const q = tf - .55, ah = clamp((q - .5) / .5), cae = clamp((q - 1.2) / .35);
+        if (cae < 1) { cuarto(t, { abierta: true, sentado: true, hora: [6, 0], alarma: q < 1 ? q : 0, P: q < .5 ? { cara: 'sorpresa', salto: Math.sin(clamp(q / .4) * Math.PI) * 60, manoD: [60, -300], manoT: [-60, -300], codoD: -1, codoT: 1 }
+            : { cara: 'miedo', inclina: lerp(0, -.5, cae) + Math.sin(t * 30) * .04 * (1 - cae), manoD: [22, -185], manoT: [-22, -185], codoD: 1, codoT: -1 } });
+          // se pone verde
+          if (q > .4) { c.save(); c.globalAlpha = .55 * ah; c.fillStyle = '#6ab040'; c.beginPath(); c.arc(560 - 60 * cae, 1250 - 205 * SB, 62 * SB * .6, 0, 7); c.fill(); c.restore(); }
+          R.sello(c, 300, 1010, 'GULP!', VERDE, q / .3, -.14); if (q > .5) etiqueta(820, 980, '*COUGH*', '#ff9a8a', 58, .12 + Math.sin(t * 20) * .05); }
+        else { cuarto(t, { abierta: true, boca: .2, hora: [6, 1], P: { cara: 'muerto' } }); const g = clamp((q - 1.55) / 1.4);
+          if (g > 0) S.fantasma(c, BOCA[0] - 20, PIE[1] - 60, 1.4, g, t);
+          R.sello(c, W / 2, 1640, 'REST IN PEAS', ROJO, (q - 1.6) / .35, -.06, 0, 84); }
+        C.grande(c, W, TX, cae < 1 ? (q < .5 ? 'GULP!' : 'WRONG PIPE…') : 'BOB, NO…', 1, 1.05, cae < 1 ? VERDE : '#ff9a8a'); }
+      const q2 = tf - .55; return [T('YEAR', '1930s'), T('BOB', f < 1 ? 'ASLEEP' : q2 < .5 ? 'AWAKE' : q2 < 1.55 ? 'CHOKING' : 'GHOST', f < 1 ? '#c9c4ff' : q2 < .5 ? VERDE : q2 < 1.55 ? '#ff9a8a' : '#c9c4ff'), T('CAUSE', f < 1 ? '—' : '1 PEA', VERDE)]; },
     bob(t, lt, d, l) { return ESC.bobDibujo(t, lt, 99, false); },
-    bob2(t, lt, d, l) { if (Math.abs(lt - .05) < .02) { sfx('whoosh', t, .7); sfx('subida', t, .4); } if (Math.abs(lt - .6) < .02) { sfx('pop', t, 1.3); sfx('golpe', t, .6); sfx('ding', t + .5, 1); } return ESC.bobDibujo(t, lt, .05, true); },
+    bob2(t, lt, d, l) { if (Math.abs(lt - .05) < .02) { sfx('whoosh', t, .7); sfx('subida', t, .4); } if (Math.abs(lt - .6) < .02) { sfx('pop', t, 1.3); sfx('golpe', t, .6); } if (Math.abs(lt - 1.8) < .02) { sfx('golpe', t, 1); sfx('boom', t, .7); } if (Math.abs(lt - 2.2) < .02) sfx('rayado', t, .6); return ESC.bobDibujo(t, lt, .05, true); },
     final(t, lt, d, l) { calle(t, { alba: 1, bobVentana: true, luz: true, bobCara: 'contento' });
       S.dibujar(c, 900, SUELO, 1.7, { ...MARY, t, cara: 'cansado', inclina: .12, manoD: [60, -200], codoD: -1, manoT: [-40, -90] }); zzz(940, SUELO - 420, t, 1, 70);
       c.strokeStyle = '#6a5040'; c.lineWidth = 20; c.lineCap = 'round'; c.beginPath(); c.moveTo(760, SUELO - 10); c.lineTo(840, SUELO - 300); c.stroke();

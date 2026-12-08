@@ -9,7 +9,7 @@
   "por_que": "Época y lugar en las 3 primeras palabras, lo que está en juego (te despiden) y pregunta. Bob dormido en primer plano desde el fotograma 0 con el reloj a punto de dar las 6."
  },
  "bucle": "La pregunta final ('Who woke up the knocker-upper?') pide comentar y el fotograma 0 vuelve a la mujer apuntando a la ventana.",
- "bob": "Bob es el cliente: duerme con la boca abierta y la ventana abierta; un guisante le entra en la boca. No muere.",
+ "bob": "Bob es el cliente: duerme con ventana y boca abiertas; el guisante le entra, se despierta, se atraganta y muere. Fantasma. Frase: 'Rest in peas.'",
  "ledger": {
   "época": "~años 1930 (Mary Smith trabajó ~1900-1930s)",
   "lugar": "Limehouse, East London",
@@ -110,9 +110,10 @@
    "quien": "narrador",
    "escena": "bob2",
    "audio": "salida/011/voz/07.wav",
-   "texto": "Bob's awake. And he's had breakfast.",
+   "texto": "Bob woke up. Then he choked. Rest in peas.",
    "clave": [
-    "breakfast"
+    "choked",
+    "peas"
    ]
   },
   {
@@ -125,7 +126,7 @@
     "mary",
     "comment"
    ],
-   "pausa_antes": 0.4
+   "pausa_antes": 0.6
   }
  ]
 }
