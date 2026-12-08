@@ -1,0 +1,131 @@
+{
+ "titulo": "In 1930s London, This Woman Shot Your Window at 5 A.M.",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "PRUEBA 90 %: ~28 s, respuesta del quiz al ~70 % (no a la mitad), pregunta abierta final para comentarios + bucle. Estilo recompensas (16) + contexto 5 s (17).",
+ "gancho": {
+  "texto": "You live in 1930s London with no alarm clock. At 5 a.m., this woman shoots your window. Why?",
+  "hookscore": 61,
+  "por_que": "'You' + época y lugar en las 4 primeras palabras; imagen rara (una mujer disparando a tu ventana) y pregunta. En el fotograma 0 se ve la calle de noche y la mujer apuntando a la ventana."
+ },
+ "bucle": "La pregunta final ('Who woke up the knocker-upper?') pide comentar y el fotograma 0 vuelve a la mujer apuntando a la ventana.",
+ "bob": "Bob duerme con la boca abierta junto a la ventana; el guisante le entra en la boca. No muere: frase distinta ('Breakfast is served').",
+ "ledger": {
+  "época": "~años 1930 (Mary Smith trabajó ~1900-1930s)",
+  "lugar": "Limehouse, East London",
+  "oficio": "knocker-up(per): despertador humano pagado por obreros (Wikipedia, Atlas Obscura, Mental Floss)",
+  "precio": "~6 peniques (sixpence) a la semana (cifra muy repetida en divulgación; Wikipedia/Mental Floss)",
+  "método": "palo largo la mayoría; Mary Smith, cerbatana (peashooter) con guisantes secos (Atlas Obscura, Wikipedia)",
+  "quién la despertaba": "pregunta abierta: no hay respuesta única (dormían de día / trasnochaban)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Mary_Smith_(knocker_upper)",
+  "https://en.wikipedia.org/wiki/Knocker-up",
+  "https://atlasobscura.com/articles/what-did-people-use-before-alarm-clocks",
+  "https://www.mentalfloss.com/history/surprising-job-waking-people-up-before-alarm-clocks"
+ ],
+ "cola": 0.6,
+ "animacion": "despertador",
+ "nota": "Short 011 (prueba 90 % retención)",
+ "descripcion": "Before alarm clocks were common, London workers paid a 'knocker-upper' to wake them. Mary Smith used a peashooter. So who woke HER up?",
+ "tags": [
+  "knocker upper",
+  "history facts",
+  "daily life",
+  "london history",
+  "alarm clock",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #london",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/011/voz/01.wav",
+   "texto": "You live in 1930s London with no alarm clock. At 5 a.m., this woman shoots your window. Why?",
+   "clave": [
+    "1930s",
+    "london",
+    "5"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/011/voz/02.wav",
+   "texto": "With what? A, B or C. Three seconds.",
+   "clave": [
+    "what",
+    "three"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "trabajo",
+   "audio": "salida/011/voz/03.wav",
+   "texto": "She's a knocker-upper. Workers paid her to wake them.",
+   "clave": [
+    "knocker-upper",
+    "paid"
+   ],
+   "pausa_antes": 2.4
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "palo",
+   "audio": "salida/011/voz/04.wav",
+   "texto": "Most knocker-uppers used a long stick. Mary Smith didn't.",
+   "clave": [
+    "stick",
+    "mary"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/011/voz/05.wav",
+   "texto": "She used B: a peashooter. Dried peas, sixpence a week.",
+   "clave": [
+    "peashooter",
+    "sixpence"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/011/voz/06.wav",
+   "texto": "Bob slept with his mouth open.",
+   "clave": [
+    "mouth"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/011/voz/07.wav",
+   "texto": "Breakfast is served.",
+   "clave": [
+    "breakfast"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/011/voz/08.wav",
+   "texto": "So who woke up the knocker-upper? Comment below.",
+   "clave": [
+    "who",
+    "comment"
+   ],
+   "pausa_antes": 0.4
+  }
+ ]
+}
