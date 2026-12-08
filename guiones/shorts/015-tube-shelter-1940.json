@@ -1,0 +1,136 @@
+{
+ "titulo": "The Government Said NO. Londoners Slept in the Tube Anyway",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Serie 'Bob wakes up in…' (ep. 1, Londres 1940), Short ADAPTADO a 9:16 con escenas propias (no recortes del largo). Contexto en 5 s (17), respuesta tarde (18), número rodando, Bob muere de forma distinta, pregunta final para comentar + bucle. Sin juegos de palabras.",
+ "gancho": {
+  "texto": "You're in London, 1940. Bombs fall every night. You're told: never hide in the Underground. So what do you do?",
+  "hookscore": 70,
+  "por_que": "Lugar y año en las 4 primeras palabras, 'you' al principio, pregunta que se responde tarde."
+ },
+ "bucle": "El fotograma 0 repite la escena del gancho; la pregunta final vuelve a él.",
+ "bob": "Bob coge sitio en el borde del andén, se da la vuelta dormido y cae sobre el raíl electrificado: chispazo, esqueleto, fantasma. Frase: 'Then he rolled over in his sleep. Onto the electric rail.'",
+ "ledger": {
+  "prohibición": "al principio el gobierno no quería el metro como refugio (temía una 'mentalidad de refugio') (LT Museum; History.com)",
+  "billete": "la gente compraba un billete de andén y acampaba en andenes y escaleras (History.com; thesecondworldwar.org)",
+  "cambio": "en pocas semanas (finales de sept. 1940) el gobierno cedió y organizó los refugios (LT Museum)",
+  "cifra": "~177.000 personas en la noche del 27-9-1940, el máximo (Museum of London); otras fuentes dan cifras menores"
+ },
+ "fuentes": [
+  "https://ltmuseum.co.uk/collections/stories/war/shelter-wartime",
+  "https://www.history.com/news/london-underground-blitz-world-war-ii-photos",
+  "https://www.museumoflondon.org.uk/",
+  "https://spartacus-educational.com/2WWunderground.htm"
+ ],
+ "cola": 0.6,
+ "animacion": "metro",
+ "nota": "Short 015 · serie Bob wakes up in… ep.1 (London 1940)",
+ "descripcion": "In 1940 the British government did not want Londoners sheltering in the Tube. So they bought a platform ticket and refused to leave. Would you sleep down there?",
+ "tags": [
+  "london underground",
+  "the blitz",
+  "ww2",
+  "world war 2",
+  "london 1940",
+  "tube shelter",
+  "history"
+ ],
+ "hashtags": [
+  "#shorts",
+  "#history",
+  "#ww2"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/015/voz/01.wav",
+   "texto": "You're in London, 1940. Bombs fall every night. You're told: never hide in the Underground. So what do you do?",
+   "clave": [
+    "london",
+    "1940",
+    "underground"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "miedo",
+   "audio": "salida/015/voz/02.wav",
+   "texto": "The government feared people would never come back up.",
+   "clave": [
+    "never",
+    "back"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "truco",
+   "audio": "salida/015/voz/03.wav",
+   "texto": "So Londoners bought a cheap platform ticket and refused to leave.",
+   "clave": [
+    "ticket",
+    "refused"
+   ],
+   "pausa_antes": 0.4
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "rinde",
+   "audio": "salida/015/voz/04.wav",
+   "texto": "Within weeks, the government gave up.",
+   "clave": [
+    "gave",
+    "up"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "cifra",
+   "audio": "salida/015/voz/05.wav",
+   "texto": "One night, about 177,000 people slept in the Tube.",
+   "clave": [
+    "177,000",
+    "tube"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/015/voz/06.wav",
+   "texto": "Bob found a great spot. Right on the edge of the platform.",
+   "clave": [
+    "edge",
+    "platform"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/015/voz/07.wav",
+   "texto": "Then he rolled over in his sleep. Onto the electric rail.",
+   "clave": [
+    "rolled",
+    "electric"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/015/voz/08.wav",
+   "texto": "Would you sleep down there with thousands of strangers? Comment below.",
+   "clave": [
+    "strangers",
+    "comment"
+   ],
+   "pausa_antes": 0.6
+  }
+ ]
+}

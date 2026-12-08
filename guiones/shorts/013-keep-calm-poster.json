@@ -1,0 +1,138 @@
+{
+ "titulo": "Britain Printed 2.5 Million 'Keep Calm' Posters. Almost Nobody Saw One",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Serie 'Bob wakes up in…' (ep. 1, Londres 1940), Short ADAPTADO a 9:16 con escenas propias (no recortes del largo). Contexto en 5 s (17), respuesta tarde (18), número rodando, Bob muere de forma distinta, pregunta final para comentar + bucle. Sin juegos de palabras.",
+ "gancho": {
+  "texto": "You're in Britain, 1939. The government printed 2.5 million copies of one poster. You never saw it. Why?",
+  "hookscore": 73,
+  "por_que": "Lugar y año en las 4 primeras palabras, 'you' al principio, pregunta que se responde tarde."
+ },
+ "bucle": "El fotograma 0 repite la escena del gancho; la pregunta final vuelve a él.",
+ "bob": "Bob, en plena incursión, se para en la calle a leer el póster. Bomba; fantasma junto al póster. Frase: 'Bob kept calm. Bob did not carry on.'",
+ "ledger": {
+  "póster": "Keep Calm and Carry On, Ministerio de Información, diseñado jun-jul 1939 (Wikipedia; UK gov history blog)",
+  "tirada": "~2,45 millones de copias (Wikipedia); 'casi 2,5 millones' (UK gov blog)",
+  "otros dos": "'Your Courage…' y 'Freedom Is in Peril' se colgaron; muchos los vieron condescendientes (UK gov history blog)",
+  "reserva": "guardado para un desastre (bombardeo grave/invasión); retenido hasta abril de 1940 y luego hecho pasta de papel (Wikipedia)",
+  "hallazgo": "2000, Stuart Manley, Barter Books (Alnwick) lo encontró en una caja de libros comprados en subasta (Wikipedia Barter Books)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On",
+  "https://history.blog.gov.uk/2014/06/27/keep-calm-and-carry-on-the-compromise-behind-the-slogan",
+  "https://en.wikipedia.org/wiki/Barter_Books"
+ ],
+ "cola": 0.6,
+ "animacion": "keepcalm",
+ "nota": "Short 013 · serie Bob wakes up in… ep.1 (London 1940)",
+ "descripcion": "In 1939 Britain printed about 2.5 million 'Keep Calm and Carry On' posters. Almost nobody saw one until 2000. Here's why. Would you hang it in your house?",
+ "tags": [
+  "keep calm and carry on",
+  "ww2",
+  "world war 2",
+  "britain",
+  "history",
+  "london",
+  "the blitz",
+  "propaganda poster"
+ ],
+ "hashtags": [
+  "#shorts",
+  "#history",
+  "#ww2"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/013/voz/01.wav",
+   "texto": "You're in Britain, 1939. The government printed 2.5 million copies of one poster. You never saw it. Why?",
+   "clave": [
+    "1939",
+    "2.5",
+    "poster"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "dos",
+   "audio": "salida/013/voz/02.wav",
+   "texto": "Two other posters went up first. People found them patronising.",
+   "clave": [
+    "two",
+    "patronising"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "reserva",
+   "audio": "salida/013/voz/03.wav",
+   "texto": "So the third was locked away for a real disaster.",
+   "clave": [
+    "locked",
+    "invasion"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/013/voz/04.wav",
+   "texto": "It never came. In 1940, almost every copy was pulped.",
+   "clave": [
+    "pulped",
+    "paper"
+   ],
+   "pausa_antes": 0.4
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "hallazgo",
+   "audio": "salida/013/voz/05.wav",
+   "texto": "In 2000, a bookshop owner found one in a box of old books.",
+   "clave": [
+    "2000",
+    "bookshop"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/013/voz/06.wav",
+   "texto": "Bob found one during an air raid. He stopped to read it.",
+   "clave": [
+    "air",
+    "raid",
+    "read"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/013/voz/07.wav",
+   "texto": "Bob kept calm. Bob did not carry on.",
+   "clave": [
+    "calm",
+    "carry"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/013/voz/08.wav",
+   "texto": "Would you hang this poster in your house? Comment yes or no.",
+   "clave": [
+    "poster",
+    "comment"
+   ],
+   "pausa_antes": 0.6
+  }
+ ]
+}

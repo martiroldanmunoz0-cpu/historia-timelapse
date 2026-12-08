@@ -1,0 +1,135 @@
+{
+ "titulo": "In 1939 Britain's Deadliest Danger Wasn't Bombs",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Serie 'Bob wakes up in…' (ep. 1, Londres 1940), Short ADAPTADO a 9:16 con escenas propias (no recortes del largo). Contexto en 5 s (17), respuesta tarde (18), número rodando, Bob muere de forma distinta, pregunta final para comentar + bucle. Sin juegos de palabras.",
+ "gancho": {
+  "texto": "You're in Britain, 1939. War, but no bombs yet. And still people are dying in the streets. What's killing them?",
+  "hookscore": 71,
+  "por_que": "Lugar y año en las 4 primeras palabras, 'you' al principio, pregunta que se responde tarde."
+ },
+ "bucle": "El fotograma 0 repite la escena del gancho; la pregunta final vuelve a él.",
+ "bob": "Bob enciende una cerilla para ver la calle; mira la cerilla y no el autobús. Fantasma con la cerilla. Frase: 'Bob was looking at his match. Not at the bus.'",
+ "ledger": {
+  "apagón": "desde el 1-9-1939: sin farolas, ventanas tapadas, faros casi cubiertos (Wikipedia Blackout; Spartacus)",
+  "muertes": "~1.130 muertos en accidentes de tráfico en sept. 1939 frente a ~554 en sept. 1938 (Hansard 1939)",
+  "peatones": "~633 de ellos eran peatones (Daily Telegraph, oct. 1939, vía Spartacus)",
+  "pintura": "se pintaron de blanco bordillos, árboles y parachoques (Spartacus; Hansard)"
+ },
+ "fuentes": [
+  "https://api.parliament.uk/historic-hansard/commons/1939/oct/18/road-accidents",
+  "https://spartacus-educational.com/2WWblackout.htm",
+  "https://spartacus-educational.com/2WWroadT.htm"
+ ],
+ "cola": 0.6,
+ "animacion": "apagon",
+ "nota": "Short 016 · serie Bob wakes up in… ep.1 (London 1940)",
+ "descripcion": "In September 1939 Britain was at war, but the biggest killer on the streets was not bombs. It was the blackout. Would you walk home in it?",
+ "tags": [
+  "blackout",
+  "ww2",
+  "world war 2",
+  "britain 1939",
+  "history",
+  "home front",
+  "the blitz"
+ ],
+ "hashtags": [
+  "#shorts",
+  "#history",
+  "#ww2"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/016/voz/01.wav",
+   "texto": "You're in Britain, 1939. War, but no bombs yet. And still people are dying in the streets. What's killing them?",
+   "clave": [
+    "1939",
+    "dying",
+    "streets"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "pista",
+   "audio": "salida/016/voz/02.wav",
+   "texto": "Here's a clue. At night, every light is off.",
+   "clave": [
+    "clue",
+    "light"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/016/voz/03.wav",
+   "texto": "The blackout. No streetlamps, car lights covered. People walked into cars.",
+   "clave": [
+    "blackout",
+    "cars"
+   ],
+   "pausa_antes": 0.4
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "cifra",
+   "audio": "salida/016/voz/04.wav",
+   "texto": "Road deaths doubled. About 1,130 people killed in one month.",
+   "clave": [
+    "doubled",
+    "1,130"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "pintura",
+   "audio": "salida/016/voz/05.wav",
+   "texto": "So Britain painted kerbs, trees and car bumpers white.",
+   "clave": [
+    "painted",
+    "white"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/016/voz/06.wav",
+   "texto": "Bob had a better idea. He lit a match to see the road.",
+   "clave": [
+    "match",
+    "road"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/016/voz/07.wav",
+   "texto": "Bob was looking at his match. Not at the bus.",
+   "clave": [
+    "match",
+    "bus"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/016/voz/08.wav",
+   "texto": "Would you walk home in the blackout? Comment yes or no.",
+   "clave": [
+    "blackout",
+    "comment"
+   ],
+   "pausa_antes": 0.6
+  }
+ ]
+}

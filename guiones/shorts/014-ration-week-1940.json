@@ -1,0 +1,141 @@
+{
+ "titulo": "This Was Your Food for a WHOLE WEEK in 1940",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Serie 'Bob wakes up in…' (ep. 1, Londres 1940), Short ADAPTADO a 9:16 con escenas propias (no recortes del largo). Contexto en 5 s (17), respuesta tarde (18), número rodando, Bob muere de forma distinta, pregunta final para comentar + bucle. Sin juegos de palabras.",
+ "gancho": {
+  "texto": "You're in Britain, 1940, at war. This is all your food for one week. How much bacon do you get?",
+  "hookscore": 59,
+  "por_que": "Lugar y año en las 4 primeras palabras, 'you' al principio, pregunta que se responde tarde."
+ },
+ "bucle": "El fotograma 0 repite la escena del gancho; la pregunta final vuelve a él.",
+ "bob": "Bob se come el bacon de la semana el lunes; el jueves intenta robar un cerdo del 'pig club' y el cerdo se le sienta encima. Fantasma. Frase: 'The pig sat on Bob. Bob did not get up.'",
+ "ledger": {
+  "barcos": "Gran Bretaña importaba ~2/3 de su comida; los submarinos alemanes hundían mercantes (IWM; National Archives)",
+  "cartilla": "cartillas de racionamiento desde enero de 1940 (Wikipedia Rationing in the UK) (se ve en pantalla, no se narra)",
+  "bacon": "~4 oz (113 g) de bacon/jamón por semana, enero 1940 (Wikipedia)",
+  "azúcar": "~8 oz de azúcar por semana en 1940 (Wikipedia)",
+  "té": "~2 oz de té por semana desde julio 1940 (Wikipedia)",
+  "libre": "pan y cerveza no se racionaron durante la guerra (el pan sí en 1946-48) (Wikipedia)",
+  "cerdos": "los 'pig clubs' de barrio criaban cerdos con sobras durante la guerra (IWM)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom",
+  "https://www.iwm.org.uk/history/what-you-need-to-know-about-rationing-in-the-second-world-war",
+  "https://www.nationalarchives.gov.uk/education/resources/rationing/"
+ ],
+ "cola": 0.6,
+ "animacion": "racion",
+ "nota": "Short 014 · serie Bob wakes up in… ep.1 (London 1940)",
+ "descripcion": "In 1940 Britain rationed food because German submarines were sinking the ships. This is what one person got for a whole week. Could you live on it?",
+ "tags": [
+  "rationing",
+  "ww2",
+  "world war 2",
+  "britain 1940",
+  "ration book",
+  "history",
+  "food history",
+  "the blitz"
+ ],
+ "hashtags": [
+  "#shorts",
+  "#history",
+  "#ww2"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/014/voz/01.wav",
+   "texto": "You're in Britain, 1940, at war. This is all your food for one week. How much bacon do you get?",
+   "clave": [
+    "1940",
+    "week",
+    "bacon"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "barcos",
+   "audio": "salida/014/voz/02.wav",
+   "texto": "Food came by ship, and German submarines were sinking them.",
+   "clave": [
+    "ship",
+    "submarines"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/014/voz/03.wav",
+   "texto": "Bacon: about four ounces. Four thin slices. For seven days.",
+   "clave": [
+    "four",
+    "slices"
+   ],
+   "pausa_antes": 0.4
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "resto",
+   "audio": "salida/014/voz/04.wav",
+   "texto": "Eight ounces of sugar. Two of tea.",
+   "clave": [
+    "eight",
+    "two",
+    "tea"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "libre",
+   "audio": "salida/014/voz/05.wav",
+   "texto": "Bread and beer? Never rationed in the war.",
+   "clave": [
+    "bread",
+    "beer",
+    "never"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/014/voz/06.wav",
+   "texto": "Bob ate all his bacon on Monday. On Thursday, he tried to steal a pig.",
+   "clave": [
+    "monday",
+    "pig"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/014/voz/07.wav",
+   "texto": "The pig sat on Bob. Bob did not get up.",
+   "clave": [
+    "pig",
+    "sat"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/014/voz/08.wav",
+   "texto": "Could you live on this for a week? Comment yes or no.",
+   "clave": [
+    "week",
+    "comment"
+   ],
+   "pausa_antes": 0.6
+  }
+ ]
+}
