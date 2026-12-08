@@ -1,0 +1,115 @@
+{
+ "titulo": "In 1930s London, This Woman Shot Your Window at 5 A.M.",
+ "total": 31.17,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/011/voz/01.wav",
+   "texto": "You live in 1930s London with no alarm clock. At 5 a.m., this woman shoots your window. Why?",
+   "clave": [
+    "1930s",
+    "london",
+    "5"
+   ],
+   "inicio": 0.12,
+   "fin": 5.578
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/011/voz/02.wav",
+   "texto": "With what? A, B or C. Three seconds.",
+   "clave": [
+    "what",
+    "three"
+   ],
+   "inicio": 5.858,
+   "fin": 9.08
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "trabajo",
+   "audio": "salida/011/voz/03.wav",
+   "texto": "She's a knocker-upper. Workers paid her to wake them.",
+   "clave": [
+    "knocker-upper",
+    "paid"
+   ],
+   "pausa_antes": 2.4,
+   "inicio": 11.76,
+   "fin": 14.575
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "palo",
+   "audio": "salida/011/voz/04.wav",
+   "texto": "Most knocker-uppers used a long stick. Mary Smith didn't.",
+   "clave": [
+    "stick",
+    "mary"
+   ],
+   "inicio": 14.855,
+   "fin": 18.493
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/011/voz/05.wav",
+   "texto": "She used B: a peashooter. Dried peas, sixpence a week.",
+   "clave": [
+    "peashooter",
+    "sixpence"
+   ],
+   "inicio": 18.773,
+   "fin": 23.266
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/011/voz/06.wav",
+   "texto": "Bob slept with his mouth open.",
+   "clave": [
+    "mouth"
+   ],
+   "inicio": 23.546,
+   "fin": 25.013
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/011/voz/07.wav",
+   "texto": "Breakfast is served.",
+   "clave": [
+    "breakfast"
+   ],
+   "inicio": 25.293,
+   "fin": 26.924
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/011/voz/08.wav",
+   "texto": "So who woke up the knocker-upper? Comment below.",
+   "clave": [
+    "who",
+    "comment"
+   ],
+   "pausa_antes": 0.4,
+   "inicio": 27.604,
+   "fin": 30.29
+  }
+ ]
+}
