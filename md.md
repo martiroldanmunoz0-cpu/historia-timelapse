@@ -189,6 +189,9 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
+- [ ] **Serie «Bob wakes up in…», ep. 1 Londres 1940:** largo L02 (`blitz.js`, ~6,5 min) + Shorts 013 Keep Calm, 014 raciones, 015 metro,
+      016 apagón (9:16, escenas propias). Producidos el 8-12; esperar el **sí** y fechas (día 1: largo + 2 Shorts; día 2: 2 Shorts).
+- [ ] 012-mammoth: esperar el sí y la fecha. 011 descartado.
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
 - [x] **8-12:** L01-great-pyramid (19:00, VTZ2tiucE7M) y 005-mona-lisa (21:00, q-FLtcHTUE8) ya programados desde el panel por el usuario.
@@ -251,3 +254,6 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
   Miniaturas: análisis de las 60 más vistas de historia (`docs/08-miniaturas.md`, workflow «Referencias de miniaturas»), `miniatura.js`
   y `window.miniatura` en cada episodio; `producir.yml` la usa como portada. Calendario `docs/07-calendario.md`.
   Motor con lienzo horizontal 1920x1080 para largos; narrador clonado en 8 máquinas. Largo L01 (Gran Pirámide año a año, ~7 min).
+- 2026-12-08: serie nueva «Bob wakes up in…». Ep. 1 (Londres, 7-9-1940): guion L02 (56 líneas, hookscore 77) y animación 16:9 `blitz.js`
+  (todas las escenas nuevas; el Ledger lleva la hora y la cuenta atrás a las sirenas). 4 Shorts adaptados 9:16 con guion y escenas propios:
+  013 Keep Calm (`keepcalm.js`), 014 raciones (`racion.js`), 015 metro (`metro.js`), 016 apagón (`apagon.js`); Bob muere distinto en cada uno.
