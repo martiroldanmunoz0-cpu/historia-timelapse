@@ -1,0 +1,475 @@
+{
+ "titulo": "You Wake Up in London, September 7th, 1940. You Have 10 Hours.",
+ "tipo": "largo",
+ "idioma": "en",
+ "formato": "Serie 'Bob wakes up in…' (16:9): Bob despierta en una época y vive un día hora a hora; muere al final. Episodio 1 (piloto).",
+ "lienzo": [
+  1920,
+  1080
+ ],
+ "gancho": {
+  "texto": "You wake up in London on September 7th, 1940. You have 10 hours before the sky catches fire. What do you do?",
+  "hookscore": 77
+ },
+ "miniatura": {
+  "texto": "10 HOURS LEFT",
+  "idea": "Bob en la ventana con la taza de té, calle de Londres; arriba, el cielo naranja y siluetas de bombarderos; reloj 06:30"
+ },
+ "bob": "Bob sale del refugio Anderson en mitad del bombardeo para terminarse el té; la casa recibe la bomba. Fantasma con taza. 'Bob died for a cup of tea. Very British. Very stupid.' (~88 %)",
+ "ledger": {
+  "fecha": "sábado 7 de septiembre de 1940, 'Black Saturday', primer día del Blitz (Museum of London, National Archives)",
+  "sirenas": "4.43 pm (Museum of London)",
+  "bombarderos": "~350 bombarderos (National Archives; otras fuentes 300-400) con cientos de cazas",
+  "segunda oleada": "~8 pm, hasta ~4.30 am (History.com / battleofbritain1940.com)",
+  "fuegos": "más de 1.000 incendios a las 22:00 en los muelles (warfarehistorynetwork / relatos de la época)",
+  "víctimas": "~430 muertos y ~1.600 heridos graves esa noche (Museum of London)",
+  "57 noches": "Londres bombardeada 57 noches seguidas (Museum of London / IWM)",
+  "Blitz total": "~43.000 civiles muertos, sep 1940-may 1941 (Wikipedia The Blitz, IWM)",
+  "apagón": "desde 1-9-1939; muertes en carretera sep 1939: 1.130 frente a 554 en sep 1938 (Hansard 1939)",
+  "máscaras": "~38 millones de máscaras antigás repartidas (IWM)",
+  "raciones": "por adulto y semana a finales de 1940: ~4 oz de bacon, ~8 oz de azúcar (≈1 taza), 2 oz de té desde julio 1940 (Hansard 23-10-1940; Hungerford museum)",
+  "cerveza": "no se racionó, pero se rebajó su graduación (Wikipedia Rationing in the UK)",
+  "evacuación": "~1,5 millones evacuados en pocos días en sep 1939 (Operation Pied Piper; IWM); muchos volvieron en la 'Phoney War'",
+  "Keep Calm": "~2,45 millones impresos en 1939, casi nunca expuestos, la mayoría reciclados; redescubierto en Barter Books en 2000 (Wikipedia, UK Gov History blog)",
+  "Anderson": "más de 2 millones repartidos; capacidad ~6 personas (IWM)",
+  "metro": "el gobierno no quería que se usara; la gente compró billetes y se negó a salir; el gobierno cedió (London Transport Museum, IWM)",
+  "globos": "cientos de globos de barrera sobre Londres (IWM)"
+ },
+ "fuentes": [
+  "https://www.londonmuseum.org.uk/collections/london-stories/black-saturday-first-day-blitz/",
+  "https://blog.nationalarchives.gov.uk/beginning-london-blitz",
+  "https://www.history.com/this-day-in-history/september-7/the-blitz-begins",
+  "https://api.parliament.uk/historic-hansard/commons/1940/oct/23/rations-billeted-soldiers-and",
+  "https://hungerfordvirtualmuseum.co.uk/index.php/9-events/1068-wartime-rationing",
+  "https://api.parliament.uk/historic-hansard/commons/1939/oct/18/road-accidents",
+  "https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On",
+  "https://history.blog.gov.uk/2014/06/27/keep-calm-and-carry-on-the-compromise-behind-the-slogan",
+  "https://ltmuseum.co.uk/collections/stories/war/shelter-wartime",
+  "https://www.iwm.org.uk/history/second-world-war/blitz/london-in-the-second-world-war",
+  "https://en.wikipedia.org/wiki/The_Blitz",
+  "https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom"
+ ],
+ "cola": 2.0,
+ "animacion": "blitz",
+ "nota": "Largo L02 · Serie 'Bob wakes up in…' episodio 1: Londres, 7-9-1940 (16:9)",
+ "descripcion": "You wake up in London on September 7th, 1940: the first day of the Blitz. We live Bob's whole day, hour by hour: blackout, ration books, barrage balloons, the 'Keep Calm' poster nobody saw, the docks, the sirens at 4:43 p.m., the Anderson shelter and the Tube. Would you have hidden in the shelter or the Tube?",
+ "tags": [
+  "the blitz",
+  "london 1940",
+  "ww2",
+  "world war 2",
+  "daily life",
+  "history",
+  "bob wakes up in",
+  "the ledger of ages"
+ ],
+ "hashtags": "#history #ww2 #london",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/L02/voz/01.wav",
+   "texto": "You wake up in London on September 7th, 1940. You have 10 hours before the sky catches fire. What do you do?"
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/L02/voz/02.wav",
+   "texto": "Bob is about to find out. We'll live his whole day, hour by hour, using only what really happened."
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "regla",
+   "audio": "salida/L02/voz/03.wav",
+   "texto": "One warning before we start. Bob never survives the day."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "titulo",
+   "audio": "salida/L02/voz/04.wav",
+   "texto": "Bob wakes up in London, 1940.",
+   "pausa_antes": 0.5
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "despierta",
+   "audio": "salida/L02/voz/05.wav",
+   "texto": "6:30 a.m. Bob lives in the East End, right next to the docks. Britain has been at war with Germany for a year.",
+   "pausa_antes": 0.6
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "cortinas",
+   "audio": "salida/L02/voz/06.wav",
+   "texto": "First job of the day: take down the blackout curtains. Since the war began, every window in Britain has to be dark at night."
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "apagon",
+   "audio": "salida/L02/voz/07.wav",
+   "texto": "No lit windows. No streetlamps. Car headlights almost covered. If a German pilot can see a light, he has a target."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "apagon2",
+   "audio": "salida/L02/voz/08.wav",
+   "texto": "The darkness was so total that in the first month of the war, about twice as many people died on the roads as the year before."
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "mascara",
+   "audio": "salida/L02/voz/09.wav",
+   "texto": "Next to the bed: a small cardboard box. Bob's gas mask. Around 38 million were handed out, and you were meant to carry it everywhere."
+  },
+  {
+   "quien": "narrador",
+   "escena": "carnet",
+   "texto": "In his pocket: an identity card. Since 1939, every person in Britain has had to carry one. Police can ask for it anytime.",
+   "id": "10",
+   "audio": "salida/L02/voz/10.wav"
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "desayuno",
+   "audio": "salida/L02/voz/11.wav",
+   "texto": "7 a.m. Breakfast. And this is where 1940 really hits you.",
+   "pausa_antes": 0.5
+  },
+  {
+   "id": "12",
+   "quien": "narrador",
+   "escena": "cartilla",
+   "audio": "salida/L02/voz/12.wav",
+   "texto": "Food is rationed. Everyone has a ration book, and the grocer marks off everything you buy."
+  },
+  {
+   "id": "13",
+   "quien": "narrador",
+   "escena": "raciones",
+   "audio": "salida/L02/voz/13.wav",
+   "texto": "Bob's ration for the whole week: about 4 ounces of bacon. That's four thin slices. About a cup of sugar. And 2 ounces of tea."
+  },
+  {
+   "id": "14",
+   "quien": "MRS. COLLINS",
+   "escena": "vecina",
+   "audio": "salida/L02/voz/14.wav",
+   "texto": "Bob! That's the whole week's sugar in one cup!",
+   "voz": "P09"
+  },
+  {
+   "id": "15",
+   "quien": "narrador",
+   "escena": "raciones2",
+   "audio": "salida/L02/voz/15.wav",
+   "texto": "Tea was rationed in July 1940. For the British, that was almost worse than the bombs."
+  },
+  {
+   "id": "16",
+   "quien": "narrador",
+   "escena": "calle",
+   "audio": "salida/L02/voz/16.wav",
+   "texto": "8 a.m. Bob walks to work. And London looks like it's waiting for something.",
+   "pausa_antes": 0.5
+  },
+  {
+   "id": "17",
+   "quien": "narrador",
+   "escena": "sacos",
+   "audio": "salida/L02/voz/17.wav",
+   "texto": "Sandbags piled against doors. Windows criss-crossed with tape, so the glass won't fly into the room."
+  },
+  {
+   "id": "18",
+   "quien": "narrador",
+   "escena": "globos",
+   "audio": "salida/L02/voz/18.wav",
+   "texto": "And in the sky: hundreds of barrage balloons. Giant silver blimps on steel cables, there to stop enemy planes from flying low."
+  },
+  {
+   "quien": "narrador",
+   "escena": "globos2",
+   "texto": "They look silly. They work. A bomber flying low risks hitting a steel cable, and that can tear a wing apart.",
+   "id": "19",
+   "audio": "salida/L02/voz/19.wav"
+  },
+  {
+   "id": "20",
+   "quien": "narrador",
+   "escena": "ninos",
+   "audio": "salida/L02/voz/20.wav",
+   "texto": "Notice something missing? Children. In September 1939, about 1.5 million people, mostly kids, were evacuated to the countryside in just a few days."
+  },
+  {
+   "id": "21",
+   "quien": "narrador",
+   "escena": "ninos2",
+   "audio": "salida/L02/voz/21.wav",
+   "texto": "But the bombs everyone expected never came. So by 1940, many kids had come home. Bad timing."
+  },
+  {
+   "id": "22",
+   "quien": "narrador",
+   "escena": "cartel",
+   "audio": "salida/L02/voz/22.wav",
+   "texto": "Bob passes a wall of posters. And here's something you probably believe."
+  },
+  {
+   "id": "23",
+   "quien": "narrador",
+   "escena": "cartel2",
+   "audio": "salida/L02/voz/23.wav",
+   "texto": "The famous 'Keep Calm and Carry On' poster? Almost nobody in 1940 ever saw it."
+  },
+  {
+   "id": "24",
+   "quien": "narrador",
+   "escena": "cartel3",
+   "audio": "salida/L02/voz/24.wav",
+   "texto": "About 2.45 million were printed in 1939, kept for an emergency, and most were later pulped. It only became famous after a bookshop found a copy in the year 2000."
+  },
+  {
+   "id": "25",
+   "quien": "narrador",
+   "escena": "muelles",
+   "audio": "salida/L02/voz/25.wav",
+   "texto": "9 a.m. The docks. Bob is a docker. He unloads ships by hand, sack by sack.",
+   "pausa_antes": 0.5
+  },
+  {
+   "id": "26",
+   "quien": "FOREMAN",
+   "escena": "capataz",
+   "audio": "salida/L02/voz/26.wav",
+   "texto": "Oi, Bob! That's sugar! It goes in the warehouse, not in your pocket!",
+   "voz": "P05"
+  },
+  {
+   "id": "27",
+   "quien": "narrador",
+   "escena": "muelles2",
+   "audio": "salida/L02/voz/27.wav",
+   "texto": "Britain is an island at war. Much of its food arrives by ship. If the ships stop, Britain goes hungry."
+  },
+  {
+   "id": "28",
+   "quien": "narrador",
+   "escena": "mediodia",
+   "audio": "salida/L02/voz/28.wav",
+   "texto": "Noon. It's Saturday, so work ends early. And it's a beautiful, warm, sunny afternoon.",
+   "pausa_antes": 0.5
+  },
+  {
+   "id": "29",
+   "quien": "narrador",
+   "escena": "pub",
+   "audio": "salida/L02/voz/29.wav",
+   "texto": "Bob goes to the pub. Good news: beer was never rationed. Bad news: it got weaker."
+  },
+  {
+   "id": "30",
+   "quien": "narrador",
+   "escena": "radio",
+   "audio": "salida/L02/voz/30.wav",
+   "texto": "On the radio: news of the Battle of Britain. For two months, British and German planes have been fighting over southern England."
+  },
+  {
+   "id": "31",
+   "quien": "narrador",
+   "escena": "radio2",
+   "audio": "salida/L02/voz/31.wav",
+   "texto": "Until now, the Germans mostly bombed airfields. This afternoon, that changes."
+  },
+  {
+   "id": "32",
+   "quien": "narrador",
+   "escena": "sirenas",
+   "audio": "salida/L02/voz/32.wav",
+   "texto": "4:43 p.m. The sirens.",
+   "pausa_antes": 1.2
+  },
+  {
+   "id": "33",
+   "quien": "narrador",
+   "escena": "bombarderos",
+   "audio": "salida/L02/voz/33.wav",
+   "texto": "Coming up the River Thames: around 350 German bombers, protected by hundreds of fighters."
+  },
+  {
+   "id": "34",
+   "quien": "narrador",
+   "escena": "objetivo",
+   "audio": "salida/L02/voz/34.wav",
+   "texto": "Their target: the docks. Bob's docks. And the streets right next to them. Bob's street."
+  },
+  {
+   "id": "35",
+   "quien": "WARDEN",
+   "escena": "vigilante",
+   "audio": "salida/L02/voz/35.wav",
+   "texto": "Take cover! Shelters, now! Move!",
+   "voz": "P02"
+  },
+  {
+   "id": "36",
+   "quien": "narrador",
+   "escena": "anderson",
+   "audio": "salida/L02/voz/36.wav",
+   "texto": "Bob runs to his neighbour's garden. An Anderson shelter: a curved steel hut, half buried in the ground."
+  },
+  {
+   "id": "37",
+   "quien": "narrador",
+   "escena": "anderson2",
+   "audio": "salida/L02/voz/37.wav",
+   "texto": "Over 2 million of them were handed out. Six people squeezed inside, in the dark, on a damp floor, listening."
+  },
+  {
+   "quien": "narrador",
+   "escena": "anderson3",
+   "texto": "What do you do in there for hours? You play cards. You sing. You try not to count the explosions.",
+   "id": "38",
+   "audio": "salida/L02/voz/38.wav"
+  },
+  {
+   "id": "39",
+   "quien": "narrador",
+   "escena": "metro",
+   "audio": "salida/L02/voz/39.wav",
+   "texto": "Other Londoners ran to the Underground. The government didn't want people sheltering in the Tube."
+  },
+  {
+   "id": "40",
+   "quien": "narrador",
+   "escena": "metro2",
+   "audio": "salida/L02/voz/40.wav",
+   "texto": "So they simply bought a ticket, went down to the platform, and refused to leave. Soon, thousands slept down there every night."
+  },
+  {
+   "id": "41",
+   "quien": "narrador",
+   "escena": "fuego",
+   "audio": "salida/L02/voz/41.wav",
+   "texto": "6 p.m. The first wave is gone. Bob climbs out. And the sky over the docks is orange.",
+   "pausa_antes": 0.8
+  },
+  {
+   "id": "42",
+   "quien": "narrador",
+   "escena": "fuego2",
+   "audio": "salida/L02/voz/42.wav",
+   "texto": "Warehouses full of timber, sugar and rum are burning. By 10 p.m., more than a thousand fires are burning across the docklands."
+  },
+  {
+   "quien": "narrador",
+   "escena": "bomberos",
+   "texto": "Many of the firefighters are volunteers. Taxi drivers, clerks, shop workers, trained in their spare time. Tonight, they face fires bigger than anything they've ever seen.",
+   "id": "43",
+   "audio": "salida/L02/voz/43.wav"
+  },
+  {
+   "id": "44",
+   "quien": "narrador",
+   "escena": "fuego3",
+   "audio": "salida/L02/voz/44.wav",
+   "texto": "And fires at night are something terrible for a city at war. They show the bombers exactly where to aim."
+  },
+  {
+   "id": "45",
+   "quien": "narrador",
+   "escena": "segunda",
+   "audio": "salida/L02/voz/45.wav",
+   "texto": "8 p.m. The second wave arrives, guided by the flames. The bombing goes on until about 4:30 in the morning."
+  },
+  {
+   "quien": "narrador",
+   "escena": "segunda2",
+   "texto": "Down in the shelters, people can feel it in their chests. Every explosion shakes the ground, a little closer each time.",
+   "id": "46",
+   "audio": "salida/L02/voz/46.wav"
+  },
+  {
+   "id": "47",
+   "quien": "narrador",
+   "escena": "victimas",
+   "audio": "salida/L02/voz/47.wav",
+   "texto": "That one night, around 430 Londoners were killed, and about 1,600 badly injured.",
+   "pausa_antes": 0.8
+  },
+  {
+   "id": "48",
+   "quien": "narrador",
+   "escena": "victimas2",
+   "audio": "salida/L02/voz/48.wav",
+   "texto": "And it was only the first night. London would be bombed for 57 nights in a row."
+  },
+  {
+   "id": "49",
+   "quien": "narrador",
+   "escena": "refugio",
+   "audio": "salida/L02/voz/49.wav",
+   "texto": "Back in the shelter, it's cramped, cold, and the explosions are getting closer."
+  },
+  {
+   "id": "50",
+   "quien": "narrador",
+   "escena": "te",
+   "audio": "salida/L02/voz/50.wav",
+   "texto": "And Bob has only one thought. He never finished his cup of tea."
+  },
+  {
+   "id": "51",
+   "quien": "MRS. COLLINS",
+   "escena": "vecina2",
+   "audio": "salida/L02/voz/51.wav",
+   "texto": "Bob. Don't you dare.",
+   "voz": "P09"
+  },
+  {
+   "id": "52",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/L02/voz/52.wav",
+   "texto": "Bob crawls out, runs back into the house, and puts the kettle on."
+  },
+  {
+   "id": "53",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/L02/voz/53.wav",
+   "texto": "Bob died for a cup of tea. Very British. Very stupid."
+  },
+  {
+   "id": "54",
+   "quien": "narrador",
+   "escena": "cierre",
+   "audio": "salida/L02/voz/54.wav",
+   "texto": "Bob didn't make it. But London did. The Blitz lasted eight months and killed around 43,000 people. And every morning, people still went to work.",
+   "pausa_antes": 1.2
+  },
+  {
+   "id": "55",
+   "quien": "narrador",
+   "escena": "comentario",
+   "audio": "salida/L02/voz/55.wav",
+   "texto": "So tell me in the comments: in 1940, would you have hidden in the shelter, or down in the Tube?"
+  },
+  {
+   "id": "56",
+   "quien": "narrador",
+   "escena": "siguiente",
+   "audio": "salida/L02/voz/56.wav",
+   "texto": "As for Bob, he just woke up again. Somewhere much hotter. Pompeii, the 24th of August, AD 79. See you there."
+  }
+ ]
+}
