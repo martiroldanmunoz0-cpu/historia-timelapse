@@ -168,6 +168,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   **Portada: la bomba tiene que verse como una BOMBA, no una sombra negra** → bomba dibujada con metal verde, bandas amarillas,
   aletas, brillo, estelas y halo. Regla: los objetos clave de una portada se dibujan con detalle y contraste, nunca como siluetas.
 
+- 2026-12-08 — **Sí: programar la serie Londres 1940 como propuse.** → 11-12: 013 (15:00), L02 (19:00), 016 (21:00);
+  12-12: 014 (15:00), 015 (21:00).
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
@@ -198,7 +201,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 
 ## Pendiente
 - [ ] **Serie «Bob wakes up in…», ep. 1 Londres 1940:** largo L02 (`blitz.js`, ~6,5 min) + Shorts 013 Keep Calm, 014 raciones, 015 metro,
-      016 apagón (9:16, escenas propias). Producidos el 8-12; esperar el **sí** y fechas (día 1: largo + 2 Shorts; día 2: 2 Shorts).
+      016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados:** 11-12 013 15:00, L02 19:00, 016 21:00; 12-12 014 15:00, 015 21:00. Frase 43 del L02 con voz algo distinta (pendiente de oír).
 - [ ] 012-mammoth: esperar el sí y la fecha. 011 descartado.
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
