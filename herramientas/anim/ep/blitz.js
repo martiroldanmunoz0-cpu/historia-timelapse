@@ -311,10 +311,29 @@
   };
   const GOLPES = { gancho: [0], regla: [.05], titulo: [0], apagon2: [.65], raciones: [.25, .6, .9], cartel2: [.4], cartel3: [.35], sirenas: [0], bombarderos: [.7], objetivo: [0, .5], fuego: [0], fuego2: [.9], victimas: [.45, .85], bob2: [0], cierre: [.6] };
 
-  window.miniatura = function (cx, MW, MH) { const prev = c; c = cx; c.save(); c.scale(MW / W, MH / H);
-    cielo(1, { naranja: true }); for (let i = 0; i < 6; i++) bombardero(300 + i * 260, 160 + (i % 2) * 70, .35, { dir: -1 }); fila(1, { cinta: true }); suelo('#3a3030');
-    bob(760, G + 10, 1.6, { cara: 'miedo', mira: .6, cabeza: -.3, manoD: [110, -230], codoD: 1, t: 1 }); taza(900, 620, 1.6, 1, 1);
-    C.grande(c, W, 160, '10 HOURS LEFT', 1, 1.1, ORO); etq(1500, 760, '06:30', '#fff', 90); c.restore(); c = prev; };
+  window.miniatura = function (cx, MW, MH) { const prev = c; c = cx; c.save(); c.scale(MW / W, MH / H); const t = 1.3; NOW = t;
+    // noche del 7-9-1940: cielo en llamas, casas ardiendo, bombarderos y una bomba cayendo hacia Bob, que grita
+    const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0a0c24'); g.addColorStop(.45, '#6a1a14'); g.addColorStop(.8, '#ff6a1a'); g.addColorStop(1, '#ffb04a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    for (let i = 0; i < 5; i++) { c.strokeStyle = 'rgba(220,230,255,.18)'; c.lineWidth = 40; c.beginPath(); c.moveTo(1000 + i * 220, H); c.lineTo(700 + i * 330, 0); c.stroke(); }
+    for (let i = 0; i < 7; i++) humo(1000 + i * 150, 620, t + i * .7, 4, '30,20,24', 2);
+    c.save(); c.translate(0, 120); fila(t, { noche: true }); c.restore(); c.fillStyle = 'rgba(40,8,4,.45)'; c.fillRect(0, 380, W, H);
+    for (let i = 0; i < 9; i++) llamas(80 + i * 230, 1000 - (i % 2) * 120, 300, 420 + (i % 3) * 120, t + i);
+    for (let i = 0; i < 7; i++) bombardero(1020 + (i % 4) * 230 + Math.floor(i / 4) * 110, 120 + (i % 4) * 50 + Math.floor(i / 4) * 150, .5, { dir: -1, col: '#101018' });
+    // bomba cayendo con estela
+    c.save(); c.translate(1320, 470); c.rotate(-.35); c.fillStyle = '#121216'; c.strokeStyle = '#ffd35a'; c.lineWidth = 5; c.beginPath(); c.ellipse(0, 0, 34, 80, 0, 0, 7); c.fill(); c.stroke(); c.fillRect(-12, -120, 24, 50); for (const sx of [-1, 1]) { c.beginPath(); c.moveTo(sx * 10, -80); c.lineTo(sx * 46, -130); c.lineTo(sx * 46, -100); c.lineTo(sx * 10, -60); c.closePath(); c.fill(); c.stroke(); } c.restore();
+    c.strokeStyle = 'rgba(255,255,255,.6)'; c.lineWidth = 6; c.setLineDash([18, 14]); c.beginPath(); c.moveTo(1240, 260); c.lineTo(1300, 400); c.stroke(); c.setLineDash([]);
+    // viñeta
+    const v = c.createRadialGradient(W * .45, H * .55, 300, W * .45, H * .55, 1250); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.7)'); c.fillStyle = v; c.fillRect(0, 0, W, H);
+    // Bob enorme, gritando, brazos arriba, la taza saliendo volando
+    const SB = 4.6, bx = 600, by = H + 700; S.dibujar(c, bx, by, SB, { ...BOB, t, cara: 'miedo', habla: 1, inclina: -.08, cabeza: -.12, mira: .55, manoD: [150, -330], manoT: [-150, -320], codoD: -1, codoT: 1 });
+    const hy = by - 220 * SB; c.fillStyle = '#bfe4ff'; c.strokeStyle = INK; c.lineWidth = 5; for (const [dx, dy, r] of [[-230, -60, 26], [-270, 40, 20], [235, -40, 24], [270, 60, 18]]) { c.beginPath(); c.moveTo(bx + dx, hy + dy - r * 1.8); c.quadraticCurveTo(bx + dx + r, hy + dy, bx + dx, hy + dy + r); c.quadraticCurveTo(bx + dx - r, hy + dy, bx + dx, hy + dy - r * 1.8); c.fill(); c.stroke(); }
+    c.save(); c.translate(1000, 760); c.rotate(.7); taza(0, 0, 2.2); c.restore(); c.fillStyle = '#8a5a2a'; for (let i = 0; i < 6; i++) { c.beginPath(); c.arc(1040 + i * 30, 700 - i * 26 + (i % 2) * 14, 14 - i, 0, 7); c.fill(); }
+    // flecha roja hacia la bomba
+    c.strokeStyle = ROJO; c.fillStyle = ROJO; c.lineWidth = 22; c.lineCap = 'round'; c.beginPath(); c.moveTo(1640, 700); c.quadraticCurveTo(1560, 520, 1420, 500); c.stroke(); c.beginPath(); c.moveTo(1390, 500); c.lineTo(1450, 455); c.lineTo(1455, 550); c.closePath(); c.fill();
+    // texto: 2-3 palabras
+    c.save(); c.translate(1500, 860); c.rotate(-.05); c.fillStyle = ROJO; c.strokeStyle = INK; c.lineWidth = 10; c.beginPath(); c.roundRect(-330, -95, 660, 190, 24); c.fill(); c.stroke(); c.fillStyle = '#fff'; c.font = '900 140px Inter'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('NO WAY', 0, 8); c.restore();
+    etq(1500, 1010, 'OUT', ORO, 150, -.05);
+    c.restore(); c = prev; };
 
   let prevCampos = {}, cambios = {};
   window.render = function (t) {
