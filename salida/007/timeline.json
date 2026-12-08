@@ -1,6 +1,6 @@
 {
  "titulo": "You're the First Monk the Vikings Ever Raided",
- "total": 45.45,
+ "total": 46.765,
  "lienzo": [
   1080,
   1920
@@ -144,12 +144,12 @@
    "quien": "narrador",
    "escena": "bob",
    "audio": "salida/007/voz/08.wav",
-   "texto": "Bob rang the bell to warn everyone.",
+   "texto": "Bob rang the bell. He wanted to warn everyone.",
    "clave": [
     "bell"
    ],
    "inicio": 27.879,
-   "fin": 29.853
+   "fin": 30.997
   },
   {
    "id": "09",
@@ -162,22 +162,22 @@
     "noise",
     "idiot"
    ],
-   "inicio": 30.133,
-   "fin": 34.718
+   "inicio": 31.277,
+   "fin": 35.863
   },
   {
    "id": "10",
    "quien": "narrador",
    "escena": "saqueo",
    "audio": "salida/007/voz/10.wav",
-   "texto": "They took the gold, and monks as slaves.",
+   "texto": "They took the gold. They took monks as slaves.",
    "pausa_antes": 0.5,
    "clave": [
     "gold",
     "slaves"
    ],
-   "inicio": 35.498,
-   "fin": 38.266
+   "inicio": 36.643,
+   "fin": 39.581
   },
   {
    "id": "11",
@@ -188,8 +188,8 @@
    "clave": [
     "survived"
    ],
-   "inicio": 38.546,
-   "fin": 41.848
+   "inicio": 39.861,
+   "fin": 43.162
   },
   {
    "id": "12",
@@ -201,8 +201,8 @@
     "viking",
     "here"
    ],
-   "inicio": 42.128,
-   "fin": 44.57
+   "inicio": 43.442,
+   "fin": 45.885
   }
  ]
 }
