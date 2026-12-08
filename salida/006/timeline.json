@@ -1,0 +1,194 @@
+{
+ "titulo": "He Dug Through 9 Cities to Find Troy. He Destroyed It Instead.",
+ "total": 43.429,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/006/voz/01.wav",
+   "texto": "You'd never throw away Troy. One man did, while digging for it. How?",
+   "clave": [
+    "throw",
+    "troy",
+    "how"
+   ],
+   "inicio": 0.12,
+   "fin": 4.496
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/006/voz/02.wav",
+   "texto": "Guess how many cities are buried in this hill. Three seconds.",
+   "clave": [
+    "guess",
+    "cities",
+    "three"
+   ],
+   "inicio": 4.776,
+   "fin": 7.965
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "schliemann",
+   "audio": "salida/006/voz/03.wav",
+   "texto": "In 1871, a rich businessman named Schliemann dug straight down.",
+   "pausa_antes": 2.4,
+   "clave": [
+    "schliemann"
+   ],
+   "inicio": 10.645,
+   "fin": 15.245
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "capas",
+   "audio": "salida/006/voz/04.wav",
+   "texto": "City on city. Nine of them, across about 4,000 years.",
+   "clave": [
+    "nine"
+   ],
+   "inicio": 15.525,
+   "fin": 19.669
+  },
+  {
+   "id": "05",
+   "quien": "SCHLIEMANN",
+   "escena": "oro",
+   "audio": "salida/006/voz/05.wav",
+   "texto": "Gold! The treasure of King Priam!",
+   "voz": "P06",
+   "inicio": 19.949,
+   "fin": 21.37,
+   "env": [
+    0.49,
+    0.82,
+    0.9,
+    0.93,
+    1.0,
+    1.0,
+    0.37,
+    0.22,
+    0.24,
+    0.85,
+    0.15,
+    0.24,
+    0.26,
+    0.76,
+    1.0,
+    0.99,
+    0.56,
+    0.28,
+    0.45,
+    0.7,
+    0.6,
+    0.14,
+    0.03,
+    0.08,
+    0.16,
+    0.71,
+    0.61,
+    0.54,
+    0.44,
+    0.19,
+    0.12,
+    0.18,
+    0.64,
+    0.74,
+    0.62,
+    0.45,
+    0.25,
+    0.23,
+    0.17,
+    0.14,
+    0.1,
+    0.08,
+    0.01
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "wait",
+   "audio": "salida/006/voz/06.wav",
+   "texto": "Wait. That gold was about 1,000 years too old.",
+   "clave": [
+    "wait",
+    "old"
+   ],
+   "inicio": 21.65,
+   "fin": 25.115
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "troya",
+   "audio": "salida/006/voz/07.wav",
+   "texto": "Homer's Troy was higher up. His trench cut right through it.",
+   "clave": [
+    "homer's",
+    "through"
+   ],
+   "inicio": 25.395,
+   "fin": 29.532
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/006/voz/08.wav",
+   "texto": "Bob dug under the trench wall to get there faster.",
+   "clave": [
+    "under"
+   ],
+   "inicio": 29.812,
+   "fin": 32.388
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/006/voz/09.wav",
+   "texto": "Bob, you absolute idiot.",
+   "clave": [
+    "idiot"
+   ],
+   "inicio": 32.668,
+   "fin": 34.196
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "moscu",
+   "audio": "salida/006/voz/10.wav",
+   "texto": "The gold vanished in 1945. It turned up in Moscow in 1993.",
+   "pausa_antes": 0.5,
+   "clave": [
+    "vanished",
+    "moscow"
+   ],
+   "inicio": 34.976,
+   "fin": 39.631
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/006/voz/11.wav",
+   "texto": "And Homer's Troy? Partly in the dirt he threw away.",
+   "clave": [
+    "dirt"
+   ],
+   "inicio": 39.911,
+   "fin": 42.549
+  }
+ ]
+}
