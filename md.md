@@ -182,7 +182,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [x] Cambios de la rama `claude/blissful-sagan-t27iy0` (control de voz, planos) pasados a `main` (7-12, con el sí del usuario).
 - [ ] **008-eiffel (prueba):** enviado; esperar opinión (voz de las frases 2, 7, 8; música) y su sí antes de programar.
 - [ ] Próximos largos: usar el sistema de PLANOS (2-3 planos por frase, planos de detalle con personajes nuevos) desde el guion.
-- [ ] **9-12:** 006-troy y 007-lindisfarne v2 producidos y enviados. **Esperar el sí** para programar (y 008-eiffel el 10-12).
+- [ ] **9-12:** 009-statue-of-liberty y 010-roman-toilet (sustituyen a 006/007 v2, descartados por falta de contexto). **Esperar el sí** para programar (y 008-eiffel el 10-12).
 - [ ] **10-12:** 2 Shorts nuevos (formato que queda: Antes/después con deslizador + uno repetido con otro tema). **11-12:** largo L02 + 1 Short.
 - [ ] Mantener el calendario de `docs/07-calendario.md` (cada día un tema y un formato nuevos; Bob muere en todos).
 - [ ] Usuario: **verificar el canal por teléfono** (youtube.com/verify) para que YouTube acepte miniaturas propias.
@@ -196,6 +196,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-08: **009 Estatua de la Libertad** (`estatua.js`) y **010 baño romano** (`letrina.js`) hechos con regla 17 (qué/dónde/cuándo en 5 s) + recompensas; en producción. 006/007 v2 no se publican.
 - 2026-12-08: **006 Troya y 007 Lindisfarne rehechos** con el estilo de recompensas (módulo común `herramientas/anim/recompensas.js`), producidos y enviados.
   El control de timbre marca varias frases (posible falsa alarma; el usuario no notó nada en el 008). **Esperar su sí** para programar 006/007 (9-12) y 008 (10-12).
 - 2026-12-07 (6): **Short de PRUEBA 008-eiffel** (47 s) con recompensas: quiz A/B/C con cuenta atrás, números tragaperras, música sintetizada
