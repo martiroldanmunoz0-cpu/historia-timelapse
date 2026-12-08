@@ -44,3 +44,8 @@ conocen y que se ve en pantalla** («todo el mundo entra en la Gran Pirámide po
 - **Freeze «WAIT.»** con disco rayado para el giro de la historia.
 - **Subtítulos que saltan**: la palabra que se dice crece y las palabras clave (cifras y `clave` del guion) van en amarillo.
 - Destellos suaves y nunca más de ~2 por segundo (fotosensibilidad). Medir la retención del 008 contra 005-007 antes de hacerlo regla fija.
+
+## Regla 17 (2026-12-08): CONTEXTO en los primeros 5 segundos
+- El espectador tiene que saber en 5 s **qué está viendo, dónde, cuándo y qué está pasando**, dicho con palabras simples.
+- Nada de nombres propios sin explicar (lugares, personas, ciudades antiguas). Si hace falta un nombre, va con su explicación al lado.
+- Tema que la gente reconozca en 1 segundo (algo famoso o el día a día) + un dato que sorprenda. Lindisfarne v2 y Troya v2 fallaron en esto.

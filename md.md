@@ -139,6 +139,11 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   Mucho **día a día** de la historia (cómo vivía la gente normal: comer, dormir, trabajar, ir al baño, el colegio, el dinero…)
   y cosas famosas o cotidianas con un dato que sorprenda. Elegir siempre algo que el espectador reconozca en 1 segundo.
 
+- **2026-12-08:** Lindisfarne (007 v2): **«me falta contexto, no sé qué me estás explicando»** → eso hace que la gente se vaya.
+  REGLA: en los **primeros 5 s** queda claro **qué es, dónde, cuándo y qué pasa**, con palabras que entienda un niño de 12 años
+  (nada de nombres sin explicar: «Lindisfarne», «Schliemann», «Hisarlik»…). Tema reconocible + contexto claro + dato sorprendente.
+  Quiere monetizar: la retención es lo primero. 006/007 v2 **no se publican**; se proponen temas conocidos para sustituirlos.
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
