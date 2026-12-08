@@ -33,7 +33,12 @@
   "Keep Calm": "~2,45 millones impresos en 1939, casi nunca expuestos, la mayoría reciclados; redescubierto en Barter Books en 2000 (Wikipedia, UK Gov History blog)",
   "Anderson": "más de 2 millones repartidos; capacidad ~6 personas (IWM)",
   "metro": "el gobierno no quería que se usara; la gente compró billetes y se negó a salir; el gobierno cedió (London Transport Museum, IWM)",
-  "globos": "cientos de globos de barrera sobre Londres (IWM)"
+  "globos": "cientos de globos de barrera sobre Londres (IWM)",
+  "tiendas": "cada familia se registraba con un tendero y un carnicero concretos para sus raciones (Wikipedia Rationing in the UK)",
+  "Isle of Dogs": "los muelles estaban en la curva en U del Támesis alrededor de la Isle of Dogs, inconfundible desde el aire (Spartacus Educational)",
+  "Bank": "11-1-1941: bomba en la estación de Bank, ~56 muertos (Bank of England Museum; placa en la estación)",
+  "pimienta": "almacenes de pimienta ardiendo: el aire se llenaba de partículas que picaban, respirar era como inhalar fuego (relatos de bomberos; Southwark News; London Fire Journal)",
+  "all-clear": "el fin de alerta sonó hacia las 4:30 del domingo 8-9-1940 (exposición Black Saturday, Newham; otras fuentes dicen 5:00)"
  },
  "fuentes": [
   "https://www.londonmuseum.org.uk/collections/london-stories/black-saturday-first-day-blitz/",
@@ -47,7 +52,11 @@
   "https://ltmuseum.co.uk/collections/stories/war/shelter-wartime",
   "https://www.iwm.org.uk/history/second-world-war/blitz/london-in-the-second-world-war",
   "https://en.wikipedia.org/wiki/The_Blitz",
-  "https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom"
+  "https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom",
+  "https://www.bankofengland.co.uk/museum/online-collections/blog/bank-junction-heart-of-the-city",
+  "https://spartacus-educational.com/U3Ahistory60.htm",
+  "https://londonfirejournal.blogspot.com/2008/11/docklands-blitz.html",
+  "https://www.newham.gov.uk/downloads/file/2075/black-saturday-exhibition"
  ],
  "cola": 2.0,
  "animacion": "blitz",
@@ -151,6 +160,13 @@
    "escena": "cartilla",
    "audio": "salida/L02/voz/12.wav",
    "texto": "Food is rationed. Everyone has a ration book, and the grocer marks off everything you buy."
+  },
+  {
+   "id": "12b",
+   "quien": "narrador",
+   "escena": "tienda",
+   "audio": "salida/L02/voz/12b.wav",
+   "texto": "And you can't shop anywhere. You register with one grocer and one butcher, and your rations come only from them."
   },
   {
    "id": "13",
@@ -291,12 +307,26 @@
    "texto": "Until now, the Germans mostly bombed airfields. This afternoon, that changes."
   },
   {
+   "id": "31b",
+   "quien": "narrador",
+   "escena": "mapa",
+   "audio": "salida/L02/voz/31b.wav",
+   "texto": "And from the air, Bob's docks are easy to find. Just follow the Thames to the giant loop around the Isle of Dogs."
+  },
+  {
    "id": "32",
    "quien": "narrador",
    "escena": "sirenas",
    "audio": "salida/L02/voz/32.wav",
    "texto": "4:43 p.m. The sirens.",
    "pausa_antes": 1.2
+  },
+  {
+   "id": "32b",
+   "quien": "narrador",
+   "escena": "falsa",
+   "audio": "salida/L02/voz/32b.wav",
+   "texto": "Londoners have heard the sirens many times this summer. Most times, nothing happened. Not today."
   },
   {
    "id": "33",
@@ -356,6 +386,13 @@
    "texto": "So they simply bought a ticket, went down to the platform, and refused to leave. Soon, thousands slept down there every night."
   },
   {
+   "id": "40b",
+   "quien": "narrador",
+   "escena": "banco",
+   "audio": "salida/L02/voz/40b.wav",
+   "texto": "But even the Tube wasn't always safe. In January 1941, a bomb hit Bank station and killed about 56 people."
+  },
+  {
    "id": "41",
    "quien": "narrador",
    "escena": "fuego",
@@ -376,6 +413,13 @@
    "texto": "Many of the firefighters are volunteers. Taxi drivers, clerks, shop workers, trained in their spare time. Tonight, they face fires bigger than anything they've ever seen.",
    "id": "43",
    "audio": "salida/L02/voz/43.wav"
+  },
+  {
+   "id": "43b",
+   "quien": "narrador",
+   "escena": "pimienta",
+   "audio": "salida/L02/voz/43b.wav",
+   "texto": "One warehouse is full of pepper. Firefighters said breathing the smoke felt like breathing fire."
   },
   {
    "id": "44",
@@ -448,6 +492,14 @@
    "escena": "bob2",
    "audio": "salida/L02/voz/53.wav",
    "texto": "Bob died for a cup of tea. Very British. Very stupid."
+  },
+  {
+   "id": "53b",
+   "quien": "narrador",
+   "escena": "allclear",
+   "audio": "salida/L02/voz/53b.wav",
+   "texto": "4:30 a.m. The all-clear. One long, steady note. Londoners climb out and look for their homes. Some homes are simply gone.",
+   "pausa_antes": 0.8
   },
   {
    "id": "54",

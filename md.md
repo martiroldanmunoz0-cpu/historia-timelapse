@@ -163,6 +163,11 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   **más desesperación**. → Rehecha: noche del Blitz, casas ardiendo, bombarderos, una bomba cayendo con flecha roja, Bob enorme gritando
   con los brazos arriba, sudor y la taza saliendo volando; texto «NO WAY OUT». Regla: cada portada expresa la emoción fuerte del tema.
 
+- 2026-12-08 — **Alargar el L02** (5:45 → 6-8 min) → +6 frases con escenas nuevas (tienda registrada, curva del Támesis/Isle of Dogs,
+  falsas alarmas, bomba en Bank 1941, almacén de pimienta, fin de alerta 4:30) y se regeneran las voces 22, 32, 43 y 56.
+  **Portada: la bomba tiene que verse como una BOMBA, no una sombra negra** → bomba dibujada con metal verde, bandas amarillas,
+  aletas, brillo, estelas y halo. Regla: los objetos clave de una portada se dibujan con detalle y contraste, nunca como siluetas.
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.

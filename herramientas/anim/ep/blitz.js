@@ -31,7 +31,7 @@
   window.setTimeline = tl => { TL = tl;
     R.musica(sfx, [[0, ini(esc('sirenas')) - .3], [ini(esc('fuego')), ini(esc('bob2'))], [ini(esc('cierre')) + 1, tl.total + .2]], .32);
     sfx('ciudad', ini(esc('calle')), .18, ini(esc('sirenas')) - ini(esc('calle')));
-    sfx('sirena', ini(esc('sirenas')), 1, 7); sfx('fuego', ini(esc('fuego')), .35, ini(esc('refugio')) - ini(esc('fuego'))); };
+    sfx('sirena', ini(esc('sirenas')), 1, 7); sfx('pajaros', ini(esc('allclear')) + 1.5, .3, 4); sfx('fuego', ini(esc('fuego')), .35, ini(esc('refugio')) - ini(esc('fuego'))); };
   const T = (k, v, color) => ({ k, v, color });
   const hhmm = m => { m = ((Math.floor(m) % 1440) + 1440) % 1440; return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'); };
   const SIRENA = 16 * 60 + 43;
@@ -64,6 +64,16 @@
   function caza(x, y, s, ang, col = '#3a4a3a') { c.save(); c.translate(x, y); c.rotate(ang); c.scale(s, s); c.fillStyle = col; c.beginPath(); c.ellipse(0, 0, 60, 9, 0, 0, 7); c.fill(); c.beginPath(); c.ellipse(-6, 0, 18, 70, 0, 0, 7); c.fill(); c.beginPath(); c.moveTo(-50, 0); c.lineTo(-62, -24); c.lineTo(-62, 24); c.fill(); c.restore(); }
   function humo(x, y, t, n = 6, col = '60,55,60', esc = 1) { for (let i = 0; i < n; i++) { const f = (t * .25 + i / n) % 1; c.fillStyle = `rgba(${col},${.55 * (1 - f)})`; c.beginPath(); c.arc(x + Math.sin(i * 3 + t) * 30 * esc + f * 80 * esc, y - f * 420 * esc, (40 + f * 120) * esc, 0, 7); c.fill(); } }
   function llamas(x, y, w, h, t) { for (let i = 0; i < 3; i++) { c.fillStyle = ['#ff4a1a', '#ff9a2a', '#ffe08a'][i]; c.beginPath(); c.moveTo(x - w / 2, y); for (let j = 0; j <= 8; j++) { const xx = x - w / 2 + j * w / 8, hh = h * (1 - i * .3) * (.55 + .45 * Math.abs(Math.sin(t * 7 + j * 1.7 + x))); c.lineTo(xx, y - (j % 2 ? hh : hh * .5)); } c.lineTo(x + w / 2, y); c.fill(); } }
+  function bomba(x, y, s, rot = 0) { c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); c.lineJoin = 'round';
+    // aletas de cola
+    c.fillStyle = '#5a6a44'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(-34, -96); c.lineTo(-62, -170); c.lineTo(62, -170); c.lineTo(34, -96); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.moveTo(0, -100); c.lineTo(0, -170); c.stroke(); c.fillStyle = '#3a4430'; c.fillRect(-62, -176, 124, 14); c.strokeRect(-62, -176, 124, 14);
+    // cuerpo con brillo metálico
+    const g = c.createLinearGradient(-50, 0, 50, 0); g.addColorStop(0, '#2e3826'); g.addColorStop(.35, '#8a9a6a'); g.addColorStop(.55, '#6a7a50'); g.addColorStop(1, '#262e1e'); c.fillStyle = g;
+    c.beginPath(); c.moveTo(-36, -100); c.lineTo(36, -100); c.bezierCurveTo(62, -40, 62, 60, 0, 120); c.bezierCurveTo(-62, 60, -62, -40, -36, -100); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = '#ffd23f'; c.beginPath(); c.rect(-52, -40, 104, 18); c.fill(); c.stroke(); c.beginPath(); c.rect(-48, 0, 96, 10); c.fill(); c.stroke();
+    c.fillStyle = 'rgba(255,255,255,.55)'; c.beginPath(); c.ellipse(-20, 10, 8, 50, .08, 0, 7); c.fill(); c.fillStyle = '#c94a3a'; c.beginPath(); c.arc(0, 112, 10, 0, 7); c.fill(); c.stroke();
+    // estelas de caída
+    c.strokeStyle = 'rgba(255,255,255,.75)'; c.lineWidth = 7; c.lineCap = 'round'; for (const sx of [-40, 0, 40]) { c.beginPath(); c.moveTo(sx, -200); c.lineTo(sx, -300 - Math.abs(sx)); c.stroke(); } c.restore(); }
   function rueda(x, y, v, k, o) { R.rueda(c, x, y, v, k, o); }
   function bob(x, y, s, a, b) { const o = typeof a === 'object' ? a : (b || {}); S.dibujar(c, x, y, s, { ...BOB, t: NOW, ...o }); }
   function pj(nom, x, y, s, t, o = {}) { S.dibujar(c, x, y, s, { ...PJ[nom].ropa, t, ...o }); }
@@ -296,6 +306,39 @@
       R.sello(c, W / 2, 330, 'RIP BOB · 1940', ROJO, (q - .3) / .35, -.06, 0, 80); grande('VERY BRITISH. VERY STUPID.', 170, .8, ROJO); return reloj(1295, T('BOB', 'GHOST', '#c9c4ff')); },
     bob(t, lt, d, l) { return ESC.bobDibujo(t, lt, 99, false); },
     bob2(t, lt, d, l) { if (lt < .05) { sfx('boom', t, 1.2); sfx('golpe', t, 1); sfx('derrumbe', t, .8, 2); } if (Math.abs(lt - 1.2) < .02) sfx('rayado', t, .5); return ESC.bobDibujo(t, lt, 0, true); },
+    tienda(t, lt, d, l) { const k = lt / d; cielo(t); c.fillStyle = '#2a4a3a'; c.fillRect(260, 300, 1400, G - 300); c.fillStyle = '#efe6d2'; c.fillRect(300, 360, 1320, 100); etq(960, 412, 'J. HARRIS · GROCER', '#2a4a3a', 60);
+      c.fillStyle = '#9ec4dc'; c.fillRect(320, 470, 560, 330); c.fillRect(1040, 470, 560, 330); ventana(320, 470, 560, 330, { cinta: true }); ventana(1040, 470, 560, 330, { cinta: true });
+      for (let i = 0; i < 6; i++) { c.fillStyle = ['#c9a24a', '#8a3a2a', '#3a6a3a'][i % 3]; c.fillRect(360 + i * 80, 700, 60, 90); } c.fillStyle = '#1e3a2a'; c.fillRect(900, 470, 120, G - 470); suelo();
+      c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 4; c.fillRect(1180, 540, 300, 150); c.strokeRect(1180, 540, 300, 150); c.fillStyle = ROJO; c.font = '900 30px Inter'; c.textAlign = 'center'; c.fillText('REGISTERED', 1330, 600); c.fillText('CUSTOMERS ONLY', 1330, 645);
+      const P = [VEC, GENTE[1], GENTE[2], BOB, GENTE[4]]; P.forEach((p, i) => { const x = 820 - i * 170 + Math.min(0, Math.sin(t * .8) * 6); S.dibujar(c, x, G + 10, 1.05, { ...p, t, dir: 1, cara: p === BOB ? 'cansado' : 'serio', manoD: [70, -160], codoD: 1 }); c.save(); c.translate(x + 70 * 1.05, G + 10 - 165 * 1.05); c.fillStyle = '#d9c9a0'; c.strokeStyle = INK; c.lineWidth = 3; c.fillRect(-18, -24, 36, 48); c.strokeRect(-18, -24, 36, 48); c.restore(); });
+      etq(820 - 3 * 170, 590, 'BOB', ORO, 44); grande('ONE GROCER. ONE BUTCHER.', 170, .75, '#fff'); return reloj(426, T('SHOP', 'REGISTERED ONLY')); },
+    mapa(t, lt, d, l) { const k = lt / d; c.fillStyle = '#c8c0a0'; c.fillRect(0, 0, W, H); c.fillStyle = 'rgba(120,100,70,.18)'; for (let i = 0; i < 80; i++) c.fillRect(rnd(i) * W, rnd(i + 3) * H, 30 + rnd(i + 5) * 70, 20 + rnd(i + 7) * 50);
+      c.strokeStyle = '#3a6a9a'; c.lineWidth = 70; c.lineCap = 'round'; c.beginPath(); c.moveTo(-60, 420); c.bezierCurveTo(400, 400, 640, 380, 760, 420); c.bezierCurveTo(900, 480, 880, 880, 1080, 880); c.bezierCurveTo(1280, 880, 1260, 470, 1400, 420); c.bezierCurveTo(1560, 380, 1780, 460, 1990, 440); c.stroke();
+      c.fillStyle = '#b8a880'; c.beginPath(); c.ellipse(1070, 640, 120, 170, 0, 0, 7); c.fill(); etq(1070, 640, 'ISLE OF DOGS', INK, 34); etq(260, 340, 'CITY OF LONDON', INK, 36); etq(1700, 340, '→ THE SEA', '#2a4a6a', 36);
+      const sh = ease(clamp(k / .6)); c.save(); c.globalAlpha = .45; bombardero(lerp(W + 200, 1300, sh), lerp(120, 300, sh), .9, { dir: -1 }); c.restore();
+      if (k > .5) { const r = 230 + 15 * Math.sin(t * 6); c.strokeStyle = ROJO; c.lineWidth = 10; c.beginPath(); c.arc(1070, 660, r, 0, 7); c.moveTo(1070 - r - 50, 660); c.lineTo(1070 + r + 50, 660); c.moveTo(1070, 660 - r - 50); c.lineTo(1070, 660 + r + 50); c.stroke(); if (k < .53) sfx('rayado', t, .6); }
+      grande('SEEN FROM 5 KM UP', 170, .8, '#fff'); return reloj(960, T('TARGET', k > .5 ? 'THE LOOP' : '…', ROJO)); },
+    falsa(t, lt, d, l) { const k = lt / d; cielo(t, { tarde: true }); fila(t, { cinta: true }); suelo(); sirenaPoste(1500, G, t, true);
+      bob(700, G, 1.3, { cara: k < .6 ? 'cansado' : 'miedo', mira: .6, cabeza: k < .6 ? .1 : -.2, manoD: k < .6 ? [40, -120] : [60, -300], codoD: k < .6 ? 1 : -1 });
+      c.fillStyle = 'rgba(16,15,22,.82)'; c.beginPath(); c.roundRect(120, 380, 440, 360, 24); c.fill(); etq(340, 430, 'FALSE ALARMS', '#fff', 40); const n = Math.floor(clamp(k / .5) * 23);
+      c.strokeStyle = '#fff'; c.lineWidth = 7; for (let i = 0; i < n; i++) { const g5 = Math.floor(i / 5), j = i % 5, gx = 160 + (g5 % 3) * 130, gy = 500 + Math.floor(g5 / 3) * 120; c.beginPath(); if (j < 4) { c.moveTo(gx + j * 20, gy); c.lineTo(gx + j * 20, gy + 80); } else { c.moveTo(gx - 10, gy + 70); c.lineTo(gx + 80, gy + 10); } c.stroke(); }
+      if (k > .7) R.sello(c, 1180, 600, 'NOT TODAY', ROJO, (k - .7) / .15, -.08, 0, 110); grande('"JUST ANOTHER ONE…"', 170, .8, '#fff'); return reloj(SIRENA + 1); },
+    banco(t, lt, d, l) { const k = lt / d; c.fillStyle = '#d8d0b8'; c.fillRect(0, 0, W, H); c.fillStyle = '#c8bea0'; c.beginPath(); c.ellipse(W / 2, 700, 1100, 700, 0, Math.PI, 0); c.fill(); c.fillStyle = '#5a5a60'; c.fillRect(0, 760, W, 120); c.fillStyle = '#3a3a40'; c.fillRect(0, G, W, H - G);
+      c.save(); c.translate(W / 2, 500); c.rotate(-.04); c.strokeStyle = '#c8202a'; c.lineWidth = 34; c.beginPath(); c.arc(0, 0, 110, 0, 7); c.stroke(); c.fillStyle = '#1a3a8a'; c.fillRect(-180, -28, 360, 56); c.fillStyle = '#fff'; c.font = '900 40px Inter'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('BANK', 0, 2); c.restore();
+      if (k > .3) { const q = clamp((k - .3) / .15); c.strokeStyle = INK; c.lineWidth = 8; for (let i = 0; i < 6; i++) { c.beginPath(); c.moveTo(W / 2, 400); let x = W / 2, y = 400; for (let j = 0; j < 4; j++) { x += Math.cos(i * 1.1 + j) * 70 * q; y += 60 * q; c.lineTo(x, y); } c.stroke(); } c.fillStyle = `rgba(120,110,100,${.6 * (1 - q * .5)})`; c.beginPath(); c.arc(W / 2, 470, 260 * q, 0, 7); c.fill(); if (k < .33) { sfx('boom', t, 1); sfx('derrumbe', t, .7, 1.5); } }
+      if (k > .5) { etq(W / 2 + 480, 520, '~56 KILLED', ROJO, 80); R.sello(c, W / 2 - 480, 520, 'JANUARY 1941', '#fff', (k - .5) / .2, -.05, 0, 60); }
+      grande('NOT ALWAYS SAFE', 170, .9, '#fff'); return reloj(SIRENA + 16, T('BANK, 1941', '~56 KILLED', ROJO)); },
+    pimienta(t, lt, d, l) { muelle(t, { fuego: true }); c.fillStyle = '#4a2a20'; c.fillRect(1100, 380, 700, G - 380); c.fillStyle = '#efe6d2'; c.fillRect(1180, 420, 540, 80); etq(1450, 462, 'SPICE WAREHOUSE', '#4a2a20', 44); llamas(1450, 820, 600, 420, t);
+      for (let i = 0; i < 70; i++) { const f = (t * .5 + rnd(i)) % 1; c.fillStyle = `rgba(${i % 2 ? '60,30,20' : '200,60,30'},${.8 * (1 - f)})`; c.beginPath(); c.arc(1300 - f * 1100 + Math.sin(i + t * 3) * 40, 300 + rnd(i + 9) * 500 + f * 100, 4 + rnd(i + 2) * 5, 0, 7); c.fill(); }
+      for (let i = 0; i < 2; i++) S.dibujar(c, 380 + i * 280, G, 1.25, { ...GENTE[i + 1], casco: true, t, cara: 'esfuerzo', inclina: .25 + .05 * Math.sin(t * 9 + i), manoD: [70, -230], manoT: [40, -220], codoD: -1, codoT: -1 });
+      etq(520, 520, '*COUGH*', '#fff', 56, -.1); etq(1450, 600, 'PEPPER', ORO, 60); grande('BREATHING FIRE', 170, .95, ROJO); return reloj(1115, T('WAREHOUSE', 'PEPPER', ORO)); },
+    allclear(t, lt, d, l) { const k = lt / d; const g = c.createLinearGradient(0, 0, 0, G); g.addColorStop(0, '#3a3a6a'); g.addColorStop(1, '#ffb08a'); c.fillStyle = g; c.fillRect(0, 0, W, G);
+      for (let i = -1; i < 6; i++) { if (i === 2) continue; const x = i * 360; c.fillStyle = '#5a3a30'; c.fillRect(x, 300, 360, G - 300); ventana(x + 50, 380, 110, 150, { cinta: true, negra: true }); ventana(x + 200, 380, 110, 150, { cinta: true, negra: true }); }
+      c.fillStyle = '#4a3a30'; for (let i = 0; i < 16; i++) { c.save(); c.translate(720 + rnd(i) * 360, G - rnd(i + 2) * 160); c.rotate(rnd(i + 4) * 2); c.fillRect(-60, -24, 120, 48); c.restore(); } humo(900, 700, t, 4, '90,80,80', 1.2); suelo();
+      c.strokeStyle = 'rgba(255,255,255,.8)'; c.lineWidth = 6; c.beginPath(); c.moveTo(1500, 220); c.lineTo(1880, 220); c.stroke(); etq(1690, 180, 'ALL CLEAR', '#fff', 40);
+      [VEC, GENTE[0], GENTE[3]].forEach((p, i) => S.dibujar(c, 360 + i * 520 + (i === 1 ? 0 : 0), G + 10, 1.15, { ...p, t, cara: i === 1 ? 'triste' : 'sorpresa', mira: i === 0 ? .8 : -.6, manoD: [60, -150 - 60 * (i === 2)], codoD: 1 }));
+      if (k > .55) S.fantasma(c, 900, 760, .9, .35, t); grande('SOME HOMES ARE GONE', 170, .85, '#fff');
+      return [T('LONDON', 'SUN 8 SEP 1940'), T('TIME', '04:30', '#ffffff'), T('RAID', 'OVER', VERDE)]; },
     cierre(t, lt, d, l) { const k = lt / d; cielo(t); c.fillStyle = '#8a8a8e'; c.fillRect(0, 600, W, G - 600); for (let i = 0; i < 20; i++) { c.fillStyle = ['#7a5a4a', '#6a6a6a', '#8e4a36'][i % 3]; c.save(); c.translate(rnd(i) * W, 640 + rnd(i + 1) * 200); c.rotate(rnd(i + 2)); c.fillRect(-70, -30, 140, 60); c.restore(); } suelo();
       for (let i = 0; i < 4; i++) S.dibujar(c, (lt * 120 + i * 480) % (W + 200) - 100, G, 1.1, { ...GENTE[i], t, anda: t * 1.4, cara: 'serio', manoD: [30, -100] });
       const r = clamp(k / .6); rueda(W / 2, 500, 43000, r, { prefijo: '~', etiqueta: 'KILLED IN THE BLITZ (8 MONTHS)', size: 100 }); if (r >= 1 && k < .64) sfx('campana', t, .5);
@@ -309,7 +352,7 @@
       bob(560, G, 1.3, { cara: k < .4 ? 'cansado' : 'miedo', cuerpo: '#efe6d2', cuello: '#c94a3a', manoD: [80, -300], codoD: -1, mira: .9, cabeza: -.2 });
       etq(W / 2, 280, 'NEXT EPISODE', '#fff', 50); grande('POMPEII · 24 AUGUST AD 79', 370, .85, ROJO); return [T('NEXT', 'POMPEII, AD 79', ROJO), T('BOB', 'ALIVE (FOR NOW)', VERDE)]; },
   };
-  const GOLPES = { gancho: [0], regla: [.05], titulo: [0], apagon2: [.65], raciones: [.25, .6, .9], cartel2: [.4], cartel3: [.35], sirenas: [0], bombarderos: [.7], objetivo: [0, .5], fuego: [0], fuego2: [.9], victimas: [.45, .85], bob2: [0], cierre: [.6] };
+  const GOLPES = { falsa: [.7], banco: [.3], mapa: [.5], gancho: [0], regla: [.05], titulo: [0], apagon2: [.65], raciones: [.25, .6, .9], cartel2: [.4], cartel3: [.35], sirenas: [0], bombarderos: [.7], objetivo: [0, .5], fuego: [0], fuego2: [.9], victimas: [.45, .85], bob2: [0], cierre: [.6] };
 
   window.miniatura = function (cx, MW, MH) { const prev = c; c = cx; c.save(); c.scale(MW / W, MH / H); const t = 1.3; NOW = t;
     // noche del 7-9-1940: cielo en llamas, casas ardiendo, bombarderos y una bomba cayendo hacia Bob, que grita
@@ -319,9 +362,9 @@
     c.save(); c.translate(0, 120); fila(t, { noche: true }); c.restore(); c.fillStyle = 'rgba(40,8,4,.45)'; c.fillRect(0, 380, W, H);
     for (let i = 0; i < 9; i++) llamas(80 + i * 230, 1000 - (i % 2) * 120, 300, 420 + (i % 3) * 120, t + i);
     for (let i = 0; i < 7; i++) bombardero(1020 + (i % 4) * 230 + Math.floor(i / 4) * 110, 120 + (i % 4) * 50 + Math.floor(i / 4) * 150, .5, { dir: -1, col: '#101018' });
-    // bomba cayendo con estela
-    c.save(); c.translate(1320, 470); c.rotate(-.35); c.fillStyle = '#121216'; c.strokeStyle = '#ffd35a'; c.lineWidth = 5; c.beginPath(); c.ellipse(0, 0, 34, 80, 0, 0, 7); c.fill(); c.stroke(); c.fillRect(-12, -120, 24, 50); for (const sx of [-1, 1]) { c.beginPath(); c.moveTo(sx * 10, -80); c.lineTo(sx * 46, -130); c.lineTo(sx * 46, -100); c.lineTo(sx * 10, -60); c.closePath(); c.fill(); c.stroke(); } c.restore();
-    c.strokeStyle = 'rgba(255,255,255,.6)'; c.lineWidth = 6; c.setLineDash([18, 14]); c.beginPath(); c.moveTo(1240, 260); c.lineTo(1300, 400); c.stroke(); c.setLineDash([]);
+    // bomba cayendo: halo para que destaque sobre el fondo
+    const hb = c.createRadialGradient(1300, 470, 20, 1300, 470, 300); hb.addColorStop(0, 'rgba(255,220,140,.55)'); hb.addColorStop(1, 'rgba(255,220,140,0)'); c.fillStyle = hb; c.fillRect(1000, 170, 600, 600);
+    bomba(1300, 470, 1.55, .25);
     // viñeta
     const v = c.createRadialGradient(W * .45, H * .55, 300, W * .45, H * .55, 1250); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.7)'); c.fillStyle = v; c.fillRect(0, 0, W, H);
     // Bob enorme, gritando, brazos arriba, la taza saliendo volando
@@ -329,7 +372,7 @@
     const hy = by - 220 * SB; c.fillStyle = '#bfe4ff'; c.strokeStyle = INK; c.lineWidth = 5; for (const [dx, dy, r] of [[-230, -60, 26], [-270, 40, 20], [235, -40, 24], [270, 60, 18]]) { c.beginPath(); c.moveTo(bx + dx, hy + dy - r * 1.8); c.quadraticCurveTo(bx + dx + r, hy + dy, bx + dx, hy + dy + r); c.quadraticCurveTo(bx + dx - r, hy + dy, bx + dx, hy + dy - r * 1.8); c.fill(); c.stroke(); }
     c.save(); c.translate(1000, 760); c.rotate(.7); taza(0, 0, 2.2); c.restore(); c.fillStyle = '#8a5a2a'; for (let i = 0; i < 6; i++) { c.beginPath(); c.arc(1040 + i * 30, 700 - i * 26 + (i % 2) * 14, 14 - i, 0, 7); c.fill(); }
     // flecha roja hacia la bomba
-    c.strokeStyle = ROJO; c.fillStyle = ROJO; c.lineWidth = 22; c.lineCap = 'round'; c.beginPath(); c.moveTo(1640, 700); c.quadraticCurveTo(1560, 520, 1420, 500); c.stroke(); c.beginPath(); c.moveTo(1390, 500); c.lineTo(1450, 455); c.lineTo(1455, 550); c.closePath(); c.fill();
+    c.strokeStyle = ROJO; c.fillStyle = ROJO; c.lineWidth = 22; c.lineCap = 'round'; c.beginPath(); c.moveTo(1700, 700); c.quadraticCurveTo(1640, 520, 1480, 520); c.stroke(); c.beginPath(); c.moveTo(1440, 520); c.lineTo(1500, 475); c.lineTo(1505, 570); c.closePath(); c.fill();
     // texto: 2-3 palabras
     c.save(); c.translate(1500, 860); c.rotate(-.05); c.fillStyle = ROJO; c.strokeStyle = INK; c.lineWidth = 10; c.beginPath(); c.roundRect(-330, -95, 660, 190, 24); c.fill(); c.stroke(); c.fillStyle = '#fff'; c.font = '900 140px Inter'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('NO WAY', 0, 8); c.restore();
     etq(1500, 1010, 'OUT', ORO, 150, -.05);
