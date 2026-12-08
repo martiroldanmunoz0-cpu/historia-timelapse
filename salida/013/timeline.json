@@ -1,0 +1,118 @@
+{
+ "titulo": "Britain Printed 2.5 Million 'Keep Calm' Posters. Almost Nobody Saw One",
+ "total": 36.145,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/013/voz/01.wav",
+   "texto": "You're in Britain, 1939. The government printed 2.5 million copies of one poster. You never saw it. Why?",
+   "clave": [
+    "1939",
+    "2.5",
+    "poster"
+   ],
+   "inicio": 0.12,
+   "fin": 7.676
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "dos",
+   "audio": "salida/013/voz/02.wav",
+   "texto": "Two other posters went up first. People found them patronising.",
+   "clave": [
+    "two",
+    "patronising"
+   ],
+   "inicio": 7.956,
+   "fin": 11.114
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "reserva",
+   "audio": "salida/013/voz/03.wav",
+   "texto": "So the third was locked away for a real disaster.",
+   "clave": [
+    "locked",
+    "invasion"
+   ],
+   "inicio": 11.394,
+   "fin": 14.795
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/013/voz/04.wav",
+   "texto": "It never came. In 1940, almost every copy was pulped.",
+   "clave": [
+    "pulped",
+    "paper"
+   ],
+   "pausa_antes": 0.4,
+   "inicio": 15.475,
+   "fin": 20.248
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "hallazgo",
+   "audio": "salida/013/voz/05.wav",
+   "texto": "In 2000, a bookshop owner found one in a box of old books.",
+   "clave": [
+    "2000",
+    "bookshop"
+   ],
+   "inicio": 20.528,
+   "fin": 24.036
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/013/voz/06.wav",
+   "texto": "Bob found one during an air raid. He stopped to read it.",
+   "clave": [
+    "air",
+    "raid",
+    "read"
+   ],
+   "inicio": 24.316,
+   "fin": 27.35
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/013/voz/07.wav",
+   "texto": "Bob kept calm. Bob did not carry on.",
+   "clave": [
+    "calm",
+    "carry"
+   ],
+   "inicio": 27.63,
+   "fin": 30.716
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/013/voz/08.wav",
+   "texto": "Would you hang this poster in your house? Comment yes or no.",
+   "clave": [
+    "poster",
+    "comment"
+   ],
+   "pausa_antes": 0.6,
+   "inicio": 31.596,
+   "fin": 35.265
+  }
+ ]
+}
