@@ -1,0 +1,3 @@
+12  100%  tono 3%  timbre 19  64s  «Food is rationed. Everyone has a ration book, and the grocer marks off everything you buy.»
+30  100%  tono 2%  timbre 20  157s  «On the radio, news of the Battle of Britain. For two months, British and German planes have been fighting over southern England.»
+47  100%  tono 6%  timbre 24  277s  «That one night, around 430 Londoners were killed and about 1,600 badly injured.»

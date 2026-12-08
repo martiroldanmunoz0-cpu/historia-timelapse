@@ -1,0 +1,4 @@
+01  100%  tono 6%  timbre 16  178s  «You wake up in London on September 7th, 1940. You have 10 hours before the sky catches fire. What do you do?»
+18  100%  tono 5%  timbre 16  199s  «And in the sky, hundreds of barrage balloons, giant silver blimps on steel cables, there to stop enemy planes from flying low.»
+36  100%  tono 4%  timbre 20  168s  «Bob runs to his neighbor's garden an Anderson shelter a curved steel hut half buried in the ground»
+53  100%  tono 1%  timbre 20  108s  «Bob died for a cup of tea. Very British. Very stupid.»
