@@ -67,3 +67,11 @@ pausas (cuenta atrás, WAIT, muerte) y 2-4 frases después de la recompensa.
 5. **Mini-giro cada 5-6 s** («y lo peor…», «pero…») en vez de pausas o freezes.
 6. **Pregunta para comentar solo en texto de pantalla al final**, no hablada.
 7. **Prueba A/B**: mismo tema en versión 25 s rápida y versión 40 s, para medir la diferencia.
+
+### Datos reales (YouTube Analytics, 9-12, con ~2 días de retraso)
+| Short | Duración | % medio visto | Dónde cae |
+|---|---|---|---|
+| 001 Gran Incendio | 64 s | 39 % | s 7-17 (pierde la mitad) |
+| 002 Pirámide | 67 s | 64 % | s 4-11 y a mitad |
+| 003 Pompeya | 45 s | **91 %** | sin caídas fuertes, baja suave |
+| 004 Titanic | 49 s | 88 % (35 vistas, casi todo búsqueda) | — |

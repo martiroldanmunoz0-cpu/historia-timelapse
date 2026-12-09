@@ -238,6 +238,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-09: **Primera analítica real** (datos con ~2 días de retraso; 005/009/010 aún a 0): % medio visto 001=39 %, 002=64 %, **003 Pompeya=91 %**, 004=88 % (35 vistas, casi todo búsqueda).
+  Caídas: 001 pierde la mitad entre el s 7 y el 17; 002 cae en los s 4-11. 003 (45 s) baja suave y sin caídas fuertes. La API NO da «visto frente a deslizado».
 - 2026-12-09: `diagnostico.py` pide ahora retención (% visto, curva, tráfico) a YouTube Analytics; da 403 porque la API no está habilitada en el proyecto de Google. Vistas 9-12: 002=2172, 003=815, 005=743, 009=470, 010=386, 001=211, 004=120. Narración medida: ~2,3 palabras/s (lenta).
 - 2026-12-09: adelantados un día 008 (→10-12 00:00), 013, L02, 016 (→10-12) y 014, 015 (→11-12) con `reprogramar.yml`.
 - 2026-12-08: **009 Estatua de la Libertad** (`estatua.js`) y **010 baño romano** (`letrina.js`) hechos con regla 17 (qué/dónde/cuándo en 5 s) + recompensas; en producción. 006/007 v2 no se publican.
