@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-07T20:46:23.988818+00:00",
+ "fecha": "2026-12-09T21:42:29.870675+00:00",
  "canal": {
   "id": "UC895dojq6qGFlkDCxAUxS6g",
   "titulo": "The Ledger of Ages",
   "estadisticas": {
-   "viewCount": "1305",
-   "subscriberCount": "8",
+   "viewCount": "3976",
+   "subscriberCount": "10",
    "hiddenSubscriberCount": false,
-   "videoCount": "4"
+   "videoCount": "8"
   },
   "status": {
    "privacyStatus": "public",
@@ -29,7 +29,7 @@
    "duracion": "PT1M4S",
    "publicado": "2026-12-06T18:00:01Z",
    "estadisticas": {
-    "viewCount": "169",
+    "viewCount": "211",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -59,7 +59,8 @@
    ],
    "categoria": "27",
    "idioma": "en",
-   "descripcion": "September 2, 1666: a bakery oven on Pudding Lane. The mayor went back to bed. Four days later, ~13,200 houses were gone, St Paul's lead roof ran down the streets, Pepys buried his parmesan, and gunpowder finally stopped it. Would you have blown up your own street?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/\n- https://www.rmg.co.uk/stories/topics/great-fire-london\n- https://www.history.ox.ac.uk/node/121506\n- https://www.gutenberg.org/ebooks/4167.html.noimages\n- https://www.britannica.com/topic/The-Monument\n- https://en.wikipedia.org/wiki/Great_Fire_of_London\n\n#shorts #history #london #greatfireoflondon"
+   "descripcion": "September 2, 1666: a bakery oven on Pudding Lane. The mayor went back to bed. Four days later, ~13,200 houses were gone, St Paul's lead roof ran down the streets, Pepys buried his parmesan, and gunpowder finally stopped it. Would you have blown up your own street?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/\n- https://www.rmg.co.uk/stories/topics/great-fire-london\n- https://www.history.ox.ac.uk/node/121506\n- https://www.gutenberg.org/ebooks/4167.html.noimages\n- https://www.britannica.com/topic/The-Monument\n- https://en.wikipedia.org/wiki/Great_Fire_of_London\n\n#shorts #history #london #greatfireoflondon",
+   "analitica_error": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-01&endDate=2026-12-09&filters=video%3D%3D0j97Lm9ylu4&metrics=views%2CaverageViewDuration%2CaverageViewPercentage%2Clikes%2Ccomments%2Cshares%2CsubscribersGained&alt=json returned \"YouTube Analytics API has not been used in project 173570343675 before or it is disabled. Enable i"
   },
   {
    "guion": "002-great-pyramid",
@@ -73,7 +74,7 @@
    "duracion": "PT1M7S",
    "publicado": "2026-12-06T20:00:33Z",
    "estadisticas": {
-    "viewCount": "2158",
+    "viewCount": "2172",
     "likeCount": "35",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -103,7 +104,8 @@
    ],
    "categoria": "27",
    "idioma": "en",
-   "descripcion": "Tourists still enter the Great Pyramid through a tunnel robbers hacked around AD 820. Inside: granite plugs, the Grand Gallery, an empty granite box, builders' graffiti, and a void found in 2017 that nobody has entered. What do you think is in it?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.pbs.org/wgbh/nova/interactive/explore-ancient-egypt/app/media/popupcontent/360view/khufu_inside_1.html\n- https://www.smithsonianmag.com/travel/inside-the-great-pyramid-75164298/\n- https://arxiv.org/abs/1711.01576\n- https://www.pbs.org/wgbh/nova/article/cosmic-ray-muons-reveal-hidden-void-in-the-great-pyramid\n- https://www.britannica.com/topic/Great-Pyramid-of-Giza\n- https://gizamedia.rc.fas.harvard.edu/documents/wheeler_antiquity_9_2.pdf\n\n#shorts #history #egypt #pyramid"
+   "descripcion": "Tourists still enter the Great Pyramid through a tunnel robbers hacked around AD 820. Inside: granite plugs, the Grand Gallery, an empty granite box, builders' graffiti, and a void found in 2017 that nobody has entered. What do you think is in it?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.pbs.org/wgbh/nova/interactive/explore-ancient-egypt/app/media/popupcontent/360view/khufu_inside_1.html\n- https://www.smithsonianmag.com/travel/inside-the-great-pyramid-75164298/\n- https://arxiv.org/abs/1711.01576\n- https://www.pbs.org/wgbh/nova/article/cosmic-ray-muons-reveal-hidden-void-in-the-great-pyramid\n- https://www.britannica.com/topic/Great-Pyramid-of-Giza\n- https://gizamedia.rc.fas.harvard.edu/documents/wheeler_antiquity_9_2.pdf\n\n#shorts #history #egypt #pyramid",
+   "analitica_error": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-01&endDate=2026-12-09&filters=video%3D%3D8FbrblKTpWQ&metrics=views%2CaverageViewDuration%2CaverageViewPercentage%2Clikes%2Ccomments%2Cshares%2CsubscribersGained&alt=json returned \"YouTube Analytics API has not been used in project 173570343675 before or it is disabled. Enable i"
   },
   {
    "guion": "003-pompeii",
@@ -117,8 +119,8 @@
    "duracion": "PT45S",
    "publicado": "2026-12-07T14:00:09Z",
    "estadisticas": {
-    "viewCount": "272",
-    "likeCount": "7",
+    "viewCount": "815",
+    "likeCount": "18",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -146,7 +148,8 @@
    ],
    "categoria": "27",
    "idioma": "en",
-   "descripcion": "Vesuvius erupted around 1 PM. Pompeii had roughly 18 hours before the deadly cloud arrived, and most people escaped. Over 1,000 didn't. Why do you think they stayed?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.britannica.com/place/Pompeii\n- https://pompeiisites.org/en/\n- https://www.gutenberg.org/ebooks/2811\n- https://www.britishmuseum.org/collection/object/H_1883-0505-1\n- https://en.wikipedia.org/wiki/Panis_quadratus\n- https://www.smithsonianmag.com/history/the-buried-secrets-of-pompeii-122000041/\n\n#shorts #history #pompeii #rome"
+   "descripcion": "Vesuvius erupted around 1 PM. Pompeii had roughly 18 hours before the deadly cloud arrived, and most people escaped. Over 1,000 didn't. Why do you think they stayed?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.britannica.com/place/Pompeii\n- https://pompeiisites.org/en/\n- https://www.gutenberg.org/ebooks/2811\n- https://www.britishmuseum.org/collection/object/H_1883-0505-1\n- https://en.wikipedia.org/wiki/Panis_quadratus\n- https://www.smithsonianmag.com/history/the-buried-secrets-of-pompeii-122000041/\n\n#shorts #history #pompeii #rome",
+   "analitica_error": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-01&endDate=2026-12-09&filters=video%3D%3Dv_f0ybhkR2Q&metrics=views%2CaverageViewDuration%2CaverageViewPercentage%2Clikes%2Ccomments%2Cshares%2CsubscribersGained&alt=json returned \"YouTube Analytics API has not been used in project 173570343675 before or it is disabled. Enable i"
   },
   {
    "guion": "004-titanic",
@@ -160,8 +163,8 @@
    "duracion": "PT49S",
    "publicado": "2026-12-07T20:00:20Z",
    "estadisticas": {
-    "viewCount": "7",
-    "likeCount": "0",
+    "viewCount": "120",
+    "likeCount": "2",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -189,7 +192,451 @@
    ],
    "categoria": "27",
    "idioma": "en",
-   "descripcion": "Titanic hit the iceberg at 11:40 PM and sank at 2:20 AM. Five compartments opened; it was built to survive four. The water spilled over the walls one by one, like an ice cube tray. Which detail surprised you most?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.britannica.com/topic/Titanic\n- https://www.encyclopedia-titanica.org/titanic-survivor/charles-john-joughin.html\n- https://www.titanicinquiry.org/\n- https://www.rmg.co.uk/stories/topics/rms-titanic-facts\n- https://oceanservice.noaa.gov/facts/titanic.html\n\n#shorts #history #titanic"
+   "descripcion": "Titanic hit the iceberg at 11:40 PM and sank at 2:20 AM. Five compartments opened; it was built to survive four. The water spilled over the walls one by one, like an ice cube tray. Which detail surprised you most?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.britannica.com/topic/Titanic\n- https://www.encyclopedia-titanica.org/titanic-survivor/charles-john-joughin.html\n- https://www.titanicinquiry.org/\n- https://www.rmg.co.uk/stories/topics/rms-titanic-facts\n- https://oceanservice.noaa.gov/facts/titanic.html\n\n#shorts #history #titanic",
+   "analitica_error": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-01&endDate=2026-12-09&filters=video%3D%3DxvWK9NvSNNM&metrics=views%2CaverageViewDuration%2CaverageViewPercentage%2Clikes%2Ccomments%2Cshares%2CsubscribersGained&alt=json returned \"YouTube Analytics API has not been used in project 173570343675 before or it is disabled. Enable i"
+  },
+  {
+   "guion": "005-mona-lisa",
+   "video_id": "q-FLtcHTUE8",
+   "titulo": "People Queued to Stare at an Empty Wall. Here's Why.",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT45S",
+   "publicado": "2026-12-08T20:00:20Z",
+   "estadisticas": {
+    "viewCount": "743",
+    "likeCount": "4",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "1911",
+    "art heist",
+    "history",
+    "louvre",
+    "mona lisa",
+    "the ledger of ages",
+    "vincenzo peruggia"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "In 1911 a handyman walked out of the Louvre with the Mona Lisa under his smock. Nobody noticed for a day, and then crowds queued to stare at the empty wall. Would you have queued?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.smithsonianmag.com/smart-news/how-the-mona-lisa-became-so-famous-180973923/\n- https://www.britannica.com/topic/Mona-Lisa-painting\n- https://www.history.com/news/mona-lisa-stolen-louvre-1911\n- https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana\n\n#shorts #history #monalisa",
+   "analitica_error": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-01&endDate=2026-12-09&filters=video%3D%3Dq-FLtcHTUE8&metrics=views%2CaverageViewDuration%2CaverageViewPercentage%2Clikes%2Ccomments%2Cshares%2CsubscribersGained&alt=json returned \"YouTube Analytics API has not been used in project 173570343675 before or it is disabled. Enable i"
+  },
+  {
+   "guion": "L01-great-pyramid",
+   "video_id": "VTZ2tiucE7M",
+   "titulo": "How the Great Pyramid Was Built, Year by Year (No Slaves)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT5M51S",
+   "publicado": "2026-12-08T18:00:04Z",
+   "estadisticas": {
+    "viewCount": "1",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "ancient egypt",
+    "diary of merer",
+    "great pyramid",
+    "history documentary",
+    "how the pyramids were built",
+    "khufu",
+    "pyramid of giza",
+    "the ledger of ages"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "How was the Great Pyramid actually built? We build it year by year from the same spot: the quarry, the wet sand, the granite boats, the Diary of Merer, the workers' town and tombs, the ramp debate, and the hidden void found in 2017. Which ramp theory do you believe?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.britannica.com/topic/Great-Pyramid-of-Giza\n- https://www.aeraweb.org/projects/lost-city/\n- https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.175502\n- https://www.smithsonianmag.com/history/the-oldest-papyrus-ever-found-reveals-how-the-great-pyramid-was-built-180962813/\n- https://www.nature.com/articles/nature24647\n- https://www.nature.com/articles/s41467-023-36351-0\n- https://www.livescience.com/62133-ancient-egypt-ramp-pyramids.html\n- https://www.pbs.org/wgbh/nova/pyramid/explore/builders.html\n- https://www.gutenberg.org/ebooks/2707\n\n#history #egypt #pyramid",
+   "analitica_error": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-01&endDate=2026-12-09&filters=video%3D%3DVTZ2tiucE7M&metrics=views%2CaverageViewDuration%2CaverageViewPercentage%2Clikes%2Ccomments%2Cshares%2CsubscribersGained&alt=json returned \"YouTube Analytics API has not been used in project 173570343675 before or it is disabled. Enable i"
+  },
+  {
+   "guion": "009-statue-of-liberty",
+   "video_id": "g4-UC3c_gEs",
+   "titulo": "The Statue of Liberty Wasn't Green. Guess What Color It Was.",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT47S",
+   "publicado": "2026-12-09T14:00:15Z",
+   "estadisticas": {
+    "viewCount": "470",
+    "likeCount": "6",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "1886",
+    "copper",
+    "history facts",
+    "new york",
+    "patina",
+    "statue of liberty",
+    "the ledger of ages"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "The Statue of Liberty was shiny brown copper in 1886. It turned green in about 20 years, and in 1906 the government nearly painted it. Did you guess the color?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm\n- https://www.history.com/articles/statue-of-liberty-green-color-change\n- https://copper.org/education/liberty/liberty_reclothed1.php\n- https://www.mentalfloss.com/history/statue-of-liberty-originally-different-color\n- https://www.snopes.com/fact-check/statue-liberty-different-color/\n\n#shorts #history #statueofliberty",
+   "analitica_error": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-01&endDate=2026-12-09&filters=video%3D%3Dg4-UC3c_gEs&metrics=views%2CaverageViewDuration%2CaverageViewPercentage%2Clikes%2Ccomments%2Cshares%2CsubscribersGained&alt=json returned \"YouTube Analytics API has not been used in project 173570343675 before or it is disabled. Enable i"
+  },
+  {
+   "guion": "008-eiffel",
+   "video_id": "vKc_IiXew38",
+   "titulo": "The Eiffel Tower Was Supposed to Die in 1909. Here's What Saved It.",
+   "privacidad": "private",
+   "publishAt": "2026-12-09T23:00:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": false,
+   "duracion": "PT48S",
+   "publicado": "2026-12-08T12:37:20Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-09T23:00:00Z",
+    "license": "youtube",
+    "embeddable": false,
+    "publicStatsViewable": false,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "1889",
+    "eiffel tower",
+    "gustave eiffel",
+    "history",
+    "history facts",
+    "paris",
+    "the ledger of ages"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "The Eiffel Tower only had a 20-year permit. In 1909 Paris could tear it down. One thing saved it, and it wasn't the tourists. Did you guess right?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.toureiffel.paris/en/the-monument/history\n- https://www.toureiffel.paris/en/the-monument/key-figures\n- https://www.britannica.com/topic/Eiffel-Tower-Paris-France\n- https://en.wikipedia.org/wiki/Eiffel_Tower\n\n#shorts #history #eiffeltower"
+  },
+  {
+   "guion": "010-roman-toilet",
+   "video_id": "Idw0_N7wu4U",
+   "titulo": "Using a Roman Toilet Meant 20 Strangers and One Sponge",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT40S",
+   "publicado": "2026-12-09T20:00:38Z",
+   "estadisticas": {
+    "viewCount": "386",
+    "likeCount": "12",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "ancient rome",
+    "daily life",
+    "history facts",
+    "roman toilet",
+    "tersorium",
+    "the ledger of ages"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "A Roman public toilet: one long stone bench, 20 strangers, no doors, and a shared sponge on a stick. Would you have gone?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.smithsonianmag.com/history/how-the-ancient-romans-went-to-the-bathroom-180979056/\n- https://www.historyhit.com/how-the-ancient-romans-went-to-the-toilet/\n- https://brandeis.edu/magazine/2022/summer/featured-stories/sidebar-stories/latrines.html\n\n#shorts #history #ancientrome",
+   "analitica_error": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-01&endDate=2026-12-09&filters=video%3D%3DIdw0_N7wu4U&metrics=views%2CaverageViewDuration%2CaverageViewPercentage%2Clikes%2Ccomments%2Cshares%2CsubscribersGained&alt=json returned \"YouTube Analytics API has not been used in project 173570343675 before or it is disabled. Enable i"
+  },
+  {
+   "guion": "L02-london-1940",
+   "video_id": "JJ2quWID8Jk",
+   "titulo": "You Wake Up in London, September 7th, 1940. You Have 10 Hours.",
+   "privacidad": "private",
+   "publishAt": "2026-12-10T18:00:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": false,
+   "duracion": "PT6M29S",
+   "publicado": "2026-12-08T22:07:29Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-10T18:00:00Z",
+    "license": "youtube",
+    "embeddable": false,
+    "publicStatsViewable": false,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "bob wakes up in",
+    "daily life",
+    "history",
+    "london 1940",
+    "the blitz",
+    "the ledger of ages",
+    "world war 2",
+    "ww2"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "You wake up in London on September 7th, 1940: the first day of the Blitz. We live Bob's whole day, hour by hour: blackout, ration books, barrage balloons, the 'Keep Calm' poster nobody saw, the docks, the sirens at 4:43 p.m., the Anderson shelter and the Tube. Would you have hidden in the shelter or the Tube?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://www.londonmuseum.org.uk/collections/london-stories/black-saturday-first-day-blitz/\n- https://blog.nationalarchives.gov.uk/beginning-london-blitz\n- https://www.history.com/this-day-in-history/september-7/the-blitz-begins\n- https://api.parliament.uk/historic-hansard/commons/1940/oct/23/rations-billeted-soldiers-and\n- https://hungerfordvirtualmuseum.co.uk/index.php/9-events/1068-wartime-rationing\n- https://api.parliament.uk/historic-hansard/commons/1939/oct/18/road-accidents\n- https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On\n- https://history.blog.gov.uk/2014/06/27/keep-calm-and-carry-on-the-compromise-behind-the-slogan\n- https://ltmuseum.co.uk/collections/stories/war/shelter-wartime\n- https://www.iwm.org.uk/history/second-world-war/blitz/london-in-the-second-world-war\n- https://en.wikipedia.org/wiki/The_Blitz\n- https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom\n- https://www.bankofengland.co.uk/museum/online-collections/blog/bank-junction-heart-of-the-city\n- https://spartacus-educational.com/U3Ahistory60.htm\n- https://londonfirejournal.blogspot.com/2008/11/docklands-blitz.html\n- https://www.newham.gov.uk/downloads/file/2075/black-saturday-exhibition\n\n#history #ww2 #london"
+  },
+  {
+   "guion": "013-keep-calm-poster",
+   "video_id": "4hJ_b9wC-Lc",
+   "titulo": "Britain Printed 2.5 Million 'Keep Calm' Posters. Almost Nobody Saw One",
+   "privacidad": "private",
+   "publishAt": "2026-12-10T14:00:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": false,
+   "duracion": "PT37S",
+   "publicado": "2026-12-08T22:14:16Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-10T14:00:00Z",
+    "license": "youtube",
+    "embeddable": false,
+    "publicStatsViewable": false,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "britain",
+    "history",
+    "keep calm and carry on",
+    "london",
+    "propaganda poster",
+    "the blitz",
+    "world war 2",
+    "ww2"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "▶ Full video: https://youtube.com/watch?v=JJ2quWID8Jk\n\nIn 1939 Britain printed about 2.5 million 'Keep Calm and Carry On' posters. Almost nobody saw one until 2000. Here's why. Would you hang it in your house?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On\n- https://history.blog.gov.uk/2014/06/27/keep-calm-and-carry-on-the-compromise-behind-the-slogan\n- https://en.wikipedia.org/wiki/Barter_Books\n\n#shorts #history #ww2"
+  },
+  {
+   "guion": "016-blackout-1939",
+   "video_id": "vs0tozFihjo",
+   "titulo": "In 1939 Britain's Deadliest Danger Wasn't Bombs",
+   "privacidad": "private",
+   "publishAt": "2026-12-10T20:00:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": false,
+   "duracion": "PT36S",
+   "publicado": "2026-12-08T22:15:29Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-10T20:00:00Z",
+    "license": "youtube",
+    "embeddable": false,
+    "publicStatsViewable": false,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "blackout",
+    "britain 1939",
+    "history",
+    "home front",
+    "the blitz",
+    "world war 2",
+    "ww2"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "▶ Full video: https://youtube.com/watch?v=JJ2quWID8Jk\n\nIn September 1939 Britain was at war, but the biggest killer on the streets was not bombs. It was the blackout. Would you walk home in it?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://api.parliament.uk/historic-hansard/commons/1939/oct/18/road-accidents\n- https://spartacus-educational.com/2WWblackout.htm\n- https://spartacus-educational.com/2WWroadT.htm\n\n#shorts #history #ww2"
+  },
+  {
+   "guion": "014-ration-week-1940",
+   "video_id": "2UEkasvTkDg",
+   "titulo": "This Was Your Food for a WHOLE WEEK in 1940",
+   "privacidad": "private",
+   "publishAt": "2026-12-11T14:00:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": false,
+   "duracion": "PT33S",
+   "publicado": "2026-12-08T22:16:53Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-11T14:00:00Z",
+    "license": "youtube",
+    "embeddable": false,
+    "publicStatsViewable": false,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "britain 1940",
+    "food history",
+    "history",
+    "ration book",
+    "rationing",
+    "the blitz",
+    "world war 2",
+    "ww2"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "▶ Full video: https://youtube.com/watch?v=JJ2quWID8Jk\n\nIn 1940 Britain rationed food because German submarines were sinking the ships. This is what one person got for a whole week. Could you live on it?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom\n- https://www.iwm.org.uk/history/what-you-need-to-know-about-rationing-in-the-second-world-war\n- https://www.nationalarchives.gov.uk/education/resources/rationing/\n\n#shorts #history #ww2"
+  },
+  {
+   "guion": "015-tube-shelter-1940",
+   "video_id": "gLxVH4s68-0",
+   "titulo": "The Government Said NO. Londoners Slept in the Tube Anyway",
+   "privacidad": "private",
+   "publishAt": "2026-12-11T20:00:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": false,
+   "duracion": "PT33S",
+   "publicado": "2026-12-08T22:18:07Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": [],
+   "status_completo": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-11T20:00:00Z",
+    "license": "youtube",
+    "embeddable": false,
+    "publicStatsViewable": false,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+   },
+   "region": null,
+   "contentRating": {},
+   "tags": [
+    "history",
+    "london 1940",
+    "london underground",
+    "the blitz",
+    "tube shelter",
+    "world war 2",
+    "ww2"
+   ],
+   "categoria": "27",
+   "idioma": "en",
+   "descripcion": "▶ Full video: https://youtube.com/watch?v=JJ2quWID8Jk\n\nIn 1940 the British government did not want Londoners sheltering in the Tube. So they bought a platform ticket and refused to leave. Would you sleep down there?\n\nThe Ledger of Ages: history, year by year. Animated recreation for illustration; figures are estimates with sources below.\n\nSources:\n- https://ltmuseum.co.uk/collections/stories/war/shelter-wartime\n- https://www.history.com/news/london-underground-blitz-world-war-ii-photos\n- https://www.museumoflondon.org.uk/\n- https://spartacus-educational.com/2WWunderground.htm\n\n#shorts #history #ww2"
   }
  ]
 }
