@@ -53,6 +53,28 @@ for r in reg:
                           "problemas": problemas, "status_completo": st, "region": v["contentDetails"].get("regionRestriction"),
                           "contentRating": v["contentDetails"].get("contentRating"), "tags": v["snippet"].get("tags"), "categoria": v["snippet"].get("categoryId"),
                           "idioma": v["snippet"].get("defaultAudioLanguage"), "descripcion": v["snippet"].get("description")})
+# --- Analítica (retención). Necesita la YouTube Analytics API habilitada; si falla, se apunta el error. ---
+try:
+    ya = build("youtubeAnalytics", "v2", credentials=creds, cache_discovery=False)
+    hoy = ahora.date().isoformat()
+    for v in out["videos"]:
+        if v.get("privacidad") != "public":
+            continue
+        f = f"video=={v['video_id']}"
+        try:
+            r = ya.reports().query(ids="channel==MINE", startDate="2026-12-01", endDate=hoy, filters=f,
+                                   metrics="views,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained").execute()
+            v["analitica"] = dict(zip([c["name"] for c in r["columnHeaders"]], (r.get("rows") or [[None] * 7])[0]))
+            c = ya.reports().query(ids="channel==MINE", startDate="2026-12-01", endDate=hoy, filters=f,
+                                   dimensions="elapsedVideoTimeRatio", metrics="audienceWatchRatio,relativeRetentionPerformance").execute()
+            v["curva"] = c.get("rows")
+            t = ya.reports().query(ids="channel==MINE", startDate="2026-12-01", endDate=hoy, filters=f,
+                                   dimensions="insightTrafficSourceType", metrics="views").execute()
+            v["trafico"] = t.get("rows")
+        except Exception as e:
+            v["analitica_error"] = str(e)[:400]
+except Exception as e:
+    out["analitica_error"] = str(e)[:400]
 p = ROOT / "data/diagnostico.json"
 p.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(p.read_text())
