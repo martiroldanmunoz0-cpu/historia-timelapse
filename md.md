@@ -178,6 +178,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-09:** YouTube Analytics API **habilitada** por el usuario. **Le gustan las 7 ideas** → son regla fija (regla 19 de `docs/06-retencion.md`):
   22-28 s y ~3 palabras/s, gancho ≤8 palabras visible en el fotograma 0, sin cuenta atrás hablada, respuesta + muerte de Bob al final con bucle,
   mini-giro cada 5-6 s, pregunta de comentarios solo en pantalla, y prueba A/B 25 s vs 40 s.
+- **2026-12-09:** «Sí, hazlo» → **prueba A/B**: 017-viking-horns-fast (A, regla 19, ~25 s, voz +18 %) y 018-viking-horns-classic (B, estilo actual ~45 s).
+  Mismo tema (los vikingos nunca llevaron cuernos) y misma muerte de Bob (cuernos de metal + rayo). Programar solo con su sí.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -216,6 +218,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [x] **Serie «Bob wakes up in…», ep. 1 Londres 1940:** largo L02 (`blitz.js`, ~6,5 min) + Shorts 013 Keep Calm, 014 raciones, 015 metro,
       016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube (adelantados 1 día el 9-12):** 10-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 11-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). 008-eiffel: 10-12 00:00.
 - [ ] **12-12 queda vacío** tras adelantar: producir 2 Shorts (o el siguiente episodio, Pompeya) para ese día. Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
+- [ ] **Prueba A/B 017 (rápido) vs 018 (clásico):** producir, enviar, y con su sí publicarlos en días distintos a la misma hora; comparar % medio visto con `diagnostico.yml` a los 3 días.
+- [ ] **12-12 está vacío** (se adelantó todo): buen hueco para 017/018.
 - [ ] 012-mammoth: esperar el sí y la fecha. 011 descartado.
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
@@ -238,6 +242,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-09: guiones 017/018 (hookscore A 73) y animación `vikingos.js` (fiordo, drakkar, casco de Gjermundbu, cascos de Veksø, fragua, tormenta, ópera 1876). `montar.py` acepta `velocidad` (atempo) y `hueco`.
 - 2026-12-09: **Primera analítica real** (datos con ~2 días de retraso; 005/009/010 aún a 0): % medio visto 001=39 %, 002=64 %, **003 Pompeya=91 %**, 004=88 % (35 vistas, casi todo búsqueda).
   Caídas: 001 pierde la mitad entre el s 7 y el 17; 002 cae en los s 4-11. 003 (45 s) baja suave y sin caídas fuertes. La API NO da «visto frente a deslizado».
 - 2026-12-09: `diagnostico.py` pide ahora retención (% visto, curva, tráfico) a YouTube Analytics; da 403 porque la API no está habilitada en el proyecto de Google. Vistas 9-12: 002=2172, 003=815, 005=743, 009=470, 010=386, 001=211, 004=120. Narración medida: ~2,3 palabras/s (lenta).
