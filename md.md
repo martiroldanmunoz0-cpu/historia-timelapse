@@ -171,6 +171,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-08 — **Sí: programar la serie Londres 1940 como propuse.** → 11-12: 013 (15:00), L02 (19:00), 016 (21:00);
   12-12: 014 (15:00), 015 (21:00).
 - **2026-12-09:** Pregunta si todo (la serie, la idea nueva) queda guardado para abrir una conversación nueva. → Sí: todo vive en `md.md` + repo.
+- **2026-12-09:** **Adelantar un día:** el vídeo de mañana (008-eiffel) sale **hoy a las 12 de la noche** (10-12 00:00), y todos los del 11-12 y 12-12
+  pasan un día antes: 10-12 013 15:00, L02 19:00, 016 21:00; 11-12 014 15:00, 015 21:00. Hecho con el workflow «Reprogramar».
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -207,7 +209,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 
 ## Pendiente
 - [x] **Serie «Bob wakes up in…», ep. 1 Londres 1940:** largo L02 (`blitz.js`, ~6,5 min) + Shorts 013 Keep Calm, 014 raciones, 015 metro,
-      016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube:** 11-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 12-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
+      016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube (adelantados 1 día el 9-12):** 10-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 11-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). 008-eiffel: 10-12 00:00.
+- [ ] **12-12 queda vacío** tras adelantar: producir 2 Shorts (o el siguiente episodio, Pompeya) para ese día. Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
 - [ ] 012-mammoth: esperar el sí y la fecha. 011 descartado.
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
@@ -230,6 +233,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-09: adelantados un día 008 (→10-12 00:00), 013, L02, 016 (→10-12) y 014, 015 (→11-12) con `reprogramar.yml`.
 - 2026-12-08: **009 Estatua de la Libertad** (`estatua.js`) y **010 baño romano** (`letrina.js`) hechos con regla 17 (qué/dónde/cuándo en 5 s) + recompensas; en producción. 006/007 v2 no se publican.
 - 2026-12-08: **006 Troya y 007 Lindisfarne rehechos** con el estilo de recompensas (módulo común `herramientas/anim/recompensas.js`), producidos y enviados.
   El control de timbre marca varias frases (posible falsa alarma; el usuario no notó nada en el 008). **Esperar su sí** para programar 006/007 (9-12) y 008 (10-12).
