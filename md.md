@@ -173,6 +173,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-09:** Pregunta si todo (la serie, la idea nueva) queda guardado para abrir una conversación nueva. → Sí: todo vive en `md.md` + repo.
 - **2026-12-09:** **Adelantar un día:** el vídeo de mañana (008-eiffel) sale **hoy a las 12 de la noche** (10-12 00:00), y todos los del 11-12 y 12-12
   pasan un día antes: 10-12 013 15:00, L02 19:00, 016 21:00; 11-12 014 15:00, 015 21:00. Hecho con el workflow «Reprogramar».
+- **2026-12-09:** **Analizar por qué los Shorts retienen tan poco** (objetivo 90 %, «no estamos ni cerca») y decir qué mejorar/añadir.
+  → Diagnóstico ampliado con YouTube Analytics (falta que el usuario **habilite la YouTube Analytics API** en Google Cloud). Análisis entregado en el chat; esperar su elección.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -233,6 +235,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-09: `diagnostico.py` pide ahora retención (% visto, curva, tráfico) a YouTube Analytics; da 403 porque la API no está habilitada en el proyecto de Google. Vistas 9-12: 002=2172, 003=815, 005=743, 009=470, 010=386, 001=211, 004=120. Narración medida: ~2,3 palabras/s (lenta).
 - 2026-12-09: adelantados un día 008 (→10-12 00:00), 013, L02, 016 (→10-12) y 014, 015 (→11-12) con `reprogramar.yml`.
 - 2026-12-08: **009 Estatua de la Libertad** (`estatua.js`) y **010 baño romano** (`letrina.js`) hechos con regla 17 (qué/dónde/cuándo en 5 s) + recompensas; en producción. 006/007 v2 no se publican.
 - 2026-12-08: **006 Troya y 007 Lindisfarne rehechos** con el estilo de recompensas (módulo común `herramientas/anim/recompensas.js`), producidos y enviados.
