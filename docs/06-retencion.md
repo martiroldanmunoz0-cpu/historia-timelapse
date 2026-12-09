@@ -56,3 +56,14 @@ conocen y que se ve en pantalla** («todo el mundo entra en la Gran Pirámide po
 - **Pregunta abierta al final** (sin respuesta única) + «COMMENT ↓»: da comentarios y enlaza con el fotograma 0 para el bucle.
 - **Bob muere SIEMPRE (es el sello del canal)**, pero con muerte y frase distintas en cada vídeo. Nada de repetir «Bob, you absolute idiot».
 - Medir en Studio: «Visto frente a deslizado» (objetivo ≥70-80 %) y % medio visto (objetivo ≥90 %). Las cifras de referencia son de blogs de creadores, no oficiales de YouTube.
+
+## Regla 19 (2026-12-09): las 7 reglas de ritmo (aprobadas por el usuario) — PRIORIDAD sobre las anteriores
+Diagnóstico: narración a ~2,3 palabras/s (lenta), cuenta atrás hablada en los s 4-7, ganchos de 15-21 palabras, Shorts de 40-49 s,
+pausas (cuenta atrás, WAIT, muerte) y 2-4 frases después de la recompensa.
+1. **22-28 s**, ≤70 palabras, narrador a **~3 palabras/s** (acelerar la voz ~15-20 %).
+2. **Gancho ≤8 palabras, ≤2,5 s**, y lo raro **se ve en el fotograma 0**.
+3. **Sin cuenta atrás hablada** («Guess. You've got three seconds» fuera). La pregunta puede quedar escrita en pantalla sin parar la historia.
+4. **Respuesta + muerte de Bob en el último 10 %, juntas**; la última palabra enlaza con la primera (bucle). Nada después de la recompensa.
+5. **Mini-giro cada 5-6 s** («y lo peor…», «pero…») en vez de pausas o freezes.
+6. **Pregunta para comentar solo en texto de pantalla al final**, no hablada.
+7. **Prueba A/B**: mismo tema en versión 25 s rápida y versión 40 s, para medir la diferencia.

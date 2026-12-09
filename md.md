@@ -175,6 +175,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   pasan un día antes: 10-12 013 15:00, L02 19:00, 016 21:00; 11-12 014 15:00, 015 21:00. Hecho con el workflow «Reprogramar».
 - **2026-12-09:** **Analizar por qué los Shorts retienen tan poco** (objetivo 90 %, «no estamos ni cerca») y decir qué mejorar/añadir.
   → Diagnóstico ampliado con YouTube Analytics (falta que el usuario **habilite la YouTube Analytics API** en Google Cloud). Análisis entregado en el chat; esperar su elección.
+- **2026-12-09:** YouTube Analytics API **habilitada** por el usuario. **Le gustan las 7 ideas** → son regla fija (regla 19 de `docs/06-retencion.md`):
+  22-28 s y ~3 palabras/s, gancho ≤8 palabras visible en el fotograma 0, sin cuenta atrás hablada, respuesta + muerte de Bob al final con bucle,
+  mini-giro cada 5-6 s, pregunta de comentarios solo en pantalla, y prueba A/B 25 s vs 40 s.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
