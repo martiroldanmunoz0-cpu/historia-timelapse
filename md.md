@@ -170,6 +170,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 
 - 2026-12-08 — **Sí: programar la serie Londres 1940 como propuse.** → 11-12: 013 (15:00), L02 (19:00), 016 (21:00);
   12-12: 014 (15:00), 015 (21:00).
+- **2026-12-09:** Pregunta si todo (la serie, la idea nueva) queda guardado para abrir una conversación nueva. → Sí: todo vive en `md.md` + repo.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -193,6 +194,11 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   `hookscore_es.py` es nuestra versión en español.
 - vidIQ: **0 créditos** hasta el **29-12-2026** (no se puede generar vídeo con IA ni sacar datos del nicho).
   Por eso el vídeo se hará con un **motor de animación propio** (estilo stickman, por decidir con la imagen).
+
+- **Serie «Bob wakes up in…» (cómo se hace):** largo 16:9 en `herramientas/anim/ep/<nombre>.js` (`lienzo:[1920,1080]` en el JSON,
+  guion en `guiones/largos/`); Shorts 9:16 en `guiones/shorts/` con `animacion`, `relacionado` (id del largo) y `hashtags` como TEXTO.
+  Plantilla de Short: `herramientas/anim/plantillas/short_base.js` (pegar las escenas en `//@@DEFS@@`). Vista previa local sin voz:
+  `bash herramientas/anim/plantillas/previa.sh <guion.json> <ep> <carpeta>` → `hoja.jpg`. Próximo episodio anunciado: **Pompeya, 79 d. C.**
 
 ## Al empezar una conversación nueva
 ```bash
