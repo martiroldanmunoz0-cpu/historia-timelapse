@@ -3,6 +3,8 @@ run-name: "Muestras de narrador (voz nueva)"
 
 # Genera muestras de narrador para elegir voz nueva (todas leen el principio del Short 019) en muestras/narrador/.
 on:
+  push:
+    paths: ["pedidos/muestras-narrador/*.txt"]
   workflow_dispatch:
 
 permissions:
