@@ -180,6 +180,10 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   mini-giro cada 5-6 s, pregunta de comentarios solo en pantalla, y prueba A/B 25 s vs 40 s.
 - **2026-12-09:** «Sí, hazlo» → **prueba A/B**: 017-viking-horns-fast (A, regla 19, ~25 s, voz +18 %) y 018-viking-horns-classic (B, estilo actual ~45 s).
   Mismo tema (los vikingos nunca llevaron cuernos) y misma muerte de Bob (cuernos de metal + rayo). Programar solo con su sí.
+- **2026-12-10:** **REGLA DE TRATO: si Claude ve que el usuario se equivoca o está seguro de que su idea funcionará mejor, SE LO DICE**
+  (no hacer siempre lo que pida si no va a tener salida). **Si el usuario insiste después, se cambia como él diga.**
+- **2026-12-10:** Sobre la prueba A/B: **corto es mejor**; le gusta mucho el **mini-giro** (dopamina) y todas las ideas, pero teme que
+  **mucha información de golpe sature** y la **voz +18 % le suena rara** → buscar un **punto medio de velocidad** (+8-10 %) y menos datos por vídeo.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,

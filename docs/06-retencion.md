@@ -75,3 +75,8 @@ pausas (cuenta atrás, WAIT, muerte) y 2-4 frases después de la recompensa.
 | 002 Pirámide | 67 s | 64 % | s 4-11 y a mitad |
 | 003 Pompeya | 45 s | **91 %** | sin caídas fuertes, baja suave |
 | 004 Titanic | 49 s | 88 % (35 vistas, casi todo búsqueda) | — |
+
+### Ajuste de la regla 19 (2026-12-10, tras ver la prueba A/B)
+- **Velocidad: punto medio, `velocidad` 1.10** (+10 %, no +18 %: al usuario le sonaba rara). Mantener huecos cortos (`hueco` 0.15).
+- **Menos datos por vídeo: máximo 3-4 datos** (el 017 metía 8 en 24 s y satura). Duración ~25-30 s.
+- **Una idea por plano y un mini-giro cada 5-6 s** («pero…», «y lo peor…»): el giro es la recompensa, no un dato más.
