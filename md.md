@@ -193,6 +193,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   en 4 s, pero la fuga grande es **del s 4 al 10** (la frase de después del gancho). Regla 21 en `docs/06-retencion.md`.
 - **2026-12-10:** Le parece bien la regla 21. Pide **cómo mejorar la frase 2** → regla 21b (técnicas + ejemplos antes/después).
 - **2026-12-10:** «Crea un Short de prueba con todo lo nuevo» → **019-napoleon-short** (Napoleón no era bajito), reglas 19-21b. Programar solo con su sí.
+- **2026-12-10:** 019: **«ahora me parece mucho mejor todo»** (velocidad, animaciones OK). Pero **la voz del narrador no le convence**
+  («suena todo el rato igual»). Pide **opciones para cambiar la voz** (siguen sin pagar voces).
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
