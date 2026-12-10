@@ -1,0 +1,101 @@
+{
+ "titulo": "You Wake Up in London, 1940. You Have 10 Hours.",
+ "total": 23.129,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/022/voz/01.wav",
+   "texto": "You wake up in London, 1940. In 10 hours, the sky catches fire.",
+   "clave": [
+    "10",
+    "fire"
+   ],
+   "inicio": 0.12,
+   "fin": 4.266
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "te",
+   "audio": "salida/022/voz/02.wav",
+   "texto": "Bob has no idea. He's making tea.",
+   "clave": [
+    "no",
+    "tea"
+   ],
+   "inicio": 4.416,
+   "fin": 6.596
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "sirenas",
+   "audio": "salida/022/voz/03.wav",
+   "texto": "4:43 p.m. The sirens.",
+   "clave": [
+    "4:43",
+    "sirens"
+   ],
+   "inicio": 6.746,
+   "fin": 9.646
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "bombarderos",
+   "audio": "salida/022/voz/04.wav",
+   "texto": "About 350 German bombers fly up the Thames.",
+   "clave": [
+    "350",
+    "bombers"
+   ],
+   "inicio": 9.796,
+   "fin": 13.14
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "objetivo",
+   "audio": "salida/022/voz/05.wav",
+   "texto": "Their target: the docks. Bob's street.",
+   "clave": [
+    "docks",
+    "street"
+   ],
+   "inicio": 13.29,
+   "fin": 16.246
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/022/voz/06.wav",
+   "texto": "And Bob? Still holding his teacup.",
+   "clave": [
+    "still",
+    "teacup"
+   ],
+   "inicio": 16.396,
+   "fin": 18.771
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/022/voz/07.wav",
+   "texto": "Bob dies tonight. How? That's the stupid part. His full day is linked.",
+   "clave": [
+    "dies",
+    "stupid"
+   ],
+   "inicio": 18.921,
+   "fin": 22.479
+  }
+ ]
+}
