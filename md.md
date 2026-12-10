@@ -201,6 +201,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   La antigua (VoxCPM2) solo si el guion pone `"motor_voz": "voxcpm"`. El 019 se rehace con la voz nueva.
 - **2026-12-10:** 019 con la voz C3: **«me gusta mucho más»**. **No subirlo.** «Hagamos otro» → proponer 3 temas (regla del 7-12: primero ideas).
 
+- 2026-12-10: Para el siguiente Short de prueba dijo "el que tu creeas" → elegido 020 Cleopatra (más cerca del iPhone que de las pirámides). Mismo trato que 019: no se sube ni programa sin su sí.
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.

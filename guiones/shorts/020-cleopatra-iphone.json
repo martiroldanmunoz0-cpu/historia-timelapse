@@ -1,0 +1,125 @@
+{
+ "titulo": "Cleopatra Lived Closer to the iPhone Than to the Pyramids",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "Short con todas las reglas nuevas (19-21b) y la voz nueva (C3): ~25 s, voz +10 %, 3 datos elegidos por enganche, gancho de choque con el contexto dentro, frase 2 que sube la apuesta con plano nuevo, Bob visible desde el s ~4 (el iPhone de Bob), muerte + remate al final, pregunta de comentarios solo en pantalla, bucle.",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "gancho": {
+  "texto": "Cleopatra lived closer to the iPhone than to the pyramids.",
+  "hookscore": 39,
+  "control_regla_21": "1) choque con el contexto dentro (Cleopatra, pirámides, iPhone: todo reconocible) en 10 palabras; 2) fotograma 0: Cleopatra al lado de un iPhone gigante y la pirámide lejos; 3) sin 'You know… Why?'; 5) frase 2 sube la apuesta (ya eran antiguas para ella); 6) plano nuevo en el s ~3."
+ },
+ "datos_elegidos": "Regla 20. Dentro: 1) la línea del tiempo (pirámide ~2560 a. C. → Cleopatra ~69 a. C. → iPhone 2007) — rompe la cabeza; 2) cuando se construyó la pirámide aún vivían mamuts (isla de Wrangel) — giro absurdo; 3) los romanos iban de turistas y dejaban grafitis en las tumbas — se cuenta en una comida. Fuera de la voz: que Cleopatra era de familia macedonia, Keops, fechas exactas (al Ledger).",
+ "bucle": "La última frase ('…She's closer to your phone.') enlaza con la primera ('Cleopatra lived closer to the iPhone…'); la vuelta regresa al fotograma 0.",
+ "bob": "Bob lleva su iPhone (se ve desde el s ~4, haciendo fotos de fondo). Al final quiere un selfi con la cobra de la reina: se ve la cesta con la cobra levantándose y a Bob acercándose de espaldas. CHOMP. Frase: 'Bob got the selfie. The snake got Bob.'",
+ "ledger": {
+  "pirámide": "Gran Pirámide de Guiza (Keops), terminada hacia ~2560 a. C. Fuente: Britannica 'Pyramids of Giza'",
+  "cleopatra": "Cleopatra VII, nacida ~69 a. C., muerta 30 a. C. Fuente: Britannica 'Cleopatra'",
+  "iphone": "Primer iPhone: 2007. Fuente: Britannica 'iPhone'",
+  "distancias": "Pirámide→Cleopatra ~2.490 años (~2,500); Cleopatra→iPhone ~2.075 años (~2,000)",
+  "mamuts": "Los últimos mamuts lanudos vivieron en la isla de Wrangel (Ártico) hasta hace ~4.000 años (~2000 a. C.), después de la Gran Pirámide. Fuente: Wikipedia 'Woolly mammoth'; Nature Communications (Dehasque et al., 2024)",
+  "grafitis": "Turistas griegos y romanos dejaron ~1.000 grafitis en la tumba KV9 del Valle de los Reyes. Fuente: Wikipedia 'KV9'",
+  "serpiente": "La muerte de Cleopatra por un áspid es tradición (Plutarco duda); aquí solo es el chiste de Bob"
+ },
+ "fuentes": [
+  "https://www.britannica.com/topic/Pyramids-of-Giza",
+  "https://www.britannica.com/biography/Cleopatra-queen-of-Egypt",
+  "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "https://en.wikipedia.org/wiki/KV9"
+ ],
+ "cola": 0.5,
+ "animacion": "cleopatra",
+ "nota": "Short 020 · reglas 19-21b + voz C3",
+ "descripcion": "Cleopatra was born around 69 BC. The Great Pyramid was already about 2,500 years old. The first iPhone came out about 2,000 years after her. And when the pyramid was built, woolly mammoths were still alive. Which history fact broke your brain?",
+ "tags": [
+  "cleopatra",
+  "pyramids",
+  "ancient egypt",
+  "history facts",
+  "mind blowing facts",
+  "great pyramid",
+  "woolly mammoth",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #egypt",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/020/voz/01.wav",
+   "texto": "Cleopatra lived closer to the iPhone than to the pyramids.",
+   "clave": [
+    "iphone",
+    "pyramids"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "vieja",
+   "audio": "salida/020/voz/02.wav",
+   "texto": "To her, the pyramids were already 2,500 years old.",
+   "clave": [
+    "2,500",
+    "old"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "mamut",
+   "audio": "salida/020/voz/03.wav",
+   "texto": "And when they were built? Mammoths were still alive.",
+   "clave": [
+    "mammoths",
+    "alive"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "grafiti",
+   "audio": "salida/020/voz/04.wav",
+   "texto": "So Romans came as tourists. And wrote graffiti on royal tombs.",
+   "clave": [
+    "tourists",
+    "graffiti"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/020/voz/05.wav",
+   "texto": "Bob wanted a selfie with the queen's snake.",
+   "clave": [
+    "selfie",
+    "snake"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/020/voz/06.wav",
+   "texto": "Bob got the selfie. The snake got Bob.",
+   "clave": [
+    "selfie",
+    "snake"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/020/voz/07.wav",
+   "texto": "Do the maths. She's closer to your phone.",
+   "clave": [
+    "maths",
+    "phone"
+   ]
+  }
+ ]
+}
