@@ -1,6 +1,6 @@
 {
  "titulo": "Napoleon Wasn't Short. A Cartoonist Tricked You.",
- "total": 25.784,
+ "total": 27.173,
  "lienzo": [
   1080,
   1920
@@ -17,7 +17,7 @@
     "cartoonist"
    ],
    "inicio": 0.12,
-   "fin": 3.14
+   "fin": 2.801
   },
   {
    "id": "02",
@@ -29,8 +29,8 @@
     "tiny",
     "baby"
    ],
-   "inicio": 3.29,
-   "fin": 5.963
+   "inicio": 2.951,
+   "fin": 6.309
   },
   {
    "id": "03",
@@ -43,8 +43,8 @@
     "7",
     "taller"
    ],
-   "inicio": 6.113,
-   "fin": 9.5
+   "inicio": 6.459,
+   "fin": 10.596
   },
   {
    "id": "04",
@@ -56,8 +56,8 @@
     "2",
     "longer"
    ],
-   "inicio": 9.65,
-   "fin": 12.76
+   "inicio": 10.746,
+   "fin": 13.613
   },
   {
    "id": "05",
@@ -69,8 +69,8 @@
     "giants",
     "tiny"
    ],
-   "inicio": 12.91,
-   "fin": 16.578
+   "inicio": 13.763,
+   "fin": 17.091
   },
   {
    "id": "06",
@@ -82,8 +82,8 @@
     "tall",
     "cannon"
    ],
-   "inicio": 16.728,
-   "fin": 19.23
+   "inicio": 17.241,
+   "fin": 19.615
   },
   {
    "id": "07",
@@ -95,8 +95,8 @@
     "second",
     "tallest"
    ],
-   "inicio": 19.38,
-   "fin": 22.384
+   "inicio": 19.765,
+   "fin": 22.866
   },
   {
    "id": "08",
@@ -108,8 +108,8 @@
     "cartoon",
     "winning"
    ],
-   "inicio": 22.534,
-   "fin": 25.134
+   "inicio": 23.016,
+   "fin": 26.523
   }
  ]
 }
