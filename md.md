@@ -184,6 +184,10 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   (no hacer siempre lo que pida si no va a tener salida). **Si el usuario insiste después, se cambia como él diga.**
 - **2026-12-10:** Sobre la prueba A/B: **corto es mejor**; le gusta mucho el **mini-giro** (dopamina) y todas las ideas, pero teme que
   **mucha información de golpe sature** y la **voz +18 % le suena rara** → buscar un **punto medio de velocidad** (+8-10 %) y menos datos por vídeo.
+- **2026-12-10:** **017 y 018 NO se publican** (se quedan como prueba interna).
+- **2026-12-10:** **Elegir los datos por lo que ENGANCHAN, no por lo "importantes" que sean.** Cada dato tiene que mantener al espectador
+  pegado a la pantalla (sorpresa, imagen rara, algo que pueda contar a otros). Un dato importante entra solo si también engancha;
+  si no, fuera (o va en el Ledger/descripción). No es «quitar los importantes», es filtrar por enganche.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -222,7 +226,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [x] **Serie «Bob wakes up in…», ep. 1 Londres 1940:** largo L02 (`blitz.js`, ~6,5 min) + Shorts 013 Keep Calm, 014 raciones, 015 metro,
       016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube (adelantados 1 día el 9-12):** 10-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 11-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). 008-eiffel: 10-12 00:00.
 - [ ] **12-12 queda vacío** tras adelantar: producir 2 Shorts (o el siguiente episodio, Pompeya) para ese día. Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
-- [ ] **Prueba A/B 017 (rápido, 24,6 s) vs 018 (clásico, 47,4 s):** PRODUCIDOS y enviados el 9-12; esperar su sí, y con su sí publicarlos en días distintos a la misma hora; comparar % medio visto con `diagnostico.yml` a los 3 días.
+- [x] **Prueba A/B 017/018:** producidos el 9-12; el usuario decide **no publicarlos** (10-12). Sus lecciones están en la regla 19 y la 20. y con su sí publicarlos en días distintos a la misma hora; comparar % medio visto con `diagnostico.yml` a los 3 días.
 - [ ] **12-12 está vacío** (se adelantó todo): buen hueco para 017/018.
 - [ ] 012-mammoth: esperar el sí y la fecha. 011 descartado.
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.

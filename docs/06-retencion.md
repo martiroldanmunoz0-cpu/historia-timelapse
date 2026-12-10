@@ -80,3 +80,13 @@ pausas (cuenta atrás, WAIT, muerte) y 2-4 frases después de la recompensa.
 - **Velocidad: punto medio, `velocidad` 1.10** (+10 %, no +18 %: al usuario le sonaba rara). Mantener huecos cortos (`hueco` 0.15).
 - **Menos datos por vídeo: máximo 3-4 datos** (el 017 metía 8 en 24 s y satura). Duración ~25-30 s.
 - **Una idea por plano y un mini-giro cada 5-6 s** («pero…», «y lo peor…»): el giro es la recompensa, no un dato más.
+
+## Regla 20 (2026-12-10): los datos se eligen por ENGANCHE, no por importancia
+Antes de meter un dato en el guion, pasa este filtro (si no pasa ninguno, fuera del vídeo: al Ledger o a la descripción):
+1. **¿Sorprende?** Va contra lo que todo el mundo cree (0 cuernos, la estatua no era verde).
+2. **¿Se puede ENSEÑAR con una imagen rara o divertida?** Si solo se puede decir, pierde fuerza.
+3. **¿Lo contarías en una comida?** Si el espectador no se lo contaría a nadie, no engancha.
+4. **¿Abre o paga una curiosidad?** Cada dato o crea una pregunta o la responde con un giro.
+Un dato «importante» (fecha, nombre, contexto) entra **solo si cumple al menos uno**, o si hace falta para entender
+(regla 17: qué, dónde, cuándo en 5 s). Ejemplo 017: «Noruega, 1943» no engancha (fuera de la voz, va en el Ledger);
+«cascos con cuernos de verdad, 1.700 años antes» sí (giro).
