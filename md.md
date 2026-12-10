@@ -265,6 +265,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-10: Producido 020 Cleopatra (21,8 s, voz C3). Esperando visto bueno; no programado. producir.yml: ffmpeg estático si apt falla (runner sin repos Ubuntu).
 - 2026-12-10: Short de prueba **019 Napoleón** (`napoleon.js`): caricatura «Little Boney», pared de medir, pulgadas francesas vs inglesas, granaderos con gorro de piel, Bob en el cañón. 75 palabras, voz +10 %.
 - 2026-12-10: curvas de los 4 primeros Shorts del s 0 al 16: el gancho pierde ~10-16 % hasta el s 4; del s 4 al 10 se pierde otro ~20-30 %. 005/009/010 aún sin datos (retraso de YouTube).
 - 2026-12-09: guiones 017/018 (hookscore A 73) y animación `vikingos.js` (fiordo, drakkar, casco de Gjermundbu, cascos de Veksø, fragua, tormenta, ópera 1876). `montar.py` acepta `velocidad` (atempo) y `hueco`.
