@@ -194,7 +194,8 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-10:** Le parece bien la regla 21. Pide **cómo mejorar la frase 2** → regla 21b (técnicas + ejemplos antes/después).
 - **2026-12-10:** «Crea un Short de prueba con todo lo nuevo» → **019-napoleon-short** (Napoleón no era bajito), reglas 19-21b. Programar solo con su sí.
 - **2026-12-10:** 019: **«ahora me parece mucho mejor todo»** (velocidad, animaciones OK). Pero **la voz del narrador no le convence**
-  («suena todo el rato igual»). Pide **opciones para cambiar la voz** (siguen sin pagar voces).
+  («suena todo el rato igual»). Pide **opciones para cambiar la voz** (siguen sin pagar voces). → 11 muestras en `muestras/narrador/`
+  (A0 actual, K1-K7 Kokoro, C1-C3 Chatterbox, C3 = su voz con más emoción). Esperar su elección.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
