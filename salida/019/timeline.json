@@ -1,0 +1,115 @@
+{
+ "titulo": "Napoleon Wasn't Short. A Cartoonist Tricked You.",
+ "total": 25.784,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/019/voz/01.wav",
+   "texto": "Napoleon wasn't short. A British cartoonist tricked you.",
+   "clave": [
+    "short",
+    "cartoonist"
+   ],
+   "inicio": 0.12,
+   "fin": 3.14
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "bebe",
+   "audio": "salida/019/voz/02.wav",
+   "texto": "He drew him tiny. Screaming like a baby.",
+   "clave": [
+    "tiny",
+    "baby"
+   ],
+   "inicio": 3.29,
+   "fin": 5.963
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "medir",
+   "audio": "salida/019/voz/03.wav",
+   "texto": "Really? About 5 foot 7. Taller than the average Frenchman.",
+   "clave": [
+    "5",
+    "7",
+    "taller"
+   ],
+   "inicio": 6.113,
+   "fin": 9.5
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "pulgadas",
+   "audio": "salida/019/voz/04.wav",
+   "texto": "So why '5 foot 2'? French inches were longer.",
+   "clave": [
+    "2",
+    "longer"
+   ],
+   "inicio": 9.65,
+   "fin": 12.76
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "guardia",
+   "audio": "salida/019/voz/05.wav",
+   "texto": "And his bodyguards were giants. Next to them, he looked tiny.",
+   "clave": [
+    "giants",
+    "tiny"
+   ],
+   "inicio": 12.91,
+   "fin": 16.578
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/019/voz/06.wav",
+   "texto": "Bob wanted to look tall too. He found a cannon.",
+   "clave": [
+    "tall",
+    "cannon"
+   ],
+   "inicio": 16.728,
+   "fin": 19.23
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/019/voz/07.wav",
+   "texto": "For one second, Bob was the tallest man in France.",
+   "clave": [
+    "second",
+    "tallest"
+   ],
+   "inicio": 19.38,
+   "fin": 22.384
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/019/voz/08.wav",
+   "texto": "Two hundred years later, the cartoon is still winning.",
+   "clave": [
+    "cartoon",
+    "winning"
+   ],
+   "inicio": 22.534,
+   "fin": 25.134
+  }
+ ]
+}
