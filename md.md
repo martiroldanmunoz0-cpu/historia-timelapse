@@ -196,6 +196,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-10:** 019: **«ahora me parece mucho mejor todo»** (velocidad, animaciones OK). Pero **la voz del narrador no le convence**
   («suena todo el rato igual»). Pide **opciones para cambiar la voz** (siguen sin pagar voces). → 11 muestras en `muestras/narrador/`
   (A0 actual, K1-K7 Kokoro, C1-C3 Chatterbox, C3 = su voz con más emoción). Esperar su elección.
+- **2026-12-10:** **Voz elegida: C3 «100 %»** → **narrador nuevo = Chatterbox clonando `assets/voz/narrador.wav` con emoción**
+  (exaggeration 0.75, cfg 0.4). Es la voz por defecto de `producir.yml` desde hoy (`herramientas/voz/narrador_chatterbox.py`).
+  La antigua (VoxCPM2) solo si el guion pone `"motor_voz": "voxcpm"`. El 019 se rehace con la voz nueva.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -235,7 +238,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
       016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube (adelantados 1 día el 9-12):** 10-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 11-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). 008-eiffel: 10-12 00:00.
 - [ ] **12-12 queda vacío** tras adelantar: producir 2 Shorts (o el siguiente episodio, Pompeya) para ese día. Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
 - [x] **Prueba A/B 017/018:** producidos el 9-12; el usuario decide **no publicarlos** (10-12). Sus lecciones están en la regla 19 y la 20. y con su sí publicarlos en días distintos a la misma hora; comparar % medio visto con `diagnostico.yml` a los 3 días.
-- [ ] **019-napoleon-short (prueba, todo lo nuevo):** producido (25,8 s) y enviado el 10-12; esperar su opinión y su sí.
+- [ ] **019-napoleon-short (prueba, todo lo nuevo):** gustó (10-12); se re-produce con la voz C3. Esperar su sí para programar.
 - [ ] **12-12 está vacío** (se adelantó todo): buen hueco para 017/018.
 - [ ] 012-mammoth: esperar el sí y la fecha. 011 descartado.
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.

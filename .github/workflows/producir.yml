@@ -2,7 +2,7 @@ name: Producir vídeo
 run-name: "Producir ${{ inputs.guion }}"
 
 # Todo el vídeo en GitHub (se ve en «En marcha» del panel):
-#   1) voces de los personajes (Kokoro, gratis)   2) narrador clonado (VoxCPM2, en 16 máquinas, con control de voz)
+#   1) voces de los personajes (Kokoro, gratis)   2) narrador: Chatterbox clonando la voz con emoción (desde el 10-12-2026; "motor_voz": "voxcpm" = la antigua), 16 máquinas
 #   3) montaje + animación + efectos (montar.py + render.js)   4) vídeo al panel (rama gh-pages) y voces al repo
 # Las frases que ya tengan audio en salida/<NNN>/voz/ no se repiten.
 on:
@@ -51,23 +51,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-voz.txt }
+        with: { python-version: "3.11" }
       - name: ¿Faltan frases del narrador en esta parte?
         id: f
         run: |
           F=$(ls guiones/*/"$GUION".json | head -1); EP=$(echo "$GUION" | cut -d- -f1)
           echo "EP=$EP" >> "$GITHUB_ENV"; echo "F=$F" >> "$GITHUB_ENV"
           python3 -c "import json,os,sys;e=json.load(open('$F'));n=[l for l in e['lineas'] if l.get('quien','narrador')=='narrador'];sys.exit(0 if any(k%16==${{ matrix.parte }} and not os.path.exists(f'salida/$EP/voz/{l[\"id\"]}.wav') for k,l in enumerate(n)) else 1)" && echo "falta=1" >> "$GITHUB_OUTPUT" || echo "parte ya hecha"
+      # narrador: Chatterbox (voz elegida el 10-12-2026, muestra C3) salvo que el guion pida "motor_voz": "voxcpm" (voz antigua)
+      - name: Motor de voz
+        if: steps.f.outputs.falta == '1'
+        run: echo "MOTOR=$(python3 -c "import json;print(json.load(open('$F')).get('motor_voz','chatterbox'))")" >> "$GITHUB_ENV"
       - if: steps.f.outputs.falta == '1'
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
-          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -r requirements-voz.txt
+          if [ "$MOTOR" = voxcpm ]; then pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -r requirements-voz.txt; else pip install -r requirements-chatterbox.txt; fi
       - if: steps.f.outputs.falta == '1'
         uses: actions/cache@v4
-        with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
+        with: { path: ~/.cache/huggingface, key: "modelos-voz-${{ env.MOTOR }}-whisper-small-v2" }
       - if: steps.f.outputs.falta == '1'
-        run: python herramientas/voz/clonar_voz.py "$F" "salida/$EP" --parte ${{ matrix.parte }}/16
+        run: |
+          if [ "$MOTOR" = voxcpm ]; then python herramientas/voz/clonar_voz.py "$F" "salida/$EP" --parte ${{ matrix.parte }}/16
+          else python herramientas/voz/narrador_chatterbox.py "$F" "salida/$EP" --parte ${{ matrix.parte }}/16; fi
       - uses: actions/upload-artifact@v4
         with: { name: "voz-narrador-${{ matrix.parte }}", path: "salida/*/voz/", if-no-files-found: ignore }
 
