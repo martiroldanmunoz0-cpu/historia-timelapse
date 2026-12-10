@@ -1,0 +1,137 @@
+{
+ "titulo": "Napoleon Wasn't Short. A Cartoonist Tricked You.",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "SHORT DE PRUEBA con todo lo nuevo: regla 19 ajustada (~28 s, voz +10 %, huecos 0,15 s), regla 20 (4 datos elegidos por enganche), regla 21 (gancho de choque con el contexto dentro) y 21b (frase 2 que sube la apuesta, Bob visible desde el s ~6), mini-giro en cada frase, muerte de Bob + remate al final, pregunta de comentarios solo en pantalla, bucle.",
+ "prueba": "Primer Short con las reglas 19-21b. Comparar la caída del s 4-10 con 001-003 (-27 a -33 %).",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "gancho": {
+  "texto": "Napoleon wasn't short. A British cartoonist tricked you.",
+  "hookscore": 37,
+  "control_regla_21": "1) choque + contexto dentro (Napoleón, el mito, quién) en 8 palabras; 2) fotograma 0: la caricatura diminuta gritando al lado del Napoleón real con la regla de altura; 3) sin 'You know… Why?'; 5) frase 2 sube la apuesta (bebé gritando), no explica; 6) plano nuevo en el s ~2,5. hookscore bajo (premia 'you'+'why'), se acepta por la regla 21."
+ },
+ "datos_elegidos": "Regla 20. Dentro: 1) no era bajito (~5'7\", más que el francés medio) — sorpresa; 2) la caricatura del bebé gritando — se ve y se cuenta en una comida; 3) las pulgadas francesas eran más largas — absurdo; 4) sus guardias eran gigantes — giro visual. Fuera de la voz: el nombre de Gillray, las fechas, 'le petit caporal' (al Ledger/descripción).",
+ "bucle": "La última frase ('…the cartoon is still winning.') enlaza con la primera ('Napoleon wasn't short.'); la vuelta regresa al fotograma 0.",
+ "bob": "Bob aparece en el s ~6 de puntillas en la pared de medir (se anuncia sin decir nada). Al final quiere ser alto: se sube a un cañón y un artillero enciende la mecha (se ve). BOOM: Bob sale volando hacia el cielo. Frase: 'For one second, Bob was the tallest man in France.'",
+ "ledger": {
+  "altura": "~1,69 m (~5 ft 7 in): medida de la autopsia, 5 pieds 2 pouces en unidades francesas. Fuente: Wikipedia 'Napoleon complex'; Britannica 'Was Napoleon short?'",
+  "francés medio": "~1,65 m en la época. Fuente: Wikipedia 'Napoleon complex'",
+  "pulgada": "pouce francés ~2,71 cm frente a la pulgada inglesa 2,54 cm. Fuente: Wikipedia 'Units of measurement in France before the French Revolution'",
+  "caricatura": "James Gillray dibujó a 'Little Boney' diminuto y con rabietas (p. ej. 'Maniac-Raving's or Little Boney in a Strong Fit', 1803). Fuente: Wikipedia 'James Gillray'; National Portrait Gallery",
+  "guardia": "La Guardia Imperial elegía a soldados altos, y a su lado parecía bajo. Fuente: Wikipedia 'Napoleon complex'; Britannica",
+  "bob": "El cañón es el chiste de Bob, no un hecho histórico"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Napoleon_complex",
+  "https://www.britannica.com/story/was-napoleon-short",
+  "https://en.wikipedia.org/wiki/James_Gillray",
+  "https://en.wikipedia.org/wiki/Units_of_measurement_in_France_before_the_French_Revolution"
+ ],
+ "cola": 0.5,
+ "animacion": "napoleon",
+ "nota": "Short 019 · PRUEBA: todo lo nuevo (reglas 19-21b)",
+ "descripcion": "Napoleon was about 5 ft 7, taller than the average Frenchman of his time. So why do we all think he was tiny? A British cartoonist, French inches, and very tall bodyguards. Name another history myth in the comments.",
+ "tags": [
+  "napoleon",
+  "napoleon bonaparte",
+  "was napoleon short",
+  "history myths",
+  "history facts",
+  "french history",
+  "history",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #napoleon",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/019/voz/01.wav",
+   "texto": "Napoleon wasn't short. A British cartoonist tricked you.",
+   "clave": [
+    "short",
+    "cartoonist"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "bebe",
+   "audio": "salida/019/voz/02.wav",
+   "texto": "He drew him tiny. Screaming like a baby.",
+   "clave": [
+    "tiny",
+    "baby"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "medir",
+   "audio": "salida/019/voz/03.wav",
+   "texto": "Really? About 5 foot 7. Taller than the average Frenchman.",
+   "clave": [
+    "5",
+    "7",
+    "taller"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "pulgadas",
+   "audio": "salida/019/voz/04.wav",
+   "texto": "So why '5 foot 2'? French inches were longer.",
+   "clave": [
+    "2",
+    "longer"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "guardia",
+   "audio": "salida/019/voz/05.wav",
+   "texto": "And his bodyguards were giants. Next to them, he looked tiny.",
+   "clave": [
+    "giants",
+    "tiny"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/019/voz/06.wav",
+   "texto": "Bob wanted to look tall too. He found a cannon.",
+   "clave": [
+    "tall",
+    "cannon"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/019/voz/07.wav",
+   "texto": "For one second, Bob was the tallest man in France.",
+   "clave": [
+    "second",
+    "tallest"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/019/voz/08.wav",
+   "texto": "Two hundred years later, the cartoon is still winning.",
+   "clave": [
+    "cartoon",
+    "winning"
+   ]
+  }
+ ]
+}

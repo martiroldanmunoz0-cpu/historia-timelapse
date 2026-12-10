@@ -192,6 +192,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   y después el contexto, o el contexto DENTRO del gancho. Pregunta si falla el gancho o se van después. → Análisis: el gancho pierde ~15 %
   en 4 s, pero la fuga grande es **del s 4 al 10** (la frase de después del gancho). Regla 21 en `docs/06-retencion.md`.
 - **2026-12-10:** Le parece bien la regla 21. Pide **cómo mejorar la frase 2** → regla 21b (técnicas + ejemplos antes/después).
+- **2026-12-10:** «Crea un Short de prueba con todo lo nuevo» → **019-napoleon-short** (Napoleón no era bajito), reglas 19-21b. Programar solo con su sí.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -231,6 +232,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
       016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube (adelantados 1 día el 9-12):** 10-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 11-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). 008-eiffel: 10-12 00:00.
 - [ ] **12-12 queda vacío** tras adelantar: producir 2 Shorts (o el siguiente episodio, Pompeya) para ese día. Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
 - [x] **Prueba A/B 017/018:** producidos el 9-12; el usuario decide **no publicarlos** (10-12). Sus lecciones están en la regla 19 y la 20. y con su sí publicarlos en días distintos a la misma hora; comparar % medio visto con `diagnostico.yml` a los 3 días.
+- [ ] **019-napoleon-short (prueba, todo lo nuevo):** producir, enviar y esperar su opinión y su sí.
 - [ ] **12-12 está vacío** (se adelantó todo): buen hueco para 017/018.
 - [ ] 012-mammoth: esperar el sí y la fecha. 011 descartado.
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
@@ -254,6 +256,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-10: Short de prueba **019 Napoleón** (`napoleon.js`): caricatura «Little Boney», pared de medir, pulgadas francesas vs inglesas, granaderos con gorro de piel, Bob en el cañón. 75 palabras, voz +10 %.
 - 2026-12-10: curvas de los 4 primeros Shorts del s 0 al 16: el gancho pierde ~10-16 % hasta el s 4; del s 4 al 10 se pierde otro ~20-30 %. 005/009/010 aún sin datos (retraso de YouTube).
 - 2026-12-09: guiones 017/018 (hookscore A 73) y animación `vikingos.js` (fiordo, drakkar, casco de Gjermundbu, cascos de Veksø, fragua, tormenta, ópera 1876). `montar.py` acepta `velocidad` (atempo) y `hueco`.
 - 2026-12-09: **Primera analítica real** (datos con ~2 días de retraso; 005/009/010 aún a 0): % medio visto 001=39 %, 002=64 %, **003 Pompeya=91 %**, 004=88 % (35 vistas, casi todo búsqueda).
