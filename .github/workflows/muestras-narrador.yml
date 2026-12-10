@@ -1,0 +1,51 @@
+name: Muestras de narrador
+run-name: "Muestras de narrador (voz nueva)"
+
+# Genera muestras de narrador para elegir voz nueva (todas leen el principio del Short 019) en muestras/narrador/.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  kokoro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "kokoro>=0.9" soundfile "misaki[en]"
+      - run: |
+          python herramientas/voz/muestras_narrador.py kokoro muestras/narrador
+          python herramientas/voz/muestras_narrador.py actual muestras/narrador
+      - uses: actions/upload-artifact@v4
+        with: { name: narrador-kokoro, path: muestras/narrador/ }
+  chatterbox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install chatterbox-tts soundfile
+      - run: python herramientas/voz/muestras_narrador.py chatterbox muestras/narrador
+      - uses: actions/upload-artifact@v4
+        with: { name: narrador-chatterbox, path: muestras/narrador/ }
+  subir:
+    needs: [kokoro, chatterbox]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: muestras/narrador, pattern: "narrador-*", merge-multiple: true }
+      - run: |
+          git config user.name "ledger-bot"; git config user.email "ledger-bot@users.noreply.github.com"
+          git add muestras/narrador && git commit -m "Muestras de narrador" && for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep 6; done
