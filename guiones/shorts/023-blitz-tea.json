@@ -1,0 +1,106 @@
+{
+ "titulo": "He Survived the Blitz Bombs. Then He Went Home for Tea.",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "blitz_te",
+ "relacionado": "L02-london-1940",
+ "hashtags": "#shorts #history #ww2",
+ "fuentes": [
+  "https://www.londonmuseum.org.uk/collections/london-stories/black-saturday-first-day-blitz/",
+  "https://blog.nationalarchives.gov.uk/beginning-london-blitz",
+  "https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom",
+  "https://londonfirejournal.blogspot.com/2008/11/docklands-blitz.html"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/023/voz/01.wav",
+   "texto": "London, 1940. Bombs are falling. Bob runs home... to make tea.",
+   "clave": [
+    "bombs",
+    "tea"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "racion",
+   "audio": "salida/023/voz/02.wav",
+   "texto": "Tea was rationed. Two ounces a week.",
+   "clave": [
+    "rationed",
+    "two"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "fuego",
+   "audio": "salida/023/voz/03.wav",
+   "texto": "Outside, the docks were burning. Over a thousand fires.",
+   "clave": [
+    "burning",
+    "thousand"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "vecina",
+   "audio": "salida/023/voz/04.wav",
+   "texto": "His neighbour begged: Bob. Don't you dare.",
+   "clave": [
+    "dare"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "tetera",
+   "audio": "salida/023/voz/05.wav",
+   "texto": "Bob put the kettle on.",
+   "clave": [
+    "kettle"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/023/voz/06.wav",
+   "texto": "The kettle whistled. Then something else whistled.",
+   "clave": [
+    "kettle",
+    "else"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/023/voz/07.wav",
+   "texto": "Would you risk it for a cup of tea?",
+   "clave": [
+    "risk",
+    "tea"
+   ]
+  }
+ ],
+ "formato": "Short de MOMENTO VIRAL sacado del L02 (la muerte por el té), con escenas propias 9:16 y muerte distinta a la del largo (silbido de la tetera → silbido de la bomba).",
+ "gancho": {
+  "texto": "London, 1940. Bombs are falling. Bob runs home... to make tea.",
+  "hookscore": 40,
+  "control_regla_21": "contexto en 3 palabras + absurdo; fotograma 0: Bob corriendo con la tetera bajo bombas; frase 2 de 6 palabras; plano nuevo."
+ },
+ "bob": "Bob vuelve a casa a hacer té; la tetera silba, luego silba la bomba. Frase: 'The kettle whistled. Then something else whistled.'",
+ "ledger": {
+  "té": "racionado desde julio 1940: 2 oz por adulto y semana (Hansard 23-10-1940; Wikipedia Rationing in the UK)",
+  "fuegos": "más de 1.000 incendios en los muelles hacia las 22:00 del 7-9-1940 (London Fire Journal; relatos de la época)"
+ },
+ "descripcion": "London, September 1940. Bombs falling, more than a thousand fires in the docks, and tea rationed to 2 ounces a week. Bob decided the tea mattered more. Would you risk it? Watch Bob's whole first day of the Blitz in the full video."
+}

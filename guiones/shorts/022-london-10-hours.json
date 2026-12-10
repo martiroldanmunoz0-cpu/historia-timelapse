@@ -1,0 +1,110 @@
+{
+ "titulo": "You Wake Up in London, 1940. You Have 10 Hours.",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "blitz_trailer",
+ "relacionado": "L02-london-1940",
+ "hashtags": "#shorts #history #ww2",
+ "fuentes": [
+  "https://www.londonmuseum.org.uk/collections/london-stories/black-saturday-first-day-blitz/",
+  "https://blog.nationalarchives.gov.uk/beginning-london-blitz",
+  "https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom",
+  "https://londonfirejournal.blogspot.com/2008/11/docklands-blitz.html"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/022/voz/01.wav",
+   "texto": "You wake up in London, 1940. In 10 hours, the sky catches fire.",
+   "clave": [
+    "10",
+    "fire"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "te",
+   "audio": "salida/022/voz/02.wav",
+   "texto": "Bob has no idea. He's making tea.",
+   "clave": [
+    "no",
+    "tea"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "sirenas",
+   "audio": "salida/022/voz/03.wav",
+   "texto": "4:43 p.m. The sirens.",
+   "clave": [
+    "4:43",
+    "sirens"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "bombarderos",
+   "audio": "salida/022/voz/04.wav",
+   "texto": "About 350 German bombers fly up the Thames.",
+   "clave": [
+    "350",
+    "bombers"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "objetivo",
+   "audio": "salida/022/voz/05.wav",
+   "texto": "Their target: the docks. Bob's street.",
+   "clave": [
+    "docks",
+    "street"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/022/voz/06.wav",
+   "texto": "And Bob? Still holding his teacup.",
+   "clave": [
+    "still",
+    "teacup"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/022/voz/07.wav",
+   "texto": "Bob dies tonight. How? That's the stupid part. His full day is linked.",
+   "clave": [
+    "dies",
+    "stupid"
+   ]
+  }
+ ],
+ "formato": "Short TRÁILER de la serie (nuevo 10-12): premisa + cuenta atrás + sirenas, corta en lo más alto; la muerte de Bob se anuncia pero se cuenta en el largo (curiosidad para ir al L02). Escenas propias 9:16.",
+ "gancho": {
+  "texto": "You wake up in London, 1940. In 10 hours, the sky catches fire.",
+  "hookscore": 49,
+  "control_regla_21": "choque + contexto (Londres, 1940) en 13 palabras; fotograma 0: Bob despertando con reloj 10:00:00; frase 2 de 7 palabras con Bob en peligro pronto; plano nuevo en el s ~3."
+ },
+ "bob": "Bob no muere en pantalla: se anuncia ('Bob dies tonight. How? That's the stupid part.') y se remite al largo.",
+ "ledger": {
+  "fecha": "7-9-1940, Black Saturday (Museum of London)",
+  "sirenas": "4.43 pm (Museum of London)",
+  "bombarderos": "~350 (National Archives; otras fuentes 300-400)",
+  "objetivo": "los muelles del East End (National Archives)"
+ },
+ "descripcion": "September 7th, 1940. At 4:43 p.m. the sirens sound and about 350 German bombers fly up the Thames toward the docks: the first day of the Blitz. Bob is still holding his tea. Watch his whole day in the full video."
+}
