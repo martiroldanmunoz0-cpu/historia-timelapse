@@ -204,6 +204,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-10: Para el siguiente Short de prueba dijo "el que tu creeas" → elegido 020 Cleopatra (más cerca del iPhone que de las pirámides). Mismo trato que 019: no se sube ni programa sin su sí.
 - 2026-12-10: 020 Cleopatra: **«no me parece suficientemente interesante, es algo que saltaría»**. No se publica. Lección: los datos-comparación (números abstractos, sin peligro ni escena) no enganchan; lo que mejor retuvo fue Pompeya (91 %) y Titanic (88 %): peligro/muerte, un momento concreto que se ve, misterio. Antes de animar, el tema debe pasar el «¿lo saltarías?».
 - 2026-12-10: Elegir tema: «el que creas que a la gente le puede gustar» → 021 La maldición de Tutankamón.
+- 2026-12-10: Serie «Bob wakes up in…»: los Shorts sacados del largo (013-016) y el largo L02 tienen muy pocas visitas. Quiere: analizar TODO el largo y sacar los momentos con más potencial viral (o rehacer el enfoque); las animaciones están bien, el problema es que la gente se quede en los Shorts y le entren ganas de ver el largo (¿portada?).
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
