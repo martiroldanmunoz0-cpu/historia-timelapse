@@ -188,6 +188,9 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-10:** **Elegir los datos por lo que ENGANCHAN, no por lo "importantes" que sean.** Cada dato tiene que mantener al espectador
   pegado a la pantalla (sorpresa, imagen rara, algo que pueda contar a otros). Un dato importante entra solo si también engancha;
   si no, fuera (o va en el Ledger/descripción). No es «quitar los importantes», es filtrar por enganche.
+- **2026-12-10:** El contexto (qué/dónde/cuándo) **se queda**. **Ganchos MUCHO más fuertes**: primero un gancho que atraiga muchísimo
+  y después el contexto, o el contexto DENTRO del gancho. Pregunta si falla el gancho o se van después. → Análisis: el gancho pierde ~15 %
+  en 4 s, pero la fuga grande es **del s 4 al 10** (la frase de después del gancho). Regla 21 en `docs/06-retencion.md`.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -250,6 +253,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-10: curvas de los 4 primeros Shorts del s 0 al 16: el gancho pierde ~10-16 % hasta el s 4; del s 4 al 10 se pierde otro ~20-30 %. 005/009/010 aún sin datos (retraso de YouTube).
 - 2026-12-09: guiones 017/018 (hookscore A 73) y animación `vikingos.js` (fiordo, drakkar, casco de Gjermundbu, cascos de Veksø, fragua, tormenta, ópera 1876). `montar.py` acepta `velocidad` (atempo) y `hueco`.
 - 2026-12-09: **Primera analítica real** (datos con ~2 días de retraso; 005/009/010 aún a 0): % medio visto 001=39 %, 002=64 %, **003 Pompeya=91 %**, 004=88 % (35 vistas, casi todo búsqueda).
   Caídas: 001 pierde la mitad entre el s 7 y el 17; 002 cae en los s 4-11. 003 (45 s) baja suave y sin caídas fuertes. La API NO da «visto frente a deslizado».

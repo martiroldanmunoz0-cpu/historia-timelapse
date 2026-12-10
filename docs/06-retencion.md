@@ -90,3 +90,19 @@ Antes de meter un dato en el guion, pasa este filtro (si no pasa ninguno, fuera 
 Un dato «importante» (fecha, nombre, contexto) entra **solo si cumple al menos uno**, o si hace falta para entender
 (regla 17: qué, dónde, cuándo en 5 s). Ejemplo 017: «Noruega, 1943» no engancha (fuera de la voz, va en el Ledger);
 «cascos con cuernos de verdad, 1.700 años antes» sí (giro).
+
+## Regla 21 (2026-12-10): ganchos MUY fuertes y el s 4-10 blindado
+**Datos (curva de YouTube Analytics, del s 0 al 10):** el gancho pierde ~10-16 % hasta el s 4 (001: 1,12→1,05; 002: 1,40→1,17; 003: 1,69→1,42),
+pero **del s 4 al 10 se pierde otro ~20-30 %** (001: 1,05→0,71; 002: 1,17→0,84; 003: 1,42→1,04). Fallan las dos cosas, y la segunda más.
+**El gancho:**
+1. **Imagen imposible + frase de choque, con el contexto dentro.** Ej.: «A man walked out of the Louvre with the Mona Lisa under his shirt.»
+   (qué, dónde y la sorpresa en una frase). Nada de «You know X… Why?» ni preguntas de profe.
+2. **Lo que pasa, no lo que sabes**: acción, peligro, algo absurdo o asqueroso que ocurre AHORA en pantalla.
+3. **Promesa de recompensa** cuando cabe: «…and it gets worse.» / «Wait for the sponge.»
+4. Tipos que usar (rotar): imposible-pero-real · peligro inminente con cuenta atrás visual · «you are there» (tú, 12 años, 1900, tu trabajo es…) ·
+   objeto famoso con un detalle que no encaja · cifra absurda con prueba en pantalla.
+**El s 4-10 (la frase 2):**
+5. **La frase 2 nunca explica: sube la apuesta** («And nobody noticed for 24 hours.»). La explicación llega más tarde, a trozos.
+6. **Cambio visual fuerte en el s 3-4** (plano nuevo, zoom, personaje que entra) justo cuando acaba el gancho.
+**Control de gancho:** checklist 1-6 + `hookscore.py` como lectura secundaria (premia «you» + «why» y nos llevaba a ganchos iguales;
+002 sacó 56 y es el más visto, 013 saca 73 con un gancho largo). Se apuntan las dos cosas en el guion.
