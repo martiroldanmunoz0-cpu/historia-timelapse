@@ -64,7 +64,7 @@ jobs:
         run: echo "MOTOR=$(python3 -c "import json;print(json.load(open('$F')).get('motor_voz','chatterbox'))")" >> "$GITHUB_ENV"
       - if: steps.f.outputs.falta == '1'
         run: |
-          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          { sudo apt-get update -q && sudo apt-get install -y -q ffmpeg; } || { echo "apt sin ffmpeg: uso ffmpeg estático"; pip install -q imageio-ffmpeg && sudo ln -sf "$(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg; }
           if [ "$MOTOR" = voxcpm ]; then pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -r requirements-voz.txt; else pip install -r requirements-chatterbox.txt; fi
       - if: steps.f.outputs.falta == '1'
         uses: actions/cache@v4
@@ -88,7 +88,7 @@ jobs:
         with: { node-version: "20" }
       - name: Herramientas (ffmpeg, Chromium, fuentes)
         run: |
-          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+          { sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core; } || { echo "apt sin ffmpeg: uso ffmpeg estático"; pip install -q imageio-ffmpeg && sudo ln -sf "$(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg; }
           sudo apt-get install -y -q fonts-inter || echo "sin Inter en apt"
           npm i --no-save playwright@1 && npx playwright install --with-deps chromium
       - name: Montar y animar
