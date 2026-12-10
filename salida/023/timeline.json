@@ -1,0 +1,99 @@
+{
+ "titulo": "He Survived the Blitz Bombs. Then He Went Home for Tea.",
+ "total": 20.425,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/023/voz/01.wav",
+   "texto": "London, 1940. Bombs are falling. Bob runs home... to make tea.",
+   "clave": [
+    "bombs",
+    "tea"
+   ],
+   "inicio": 0.12,
+   "fin": 4.079
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "racion",
+   "audio": "salida/023/voz/02.wav",
+   "texto": "Tea was rationed. Two ounces a week.",
+   "clave": [
+    "rationed",
+    "two"
+   ],
+   "inicio": 4.229,
+   "fin": 7.14
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "fuego",
+   "audio": "salida/023/voz/03.wav",
+   "texto": "Outside, the docks were burning. Over a thousand fires.",
+   "clave": [
+    "burning",
+    "thousand"
+   ],
+   "inicio": 7.29,
+   "fin": 10.727
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "vecina",
+   "audio": "salida/023/voz/04.wav",
+   "texto": "His neighbour begged: Bob. Don't you dare.",
+   "clave": [
+    "dare"
+   ],
+   "inicio": 10.877,
+   "fin": 13.343
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "tetera",
+   "audio": "salida/023/voz/05.wav",
+   "texto": "Bob put the kettle on.",
+   "clave": [
+    "kettle"
+   ],
+   "inicio": 13.493,
+   "fin": 14.759
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/023/voz/06.wav",
+   "texto": "The kettle whistled. Then something else whistled.",
+   "clave": [
+    "kettle",
+    "else"
+   ],
+   "inicio": 14.909,
+   "fin": 18.199
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/023/voz/07.wav",
+   "texto": "Would you risk it for a cup of tea?",
+   "clave": [
+    "risk",
+    "tea"
+   ],
+   "inicio": 18.349,
+   "fin": 19.775
+  }
+ ]
+}
