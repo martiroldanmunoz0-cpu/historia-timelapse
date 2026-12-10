@@ -191,6 +191,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - **2026-12-10:** El contexto (qué/dónde/cuándo) **se queda**. **Ganchos MUCHO más fuertes**: primero un gancho que atraiga muchísimo
   y después el contexto, o el contexto DENTRO del gancho. Pregunta si falla el gancho o se van después. → Análisis: el gancho pierde ~15 %
   en 4 s, pero la fuga grande es **del s 4 al 10** (la frase de después del gancho). Regla 21 en `docs/06-retencion.md`.
+- **2026-12-10:** Le parece bien la regla 21. Pide **cómo mejorar la frase 2** → regla 21b (técnicas + ejemplos antes/después).
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,

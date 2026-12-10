@@ -106,3 +106,19 @@ pero **del s 4 al 10 se pierde otro ~20-30 %** (001: 1,05→0,71; 002: 1,17→0,
 6. **Cambio visual fuerte en el s 3-4** (plano nuevo, zoom, personaje que entra) justo cuando acaba el gancho.
 **Control de gancho:** checklist 1-6 + `hookscore.py` como lectura secundaria (premia «you» + «why» y nos llevaba a ganchos iguales;
 002 sacó 56 y es el más visto, 013 saca 73 con un gancho largo). Se apuntan las dos cosas en el guion.
+
+### Regla 21b (2026-12-10): cómo escribir la FRASE 2
+**Prueba:** después de la frase 2, ¿el espectador tiene MÁS preguntas que antes? Si la frase 2 responde o explica el gancho → reescribir.
+Forma: ≤10 palabras, sin fechas ni nombres (van en el Ledger), empieza por la acción («And…», «But…», «Then…»), y con **plano nuevo** al empezar.
+Técnicas (rotar):
+1. **Escalada:** lo de antes era malo, esto es peor. «And one sponge. On a stick.»
+2. **Consecuencia inmediata:** lo siguiente que pasa en la historia, no el fondo. «Then the air in New York started eating her.»
+3. **Detalle absurdo que se VE.** «He walked out with it under his shirt.»
+4. **Reloj:** pone un límite de tiempo. «He had 18 hours.»
+5. **Cabo suelto:** algo raro que no se explica todavía. «And nobody noticed for a whole day.»
+6. **Bob en peligro pronto:** Bob aparece haciendo algo tonto en el s 4-6; como todos saben que Bob muere, se quedan a ver CÓMO.
+Antes → después:
+- 010: «So what did you wipe with? Three seconds.» → «And one sponge. On a stick.»
+- 009: «Guess. You've got three seconds.» → «Then New York's air started eating her.»
+- 005: «One Monday, with the Louvre closed, a handyman lifted it off the wall.» → «The thief walked out with it under his shirt.»
+- 002: «Around AD 820, the caliph's men hacked straight into the stone…» → «They dug for weeks. And missed the real door by a few metres.»
