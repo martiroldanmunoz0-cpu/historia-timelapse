@@ -269,6 +269,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-10: 021 Tutankamón programado 12-12 15:00 (WB7ra9wwhvA). Producidos 022 tráiler Londres 1940 (23 s) y 023 Bob y el té (20 s), con 'relacionado' L02; esperando su sí. Vídeo relacionado de Studio: no se puede por API.
 - 2026-12-10: Diagnóstico serie: L01 y L02 con 1 vista cada uno; Shorts normales 120-2.172 vistas; 013/016 ~75 (solo horas publicados). Conclusión: los Shorts de la serie son «datos» sueltos (no dan motivo para ir al largo) y no llevan «Vídeo relacionado». Propuesto: Short tráiler con suspense (premisa + cuenta atrás + sirenas, corte en lo más alto), momentos más virales del L02 (fuego de pimienta, muerte por el té), «Vídeo relacionado» en Studio y pedir impresiones/CTR del L02. Pendiente de su sí.
 - 2026-12-10: Producido 020 Cleopatra (21,8 s, voz C3). Esperando visto bueno; no programado. producir.yml: ffmpeg estático si apt falla (runner sin repos Ubuntu).
 - 2026-12-10: Short de prueba **019 Napoleón** (`napoleon.js`): caricatura «Little Boney», pared de medir, pulgadas francesas vs inglesas, granaderos con gorro de piel, Bob en el cañón. 75 palabras, voz +10 %.
