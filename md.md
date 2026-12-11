@@ -206,6 +206,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-10: Elegir tema: «el que creas que a la gente le puede gustar» → 021 La maldición de Tutankamón.
 - 2026-12-10: Serie «Bob wakes up in…»: los Shorts sacados del largo (013-016) y el largo L02 tienen muy pocas visitas. Quiere: analizar TODO el largo y sacar los momentos con más potencial viral (o rehacer el enfoque); las animaciones están bien, el problema es que la gente se quede en los Shorts y le entren ganas de ver el largo (¿portada?).
 - 2026-12-10: **021 Tutankamón: «este sí que me gusta, súbelo»** → programado el 12-12 15:00 (hueco libre). «Vídeo relacionado» de las series: quiere que lo ponga yo (la API de YouTube no lo permite → avisado). **Datos sueltos valen** («primero hay que conseguir suscriptores»): se hacen LAS DOS cosas — Shorts de datos y Shorts tráiler/momentos virales que lleven al largo. 014/015 se quedan.
+- 2026-12-11: **022 y 023 aprobados: «publícalos a esas horas»** → 13-12 15:00 (022 tráiler) y 21:00 (023 té), hora de España.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
