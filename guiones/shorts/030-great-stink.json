@@ -1,0 +1,131 @@
+{
+ "titulo": "London Smelled So Bad in 1858, They Called It the Great Stink",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "hedor",
+ "hashtags": "#shorts #history #london",
+ "formato": "Short reglas 19-21b + voz C3. Tema aprobado el 12-12 (lista de temas).",
+ "gancho": {
+  "texto": "In 1858, London smelled so bad they gave it a name: the Great Stink.",
+  "hookscore": 40,
+  "control_regla_21": "qué+dónde+cuándo (peste del Támesis, Londres, 1858) en la primera frase; fotograma 0: Parlamento junto a un Támesis verde con nubes de hedor y gente tapándose la nariz, sello GREAT STINK; frase 2 concreta (aguas fecales + ola de calor); plano nuevo."
+ },
+ "bob": "Bob se da un baño en el Támesis de 1858 para refrescarse. Frase: 'In that river? Bob lasted one stroke.'",
+ "ledger": {
+  "qué": "El Gran Hedor (Great Stink), Londres, verano de ~1858 (Wikipedia 'Great Stink'; London Museum)",
+  "causa": "aguas residuales vertidas al Támesis + ola de calor (Wikipedia; London Museum)",
+  "cortinas": "cortinas del Parlamento empapadas en cloruro de cal, sin éxito (London Museum; HowStuffWorks)",
+  "ley": "ley presentada el ~15-07-1858 y aprobada el ~02-08-1858: ~18 días (Historic UK)",
+  "cloacas": "Bazalgette: ~1.100 millas (~1.800 km) de alcantarillas de calle y ~82 millas de colectores; aún en uso (Wikipedia 'Great Stink'; London Museum)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Great_Stink",
+  "https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858",
+  "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Londons-Great-Stink/",
+  "https://history.howstuffworks.com/historical-events/ridiculous-history-the-great-stink-london.htm"
+ ],
+ "descripcion": "In the summer of 1858, sewage in the River Thames plus a heatwave made London smell so bad it got a name: the Great Stink. Parliament soaked its curtains in chloride of lime. When that failed, a sewer law passed in about 18 days, and Joseph Bazalgette built about 1,100 miles of sewers that London still uses. Could you work next to that river?",
+ "tags": [
+  "great stink",
+  "great stink 1858",
+  "london history",
+  "river thames",
+  "bazalgette",
+  "victorian london",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/030/voz/01.wav",
+   "texto": "In 1858, London smelled so bad they gave it a name: the Great Stink.",
+   "clave": [
+    "smelled",
+    "stink"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "rio",
+   "audio": "salida/030/voz/02.wav",
+   "texto": "The Thames was full of sewage. Then came a heatwave.",
+   "clave": [
+    "sewage",
+    "heatwave"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "cortinas",
+   "audio": "salida/030/voz/03.wav",
+   "texto": "Parliament soaked its curtains in chemicals to block the smell.",
+   "clave": [
+    "curtains",
+    "smell"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "ley",
+   "audio": "salida/030/voz/04.wav",
+   "texto": "It didn't work. So they passed a law in eighteen days.",
+   "clave": [
+    "work",
+    "eighteen"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "cloacas",
+   "audio": "salida/030/voz/05.wav",
+   "texto": "They built about eleven hundred miles of sewers. London still uses them.",
+   "clave": [
+    "sewers",
+    "still"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/030/voz/06.wav",
+   "texto": "Bob thought a swim would cool him down.",
+   "clave": [
+    "swim",
+    "cool"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/030/voz/07.wav",
+   "texto": "In that river? Bob lasted one stroke.",
+   "clave": [
+    "river",
+    "stroke"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/030/voz/08.wav",
+   "texto": "Could you work next to that river?",
+   "clave": [
+    "work",
+    "river"
+   ]
+  }
+ ]
+}
