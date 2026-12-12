@@ -208,6 +208,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-10: **021 Tutankamón: «este sí que me gusta, súbelo»** → programado el 12-12 15:00 (hueco libre). «Vídeo relacionado» de las series: quiere que lo ponga yo (la API de YouTube no lo permite → avisado). **Datos sueltos valen** («primero hay que conseguir suscriptores»): se hacen LAS DOS cosas — Shorts de datos y Shorts tráiler/momentos virales que lleven al largo. 014/015 se quedan.
 - 2026-12-11: **022 y 023 aprobados: «publícalos a esas horas»** → 13-12 15:00 (022 tráiler) y 21:00 (023 té), hora de España.
 - 2026-12-12: **Días sin vídeo largo: 3 Shorts** (antes 2). Horas propuestas: 15:00, 18:00 y 21:00 (España). Revisar huecos y añadir vídeos.
+- 2026-12-12: **«Todos los temas me parecen bien, tú decides qué días publicas»** → aprobados: emús (024), Napoleón y conejos, plaga del baile 1518, médicos de la peste, Barbanegra, melaza de Boston, Gran Hedor 1858, Lincoln luchador, cuervos de la Torre. Claude elige las fechas y programa. Largo L03 Pompeya pasa al jue 17-12 (el lun 14 = 3 Shorts).
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -243,6 +244,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
+- [ ] **Plan Shorts 12-16 dic (15/18/21 h):** 12: 021✓, 025 Napoleón-conejos 18:00, 024 emús 21:00 · 13: 022✓ 15:00, 026 18:00, 023✓ 21:00 · 14: 027, 028, 029 · 15: 030, 031, 032 · 16: 033 + 2 · 17: L03 Pompeya 19:00 + 1 Short 15:00.
 - [x] **Serie «Bob wakes up in…», ep. 1 Londres 1940:** largo L02 (`blitz.js`, ~6,5 min) + Shorts 013 Keep Calm, 014 raciones, 015 metro,
       016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube (adelantados 1 día el 9-12):** 10-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 11-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). 008-eiffel: 10-12 00:00.
 - [ ] **12-12 queda vacío** tras adelantar: producir 2 Shorts (o el siguiente episodio, Pompeya) para ese día. Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
