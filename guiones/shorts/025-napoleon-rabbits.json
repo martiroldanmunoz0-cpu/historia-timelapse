@@ -1,0 +1,129 @@
+{
+ "titulo": "Napoleon Conquered Europe. Then He Lost a Battle to Rabbits.",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "conejos",
+ "hashtags": "#shorts #history #napoleon",
+ "formato": "Short reglas 19-21b + voz C3. Tema aprobado el 12-12 (lista de temas).",
+ "gancho": {
+  "texto": "Napoleon conquered half of Europe. Then he lost a battle to rabbits.",
+  "hookscore": 39,
+  "control_regla_21": "choque + contexto (Napoleón, Europa) en 12 palabras; fotograma 0: Napoleón con bicornio ante un muro de conejos y sello DEFEATED?!; frase 2 de 9 palabras, acción; plano nuevo."
+ },
+ "bob": "Bob se queda a luchar con una zanahoria; la marea de conejos le pasa por encima. Frase: 'Hundreds of rabbits. One carrot. No more Bob.'",
+ "ledger": {
+  "cuándo": "julio de 1807, tras los tratados de Tilsit (Mental Floss; History Answers)",
+  "quién": "la organizó Berthier, jefe de estado mayor (Mental Floss)",
+  "cuántos": "cientos de conejos; algunas versiones dicen ~1.000 o hasta ~3.000 (Ripley's; The Star fact-check)",
+  "granja": "eran conejos domésticos comprados a granjeros: creían que les traían comida (Mental Floss)",
+  "carroza": "Napoleón se retiró a su carruaje (memorias del general Thiébault, publicadas en 1895; algunos historiadores lo toman con cautela)"
+ },
+ "fuentes": [
+  "https://www.mentalfloss.com/article/51364/time-napoleon-was-attacked-rabbits",
+  "https://www.historyanswers.co.uk/people-politics/napoleons-battle-against-rabbits/",
+  "https://www.thestar.com.my/news/true-or-not/2024/09/05/quickcheck-did-a-hunt-cause-napoleon-bonaparte-to-retreat-due-to-rabbits",
+  "https://www.ripleys.com/stories/attacked-by-rabbits"
+ ],
+ "descripcion": "July 1807: after the Treaties of Tilsit, Berthier organised a rabbit hunt for Napoleon. But the rabbits came from farms, thought the emperor meant food, and charged. Napoleon retreated to his carriage (according to General Thiébault's memoirs). Who wins?",
+ "tags": [
+  "napoleon",
+  "napoleon rabbits",
+  "funny history",
+  "history facts",
+  "napoleon bonaparte",
+  "1807",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/025/voz/01.wav",
+   "texto": "Napoleon conquered half of Europe. Then he lost a battle to rabbits.",
+   "clave": [
+    "europe",
+    "rabbits"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "caza",
+   "audio": "salida/025/voz/02.wav",
+   "texto": "They released hundreds of rabbits for a royal hunt.",
+   "clave": [
+    "hundreds",
+    "hunt"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "granja",
+   "audio": "salida/025/voz/03.wav",
+   "texto": "But these were farm rabbits. They thought he had food.",
+   "clave": [
+    "farm",
+    "food"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "carga",
+   "audio": "salida/025/voz/04.wav",
+   "texto": "So they didn't run away. They charged.",
+   "clave": [
+    "charged"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "huida",
+   "audio": "salida/025/voz/05.wav",
+   "texto": "Napoleon ran for his carriage. The rabbits followed.",
+   "clave": [
+    "carriage",
+    "followed"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/025/voz/06.wav",
+   "texto": "Bob stayed to fight. He brought a carrot.",
+   "clave": [
+    "fight",
+    "carrot"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/025/voz/07.wav",
+   "texto": "Hundreds of rabbits. One carrot. No more Bob.",
+   "clave": [
+    "carrot",
+    "bob"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/025/voz/08.wav",
+   "texto": "Who wins? Napoleon, or a wall of bunnies?",
+   "clave": [
+    "napoleon",
+    "bunnies"
+   ]
+  }
+ ]
+}
