@@ -1,0 +1,114 @@
+{
+ "titulo": "Blackbeard Set His Own Beard on Fire. On Purpose.",
+ "total": 25.451,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/028/voz/01.wav",
+   "texto": "You've heard of Blackbeard. You haven't heard he set his own beard on fire.",
+   "clave": [
+    "beard",
+    "fire"
+   ],
+   "inicio": 0.12,
+   "fin": 2.828
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "mechas",
+   "audio": "salida/028/voz/02.wav",
+   "texto": "He tucked burning fuses under his hat before a fight.",
+   "clave": [
+    "burning",
+    "hat"
+   ],
+   "inicio": 2.978,
+   "fin": 5.9
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "humo",
+   "audio": "salida/028/voz/03.wav",
+   "texto": "Smoke around his face. Sailors thought he was the devil.",
+   "clave": [
+    "smoke",
+    "devil"
+   ],
+   "inicio": 6.05,
+   "fin": 10.323
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "rendicion",
+   "audio": "salida/028/voz/04.wav",
+   "texto": "It worked. Many ships just gave up without a fight.",
+   "clave": [
+    "worked",
+    "gave"
+   ],
+   "inicio": 10.473,
+   "fin": 13.254
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "final_bb",
+   "audio": "salida/028/voz/05.wav",
+   "texto": "His last fight? Shot five times. Cut about twenty times.",
+   "clave": [
+    "five",
+    "twenty"
+   ],
+   "inicio": 13.404,
+   "fin": 16.585
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/028/voz/06.wav",
+   "texto": "Bob copied the look. Fuses and all.",
+   "clave": [
+    "copied",
+    "fuses"
+   ],
+   "inicio": 16.735,
+   "fin": 19.273
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/028/voz/07.wav",
+   "texto": "Blackbeard's beard was real. Bob's was made of straw.",
+   "clave": [
+    "real",
+    "straw"
+   ],
+   "inicio": 19.423,
+   "fin": 23.073
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/028/voz/08.wav",
+   "texto": "Would you surrender to this face?",
+   "clave": [
+    "surrender",
+    "face"
+   ],
+   "inicio": 23.223,
+   "fin": 24.801
+  }
+ ]
+}
