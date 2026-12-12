@@ -244,7 +244,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Plan Shorts 12-16 dic (15/18/21 h):** 12: 021✓, 025 Napoleón-conejos 18:00, 024 emús 21:00 · 13: 022✓ 15:00, 026 18:00, 023✓ 21:00 · 14: 027, 028, 029 · 15: 030, 031, 032 · 16: 033 + 2 · 17: L03 Pompeya 19:00 + 1 Short 15:00.
+- [ ] **Plan Shorts 12-17 dic (15/18/21 h):** 12: 021✓ 15:00, 025✓ 18:00, 024✓ 21:00 · 13: 022✓ 15:00, 026✓ 18:00, 023✓ 21:00 · 14: 027✓ 15:00, 028 18:00, 029 21:00 · 15: 030, 031, 032 · 16: 033 + 2 · 17: L03 Pompeya 19:00 + 1 Short 15:00. (✓ = programado en YouTube; 028-032 producidos/en producción.)
 - [x] **Serie «Bob wakes up in…», ep. 1 Londres 1940:** largo L02 (`blitz.js`, ~6,5 min) + Shorts 013 Keep Calm, 014 raciones, 015 metro,
       016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube (adelantados 1 día el 9-12):** 10-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 11-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). 008-eiffel: 10-12 00:00.
 - [ ] **12-12 queda vacío** tras adelantar: producir 2 Shorts (o el siguiente episodio, Pompeya) para ese día. Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
@@ -273,6 +273,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-12: Programados 025 Napoleón-conejos (12-12 18:00, 0MXU_CywmbM), 026 plaga del baile (13-12 18:00, CBdk-kURSpE), 027 médicos de la peste (14-12 15:00, lU2dYrb015s). Guiones+animaciones nuevos: 028 Barbanegra (`barbanegra.js`), 029 melaza de Boston (`melaza.js`), 030 Gran Hedor (`hedor.js`), 031 Lincoln luchador (`lincoln.js`), 032 cuervos de la Torre (`cuervos.js`). Ojo: `producir.yml` quiere el nombre corto del guion (p. ej. 028-blackbeard), no la ruta.
 - 2026-12-10: 021 Tutankamón programado 12-12 15:00 (WB7ra9wwhvA). Producidos 022 tráiler Londres 1940 (23 s) y 023 Bob y el té (20 s), con 'relacionado' L02; esperando su sí. Vídeo relacionado de Studio: no se puede por API.
 - 2026-12-10: Diagnóstico serie: L01 y L02 con 1 vista cada uno; Shorts normales 120-2.172 vistas; 013/016 ~75 (solo horas publicados). Conclusión: los Shorts de la serie son «datos» sueltos (no dan motivo para ir al largo) y no llevan «Vídeo relacionado». Propuesto: Short tráiler con suspense (premisa + cuenta atrás + sirenas, corte en lo más alto), momentos más virales del L02 (fuego de pimienta, muerte por el té), «Vídeo relacionado» en Studio y pedir impresiones/CTR del L02. Pendiente de su sí.
 - 2026-12-10: Producido 020 Cleopatra (21,8 s, voz C3). Esperando visto bueno; no programado. producir.yml: ffmpeg estático si apt falla (runner sin repos Ubuntu).
