@@ -1,0 +1,129 @@
+{
+ "titulo": "A Roman Emperor Taxed Pee. Here's Why.",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "orina",
+ "hashtags": "#shorts #history #rome",
+ "formato": "Short reglas 19-21b + voz C3. Tema nuevo elegido por mí (12-12).",
+ "gancho": {
+  "texto": "A Roman emperor put a tax on pee. His son was disgusted.",
+  "hookscore": 35,
+  "control_regla_21": "qué+dónde (impuesto sobre la orina, Roma) + choque en la frase 1; frase 2 con reacción humana (el hijo, asqueado). Fotograma 0: emperador con corona de laurel junto a una vasija de orina y moneda, sello PEE TAX; frase 2 concreta; plano nuevo."
+ },
+ "bob": "Bob trabaja de batanero pisando togas en una tina de orina y resbala. Frase: 'Stomping togas in a tub of pee. Then he slipped.'",
+ "ledger": {
+  "lavanderías": "los bataneros (fullones) usaban orina (amoníaco) para lavar y blanquear la lana de las togas (Wikipedia 'Fulling'; Amusing Planet)",
+  "impuesto": "Vespasiano reimplantó el impuesto sobre la orina de los urinarios públicos (vectigal urinae) hacia ~70 d. C. (Wikipedia 'Pecunia non olet')",
+  "moneda": "Tito se quejó; Vespasiano le acercó una moneda y preguntó si olía (Suetonio, 'Vida de Vespasiano' 23; Wikipedia)",
+  "frase": "'Pecunia non olet' (el dinero no huele); urinarios 'vespasiennes' en Francia y 'vespasiani' en Italia (Wikipedia)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Pecunia_non_olet",
+  "https://en.wikipedia.org/wiki/Fulling",
+  "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Vespasian*.html",
+  "https://www.amusingplanet.com/2025/07/pecunia-non-olet-urine-tax-of-ancient.html"
+ ],
+ "descripcion": "Roman laundries (fullers) used urine to clean and whiten togas, so Emperor Vespasian taxed the urine from public toilets. When his son Titus complained, Vespasian held a coin to his nose and asked if it smelled: 'pecunia non olet', money doesn't stink. French urinals are still called vespasiennes. Would you work in a Roman laundry?",
+ "tags": [
+  "ancient rome",
+  "vespasian",
+  "urine tax",
+  "pecunia non olet",
+  "roman history",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/034/voz/01.wav",
+   "texto": "A Roman emperor put a tax on pee. His son was disgusted.",
+   "clave": [
+    "tax",
+    "pee"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "lavanderia",
+   "audio": "salida/034/voz/02.wav",
+   "texto": "Pee was valuable. Roman laundries used it to clean togas.",
+   "clave": [
+    "valuable",
+    "togas"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "impuesto",
+   "audio": "salida/034/voz/03.wav",
+   "texto": "So Emperor Vespasian taxed the urine from public toilets.",
+   "clave": [
+    "Vespasian",
+    "toilets"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "moneda",
+   "audio": "salida/034/voz/04.wav",
+   "texto": "His son complained. Vespasian held a coin to his nose. Does it smell?",
+   "clave": [
+    "coin",
+    "smell"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "frase",
+   "audio": "salida/034/voz/05.wav",
+   "texto": "Money doesn't stink. In France, urinals are still named after him.",
+   "clave": [
+    "stink",
+    "urinals"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/034/voz/06.wav",
+   "texto": "Bob got a job at the laundry.",
+   "clave": [
+    "job",
+    "laundry"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/034/voz/07.wav",
+   "texto": "Stomping togas in a tub of pee. Then he slipped.",
+   "clave": [
+    "tub",
+    "slipped"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/034/voz/08.wav",
+   "texto": "Would you work in a Roman laundry?",
+   "clave": [
+    "work",
+    "laundry"
+   ]
+  }
+ ]
+}
