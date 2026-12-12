@@ -1,0 +1,114 @@
+{
+ "titulo": "Russia's Tsar Taxed Beards. And Shaved Nobles Himself.",
+ "total": 27.961,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/035/voz/01.wav",
+   "texto": "In 1698, Russia's tsar came home from Europe and shaved his nobles himself.",
+   "clave": [
+    "shaved",
+    "himself"
+   ],
+   "inicio": 0.12,
+   "fin": 5.906
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "tsar",
+   "audio": "salida/035/voz/02.wav",
+   "texto": "Peter the Great thought beards made Russia look backward.",
+   "clave": [
+    "beards",
+    "backward"
+   ],
+   "inicio": 6.056,
+   "fin": 8.568
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "impuesto",
+   "audio": "salida/035/voz/03.wav",
+   "texto": "So he made a beard tax. Keep your beard? Pay every year.",
+   "clave": [
+    "tax",
+    "pay"
+   ],
+   "inicio": 8.718,
+   "fin": 12.258
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "ficha",
+   "audio": "salida/035/voz/04.wav",
+   "texto": "Payers carried a token. It said: money taken.",
+   "clave": [
+    "token",
+    "money"
+   ],
+   "inicio": 12.408,
+   "fin": 15.58
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "fin",
+   "audio": "salida/035/voz/05.wav",
+   "texto": "Rich men paid the most. The tax lasted until 1772.",
+   "clave": [
+    "Rich",
+    "1772"
+   ],
+   "inicio": 15.73,
+   "fin": 19.921
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/035/voz/06.wav",
+   "texto": "Bob refused to pay. And refused to shave.",
+   "clave": [
+    "pay",
+    "shave"
+   ],
+   "inicio": 20.071,
+   "fin": 22.669
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/035/voz/07.wav",
+   "texto": "So he grew it in protest. Then he tripped on it.",
+   "clave": [
+    "protest",
+    "tripped"
+   ],
+   "inicio": 22.819,
+   "fin": 25.026
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/035/voz/08.wav",
+   "texto": "Would you pay to keep your beard?",
+   "clave": [
+    "pay",
+    "beard"
+   ],
+   "inicio": 25.176,
+   "fin": 27.311
+  }
+ ]
+}
