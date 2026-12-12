@@ -1,0 +1,114 @@
+{
+ "titulo": "In 1518, 400 People Danced in the Street and Couldn't Stop",
+ "total": 28.558,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/026/voz/01.wav",
+   "texto": "In 1518, a woman in Strasbourg started dancing. And she couldn't stop.",
+   "clave": [
+    "dancing",
+    "stop"
+   ],
+   "inicio": 0.12,
+   "fin": 4.148
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "semana",
+   "audio": "salida/026/voz/02.wav",
+   "texto": "A week later, dozens of strangers joined her.",
+   "clave": [
+    "dozens",
+    "joined"
+   ],
+   "inicio": 4.298,
+   "fin": 6.502
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "mes",
+   "audio": "salida/026/voz/03.wav",
+   "texto": "Within a month, up to 400 people were dancing in the streets.",
+   "clave": [
+    "400",
+    "streets"
+   ],
+   "inicio": 6.652,
+   "fin": 10.158
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "cura",
+   "audio": "salida/026/voz/04.wav",
+   "texto": "The city's cure? More dancing. They hired musicians.",
+   "clave": [
+    "cure",
+    "musicians"
+   ],
+   "inicio": 10.308,
+   "fin": 14.602
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "colapso",
+   "audio": "salida/026/voz/05.wav",
+   "texto": "Some danced until they collapsed. Some say a few never got up.",
+   "clave": [
+    "collapsed",
+    "never"
+   ],
+   "inicio": 14.752,
+   "fin": 18.126
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/026/voz/06.wav",
+   "texto": "Bob joined in. Just one song.",
+   "clave": [
+    "one",
+    "song"
+   ],
+   "inicio": 18.276,
+   "fin": 20.132
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/026/voz/07.wav",
+   "texto": "Bob danced for three days. Then his legs quit first.",
+   "clave": [
+    "three",
+    "legs"
+   ],
+   "inicio": 20.282,
+   "fin": 25.496
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/026/voz/08.wav",
+   "texto": "What do you think caused it? Tell me below.",
+   "clave": [
+    "caused",
+    "below"
+   ],
+   "inicio": 25.646,
+   "fin": 27.908
+  }
+ ]
+}
