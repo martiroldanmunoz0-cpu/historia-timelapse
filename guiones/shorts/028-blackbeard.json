@@ -1,0 +1,128 @@
+{
+ "titulo": "Blackbeard Set His Own Beard on Fire. On Purpose.",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "barbanegra",
+ "hashtags": "#shorts #history #pirates",
+ "formato": "Short reglas 19-21b + voz C3. Tema aprobado el 12-12 (lista de temas).",
+ "gancho": {
+  "texto": "You've heard of Blackbeard. You haven't heard he set his own beard on fire.",
+  "hookscore": 43,
+  "control_regla_21": "choque + contexto (Barbanegra, pirata) en 11 palabras; fotograma 0: Barbanegra con mechas humeando bajo el sombrero y sello ON PURPOSE; frase 2 de 10 palabras, acción concreta; plano nuevo."
+ },
+ "bob": "Bob copia el look con una barba de paja y mechas; arde. Frase: 'Blackbeard's beard was real. Bob's was made of straw.'",
+ "ledger": {
+  "quién": "Edward Teach o Thatch, 'Barbanegra', pirata (~1680-1718) (Britannica 'Blackbeard')",
+  "mechas": "mechas lentas encendidas bajo el sombrero para envolverse en humo (Charles Johnson, 'A General History of the Pyrates', 1724; Wikipedia 'Blackbeard')",
+  "miedo": "confiaba en su imagen terrible; muchos barcos se rendían sin luchar (Britannica; Wikipedia)",
+  "muerte": "22-11-1718, Ocracoke: según el teniente Maynard, 5 disparos y ~20 cortes graves (Wikipedia 'Blackbeard')"
+ },
+ "fuentes": [
+  "https://www.britannica.com/biography/Blackbeard",
+  "https://en.wikipedia.org/wiki/Blackbeard",
+  "https://www.gutenberg.org/ebooks/40580"
+ ],
+ "descripcion": "Blackbeard tucked lit fuses under his hat before a fight, so his face was wrapped in smoke. Many crews surrendered without a fight. His last battle, in 1718, took five gunshots and about twenty cuts. Would you surrender to this face?",
+ "tags": [
+  "blackbeard",
+  "pirates",
+  "pirate history",
+  "edward teach",
+  "golden age of piracy",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/028/voz/01.wav",
+   "texto": "You've heard of Blackbeard. You haven't heard he set his own beard on fire.",
+   "clave": [
+    "beard",
+    "fire"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "mechas",
+   "audio": "salida/028/voz/02.wav",
+   "texto": "He tucked burning fuses under his hat before a fight.",
+   "clave": [
+    "burning",
+    "hat"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "humo",
+   "audio": "salida/028/voz/03.wav",
+   "texto": "Smoke around his face. Sailors thought he was the devil.",
+   "clave": [
+    "smoke",
+    "devil"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "rendicion",
+   "audio": "salida/028/voz/04.wav",
+   "texto": "It worked. Many ships just gave up without a fight.",
+   "clave": [
+    "worked",
+    "gave"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "final_bb",
+   "audio": "salida/028/voz/05.wav",
+   "texto": "His last fight? Shot five times. Cut about twenty times.",
+   "clave": [
+    "five",
+    "twenty"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/028/voz/06.wav",
+   "texto": "Bob copied the look. Fuses and all.",
+   "clave": [
+    "copied",
+    "fuses"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/028/voz/07.wav",
+   "texto": "Blackbeard's beard was real. Bob's was made of straw.",
+   "clave": [
+    "real",
+    "straw"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/028/voz/08.wav",
+   "texto": "Would you surrender to this face?",
+   "clave": [
+    "surrender",
+    "face"
+   ]
+  }
+ ]
+}
