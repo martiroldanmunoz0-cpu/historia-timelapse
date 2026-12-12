@@ -1,0 +1,114 @@
+{
+ "titulo": "The Plague Doctor Mask Isn't From the Black Death",
+ "total": 26.208,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/027/voz/01.wav",
+   "texto": "You've seen this plague doctor mask. It's not from the Black Death.",
+   "clave": [
+    "plague",
+    "not"
+   ],
+   "inicio": 0.12,
+   "fin": 3.691
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "tarde",
+   "audio": "salida/027/voz/02.wav",
+   "texto": "It showed up almost 300 years later.",
+   "clave": [
+    "300",
+    "later"
+   ],
+   "inicio": 3.841,
+   "fin": 7.005
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "pico",
+   "audio": "salida/027/voz/03.wav",
+   "texto": "The beak was stuffed with flowers and herbs. Doctors thought bad air spread disease.",
+   "clave": [
+    "herbs",
+    "air"
+   ],
+   "inicio": 7.155,
+   "fin": 11.881
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "palo",
+   "audio": "salida/027/voz/04.wav",
+   "texto": "The stick? To poke patients without touching them.",
+   "clave": [
+    "stick",
+    "poke"
+   ],
+   "inicio": 12.031,
+   "fin": 14.917
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "ojos",
+   "audio": "salida/027/voz/05.wav",
+   "texto": "And glass eyes, to keep the bad air out.",
+   "clave": [
+    "glass",
+    "air"
+   ],
+   "inicio": 15.067,
+   "fin": 18.135
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/027/voz/06.wav",
+   "texto": "Bob thought the beak was full of snacks.",
+   "clave": [
+    "beak",
+    "snacks"
+   ],
+   "inicio": 18.285,
+   "fin": 20.417
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/027/voz/07.wav",
+   "texto": "He took the mask off to eat them. The plague said thank you.",
+   "clave": [
+    "off",
+    "plague"
+   ],
+   "inicio": 20.567,
+   "fin": 23.734
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/027/voz/08.wav",
+   "texto": "Would you let this doctor treat you?",
+   "clave": [
+    "doctor",
+    "treat"
+   ],
+   "inicio": 23.884,
+   "fin": 25.558
+  }
+ ]
+}
