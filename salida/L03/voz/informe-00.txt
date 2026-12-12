@@ -1,0 +1,4 @@
+01  95%  67s  «You wake up in Pompeii on its last day.  You have 7 hours before the mountain explodes.  What do you do?»
+17  100%  68s  «9 a.m. The Forum, the heart of town. Temples, shops, the market, and the law courts.»
+35  95%  64s  «The stones keep falling for hours.  They pile up in the streets and on the roofs.  One meter, then two.»
+51  100%  39s  «So tell me in the comments, would you have run or stayed inside?»
