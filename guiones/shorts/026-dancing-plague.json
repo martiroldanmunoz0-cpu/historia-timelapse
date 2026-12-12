@@ -1,0 +1,129 @@
+{
+ "titulo": "In 1518, 400 People Danced in the Street and Couldn't Stop",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "baile",
+ "hashtags": "#shorts #history #medieval",
+ "formato": "Short reglas 19-21b + voz C3. Tema aprobado el 12-12 (lista de temas).",
+ "gancho": {
+  "texto": "In 1518, a woman in Strasbourg started dancing. And she couldn't stop.",
+  "hookscore": 43,
+  "control_regla_21": "choque + contexto (1518, Estrasburgo) en 12 palabras; fotograma 0: una mujer bailando sola en la plaza y sello CAN'T STOP; frase 2 de 8 palabras, escalada; plano nuevo."
+ },
+ "bob": "Bob se une 'solo una canción'; baila 3 días y se desploma. Frase: 'Bob danced for three days. Then his legs quit first.'",
+ "ledger": {
+  "inicio": "julio de 1518, Estrasburgo: Frau Troffea empieza a bailar en la calle (Wikipedia 'Dancing plague of 1518'; History.com)",
+  "semana": "~34 personas en una semana (Wikipedia)",
+  "mes": "hasta ~400 en un mes (Wikipedia; cifras discutidas)",
+  "cura": "las autoridades recetaron más baile: escenario y músicos (Wikipedia; John Waller)",
+  "muertes": "algunas crónicas hablan de muertos; no está confirmado (Wikipedia)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+  "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+  "https://www.britannica.com/event/dancing-plague-of-1518"
+ ],
+ "descripcion": "Strasbourg, July 1518: Frau Troffea started dancing in the street and couldn't stop. Within a week dozens had joined her, and within a month up to 400 people were dancing. The city's cure? More dancing, with hired musicians. What do you think caused it?",
+ "tags": [
+  "dancing plague",
+  "dancing plague of 1518",
+  "strasbourg",
+  "medieval history",
+  "weird history",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/026/voz/01.wav",
+   "texto": "In 1518, a woman in Strasbourg started dancing. And she couldn't stop.",
+   "clave": [
+    "dancing",
+    "stop"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "semana",
+   "audio": "salida/026/voz/02.wav",
+   "texto": "A week later, dozens of strangers joined her.",
+   "clave": [
+    "dozens",
+    "joined"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "mes",
+   "audio": "salida/026/voz/03.wav",
+   "texto": "Within a month, up to 400 people were dancing in the streets.",
+   "clave": [
+    "400",
+    "streets"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "cura",
+   "audio": "salida/026/voz/04.wav",
+   "texto": "The city's cure? More dancing. They hired musicians.",
+   "clave": [
+    "cure",
+    "musicians"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "colapso",
+   "audio": "salida/026/voz/05.wav",
+   "texto": "Some danced until they collapsed. Some say a few never got up.",
+   "clave": [
+    "collapsed",
+    "never"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/026/voz/06.wav",
+   "texto": "Bob joined in. Just one song.",
+   "clave": [
+    "one",
+    "song"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/026/voz/07.wav",
+   "texto": "Bob danced for three days. Then his legs quit first.",
+   "clave": [
+    "three",
+    "legs"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/026/voz/08.wav",
+   "texto": "What do you think caused it? Tell me below.",
+   "clave": [
+    "caused",
+    "below"
+   ]
+  }
+ ]
+}
