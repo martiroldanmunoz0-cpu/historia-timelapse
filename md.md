@@ -209,6 +209,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-11: **022 y 023 aprobados: «publícalos a esas horas»** → 13-12 15:00 (022 tráiler) y 21:00 (023 té), hora de España.
 - 2026-12-12: **Días sin vídeo largo: 3 Shorts** (antes 2). Horas propuestas: 15:00, 18:00 y 21:00 (España). Revisar huecos y añadir vídeos.
 - 2026-12-12: **«Todos los temas me parecen bien, tú decides qué días publicas»** → aprobados: emús (024), Napoleón y conejos, plaga del baile 1518, médicos de la peste, Barbanegra, melaza de Boston, Gran Hedor 1858, Lincoln luchador, cuervos de la Torre. Claude elige las fechas y programa. Largo L03 Pompeya pasa al jue 17-12 (el lun 14 = 3 Shorts).
+- 2026-12-12: **«De momento ya no hace falta que hagas nada más»** (la semana ya está organizada): NO preparar todavía los Shorts del 18-19 (037-042 propuestos: maratón 1904, Torre de Pisa, cacao azteca, cerdo juzgado 1386, Hollywoodland, Gran Muralla con arroz) ni L04 hasta que lo pida. Mañana (13-12) Claude reintenta subir 034, 035, 036 y L03; él no tiene que subir nada a mano.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
