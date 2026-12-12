@@ -1,0 +1,132 @@
+{
+ "titulo": "Australia Went to War With Emus in 1932. The Emus Won.",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "emus",
+ "hashtags": "#shorts #history #australia",
+ "formato": "Short reglas 19-21b + voz C3. Tema viral: absurdo + combate + perdedor inesperado.",
+ "gancho": {
+  "texto": "In 1932, Australia went to war with birds. And lost.",
+  "hookscore": 43,
+  "control_regla_21": "choque + contexto (1932, Australia, guerra) en 10 palabras; fotograma 0: soldado con ametralladora frente a una fila de emús y sello LOST?!; frase 2 de 8 palabras, escalada (2 ametralladoras contra 20.000); plano nuevo."
+ },
+ "bob": "Bob intenta cazar un emú a mano; una patada y fantasma. Frase: 'Emus can kick. Hard. Bob found out.'",
+ "ledger": {
+  "guerra": "Emu War, nov.-dic. 1932, Australia Occidental; mayor G. P. W. Meredith, 2 ametralladoras Lewis, ~10.000 balas (Wikipedia 'Emu War'; National Geographic)",
+  "emús": "~20.000 emús (National Geographic; Wikipedia)",
+  "atasco": "en la emboscada junto a una presa se encasquilló una Lewis (Australian Geographic; Wikipedia)",
+  "camión": "montaron la ametralladora en un camión: terreno demasiado irregular para apuntar ni alcanzarlos (Wikipedia; The Collector)",
+  "marcador": "el informe de Meredith: 986 emús abatidos con 9.860 balas, ~10 balas por emú (Wikipedia 'Emu War'); otras fuentes dan cifras menores",
+  "patada": "los emús pueden dar patadas muy fuertes (Australian Museum); aquí solo es el chiste de Bob"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Emu_War",
+  "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+  "https://australiangeographic.com.au/?p=23036",
+  "https://www.thecollector.com/great-emu-war/"
+ ],
+ "descripcion": "In 1932, the Australian army sent soldiers with two machine guns and about 10,000 rounds against some 20,000 emus. A gun jammed, the truck was too bumpy, and the final report counted about 10 bullets per emu. Who would you bet on?",
+ "tags": [
+  "emu war",
+  "great emu war",
+  "australia",
+  "history facts",
+  "funny history",
+  "1932",
+  "emus",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/024/voz/01.wav",
+   "texto": "In 1932, Australia went to war with birds. And lost.",
+   "clave": [
+    "war",
+    "birds"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "armas",
+   "audio": "salida/024/voz/02.wav",
+   "texto": "Soldiers brought two machine guns. Against 20,000 emus.",
+   "clave": [
+    "machine",
+    "20,000"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "atasco",
+   "audio": "salida/024/voz/03.wav",
+   "texto": "First ambush: the gun jammed. The emus scattered.",
+   "clave": [
+    "jammed",
+    "scattered"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "camion",
+   "audio": "salida/024/voz/04.wav",
+   "texto": "So they chased them in a truck. Too bumpy to aim.",
+   "clave": [
+    "truck",
+    "bumpy"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "marcador",
+   "audio": "salida/024/voz/05.wav",
+   "texto": "Final score? About ten bullets for every dead emu.",
+   "clave": [
+    "ten",
+    "emu"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/024/voz/06.wav",
+   "texto": "Bob decided to catch one with his bare hands.",
+   "clave": [
+    "bare",
+    "hands"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/024/voz/07.wav",
+   "texto": "Emus can kick. Hard. Bob found out.",
+   "clave": [
+    "kick",
+    "hard"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/024/voz/08.wav",
+   "texto": "Who would you bet on? The army or the emus?",
+   "clave": [
+    "army",
+    "emus"
+   ]
+  }
+ ]
+}
