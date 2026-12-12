@@ -1,0 +1,130 @@
+{
+ "titulo": "The Titanic Was Sinking. Its Baker Went for a Drink.",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "panadero",
+ "hashtags": "#shorts #history #titanic",
+ "formato": "Short reglas 19-21b + voz C3. Tema nuevo elegido por mí (12-12).",
+ "gancho": {
+  "texto": "The Titanic was sinking, and its chief baker went for a drink. He survived.",
+  "hookscore": 35,
+  "control_regla_21": "qué+dónde (Titanic hundiéndose) + choque (el panadero se va a tomar algo) y giro (sobrevivió) en 14 palabras; fotograma 0: popa del Titanic inclinada de noche, panadero con gorro y botella, sello HE SURVIVED; frase 2 concreta (tumbonas); plano nuevo."
+ },
+ "bob": "Bob imita el método del panadero (la bebida) y se hunde. Frase: 'Bob copied the drink. Not the luck.'",
+ "ledger": {
+  "quién": "Charles Joughin, jefe de panaderos del Titanic (~1878-1956) (Wikipedia 'Charles Joughin'; Encyclopedia Titanica)",
+  "tumbonas": "tiró tumbonas al agua para que sirvieran de flotadores (~50, según su testimonio) (Wikipedia; Encyclopedia Titanica)",
+  "bebida": "dijo que tomó 'a drop of liqueur'; que el alcohol le salvara es dudoso (Wikipedia; Scientific American; McGill OSS)",
+  "popa": "dijo que bajó con la popa 'como en un ascensor' y apenas se mojó la cabeza (Wikipedia)",
+  "agua": "según él, ~2 horas en el agua helada (~-2 °C) hasta subir a un bote; los historiadores dudan de parte del relato (Wikipedia; Encyclopedia Titanica)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Charles_Joughin",
+  "https://encyclopedia-titanica.org/titanic-biography/charles-john-joughin.html",
+  "https://www.scientificamerican.com/article/how-to-survive-the-sinking-of-the-titanic/",
+  "https://www.mcgill.ca/oss/node/8328"
+ ],
+ "descripcion": "Charles Joughin, the Titanic's chief baker, threw deck chairs overboard as floats, said he had a drink, rode the stern down 'like an elevator' and claimed he spent about two hours in the freezing water before reaching a lifeboat. Historians doubt parts of his story, and the drink probably didn't save him. Luck, or the drink?",
+ "tags": [
+  "titanic",
+  "charles joughin",
+  "titanic baker",
+  "titanic survivor",
+  "rms titanic",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/033/voz/01.wav",
+   "texto": "The Titanic was sinking, and its chief baker went for a drink. He survived.",
+   "clave": [
+    "drink",
+    "survived"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "sillas",
+   "audio": "salida/033/voz/02.wav",
+   "texto": "First, he threw deck chairs overboard, so people had something to float on.",
+   "clave": [
+    "chairs",
+    "float"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "copa",
+   "audio": "salida/033/voz/03.wav",
+   "texto": "Then, he said, he had a drink.",
+   "clave": [
+    "said",
+    "drink"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "popa",
+   "audio": "salida/033/voz/04.wav",
+   "texto": "He rode the stern down like an elevator. His head barely got wet.",
+   "clave": [
+    "elevator",
+    "wet"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "agua",
+   "audio": "salida/033/voz/05.wav",
+   "texto": "He said he spent about two hours in freezing water. And lived.",
+   "clave": [
+    "two",
+    "lived"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/033/voz/06.wav",
+   "texto": "Bob tried the baker's method.",
+   "clave": [
+    "tried",
+    "method"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/033/voz/07.wav",
+   "texto": "Bob copied the drink. Not the luck.",
+   "clave": [
+    "drink",
+    "luck"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/033/voz/08.wav",
+   "texto": "Luck, or the drink? What saved him?",
+   "clave": [
+    "luck",
+    "saved"
+   ]
+  }
+ ]
+}
