@@ -1,7 +1,7 @@
 # Calendario de publicación (desde el 2026-12-07)
 
 Regla del usuario: **un vídeo largo cada 3 días** (2 días sin largo, el tercero con largo → 2 o 3 largos por semana, según la semana).
-- Día **sin largo**: **2 Shorts**.
+- Día **sin largo**: **3 Shorts** (desde el 12-12-2026, antes 2): 15:00, 18:00 y 21:00.
 - Día **con largo**: **1 Short + 1 largo**.
 - Primer largo: **martes 8-12-2026** (el lunes 7 es día sin largo).
 
