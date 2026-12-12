@@ -1,0 +1,130 @@
+{
+ "titulo": "Ketchup Was Sold as Medicine in the 1830s",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "ketchup",
+ "hashtags": "#shorts #history #food",
+ "formato": "Short reglas 19-21b + voz C3. Tema nuevo elegido por mí (12-12).",
+ "gancho": {
+  "texto": "In the 1830s, ketchup was sold as medicine. Then it came in pills.",
+  "hookscore": 39,
+  "control_regla_21": "qué+cuándo (ketchup como medicina, años 1830) + giro (en pastillas) en 13 palabras; fotograma 0: botica con botella de ketchup con etiqueta MEDICINE y caja de pastillas, sello CURE?; frase 2 concreta (el médico, 1834); plano nuevo."
+ },
+ "bob": "Bob toma pastillas de tomate para todo; eran laxantes y no sale de la letrina. Frase: 'They were mostly laxatives. Bob never left the outhouse again.'",
+ "ledger": {
+  "médico": "John Cook Bennett, ~1834: decía que el tomate curaba diarreas e indigestión y publicó recetas de ketchup (Atlas Obscura 'Tomato pill'; Mental Floss)",
+  "pastillas": "'Dr. Miles' Compound Extract of Tomato' de Archibald Miles, anunciadas desde ~1837 (Atlas Obscura; JSTOR Daily)",
+  "guerra": "Miles contra Guy R. Phelps: 'guerra de las pastillas de tomate' en la prensa, ~1837-1839 (Atlas Obscura)",
+  "contenido": "los análisis no hallaron tomate; sobre todo aloe, ruibarbo y otros laxantes (Atlas Obscura; Mental Floss)",
+  "fin": "la moda se apagó hacia ~1850 (Chowhound; Mental Floss)"
+ },
+ "fuentes": [
+  "https://www.atlasobscura.com/articles/tomato-pill",
+  "https://www.mentalfloss.com/food/when-tomatoes-were-marketed-medicine",
+  "https://daily.jstor.org/tomatoes-as-medicine",
+  "https://books.google.com/books/about/The_Tomato_in_America.html?id=e82QWB89_sIC"
+ ],
+ "descripcion": "In 1834, Dr. John Cook Bennett claimed tomatoes could cure diarrhea and indigestion, and published ketchup recipes. Salesmen like Archibald Miles turned the craze into 'tomato pills', and rival makers fought a tomato pill war in the newspapers. When chemists tested the pills, there was no tomato inside, mostly laxatives. What's the weirdest medicine you've heard of?",
+ "tags": [
+  "ketchup",
+  "ketchup medicine",
+  "tomato pills",
+  "weird history",
+  "medical history",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/036/voz/01.wav",
+   "texto": "In the 1830s, ketchup was sold as medicine. Then it came in pills.",
+   "clave": [
+    "medicine",
+    "pills"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "doctor",
+   "audio": "salida/036/voz/02.wav",
+   "texto": "In 1834, a doctor claimed tomatoes cured diarrhea and indigestion.",
+   "clave": [
+    "doctor",
+    "cured"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "pildoras",
+   "audio": "salida/036/voz/03.wav",
+   "texto": "Salesmen turned that into tomato pills. Soon they were everywhere.",
+   "clave": [
+    "pills",
+    "everywhere"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "guerra",
+   "audio": "salida/036/voz/04.wav",
+   "texto": "Two pill makers fought a tomato pill war in the newspapers.",
+   "clave": [
+    "war",
+    "newspapers"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "dentro",
+   "audio": "salida/036/voz/05.wav",
+   "texto": "Then chemists tested the pills. There was no tomato inside.",
+   "clave": [
+    "tested",
+    "no"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/036/voz/06.wav",
+   "texto": "Bob took tomato pills for everything.",
+   "clave": [
+    "pills",
+    "everything"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/036/voz/07.wav",
+   "texto": "They were mostly laxatives. Bob never left the outhouse again.",
+   "clave": [
+    "laxatives",
+    "outhouse"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/036/voz/08.wav",
+   "texto": "What's the weirdest medicine you've heard of?",
+   "clave": [
+    "weirdest",
+    "medicine"
+   ]
+  }
+ ]
+}
