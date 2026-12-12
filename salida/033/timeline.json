@@ -1,0 +1,114 @@
+{
+ "titulo": "The Titanic Was Sinking. Its Baker Went for a Drink.",
+ "total": 24.575,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/033/voz/01.wav",
+   "texto": "The Titanic was sinking, and its chief baker went for a drink. He survived.",
+   "clave": [
+    "drink",
+    "survived"
+   ],
+   "inicio": 0.12,
+   "fin": 4.003
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "sillas",
+   "audio": "salida/033/voz/02.wav",
+   "texto": "First, he threw deck chairs overboard, so people had something to float on.",
+   "clave": [
+    "chairs",
+    "float"
+   ],
+   "inicio": 4.153,
+   "fin": 7.207
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "copa",
+   "audio": "salida/033/voz/03.wav",
+   "texto": "Then, he said, he had a drink.",
+   "clave": [
+    "said",
+    "drink"
+   ],
+   "inicio": 7.357,
+   "fin": 9.434
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "popa",
+   "audio": "salida/033/voz/04.wav",
+   "texto": "He rode the stern down like an elevator. His head barely got wet.",
+   "clave": [
+    "elevator",
+    "wet"
+   ],
+   "inicio": 9.584,
+   "fin": 13.559
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "agua",
+   "audio": "salida/033/voz/05.wav",
+   "texto": "He said he spent about two hours in freezing water. And lived.",
+   "clave": [
+    "two",
+    "lived"
+   ],
+   "inicio": 13.709,
+   "fin": 17.396
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/033/voz/06.wav",
+   "texto": "Bob tried the baker's method.",
+   "clave": [
+    "tried",
+    "method"
+   ],
+   "inicio": 17.546,
+   "fin": 19.095
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/033/voz/07.wav",
+   "texto": "Bob copied the drink. Not the luck.",
+   "clave": [
+    "drink",
+    "luck"
+   ],
+   "inicio": 19.245,
+   "fin": 21.272
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/033/voz/08.wav",
+   "texto": "Luck, or the drink? What saved him?",
+   "clave": [
+    "luck",
+    "saved"
+   ],
+   "inicio": 21.422,
+   "fin": 23.925
+  }
+ ]
+}
