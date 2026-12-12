@@ -1,0 +1,432 @@
+{
+ "titulo": "You Wake Up in Pompeii on Its Last Day. You Have 7 Hours.",
+ "tipo": "largo",
+ "idioma": "en",
+ "formato": "Serie 'Bob wakes up in…' (16:9): Bob despierta en una época y vive un día hora a hora; muere al final. Episodio 2: Pompeya, 79 d. C.",
+ "lienzo": [
+  1920,
+  1080
+ ],
+ "gancho": {
+  "texto": "You wake up in Pompeii on its last day. You have seven hours before the mountain explodes. What do you do?",
+  "hookscore": 64,
+  "control_regla_21": "premisa (despiertas en Pompeya su último día) + cuenta atrás (7 horas) + pregunta; fotograma 0: Bob en la calle de Pompeya con el Vesubio verde al fondo y reloj 06:00."
+ },
+ "miniatura": {
+  "texto": "7 HOURS LEFT",
+  "idea": "Bob en una calle de Pompeya con una hogaza; al fondo el Vesubio con la columna de ceniza; reloj 06:00"
+ },
+ "bob": "Bob se queda en casa porque tiene pan en el horno; la oleada piroclástica lo alcanza. 'And next to it, a plaster cast of Bob. Still holding a loaf.'",
+ "ledger": {
+  "población": "~11.000 habitantes (estimaciones ~10.000-12.000) (Britannica 'Pompeii')",
+  "fecha": "tradición: 24 de agosto (cartas de Plinio el Joven); inscripción a carboncillo hallada en ~2018 fechada a mediados de octubre: probable otoño (Parque Arqueológico de Pompeya; Wikipedia 'Eruption of Mount Vesuvius in 79 AD')",
+  "terremoto": "terremoto de ~62 d. C. dañó la ciudad; reparaciones en curso en 79 (Britannica; Wikipedia)",
+  "panaderías": "~30 panaderías con molinos de piedra movidos por burros; pan redondo en ~8 porciones (Wikipedia 'Pompeii'; British Museum)",
+  "grafiti": "'Admiror, paries, te non cecidisse ruinis…' (CIL IV 1904) (Wikipedia 'Pompeii graffiti')",
+  "garum": "salsa de vísceras de pescado fermentadas (Wikipedia 'Garum')",
+  "termopolios": "decenas de mostradores (thermopolia); uno con patos y un gallo pintados, excavado en ~2020 (Parque Arqueológico de Pompeya)",
+  "cave_canem": "mosaico 'Cave canem', Casa del Poeta Trágico (Wikipedia)",
+  "columna": "hacia la 1 p. m., columna 'como un pino' (Plinio el Joven, Cartas 6.16); ~30-33 km de altura (Wikipedia; USGS)",
+  "pómez": "lluvia de pómez durante ~18 horas; ~2,8 m acumulados; tejados hundidos (Wikipedia; Smithsonian)",
+  "plinio": "Plinio el Viejo, almirante en Miseno, zarpó al rescate y murió en Estabia (Plinio el Joven, Cartas 6.16)",
+  "herculano": "oleada piroclástica hacia ~medianoche-1 a. m.; ~300 esqueletos en los cobertizos de barcas, hallados desde ~1980 (Wikipedia 'Herculaneum')",
+  "pompeya_final": "oleadas sobre Pompeya hacia ~6:30-7:30 a. m. del día siguiente (Wikipedia; Britannica)",
+  "moldes": "Giuseppe Fiorelli, moldes de yeso desde ~1863 (Wikipedia 'Giuseppe Fiorelli')",
+  "panes": "~81 panes carbonizados en el horno de la panadería de Modesto (Wikipedia 'Pompeii'; Museo Arqueológico de Nápoles)",
+  "víctimas": "~1.150 restos hallados; ~1/3 de la ciudad sin excavar (Parque Arqueológico de Pompeya)",
+  "vesubio_hoy": "última erupción ~1944; ~600.000 personas en la zona roja (Wikipedia 'Mount Vesuvius')"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+  "https://www.britannica.com/place/Pompeii",
+  "https://pompeiisites.org/en/",
+  "https://www.smithsonianmag.com/smart-news/new-inscription-changes-date-pompeii-eruption-180970576/",
+  "https://en.wikipedia.org/wiki/Herculaneum",
+  "https://en.wikipedia.org/wiki/Giuseppe_Fiorelli",
+  "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+  "https://www.attalus.org/old/pliny6.html"
+ ],
+ "cola": 2.0,
+ "animacion": "pompeya_largo",
+ "nota": "Largo L03 · Serie 'Bob wakes up in…' episodio 2: Pompeya, 79 d. C. (16:9)",
+ "descripcion": "You wake up in Pompeii on its last day, in AD 79. We live Bob's whole day, hour by hour: bakeries and graffiti, garum and street food, the baths, then the column of ash at 1 p.m., the rain of pumice, Pliny's rescue fleet, Herculaneum and the surge at dawn. Would you have run, or stayed inside?",
+ "tags": [
+  "pompeii",
+  "mount vesuvius",
+  "ancient rome",
+  "79 ad",
+  "daily life",
+  "history",
+  "bob wakes up in",
+  "the ledger of ages"
+ ],
+ "hashtags": "#history #pompeii #ancientrome",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/L03/voz/01.wav",
+   "texto": "You wake up in Pompeii on its last day. You have seven hours before the mountain explodes. What do you do?"
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/L03/voz/02.wav",
+   "texto": "Bob is about to find out. We'll live his last day, hour by hour, using only what really happened."
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "regla",
+   "audio": "salida/L03/voz/03.wav",
+   "texto": "And you know the rule. Bob never survives the day."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "titulo",
+   "audio": "salida/L03/voz/04.wav",
+   "texto": "Bob wakes up in Pompeii, AD 79."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "despierta",
+   "audio": "salida/L03/voz/05.wav",
+   "texto": "6 a.m. Bob lives in Pompeii, a busy Roman town of around eleven thousand people, on the Bay of Naples."
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "monte",
+   "audio": "salida/L03/voz/06.wav",
+   "texto": "Above the town, there's a big green mountain, covered in vineyards. Vesuvius."
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "monte2",
+   "audio": "salida/L03/voz/07.wav",
+   "texto": "It hasn't erupted in centuries. Nobody in town has any idea it's a volcano."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "fecha",
+   "audio": "salida/L03/voz/08.wav",
+   "texto": "And the date? For centuries, the books said August 24th."
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "fecha2",
+   "audio": "salida/L03/voz/09.wav",
+   "texto": "But in 2018, archaeologists found a charcoal scribble dated to mid-October. Most experts now think it happened in the autumn."
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "temblor",
+   "audio": "salida/L03/voz/10.wav",
+   "texto": "The ground has been shaking for days. Nobody panics. An earthquake in the year 62 badly damaged the town, and they're still fixing it."
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "desayuno",
+   "audio": "salida/L03/voz/11.wav",
+   "texto": "7 a.m. Breakfast. Bread, cheese, a few olives. Bob gets his bread from the bakery down the street."
+  },
+  {
+   "id": "12",
+   "quien": "narrador",
+   "escena": "panaderia",
+   "audio": "salida/L03/voz/12.wav",
+   "texto": "Pompeii had around thirty bakeries, with big stone mills turned by donkeys."
+  },
+  {
+   "id": "13",
+   "quien": "narrador",
+   "escena": "pan",
+   "audio": "salida/L03/voz/13.wav",
+   "texto": "Bob's favourite loaf is round and cut into eight slices before baking. Basically, a Roman pizza without the toppings."
+  },
+  {
+   "id": "14",
+   "quien": "narrador",
+   "escena": "calle",
+   "audio": "salida/L03/voz/14.wav",
+   "texto": "8 a.m. The streets are full of mud, trash and worse. So Romans cross on big stepping stones."
+  },
+  {
+   "id": "15",
+   "quien": "narrador",
+   "escena": "grafiti",
+   "audio": "salida/L03/voz/15.wav",
+   "texto": "And almost every wall is covered in writing. Election ads. Jokes. Insults. Love notes."
+  },
+  {
+   "id": "16",
+   "quien": "narrador",
+   "escena": "grafiti2",
+   "audio": "salida/L03/voz/16.wav",
+   "texto": "One wall in Pompeii says: Wall, I'm amazed you haven't collapsed, holding up so much boring writing."
+  },
+  {
+   "id": "17",
+   "quien": "narrador",
+   "escena": "foro",
+   "audio": "salida/L03/voz/17.wav",
+   "texto": "9 a.m. The forum, the heart of town. Temples, shops, the market, and the law courts."
+  },
+  {
+   "id": "18",
+   "quien": "narrador",
+   "escena": "garum",
+   "audio": "salida/L03/voz/18.wav",
+   "texto": "And the smell of the market: garum. A sauce made of fish guts, left to rot in the sun for weeks. Romans put it on everything."
+  },
+  {
+   "id": "19",
+   "quien": "GARUM SELLER",
+   "escena": "vendedor",
+   "audio": "salida/L03/voz/19.wav",
+   "texto": "Fresh garum! Best in Pompeii! Go on, smell it!",
+   "voz": "P05"
+  },
+  {
+   "id": "20",
+   "quien": "narrador",
+   "escena": "almuerzo",
+   "audio": "salida/L03/voz/20.wav",
+   "texto": "11 a.m. Lunch. Romans eat out, at street counters with big jars sunk into the stone. Ancient fast food."
+  },
+  {
+   "id": "21",
+   "quien": "narrador",
+   "escena": "termopolio",
+   "audio": "salida/L03/voz/21.wav",
+   "texto": "Archaeologists have found dozens of these counters. One still had painted ducks and a rooster on the front."
+  },
+  {
+   "id": "22",
+   "quien": "narrador",
+   "escena": "perro",
+   "audio": "salida/L03/voz/22.wav",
+   "texto": "Bob walks past a house with a mosaic at the door. A snarling dog, and two words: Cave canem. Beware of the dog."
+  },
+  {
+   "id": "23",
+   "quien": "narrador",
+   "escena": "termas",
+   "audio": "salida/L03/voz/23.wav",
+   "texto": "Noon. The baths. Hot rooms, cold pools, gossip, and people scraping sweat off their skin with a curved metal stick."
+  },
+  {
+   "id": "24",
+   "quien": "narrador",
+   "escena": "una",
+   "audio": "salida/L03/voz/24.wav",
+   "texto": "1 p.m. A boom. Everyone in the street turns to look at the mountain."
+  },
+  {
+   "id": "25",
+   "quien": "narrador",
+   "escena": "columna",
+   "audio": "salida/L03/voz/25.wav",
+   "texto": "A giant column of ash and stone shoots out of Vesuvius. A Roman watching from across the bay said it looked like a pine tree."
+  },
+  {
+   "id": "26",
+   "quien": "narrador",
+   "escena": "columna2",
+   "audio": "salida/L03/voz/26.wav",
+   "texto": "It climbs around thirty kilometres into the sky. Almost three times higher than a jet flies."
+  },
+  {
+   "id": "27",
+   "quien": "narrador",
+   "escena": "viento",
+   "audio": "salida/L03/voz/27.wav",
+   "texto": "And the wind is blowing it straight towards Pompeii."
+  },
+  {
+   "id": "28",
+   "quien": "narrador",
+   "escena": "piedras",
+   "audio": "salida/L03/voz/28.wav",
+   "texto": "Soon it starts raining stones. Pumice. Light, full of holes, falling from the sky like hail."
+  },
+  {
+   "id": "29",
+   "quien": "narrador",
+   "escena": "oscuro",
+   "audio": "salida/L03/voz/29.wav",
+   "texto": "The sun disappears. In the middle of the afternoon, Pompeii is as dark as night."
+  },
+  {
+   "id": "30",
+   "quien": "narrador",
+   "escena": "decision",
+   "audio": "salida/L03/voz/30.wav",
+   "texto": "Now everyone has to choose. Run? Or hide indoors and wait for it to stop?"
+  },
+  {
+   "id": "31",
+   "quien": "narrador",
+   "escena": "huyen",
+   "audio": "salida/L03/voz/31.wav",
+   "texto": "Many people grab what they can carry and run. Most of the town probably got out."
+  },
+  {
+   "id": "32",
+   "quien": "narrador",
+   "escena": "quedan",
+   "audio": "salida/L03/voz/32.wav",
+   "texto": "Others stay. They hide inside, light their lamps, and pray."
+  },
+  {
+   "id": "33",
+   "quien": "CORNELIA",
+   "escena": "vecina",
+   "audio": "salida/L03/voz/33.wav",
+   "texto": "Bob! We're leaving, right now. Come with us!",
+   "voz": "P09"
+  },
+  {
+   "id": "34",
+   "quien": "narrador",
+   "escena": "bobqueda",
+   "audio": "salida/L03/voz/34.wav",
+   "texto": "But Bob has bread in the oven. So Bob stays."
+  },
+  {
+   "id": "35",
+   "quien": "narrador",
+   "escena": "techo",
+   "audio": "salida/L03/voz/35.wav",
+   "texto": "The stones keep falling. For hours. They pile up in the streets and on the roofs. One metre. Then two."
+  },
+  {
+   "id": "36",
+   "quien": "narrador",
+   "escena": "techo2",
+   "audio": "salida/L03/voz/36.wav",
+   "texto": "Roman roofs weren't built for that. All over town, they start to cave in."
+  },
+  {
+   "id": "37",
+   "quien": "narrador",
+   "escena": "plinio",
+   "audio": "salida/L03/voz/37.wav",
+   "texto": "Across the bay, the admiral of the Roman fleet sees the cloud. Pliny the Elder. He sends his warships to rescue people."
+  },
+  {
+   "id": "38",
+   "quien": "narrador",
+   "escena": "plinio2",
+   "audio": "salida/L03/voz/38.wav",
+   "texto": "He sails straight into the falling ash, and he never comes home. His nephew wrote down everything. That's why we know this story."
+  },
+  {
+   "id": "39",
+   "quien": "narrador",
+   "escena": "herculano",
+   "audio": "salida/L03/voz/39.wav",
+   "texto": "Midnight. On the other side of the mountain, the town of Herculaneum is hit by something much worse than stones."
+  },
+  {
+   "id": "40",
+   "quien": "narrador",
+   "escena": "flujo",
+   "audio": "salida/L03/voz/40.wav",
+   "texto": "A pyroclastic surge. An avalanche of burning gas and ash, hundreds of degrees hot, rolling down the mountain faster than a car."
+  },
+  {
+   "id": "41",
+   "quien": "narrador",
+   "escena": "herculano2",
+   "audio": "salida/L03/voz/41.wav",
+   "texto": "In the 1980s, archaeologists found around three hundred skeletons in Herculaneum's boat sheds. They were waiting for boats that never came."
+  },
+  {
+   "id": "42",
+   "quien": "narrador",
+   "escena": "amanecer",
+   "audio": "salida/L03/voz/42.wav",
+   "texto": "Morning, day two. It's still dark. The people who stayed in Pompeii try to escape over the stones."
+  },
+  {
+   "id": "43",
+   "quien": "narrador",
+   "escena": "surge",
+   "audio": "salida/L03/voz/43.wav",
+   "texto": "Around 7 a.m., the surge reaches Pompeii."
+  },
+  {
+   "id": "44",
+   "quien": "narrador",
+   "escena": "fin",
+   "audio": "salida/L03/voz/44.wav",
+   "texto": "It's over in minutes."
+  },
+  {
+   "id": "45",
+   "quien": "narrador",
+   "escena": "moldes",
+   "audio": "salida/L03/voz/45.wav",
+   "texto": "The ash hardened around the bodies. Over the centuries they disappeared, and left hollow spaces in the ground."
+  },
+  {
+   "id": "46",
+   "quien": "narrador",
+   "escena": "moldes2",
+   "audio": "salida/L03/voz/46.wav",
+   "texto": "In 1863, an archaeologist named Giuseppe Fiorelli poured plaster into those holes. And the people came back out, exactly as they were."
+  },
+  {
+   "id": "47",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/L03/voz/47.wav",
+   "texto": "As for Bob, he stayed for his bread. In one Pompeii bakery, archaeologists found eighty-one loaves still in the oven."
+  },
+  {
+   "id": "48",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/L03/voz/48.wav",
+   "texto": "And next to it, a plaster cast of Bob. Still holding a loaf."
+  },
+  {
+   "id": "49",
+   "quien": "narrador",
+   "escena": "cierre",
+   "audio": "salida/L03/voz/49.wav",
+   "texto": "About eleven hundred victims have been found in Pompeii so far. And around a third of the city is still buried."
+  },
+  {
+   "id": "50",
+   "quien": "narrador",
+   "escena": "cierre2",
+   "audio": "salida/L03/voz/50.wav",
+   "texto": "Vesuvius is still there. It last erupted in 1944. And today, around six hundred thousand people live in the danger zone."
+  },
+  {
+   "id": "51",
+   "quien": "narrador",
+   "escena": "comentario",
+   "audio": "salida/L03/voz/51.wav",
+   "texto": "So tell me in the comments: would you have run, or stayed inside?"
+  },
+  {
+   "id": "52",
+   "quien": "narrador",
+   "escena": "siguiente",
+   "audio": "salida/L03/voz/52.wav",
+   "texto": "As for Bob, he just woke up again. On a ship that can't sink. See you there."
+  }
+ ]
+}
