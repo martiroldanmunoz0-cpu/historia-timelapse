@@ -1,0 +1,130 @@
+{
+ "titulo": "Boston Was Hit by a 25-Foot Wave of Molasses",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "melaza",
+ "hashtags": "#shorts #history #boston",
+ "formato": "Short reglas 19-21b + voz C3. Tema aprobado el 12-12 (lista de temas).",
+ "gancho": {
+  "texto": "In 1919, Boston was hit by a wave of syrup. It was faster than you can run.",
+  "hookscore": 42,
+  "control_regla_21": "qué+dónde+cuándo (ola de melaza, Boston, 1919) en la primera frase; fotograma 0: ola marrón gigante en la calle y vecinos huyendo, sello ~35 MPH; frase 2 concreta (el tanque revienta); plano nuevo."
+ },
+ "bob": "Bob se fía del dicho 'slow as molasses' y va andando; la ola le pasa por encima. Frase: 'So he walked. Bad idea.'",
+ "ledger": {
+  "qué": "Gran inundación de melaza, North End de Boston, 15-01-1919 (Wikipedia 'Great Molasses Flood'; Britannica 'Boston Molasses Disaster')",
+  "tanque": "~2,3 millones de galones EE. UU. (~8,7 millones de litros) (Wikipedia)",
+  "ola": "hasta ~25 pies (~7,6 m) de alto, ~35 mph (~56 km/h) (Wikipedia; Smithsonian Magazine)",
+  "fugas": "el tanque goteaba y lo pintaron de marrón para disimularlo (Wikipedia; Smithsonian)",
+  "víctimas": "~21 muertos y ~150 heridos (Wikipedia; Britannica)",
+  "puerto": "el puerto siguió marrón hasta el verano (Wikipedia)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
+  "https://www.britannica.com/event/Boston-Molasses-Disaster",
+  "https://www.smithsonianmag.com/science-nature/why-the-great-molasses-flood-was-so-deadly-180961915/"
+ ],
+ "descripcion": "On January 15, 1919, a giant tank of molasses burst in Boston's North End. A wave about 25 feet tall rolled through the streets at about 35 mph, killing 21 people. The tank had leaked for years, and it had been painted brown to hide it. Could you outrun a wave of syrup?",
+ "tags": [
+  "great molasses flood",
+  "boston molasses disaster",
+  "boston history",
+  "1919",
+  "weird history",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/029/voz/01.wav",
+   "texto": "In 1919, Boston was hit by a wave of syrup. It was faster than you can run.",
+   "clave": [
+    "wave",
+    "syrup"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "tanque",
+   "audio": "salida/029/voz/02.wav",
+   "texto": "A giant tank of molasses burst. Over two million gallons.",
+   "clave": [
+    "tank",
+    "burst"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "ola",
+   "audio": "salida/029/voz/03.wav",
+   "texto": "The wave was about twenty-five feet tall. It crushed buildings.",
+   "clave": [
+    "twenty-five",
+    "crushed"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "fugas",
+   "audio": "salida/029/voz/04.wav",
+   "texto": "The tank had leaked for years. The fix? They painted it brown.",
+   "clave": [
+    "leaked",
+    "brown"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "puerto",
+   "audio": "salida/029/voz/05.wav",
+   "texto": "Twenty-one people died. The harbor stayed brown for months.",
+   "clave": [
+    "died",
+    "brown"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/029/voz/06.wav",
+   "texto": "Bob knew the saying: slow as molasses.",
+   "clave": [
+    "saying",
+    "slow"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/029/voz/07.wav",
+   "texto": "So he walked. Bad idea.",
+   "clave": [
+    "walked",
+    "idea"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/029/voz/08.wav",
+   "texto": "Could you outrun a wave of syrup?",
+   "clave": [
+    "outrun",
+    "syrup"
+   ]
+  }
+ ]
+}
