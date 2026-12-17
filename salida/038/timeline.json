@@ -1,0 +1,111 @@
+{
+ "titulo": "The Leaning Tower of Pisa Should Have Collapsed. A War Saved It.",
+ "total": 27.799,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/038/voz/01.wav",
+   "texto": "This tower should have collapsed 800 years ago.",
+   "clave": [
+    "800"
+   ],
+   "inicio": 0.12,
+   "fin": 3.213
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/038/voz/02.wav",
+   "texto": "But it never fell. Why? You'd never guess.",
+   "clave": [
+    "never"
+   ],
+   "inicio": 3.363,
+   "fin": 5.951
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "barro",
+   "audio": "salida/038/voz/03.wav",
+   "texto": "Just 3 floors up, one side started sinking into soft mud.",
+   "clave": [
+    "3",
+    "sinking"
+   ],
+   "inicio": 6.101,
+   "fin": 10.08
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "guerra",
+   "audio": "salida/038/voz/04.wav",
+   "texto": "Then the city went to war. Building stopped for almost 100 years.",
+   "clave": [
+    "war",
+    "100"
+   ],
+   "inicio": 10.23,
+   "fin": 14.384
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "aprieta",
+   "audio": "salida/038/voz/05.wav",
+   "texto": "All that time, the weight squeezed the mud hard. The war saved it.",
+   "clave": [
+    "squeezed",
+    "saved"
+   ],
+   "inicio": 14.534,
+   "fin": 19.287
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "curva",
+   "audio": "salida/038/voz/06.wav",
+   "texto": "Then they built the top floors bent. The tower is actually curved.",
+   "clave": [
+    "bent",
+    "curved"
+   ],
+   "inicio": 19.437,
+   "fin": 22.718
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/038/voz/07.wav",
+   "texto": "Bob decided to push it straight.",
+   "clave": [
+    "push"
+   ],
+   "inicio": 22.868,
+   "fin": 24.673
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/038/voz/08.wav",
+   "texto": "The tower didn't move. Bob sank.",
+   "clave": [
+    "didn't",
+    "sank"
+   ],
+   "inicio": 24.823,
+   "fin": 27.049
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "titulo": "Why 21 Elephants Walked Across the Brooklyn Bridge",
+ "total": 27.929,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/039/voz/01.wav",
+   "texto": "21 elephants just walked onto the Brooklyn Bridge.",
+   "clave": [
+    "21"
+   ],
+   "inicio": 0.12,
+   "fin": 2.966
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/039/voz/02.wav",
+   "texto": "On purpose. You'd never cross it after 12 people died. Why?",
+   "clave": [
+    "purpose",
+    "12"
+   ],
+   "inicio": 3.116,
+   "fin": 7.301
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "panico",
+   "audio": "salida/039/voz/03.wav",
+   "texto": "1883. A week after it opened, someone screamed: it's collapsing!",
+   "clave": [
+    "collapsing"
+   ],
+   "inicio": 7.451,
+   "fin": 11.324
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "estampida",
+   "audio": "salida/039/voz/04.wav",
+   "texto": "The crowd stampeded. The bridge was fine. But nobody trusted it.",
+   "clave": [
+    "fine",
+    "nobody"
+   ],
+   "inicio": 11.474,
+   "fin": 15.061
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "desfile",
+   "audio": "salida/039/voz/05.wav",
+   "texto": "So a circus boss sent 21 elephants. If it holds them, it holds you.",
+   "clave": [
+    "21",
+    "17"
+   ],
+   "inicio": 15.211,
+   "fin": 19.161
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "jumbo",
+   "audio": "salida/039/voz/06.wav",
+   "texto": "Last came Jumbo, the biggest elephant in the world.",
+   "clave": [
+    "Jumbo",
+    "biggest"
+   ],
+   "inicio": 19.311,
+   "fin": 23.194
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/039/voz/07.wav",
+   "texto": "Bob stood in the middle to cheer.",
+   "clave": [
+    "middle"
+   ],
+   "inicio": 23.344,
+   "fin": 25.647
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/039/voz/08.wav",
+   "texto": "Nobody told Jumbo.",
+   "clave": [
+    "Jumbo"
+   ],
+   "inicio": 25.797,
+   "fin": 27.179
+  }
+ ]
+}

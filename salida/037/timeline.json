@@ -1,0 +1,100 @@
+{
+ "titulo": "19 Men Fell Off the Golden Gate Bridge. None Died. How?",
+ "total": 26.094,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/037/voz/01.wav",
+   "texto": "19 men fell off the Golden Gate Bridge.",
+   "clave": [
+    "19"
+   ],
+   "inicio": 0.12,
+   "fin": 3.438
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/037/voz/02.wav",
+   "texto": "220 feet up. You'd die. None of them did. How?",
+   "clave": [
+    "220",
+    "None"
+   ],
+   "inicio": 3.588,
+   "fin": 8.579
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "regla",
+   "audio": "salida/037/voz/03.wav",
+   "texto": "1930s rule: one worker dies per million dollars.",
+   "clave": [
+    "one",
+    "million"
+   ],
+   "inicio": 8.729,
+   "fin": 11.822
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "red",
+   "audio": "salida/037/voz/04.wav",
+   "texto": "This bridge cost 35 million. So the engineer hung a giant net under it.",
+   "clave": [
+    "35",
+    "net"
+   ],
+   "inicio": 11.972,
+   "fin": 15.842
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "club",
+   "audio": "salida/037/voz/05.wav",
+   "texto": "Everyone it caught joined the Halfway to Hell Club.",
+   "clave": [
+    "Halfway",
+    "Hell"
+   ],
+   "inicio": 15.992,
+   "fin": 18.193
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/037/voz/06.wav",
+   "texto": "Bob wanted in. So he jumped. On purpose.",
+   "clave": [
+    "jumped",
+    "purpose"
+   ],
+   "inicio": 18.343,
+   "fin": 21.19
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/037/voz/07.wav",
+   "texto": "He bounced. Higher. Higher. Then he missed the net.",
+   "clave": [
+    "Higher",
+    "missed"
+   ],
+   "inicio": 21.34,
+   "fin": 25.344
+  }
+ ]
+}

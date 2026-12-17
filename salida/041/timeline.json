@@ -1,0 +1,110 @@
+{
+ "titulo": "British Soldiers Ate the President's Dinner. Then Burned the White House.",
+ "total": 28.244,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/041/voz/01.wav",
+   "texto": "You're the President. Soldiers just ate your dinner.",
+   "clave": [
+    "dinner"
+   ],
+   "inicio": 0.12,
+   "fin": 2.995
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/041/voz/02.wav",
+   "texto": "Now they're burning your house. But before they leave, the sky attacks them.",
+   "clave": [
+    "burning",
+    "sky"
+   ],
+   "inicio": 3.145,
+   "fin": 6.977
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "huida",
+   "audio": "salida/041/voz/03.wav",
+   "texto": "Washington, 1814. America is at war with Britain. The President fled.",
+   "clave": [
+    "1814",
+    "fled"
+   ],
+   "inicio": 7.127,
+   "fin": 11.422
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "retrato",
+   "audio": "salida/041/voz/04.wav",
+   "texto": "His wife Dolley ordered one thing saved: George Washington's portrait.",
+   "clave": [
+    "portrait"
+   ],
+   "inicio": 11.572,
+   "fin": 15.167
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "cena",
+   "audio": "salida/041/voz/05.wav",
+   "texto": "British officers found the table set. They ate, then set the house on fire.",
+   "clave": [
+    "ate",
+    "fire"
+   ],
+   "inicio": 15.317,
+   "fin": 18.919
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "tormenta",
+   "audio": "salida/041/voz/06.wav",
+   "texto": "Next day, a monster storm hit, putting out fires and killing British soldiers.",
+   "clave": [
+    "storm",
+    "killing"
+   ],
+   "inicio": 19.069,
+   "fin": 23.406
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/041/voz/07.wav",
+   "texto": "Bob stayed for dessert.",
+   "clave": [
+    "dessert"
+   ],
+   "inicio": 23.556,
+   "fin": 24.736
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/041/voz/08.wav",
+   "texto": "The storm took the dessert. And Bob.",
+   "clave": [
+    "Bob"
+   ],
+   "inicio": 24.886,
+   "fin": 27.494
+  }
+ ]
+}

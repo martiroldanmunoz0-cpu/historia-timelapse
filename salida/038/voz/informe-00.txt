@@ -1,0 +1,8 @@
+01  100%  53s  «This tower should have collapsed 800 years ago.»
+02  100%  25s  «But it never fell. Why? You'd never guess.»
+03  91%  60s  «Just three floors up, one side started sinking into soft mud.»
+04  92%  28s  «Then, the city went to war.  Building stopped for almost a hundred years.»
+05  92%  31s  «All that time, the wait squeezed the mud hard.  The war saved it.»
+06  100%  24s  «Then they built the top floors bent.  The tower is actually curved.»
+07  100%  18s  «Bob decided to push it straight.»
+08  100%  20s  «The tower didn't move. Bob sank.»
