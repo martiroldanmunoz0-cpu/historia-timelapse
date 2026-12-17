@@ -71,7 +71,7 @@
       B('IN BETWEEN', '#ffffff'); return [T('OFFICIAL', '96', ORO), T('YEARS', '1931-35', ORO), T('IN CONCRETE', '0', VERDE)]; },
     // los high scalers colgados
     colgados(t, lt, d, l) { const k = lt / d; canon(t); for (let i = 0; i < 3; i++) { const x = [250, 330, 870][i], y = 700 + i * 300 + Math.sin(t * 2 + i) * 20; cuerda(x, 0, y - 320); S.dibujar(c, x, y, .9, { ...ESCALADOR[i % 2], t: t + i, cara: 'esfuerzo', manoD: [i === 2 ? -80 : 80, -150], prop: 'martillo', codoD: 1, dir: i === 2 ? -1 : 1 }); }
-      for (let i = 0; i < 4; i++) piedra(300 + i * 160, (t * 600 + i * 400) % H, 22); if ((t * 2) % 1 < .07) sfx('boom', t, .4); B('THE DEADLIEST JOB', ROJO); return [T('JOB', 'HIGH SCALER', ORO), T('ROPES', 'YES', ORO), T('ROCKS', 'FALLING', ROJO)]; },
+      for (let i = 0; i < 4; i++) piedra(300 + i * 160, (t * 600 + i * 400) % H, 22); if ((t * 2) % 1 < .07) sfx('boom', t, .4); B('THE DEADLIEST JOB', ROJO); return [T('JOB', 'HIGH SCALER', ORO), T('ROCKS', 'FALLING', ROJO), T('DEAD 1931-35', '~96', ROJO)]; },
     // la gorra en alquitrán = casco
     cascos(t, lt, d, l) { const k = lt / d; c.fillStyle = '#e8d8b0'; c.fillRect(0, 0, W, H); c.fillStyle = '#2a2a2a'; c.strokeStyle = INK; c.lineWidth = 6; c.fillRect(620, 1150, 260, 260); c.strokeRect(620, 1150, 260, 260); etq(750, 1300, 'TAR', '#ffffff', 70, 0);
       const dentro = k > .2 && k < .5; S.dibujar(c, 360, 1460, 1.4, { ...ESCALADOR[0], gorra: k > .5 ? '#1a1a1a' : '#c8b898', t, cara: 'serio', mira: .6, manoD: dentro ? [230, -100] : [120, -320], codoD: 1 });

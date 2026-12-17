@@ -2,7 +2,7 @@
  "titulo": "Why 21 Elephants Walked Across the Brooklyn Bridge",
  "tipo": "short",
  "idioma": "en",
- "velocidad": 1.1,
+ "velocidad": 1.14,
  "hueco": 0.15,
  "cola": 0.6,
  "animacion": "elefantes",
@@ -85,7 +85,7 @@
    "quien": "narrador",
    "escena": "desfile",
    "audio": "salida/039/voz/05.wav",
-   "texto": "So a circus boss sent 21 elephants and 17 camels. If it holds them, it holds you.",
+   "texto": "So a circus boss sent 21 elephants. If it holds them, it holds you.",
    "clave": [
     "21",
     "17"

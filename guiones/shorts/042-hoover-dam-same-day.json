@@ -2,7 +2,7 @@
  "titulo": "Hoover Dam's First and Last Deaths Happened on the Same Date",
  "tipo": "short",
  "idioma": "en",
- "velocidad": 1.1,
+ "velocidad": 1.14,
  "hueco": 0.15,
  "cola": 0.6,
  "animacion": "hoover",
@@ -64,7 +64,7 @@
    "quien": "narrador",
    "escena": "padre",
    "audio": "salida/042/voz/03.wav",
-   "texto": "December 20th, 1922. The father drowns, scouting the river for the dam.",
+   "texto": "December 20th, 1922: the father drowns, scouting the river.",
    "clave": [
     "1922",
     "drowns"
@@ -75,20 +75,10 @@
    "quien": "narrador",
    "escena": "hijo",
    "audio": "salida/042/voz/04.wav",
-   "texto": "December 20th, 1935. His son falls from a tower.",
+   "texto": "December 20th, 1935: his son falls.",
    "clave": [
     "1935",
     "son"
-   ]
-  },
-  {
-   "id": "05",
-   "quien": "narrador",
-   "escena": "medio",
-   "audio": "salida/042/voz/05.wav",
-   "texto": "In between, about 100 men died.",
-   "clave": [
-    "100"
    ]
   },
   {
@@ -96,7 +86,7 @@
    "quien": "narrador",
    "escena": "colgados",
    "audio": "salida/042/voz/06.wav",
-   "texto": "Deadliest job: hanging off cliffs on ropes, blasting rock.",
+   "texto": "Deadliest job: hanging off cliffs, blasting rock.",
    "clave": [
     "ropes",
     "blasting"
@@ -107,7 +97,7 @@
    "quien": "narrador",
    "escena": "cascos",
    "audio": "salida/042/voz/07.wav",
-   "texto": "Rocks fell so often, workers dipped hats in tar. Hard hats.",
+   "texto": "Falling rocks everywhere. Workers dipped hats in tar. Hard hats.",
    "clave": [
     "tar",
     "Hard"

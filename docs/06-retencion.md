@@ -122,3 +122,16 @@ Antes → después:
 - 009: «Guess. You've got three seconds.» → «Then New York's air started eating her.»
 - 005: «One Monday, with the Louvre closed, a handyman lifted it off the wall.» → «The thief walked out with it under his shirt.»
 - 002: «Around AD 820, the caliph's men hacked straight into the stone…» → «They dug for weeks. And missed the real door by a few metres.»
+
+## Regla 22 (2026-12-17): el gancho pasa el control automático
+Todo guion desde el 037 pasa `herramientas/control_gancho.py` (job `gancho` de `producir.yml`): frases 1+2 con hookscore ≥ 60,
+frase 1 ≤ 9 palabras en Shorts, sin empezar por fecha o sitio, sin dar la respuesta, `gancho.texto_pantalla` de ≤ 5 palabras que
+no sea fecha/sitio, y `pregunta_final` concreta (no «what do you think?»). Detalle y fórmulas en `docs/10-ganchos.md`.
+
+## Regla 23 (2026-12-17): Bob en peligro en el fotograma 0
+El primer fotograma enseña a Bob ya metido en el peligro del vídeo + el texto de pantalla (tensión, no fecha). El contexto
+(qué/dónde/cuándo) llega en la frase 3, antes del segundo 5-6.
+
+## Regla 24 (2026-12-17): una promesa que se repite = suscriptores
+Cada Short termina con «TOMORROW: BOB VS. ___» (o el enlace al episodio largo) y entra en una lista de reproducción (`lista` en
+el guion). Los largos llevan títulos que la gente busca («…, Hour by Hour (Animated)») y apertura en frío con el peligro.
