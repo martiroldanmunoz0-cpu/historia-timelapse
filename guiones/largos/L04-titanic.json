@@ -85,7 +85,8 @@
    "quien": "narrador",
    "escena": "gancho2",
    "audio": "salida/L04/voz/02.wav",
-   "texto": "By morning, more than 1,500 people will be dead."
+   "texto": "By morning, more than 1,500 people will be dead.",
+   "dicho": "By morning, more than fifteen hundred people will be dead."
   },
   {
    "id": "03",
@@ -107,7 +108,8 @@
    "escena": "despierta",
    "audio": "salida/L04/voz/05.wav",
    "texto": "6:40 in the morning. Bob is in third class, near the bottom of the ship. Three strangers share his tiny cabin.",
-   "capitulo": "6:40 a.m. Third class"
+   "capitulo": "6:40 a.m. Third class",
+   "dicho": "Six forty in the morning. Bob is in third class, near the bottom of the ship. Three strangers share his tiny cabin."
   },
   {
    "id": "06",
@@ -171,7 +173,8 @@
    "escena": "simulacro",
    "audio": "salida/L04/voz/14.wav",
    "texto": "10:30. It's Sunday. A lifeboat drill was planned for this morning. It's cancelled. Nobody really knows why. The captain leads a church service instead.",
-   "capitulo": "10:30 The cancelled drill"
+   "capitulo": "10:30 The cancelled drill",
+   "dicho": "Ten thirty. It's Sunday. A lifeboat drill was planned for this morning. It's cancelled. Nobody really knows why. The captain leads a church service instead."
   },
   {
    "id": "15",
@@ -193,7 +196,8 @@
    "escena": "hielo",
    "audio": "salida/L04/voz/17.wav",
    "texto": "1:42 in the afternoon. A message from another ship: icebergs ahead. The captain shows it to the boss of the company. He puts it in his pocket.",
-   "capitulo": "1:42 p.m. Ice warnings"
+   "capitulo": "1:42 p.m. Ice warnings",
+   "dicho": "One forty-two in the afternoon. A message from another ship: icebergs ahead. The captain shows it to the boss of the company. He puts it in his pocket."
   },
   {
    "id": "18",
@@ -221,7 +225,8 @@
    "quien": "narrador",
    "escena": "rumbo",
    "audio": "salida/L04/voz/21.wav",
-   "texto": "5:50 p.m. The captain turns onto a new course, a little further south. But he keeps the speed: about 22 knots. Almost flat out."
+   "texto": "5:50 p.m. The captain turns onto a new course, a little further south. But he keeps the speed: about 22 knots. Almost flat out.",
+   "dicho": "Five fifty p.m. The captain turns onto a new course, a little further south. But he keeps the speed: about twenty-two knots. Almost flat out."
   },
   {
    "id": "22",
@@ -251,7 +256,8 @@
    "escena": "mesaba",
    "audio": "salida/L04/voz/25.wav",
    "texto": "9:40 p.m. The worst warning yet: a field of ice, right in the Titanic's path. It never reaches the captain. The radio room is too busy.",
-   "capitulo": "9:40 p.m. The last warnings"
+   "capitulo": "9:40 p.m. The last warnings",
+   "dicho": "Nine forty p.m. The worst warning yet: a field of ice, right in the Titanic's path. It never reaches the captain. The radio room is too busy."
   },
   {
    "id": "26",
@@ -273,7 +279,8 @@
    "quien": "narrador",
    "escena": "californian2",
    "audio": "salida/L04/voz/28.wav",
-   "texto": "So at 11:30, the Californian's operator turns off his radio and goes to bed. Remember that."
+   "texto": "So at 11:30, the Californian's operator turns off his radio and goes to bed. Remember that.",
+   "dicho": "So at eleven thirty, the Californian's operator turns off his radio and goes to bed. Remember that."
   },
   {
    "id": "29",
@@ -295,7 +302,8 @@
    "quien": "narrador",
    "escena": "avista",
    "audio": "salida/L04/voz/31.wav",
-   "texto": "11:39 p.m. Lookout Frederick Fleet sees something. He rings the bell three times and grabs the phone."
+   "texto": "11:39 p.m. Lookout Frederick Fleet sees something. He rings the bell three times and grabs the phone.",
+   "dicho": "Eleven thirty-nine p.m. Lookout Frederick Fleet sees something. He rings the bell three times and grabs the phone."
   },
   {
    "id": "32",
@@ -317,7 +325,8 @@
    "quien": "narrador",
    "escena": "choque",
    "audio": "salida/L04/voz/34.wav",
-   "texto": "11:40. It's not a head-on crash. The iceberg scrapes along the side for about 90 meters, bending the steel plates open."
+   "texto": "11:40. It's not a head-on crash. The iceberg scrapes along the side for about 90 meters, bending the steel plates open.",
+   "dicho": "Eleven forty. It's not a head-on crash. The iceberg scrapes along the side for about ninety meters, bending the steel plates open."
   },
   {
    "id": "35",
@@ -368,7 +377,8 @@
    "escena": "bote7",
    "audio": "salida/L04/voz/41.wav",
    "texto": "12:45 a.m. The first lifeboat goes down. It can hold 65 people. It has about 28.",
-   "capitulo": "12:45 a.m. Lifeboats"
+   "capitulo": "12:45 a.m. Lifeboats",
+   "dicho": "Twelve forty-five a.m. The first lifeboat goes down. It can hold sixty-five people. It has about twenty-eight."
   },
   {
    "id": "42",
@@ -396,7 +406,8 @@
    "quien": "narrador",
    "escena": "ultimo",
    "audio": "salida/L04/voz/45.wav",
-   "texto": "2:05. The last lifeboat leaves. More than 1,500 people are still on board."
+   "texto": "2:05. The last lifeboat leaves. More than 1,500 people are still on board.",
+   "dicho": "Two oh five. The last lifeboat leaves. More than fifteen hundred people are still on board."
   },
   {
    "id": "46",
@@ -411,14 +422,16 @@
    "escena": "rompe",
    "audio": "salida/L04/voz/47.wav",
    "texto": "2:17. The back of the ship rises into the air. The lights go out. The Titanic breaks in two.",
-   "capitulo": "2:17 a.m. The end"
+   "capitulo": "2:17 a.m. The end",
+   "dicho": "Two seventeen. The back of the ship rises into the air. The lights go out. The Titanic breaks in two."
   },
   {
    "id": "48",
    "quien": "narrador",
    "escena": "hunde",
    "audio": "salida/L04/voz/48.wav",
-   "texto": "2:20. She's gone. The water is about minus two degrees. Most people in it last only minutes."
+   "texto": "2:20. She's gone. The water is about minus two degrees. Most people in it last only minutes.",
+   "dicho": "Two twenty. She's gone. The water is about minus two degrees. Most people in it last only minutes."
   },
   {
    "id": "49",
@@ -432,7 +445,8 @@
    "quien": "narrador",
    "escena": "rescate",
    "audio": "salida/L04/voz/50.wav",
-   "texto": "4 a.m. The Carpathia arrives. About 710 people are saved. In third class, only about one in four."
+   "texto": "4 a.m. The Carpathia arrives. About 710 people are saved. In third class, only about one in four.",
+   "dicho": "Four a.m. The Carpathia arrives. About seven hundred and ten people are saved. In third class, only about one in four."
   },
   {
    "id": "51",
@@ -440,14 +454,16 @@
    "escena": "bob",
    "audio": "salida/L04/voz/51.wav",
    "texto": "And Bob? At 12:45, he was offered a seat in lifeboat seven. He looked at the tiny boat. He looked at the giant ship. He said: no thanks. This ship can't sink.",
-   "capitulo": "What happened to Bob"
+   "capitulo": "What happened to Bob",
+   "dicho": "And Bob? At twelve forty-five, he was offered a seat in lifeboat seven. He looked at the tiny boat. He looked at the giant ship. He said: no thanks. This ship can't sink."
   },
   {
    "id": "52",
    "quien": "narrador",
    "escena": "bob2",
    "audio": "salida/L04/voz/52.wav",
-   "texto": "At 2:20, Bob finally agreed the ship could sink. He was standing on the very top of it."
+   "texto": "At 2:20, Bob finally agreed the ship could sink. He was standing on the very top of it.",
+   "dicho": "At two twenty, Bob finally agreed the ship could sink. He was standing on the very top of it."
   },
   {
    "id": "53",
@@ -469,7 +485,8 @@
    "quien": "narrador",
    "escena": "comentario",
    "audio": "salida/L04/voz/55.wav",
-   "texto": "So tell me in the comments: lifeboat seven at 12:45, or stay on the ship that can't sink?"
+   "texto": "So tell me in the comments: lifeboat seven at 12:45, or stay on the ship that can't sink?",
+   "dicho": "So tell me in the comments: lifeboat seven at twelve forty-five, or stay on the ship that can't sink?"
   },
   {
    "id": "56",

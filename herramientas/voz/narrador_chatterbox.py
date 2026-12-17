@@ -5,6 +5,7 @@ con más emoción (exaggeration 0.75, cfg 0.4). Gratis y con uso comercial permi
     python herramientas/voz/narrador_chatterbox.py guiones/shorts/019-napoleon-short.json salida/019 [--parte 3/16]
 
 Igual que clonar_voz.py: escribe salida/<NNN>/voz/<id>.wav de las frases del narrador que falten.
+Si la línea trae "dicho", se dice ese texto (p. ej. horas en palabras: «twelve forty-five») y el subtítulo sigue mostrando "texto".
 Cada frase con semilla fija (se puede repetir igual) y comprobación con Whisper de que dice el texto (hasta 4 tomas).
 NO se iguala el tono a la referencia (eso aplanaba la entonación de la voz antigua).
 """
@@ -50,13 +51,13 @@ def main():
         t0, best = time.time(), None
         for intento in range(4):
             torch.manual_seed(1000 + int(re.sub(r"\D", "", ln["id"]) or 0) * 10 + intento)
-            wav = m.generate(ln["texto"], audio_prompt_path=str(REF), exaggeration=EXA, cfg_weight=CFG).squeeze(0).numpy().astype(np.float32)
+            wav = m.generate(ln.get("dicho", ln["texto"]), audio_prompt_path=str(REF), exaggeration=EXA, cfg_weight=CFG).squeeze(0).numpy().astype(np.float32)
             oido = ""
             if asr:
                 import librosa
                 segs, _ = asr.transcribe(librosa.resample(wav, orig_sr=m.sr, target_sr=16000), language=ep.get("idioma", "en"))
                 oido = " ".join(s.text for s in segs)
-            nota = parecido(ln["texto"], oido) if asr else 1.0
+            nota = max(parecido(ln["texto"], oido), parecido(ln.get("dicho", ln["texto"]), oido)) if asr else 1.0
             if best is None or nota > best[0]: best = (nota, wav, oido)
             if nota >= .9: break
             print(f"  reintento {ln['id']} ({nota:.0%}: «{oido.strip()}»)", flush=True)
