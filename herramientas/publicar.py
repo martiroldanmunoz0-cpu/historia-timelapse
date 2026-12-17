@@ -54,6 +54,20 @@ def descripcion(ep: dict, guion: Path | None = None, reg: dict | None = None) ->
     return "\n".join(partes)
 
 
+def añadir_a_lista(yt, vid: str, titulo: str) -> None:
+    pid, tok = None, None
+    while pid is None:
+        r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=tok).execute()
+        pid = next((p["id"] for p in r.get("items", []) if p["snippet"]["title"] == titulo), None)
+        tok = r.get("nextPageToken")
+        if not tok: break
+    if pid is None:
+        pid = yt.playlists().insert(part="snippet,status", body={"snippet": {"title": titulo, "defaultLanguage": "en"},
+                                                                 "status": {"privacyStatus": "public"}}).execute()["id"]
+    yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+    print(f"añadido a la lista «{titulo}»")
+
+
 def main() -> int:
     guion, video, cuando = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3]
     ep = json.loads(guion.read_text(encoding="utf-8"))
@@ -80,6 +94,11 @@ def main() -> int:
             print("miniatura subida")
         except Exception as e:  # noqa: BLE001
             print(f"no se pudo subir la miniatura: {e}")
+    if ep.get("lista"):  # lista de reproducción de la serie (docs/09): se crea si no existe
+        try:
+            añadir_a_lista(yt, vid, ep["lista"])
+        except Exception as e:  # noqa: BLE001
+            print(f"no se pudo añadir a la lista «{ep['lista']}»: {e}")
     url = f"https://youtube.com/watch?v={vid}" if largo else f"https://youtube.com/shorts/{vid}"
     reg = json.loads(REG.read_text(encoding="utf-8")) if REG.exists() else []
     reg.append({"guion": guion.stem, "video_id": vid, "url": url,

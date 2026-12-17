@@ -20,7 +20,15 @@ env:
   GUION: ${{ github.event.inputs.guion }}
 
 jobs:
+  # docs/10-ganchos.md: un guion que no pasa el control de gancho no se produce (solo guiones desde el 037)
+  gancho:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 herramientas/control_gancho.py guiones/*/"$GUION".json
+
   personajes:
+    needs: gancho
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -43,6 +51,7 @@ jobs:
         with: { name: voz-personajes, path: "salida/*/voz/", if-no-files-found: ignore }
 
   narrador:
+    needs: gancho
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:

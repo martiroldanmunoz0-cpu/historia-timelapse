@@ -1,5 +1,5 @@
 {
- "titulo": "You Wake Up in Pompeii on Its Last Day. You Have 7 Hours.",
+ "titulo": "The Last Day of Pompeii, Hour by Hour (Animated)",
  "tipo": "largo",
  "idioma": "en",
  "formato": "Serie 'Bob wakes up in…' (16:9): Bob despierta en una época y vive un día hora a hora; muere al final. Episodio 2: Pompeya, 79 d. C.",
@@ -428,5 +428,7 @@
    "audio": "salida/L03/voz/52.wav",
    "texto": "As for Bob, he just woke up again. On a ship that can't sink. See you there."
   }
- ]
+ ],
+ "titulo_anterior": "You Wake Up in Pompeii on Its Last Day. You Have 7 Hours.",
+ "lista": "Bob Wakes Up In… (full episodes)"
 }

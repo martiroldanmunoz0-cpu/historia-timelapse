@@ -1,5 +1,5 @@
 {
- "titulo": "How the Great Pyramid Was Built, Year by Year (No Slaves)",
+ "titulo": "How the Great Pyramid Was Really Built (Animated)",
  "tipo": "largo",
  "idioma": "en",
  "formato": "Same Spot año a año (16:9)",
@@ -442,5 +442,7 @@
    "audio": "salida/L01/voz/53.wav",
    "texto": "We built it year by year. Bob didn't make it. Subscribe to see what Bob doesn't survive next."
   }
- ]
+ ],
+ "titulo_anterior": "How the Great Pyramid Was Built, Year by Year (No Slaves)",
+ "lista": "History, Year by Year"
 }

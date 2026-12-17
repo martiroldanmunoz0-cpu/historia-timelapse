@@ -1,5 +1,5 @@
 {
- "titulo": "You Wake Up in London, September 7th, 1940. You Have 10 Hours.",
+ "titulo": "What Life Was Like in London During the Blitz (Animated)",
  "tipo": "largo",
  "idioma": "en",
  "formato": "Serie 'Bob wakes up in…' (16:9): Bob despierta en una época y vive un día hora a hora; muere al final. Episodio 1 (piloto).",
@@ -523,5 +523,7 @@
    "audio": "salida/L02/voz/56.wav",
    "texto": "As for Bob, he just woke up again. Somewhere much hotter. Pompeii, the 24th of August, AD 79. See you there."
   }
- ]
+ ],
+ "titulo_anterior": "You Wake Up in London, September 7th, 1940. You Have 10 Hours.",
+ "lista": "Bob Wakes Up In… (full episodes)"
 }
