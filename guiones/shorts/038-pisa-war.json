@@ -1,0 +1,128 @@
+{
+ "titulo": "The Leaning Tower of Pisa Should Have Collapsed. A War Saved It.",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "animacion": "pisa",
+ "hashtags": "#shorts #history #pisa",
+ "lista": "Bob Dies in Every Era",
+ "formato": "Short con el sistema de ganchos (docs/10-ganchos.md, 17-12-2026): Bob en el fotograma 0, monumento reconocible, gancho abierto.",
+ "gancho": {
+  "texto": "This tower should have collapsed 800 years ago.",
+  "texto_pantalla": "WHY IS IT STILL UP?",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "PUSH IT OR HOLD IT? ↓",
+ "siguiente": "TOMORROW: BOB VS. 21 ELEPHANTS",
+ "bob": "Bob intenta enderezar la torre empujando con todas sus fuerzas; la torre no se mueve y Bob se hunde en el barro blando hasta desaparecer (lo mismo que le pasó a la torre). Frase: 'The tower didn't move. Bob sank.'",
+ "ledger": {
+  "inicio": "obras desde 1173; empieza a inclinarse al llegar a la 3.ª planta, ~1178 (Britannica; Opera della Primaziale Pisana)",
+  "parón": "obras paradas casi un siglo por las guerras de Pisa (con Génova, Lucca, Florencia); se reanudan en 1272 (Britannica)",
+  "suelo": "el parón dejó que el terreno arcilloso se consolidara; sin él, la torre habría caído (Britannica; Burland, 2001)",
+  "curva": "las plantas de arriba se hicieron más altas por un lado para compensar: la torre está curvada (Britannica)",
+  "hoy": "inclinación ~4° tras la estabilización de 1990-2001 (Britannica)"
+ },
+ "fuentes": [
+  "https://www.britannica.com/topic/Leaning-Tower-of-Pisa",
+  "https://www.opapisa.it/en/square-of-miracles/the-tower/",
+  "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+ ],
+ "descripcion": "The Leaning Tower of Pisa started sinking when only three floors were built (around 1178). Then Pisa's wars stopped construction for almost a century, and that long pause let the soft clay compress under the weight. Engineers say that without it, the tower would have fallen. The builders even bent the upper floors to fight the lean, so the tower is actually curved. Push it or hold it?",
+ "tags": [
+  "leaning tower of pisa",
+  "pisa",
+  "italy history",
+  "medieval history",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/038/voz/01.wav",
+   "texto": "This tower should have collapsed 800 years ago.",
+   "clave": [
+    "800"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/038/voz/02.wav",
+   "texto": "But it never fell. Why? You'd never guess.",
+   "clave": [
+    "never"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "barro",
+   "audio": "salida/038/voz/03.wav",
+   "texto": "Just 3 floors up, one side started sinking into soft mud.",
+   "clave": [
+    "3",
+    "sinking"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "guerra",
+   "audio": "salida/038/voz/04.wav",
+   "texto": "Then the city went to war. Building stopped for almost 100 years.",
+   "clave": [
+    "war",
+    "100"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "aprieta",
+   "audio": "salida/038/voz/05.wav",
+   "texto": "All that time, the weight squeezed the mud hard. The war saved it.",
+   "clave": [
+    "squeezed",
+    "saved"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "curva",
+   "audio": "salida/038/voz/06.wav",
+   "texto": "Then they built the top floors bent. The tower is actually curved.",
+   "clave": [
+    "bent",
+    "curved"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/038/voz/07.wav",
+   "texto": "Bob decided to push it straight.",
+   "clave": [
+    "push"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/038/voz/08.wav",
+   "texto": "The tower didn't move. Bob sank.",
+   "clave": [
+    "didn't",
+    "sank"
+   ]
+  }
+ ]
+}
