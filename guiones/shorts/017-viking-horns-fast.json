@@ -1,0 +1,136 @@
+{
+ "titulo": "Vikings Never Wore Horns. So Who Added Them?",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "PRUEBA A/B (versión A, RÁPIDA): regla 19 completa. ~25 s, voz +18 %, huecos de 0,12 s, gancho de 7 palabras con lo raro en el fotograma 0, sin cuenta atrás hablada, mini-giro cada frase, respuesta + muerte de Bob al final juntas, pregunta de comentarios solo en pantalla, bucle.",
+ "prueba": "A/B regla 19: 017 (rápido ~25 s) contra 018 (estilo actual ~45 s), mismo tema. Comparar % medio visto y visto frente a deslizado.",
+ "velocidad": 1.18,
+ "hueco": 0.12,
+ "gancho": {
+  "texto": "You've never seen a real Viking helmet. It has zero horns. So why does every Viking you know have two?",
+  "hookscore": 73,
+  "por_que": "'You' en la 1.ª palabra, cifras 0 contra 2, pregunta abierta que se paga al final. Fotograma 0: casco con cuernos tachado al lado del casco real."
+ },
+ "bucle": "La última frase ('…Not from Vikings.') enlaza con la primera ('You've never seen a real Viking helmet') y la vuelta regresa al fotograma 0.",
+ "bob": "Bob se fabrica cuernos de METAL y se va en barco con tormenta (el peligro se ve: nubes y rayos). Levanta los brazos ('I AM THOR!'), el rayo cae en los cuernos. Frase: 'Lightning loves metal horns. Thanks, Bob.'",
+ "ledger": {
+  "casco": "Casco de Gjermundbu: hallado en 1943 en Haugsbygd (Buskerud, Noruega), siglo X, hierro, redondo con protector de ojos; el único casco vikingo reconstruible (~1). Fuente: Wikipedia 'Gjermundbu helmet'; Museo de Historia Cultural de Oslo",
+  "vikingos": "Era vikinga ~793-1066 (~270 años). Fuente: Britannica 'Viking'",
+  "bronce": "Cascos de Veksø (Dinamarca), con cuernos, Edad del Bronce ~900 a. C. → ~1.700 años antes de los vikingos. Fuente: Nationalmuseet (Dinamarca); Wikipedia 'Veksø helmets'",
+  "ópera": "Los cuernos se hicieron famosos con el vestuario de Carl Emil Doepler para 'El anillo del nibelungo' de Wagner, Bayreuth, 1876 (ya había alguna pintura romántica antes). Fuente: Wikipedia 'Horned helmet'; History.com 'Did Vikings really wear horned helmets?'",
+  "rayo": "El rayo busca lo alto y puntiagudo (metal) en mar abierto: chiste de Bob, no un hecho histórico"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Gjermundbu_helmet",
+  "https://en.wikipedia.org/wiki/Horned_helmet",
+  "https://en.wikipedia.org/wiki/Veks%C3%B8_helmets",
+  "https://www.history.com/articles/did-vikings-really-wear-horned-helmets",
+  "https://www.britannica.com/topic/Viking-people"
+ ],
+ "cola": 0.5,
+ "animacion": "vikingos",
+ "nota": "Short 017 · PRUEBA A/B (A = rápido, regla 19)",
+ "descripcion": "The only Viking helmet ever found has zero horns. So where did the horns come from? An opera in 1876. Horns or no horns: what did you grow up with?",
+ "tags": [
+  "vikings",
+  "viking helmet",
+  "horned helmet",
+  "history",
+  "history facts",
+  "norse",
+  "myths",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #vikings",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/017/voz/01.wav",
+   "texto": "You've never seen a real Viking helmet.",
+   "clave": [
+    "viking",
+    "helmet"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "cero",
+   "audio": "salida/017/voz/02.wav",
+   "texto": "It has zero horns.",
+   "clave": [
+    "zero",
+    "horns"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/017/voz/03.wav",
+   "texto": "So why does every Viking you know have two?",
+   "clave": [
+    "two",
+    "why"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "casco",
+   "audio": "salida/017/voz/04.wav",
+   "texto": "The only complete one was found in Norway, in 1943.",
+   "clave": [
+    "only",
+    "1943",
+    "norway"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "bronce",
+   "audio": "salida/017/voz/05.wav",
+   "texto": "Horned helmets did exist. 1,700 years before the Vikings.",
+   "clave": [
+    "1,700",
+    "before"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/017/voz/06.wav",
+   "texto": "Bob wanted horns anyway. Metal ones. On a boat. In a storm.",
+   "clave": [
+    "metal",
+    "storm"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/017/voz/07.wav",
+   "texto": "Lightning loves metal horns. Thanks, Bob.",
+   "clave": [
+    "lightning",
+    "bob"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/017/voz/08.wav",
+   "texto": "The horns? An opera made them famous, in 1876. Not the Vikings.",
+   "clave": [
+    "opera",
+    "1876"
+   ]
+  }
+ ]
+}

@@ -56,3 +56,69 @@ conocen y que se ve en pantalla** («todo el mundo entra en la Gran Pirámide po
 - **Pregunta abierta al final** (sin respuesta única) + «COMMENT ↓»: da comentarios y enlaza con el fotograma 0 para el bucle.
 - **Bob muere SIEMPRE (es el sello del canal)**, pero con muerte y frase distintas en cada vídeo. Nada de repetir «Bob, you absolute idiot».
 - Medir en Studio: «Visto frente a deslizado» (objetivo ≥70-80 %) y % medio visto (objetivo ≥90 %). Las cifras de referencia son de blogs de creadores, no oficiales de YouTube.
+
+## Regla 19 (2026-12-09): las 7 reglas de ritmo (aprobadas por el usuario) — PRIORIDAD sobre las anteriores
+Diagnóstico: narración a ~2,3 palabras/s (lenta), cuenta atrás hablada en los s 4-7, ganchos de 15-21 palabras, Shorts de 40-49 s,
+pausas (cuenta atrás, WAIT, muerte) y 2-4 frases después de la recompensa.
+1. **22-28 s**, ≤70 palabras, narrador a **~3 palabras/s** (acelerar la voz ~15-20 %).
+2. **Gancho ≤8 palabras, ≤2,5 s**, y lo raro **se ve en el fotograma 0**.
+3. **Sin cuenta atrás hablada** («Guess. You've got three seconds» fuera). La pregunta puede quedar escrita en pantalla sin parar la historia.
+4. **Respuesta + muerte de Bob en el último 10 %, juntas**; la última palabra enlaza con la primera (bucle). Nada después de la recompensa.
+5. **Mini-giro cada 5-6 s** («y lo peor…», «pero…») en vez de pausas o freezes.
+6. **Pregunta para comentar solo en texto de pantalla al final**, no hablada.
+7. **Prueba A/B**: mismo tema en versión 25 s rápida y versión 40 s, para medir la diferencia.
+
+### Datos reales (YouTube Analytics, 9-12, con ~2 días de retraso)
+| Short | Duración | % medio visto | Dónde cae |
+|---|---|---|---|
+| 001 Gran Incendio | 64 s | 39 % | s 7-17 (pierde la mitad) |
+| 002 Pirámide | 67 s | 64 % | s 4-11 y a mitad |
+| 003 Pompeya | 45 s | **91 %** | sin caídas fuertes, baja suave |
+| 004 Titanic | 49 s | 88 % (35 vistas, casi todo búsqueda) | — |
+
+### Ajuste de la regla 19 (2026-12-10, tras ver la prueba A/B)
+- **Velocidad: punto medio, `velocidad` 1.10** (+10 %, no +18 %: al usuario le sonaba rara). Mantener huecos cortos (`hueco` 0.15).
+- **Menos datos por vídeo: máximo 3-4 datos** (el 017 metía 8 en 24 s y satura). Duración ~25-30 s.
+- **Una idea por plano y un mini-giro cada 5-6 s** («pero…», «y lo peor…»): el giro es la recompensa, no un dato más.
+
+## Regla 20 (2026-12-10): los datos se eligen por ENGANCHE, no por importancia
+Antes de meter un dato en el guion, pasa este filtro (si no pasa ninguno, fuera del vídeo: al Ledger o a la descripción):
+1. **¿Sorprende?** Va contra lo que todo el mundo cree (0 cuernos, la estatua no era verde).
+2. **¿Se puede ENSEÑAR con una imagen rara o divertida?** Si solo se puede decir, pierde fuerza.
+3. **¿Lo contarías en una comida?** Si el espectador no se lo contaría a nadie, no engancha.
+4. **¿Abre o paga una curiosidad?** Cada dato o crea una pregunta o la responde con un giro.
+Un dato «importante» (fecha, nombre, contexto) entra **solo si cumple al menos uno**, o si hace falta para entender
+(regla 17: qué, dónde, cuándo en 5 s). Ejemplo 017: «Noruega, 1943» no engancha (fuera de la voz, va en el Ledger);
+«cascos con cuernos de verdad, 1.700 años antes» sí (giro).
+
+## Regla 21 (2026-12-10): ganchos MUY fuertes y el s 4-10 blindado
+**Datos (curva de YouTube Analytics, del s 0 al 10):** el gancho pierde ~10-16 % hasta el s 4 (001: 1,12→1,05; 002: 1,40→1,17; 003: 1,69→1,42),
+pero **del s 4 al 10 se pierde otro ~20-30 %** (001: 1,05→0,71; 002: 1,17→0,84; 003: 1,42→1,04). Fallan las dos cosas, y la segunda más.
+**El gancho:**
+1. **Imagen imposible + frase de choque, con el contexto dentro.** Ej.: «A man walked out of the Louvre with the Mona Lisa under his shirt.»
+   (qué, dónde y la sorpresa en una frase). Nada de «You know X… Why?» ni preguntas de profe.
+2. **Lo que pasa, no lo que sabes**: acción, peligro, algo absurdo o asqueroso que ocurre AHORA en pantalla.
+3. **Promesa de recompensa** cuando cabe: «…and it gets worse.» / «Wait for the sponge.»
+4. Tipos que usar (rotar): imposible-pero-real · peligro inminente con cuenta atrás visual · «you are there» (tú, 12 años, 1900, tu trabajo es…) ·
+   objeto famoso con un detalle que no encaja · cifra absurda con prueba en pantalla.
+**El s 4-10 (la frase 2):**
+5. **La frase 2 nunca explica: sube la apuesta** («And nobody noticed for 24 hours.»). La explicación llega más tarde, a trozos.
+6. **Cambio visual fuerte en el s 3-4** (plano nuevo, zoom, personaje que entra) justo cuando acaba el gancho.
+**Control de gancho:** checklist 1-6 + `hookscore.py` como lectura secundaria (premia «you» + «why» y nos llevaba a ganchos iguales;
+002 sacó 56 y es el más visto, 013 saca 73 con un gancho largo). Se apuntan las dos cosas en el guion.
+
+### Regla 21b (2026-12-10): cómo escribir la FRASE 2
+**Prueba:** después de la frase 2, ¿el espectador tiene MÁS preguntas que antes? Si la frase 2 responde o explica el gancho → reescribir.
+Forma: ≤10 palabras, sin fechas ni nombres (van en el Ledger), empieza por la acción («And…», «But…», «Then…»), y con **plano nuevo** al empezar.
+Técnicas (rotar):
+1. **Escalada:** lo de antes era malo, esto es peor. «And one sponge. On a stick.»
+2. **Consecuencia inmediata:** lo siguiente que pasa en la historia, no el fondo. «Then the air in New York started eating her.»
+3. **Detalle absurdo que se VE.** «He walked out with it under his shirt.»
+4. **Reloj:** pone un límite de tiempo. «He had 18 hours.»
+5. **Cabo suelto:** algo raro que no se explica todavía. «And nobody noticed for a whole day.»
+6. **Bob en peligro pronto:** Bob aparece haciendo algo tonto en el s 4-6; como todos saben que Bob muere, se quedan a ver CÓMO.
+Antes → después:
+- 010: «So what did you wipe with? Three seconds.» → «And one sponge. On a stick.»
+- 009: «Guess. You've got three seconds.» → «Then New York's air started eating her.»
+- 005: «One Monday, with the Louvre closed, a handyman lifted it off the wall.» → «The thief walked out with it under his shirt.»
+- 002: «Around AD 820, the caliph's men hacked straight into the stone…» → «They dug for weeks. And missed the real door by a few metres.»

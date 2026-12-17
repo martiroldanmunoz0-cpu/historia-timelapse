@@ -1,0 +1,129 @@
+{
+ "titulo": "The Tower of London Fired a Raven in 1986",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "cuervos",
+ "hashtags": "#shorts #history #london",
+ "formato": "Short reglas 19-21b + voz C3. Tema aprobado el 12-12 (lista de temas).",
+ "gancho": {
+  "texto": "In 1986, the Tower of London fired a raven. His crime? Destroying TV aerials.",
+  "hookscore": 41,
+  "control_regla_21": "qué+dónde+cuándo (despiden a un cuervo, Torre de Londres, 1986) en la primera frase + choque (antenas de TV); fotograma 0: cuervo con una antena rota en el pico ante la Torre, sello FIRED; frase 2 explica por qué importa (leyenda); plano nuevo."
+ },
+ "bob": "Bob se presenta para el puesto de George; los siete cuervos lo picotean. Frase: 'Seven ravens versus one Bob. Bob lost.'",
+ "ledger": {
+  "leyenda": "si los cuervos dejan la Torre, caerán el reino y la Torre (Historic Royal Palaces 'The Ravens'; Wikipedia 'Ravens of the Tower of London')",
+  "seis": "se mantienen al menos ~6 cuervos más ~1 de repuesto (Historic Royal Palaces; Royal Central)",
+  "george": "Raven George, alistado en ~1975, destrozaba antenas de TV; el 13-09-1986 fue enviado al Welsh Mountain Zoo: 'Conduct unsatisfactory, service therefore no longer required' (Atlas Obscura; Historic UK)",
+  "origen": "la leyenda escrita más antigua conocida es de ~1955; probablemente de época victoriana (Wikipedia; Historic Royal Palaces)"
+ },
+ "fuentes": [
+  "https://www.hrp.org.uk/tower-of-london/explore/the-ravens/",
+  "https://en.wikipedia.org/wiki/Ravens_of_the_Tower_of_London",
+  "https://www.atlasobscura.com/articles/tower-of-london-ravens-dismissed",
+  "https://www.historic-uk.com/HistoryMagazine/DestinationsUK/Tower-Ravens/"
+ ],
+ "descripcion": "Legend says that if the ravens ever leave the Tower of London, the kingdom will fall, so the Tower keeps at least six, plus a spare. In 1986, Raven George was dismissed for attacking TV aerials and posted to a zoo in Wales: conduct unsatisfactory, service no longer required. Do you believe the raven legend?",
+ "tags": [
+  "tower of london",
+  "tower of london ravens",
+  "ravens",
+  "london history",
+  "british history",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/032/voz/01.wav",
+   "texto": "In 1986, the Tower of London fired a raven. His crime? Destroying TV aerials.",
+   "clave": [
+    "fired",
+    "aerials"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "leyenda",
+   "audio": "salida/032/voz/02.wav",
+   "texto": "Legend says if the ravens ever leave, the kingdom will fall.",
+   "clave": [
+    "leave",
+    "fall"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "seis",
+   "audio": "salida/032/voz/03.wav",
+   "texto": "So the Tower keeps at least six. Plus a spare.",
+   "clave": [
+    "six",
+    "spare"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "george",
+   "audio": "salida/032/voz/04.wav",
+   "texto": "George kept attacking aerials. The notice said: conduct unsatisfactory.",
+   "clave": [
+    "aerials",
+    "unsatisfactory"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "zoo",
+   "audio": "salida/032/voz/05.wav",
+   "texto": "He was sent to a zoo in Wales. Service no longer required.",
+   "clave": [
+    "Wales",
+    "required"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/032/voz/06.wav",
+   "texto": "Bob applied for George's job.",
+   "clave": [
+    "applied",
+    "job"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/032/voz/07.wav",
+   "texto": "Seven ravens versus one Bob. Bob lost.",
+   "clave": [
+    "Seven",
+    "lost"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/032/voz/08.wav",
+   "texto": "Do you believe the raven legend?",
+   "clave": [
+    "believe",
+    "legend"
+   ]
+  }
+ ]
+}

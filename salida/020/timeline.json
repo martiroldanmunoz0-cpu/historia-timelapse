@@ -1,0 +1,101 @@
+{
+ "titulo": "Cleopatra Lived Closer to the iPhone Than to the Pyramids",
+ "total": 21.918,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/020/voz/01.wav",
+   "texto": "Cleopatra lived closer to the iPhone than to the pyramids.",
+   "clave": [
+    "iphone",
+    "pyramids"
+   ],
+   "inicio": 0.12,
+   "fin": 3.038
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "vieja",
+   "audio": "salida/020/voz/02.wav",
+   "texto": "To her, the pyramids were already 2,500 years old.",
+   "clave": [
+    "2,500",
+    "old"
+   ],
+   "inicio": 3.188,
+   "fin": 6.855
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "mamut",
+   "audio": "salida/020/voz/03.wav",
+   "texto": "And when they were built? Mammoths were still alive.",
+   "clave": [
+    "mammoths",
+    "alive"
+   ],
+   "inicio": 7.005,
+   "fin": 9.472
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "grafiti",
+   "audio": "salida/020/voz/04.wav",
+   "texto": "So Romans came as tourists. And wrote graffiti on royal tombs.",
+   "clave": [
+    "tourists",
+    "graffiti"
+   ],
+   "inicio": 9.622,
+   "fin": 13.632
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/020/voz/05.wav",
+   "texto": "Bob wanted a selfie with the queen's snake.",
+   "clave": [
+    "selfie",
+    "snake"
+   ],
+   "inicio": 13.782,
+   "fin": 16.028
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/020/voz/06.wav",
+   "texto": "Bob got the selfie. The snake got Bob.",
+   "clave": [
+    "selfie",
+    "snake"
+   ],
+   "inicio": 16.178,
+   "fin": 18.814
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/020/voz/07.wav",
+   "texto": "Do the maths. She's closer to your phone.",
+   "clave": [
+    "maths",
+    "phone"
+   ],
+   "inicio": 18.964,
+   "fin": 21.268
+  }
+ ]
+}

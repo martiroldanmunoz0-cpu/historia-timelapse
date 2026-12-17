@@ -1,0 +1,114 @@
+{
+ "titulo": "London Smelled So Bad in 1858, They Called It the Great Stink",
+ "total": 27.27,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/030/voz/01.wav",
+   "texto": "In 1858, London smelled so bad they gave it a name: the Great Stink.",
+   "clave": [
+    "smelled",
+    "stink"
+   ],
+   "inicio": 0.12,
+   "fin": 6.075
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "rio",
+   "audio": "salida/030/voz/02.wav",
+   "texto": "The Thames was full of sewage. Then came a heatwave.",
+   "clave": [
+    "sewage",
+    "heatwave"
+   ],
+   "inicio": 6.225,
+   "fin": 9.119
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "cortinas",
+   "audio": "salida/030/voz/03.wav",
+   "texto": "Parliament soaked its curtains in chemicals to block the smell.",
+   "clave": [
+    "curtains",
+    "smell"
+   ],
+   "inicio": 9.269,
+   "fin": 12.066
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "ley",
+   "audio": "salida/030/voz/04.wav",
+   "texto": "It didn't work. So they passed a law in eighteen days.",
+   "clave": [
+    "work",
+    "eighteen"
+   ],
+   "inicio": 12.216,
+   "fin": 15.439
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "cloacas",
+   "audio": "salida/030/voz/05.wav",
+   "texto": "They built about eleven hundred miles of sewers. London still uses them.",
+   "clave": [
+    "sewers",
+    "still"
+   ],
+   "inicio": 15.589,
+   "fin": 20.296
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/030/voz/06.wav",
+   "texto": "Bob thought a swim would cool him down.",
+   "clave": [
+    "swim",
+    "cool"
+   ],
+   "inicio": 20.446,
+   "fin": 22.247
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/030/voz/07.wav",
+   "texto": "In that river? Bob lasted one stroke.",
+   "clave": [
+    "river",
+    "stroke"
+   ],
+   "inicio": 22.397,
+   "fin": 24.792
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/030/voz/08.wav",
+   "texto": "Could you work next to that river?",
+   "clave": [
+    "work",
+    "river"
+   ],
+   "inicio": 24.942,
+   "fin": 26.62
+  }
+ ]
+}

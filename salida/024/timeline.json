@@ -1,0 +1,114 @@
+{
+ "titulo": "Australia Went to War With Emus in 1932. The Emus Won.",
+ "total": 27.63,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/024/voz/01.wav",
+   "texto": "In 1932, Australia went to war with birds. And lost.",
+   "clave": [
+    "war",
+    "birds"
+   ],
+   "inicio": 0.12,
+   "fin": 5.177
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "armas",
+   "audio": "salida/024/voz/02.wav",
+   "texto": "Soldiers brought two machine guns. Against 20,000 emus.",
+   "clave": [
+    "machine",
+    "20,000"
+   ],
+   "inicio": 5.327,
+   "fin": 8.697
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "atasco",
+   "audio": "salida/024/voz/03.wav",
+   "texto": "First ambush: the gun jammed. The emus scattered.",
+   "clave": [
+    "jammed",
+    "scattered"
+   ],
+   "inicio": 8.847,
+   "fin": 12.452
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "camion",
+   "audio": "salida/024/voz/04.wav",
+   "texto": "So they chased them in a truck. Too bumpy to aim.",
+   "clave": [
+    "truck",
+    "bumpy"
+   ],
+   "inicio": 12.602,
+   "fin": 15.213
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "marcador",
+   "audio": "salida/024/voz/05.wav",
+   "texto": "Final score? About ten bullets for every dead emu.",
+   "clave": [
+    "ten",
+    "emu"
+   ],
+   "inicio": 15.363,
+   "fin": 18.362
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/024/voz/06.wav",
+   "texto": "Bob decided to catch one with his bare hands.",
+   "clave": [
+    "bare",
+    "hands"
+   ],
+   "inicio": 18.512,
+   "fin": 20.556
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/024/voz/07.wav",
+   "texto": "Emus can kick. Hard. Bob found out.",
+   "clave": [
+    "kick",
+    "hard"
+   ],
+   "inicio": 20.706,
+   "fin": 24.119
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/024/voz/08.wav",
+   "texto": "Who would you bet on? The army or the emus?",
+   "clave": [
+    "army",
+    "emus"
+   ],
+   "inicio": 24.269,
+   "fin": 26.98
+  }
+ ]
+}

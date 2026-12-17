@@ -1,0 +1,114 @@
+{
+ "titulo": "The Tower of London Fired a Raven in 1986",
+ "total": 27.26,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/032/voz/01.wav",
+   "texto": "In 1986, the Tower of London fired a raven. His crime? Destroying TV aerials.",
+   "clave": [
+    "fired",
+    "aerials"
+   ],
+   "inicio": 0.12,
+   "fin": 5.214
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "leyenda",
+   "audio": "salida/032/voz/02.wav",
+   "texto": "Legend says if the ravens ever leave, the kingdom will fall.",
+   "clave": [
+    "leave",
+    "fall"
+   ],
+   "inicio": 5.364,
+   "fin": 8.688
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "seis",
+   "audio": "salida/032/voz/03.wav",
+   "texto": "So the Tower keeps at least six. Plus a spare.",
+   "clave": [
+    "six",
+    "spare"
+   ],
+   "inicio": 8.838,
+   "fin": 11.493
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "george",
+   "audio": "salida/032/voz/04.wav",
+   "texto": "George kept attacking aerials. The notice said: conduct unsatisfactory.",
+   "clave": [
+    "aerials",
+    "unsatisfactory"
+   ],
+   "inicio": 11.643,
+   "fin": 15.587
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "zoo",
+   "audio": "salida/032/voz/05.wav",
+   "texto": "He was sent to a zoo in Wales. Service no longer required.",
+   "clave": [
+    "Wales",
+    "required"
+   ],
+   "inicio": 15.737,
+   "fin": 19.159
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/032/voz/06.wav",
+   "texto": "Bob applied for George's job.",
+   "clave": [
+    "applied",
+    "job"
+   ],
+   "inicio": 19.309,
+   "fin": 21.352
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/032/voz/07.wav",
+   "texto": "Seven ravens versus one Bob. Bob lost.",
+   "clave": [
+    "Seven",
+    "lost"
+   ],
+   "inicio": 21.502,
+   "fin": 24.634
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/032/voz/08.wav",
+   "texto": "Do you believe the raven legend?",
+   "clave": [
+    "believe",
+    "legend"
+   ],
+   "inicio": 24.784,
+   "fin": 26.61
+  }
+ ]
+}

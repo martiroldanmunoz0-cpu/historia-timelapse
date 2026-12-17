@@ -1,0 +1,131 @@
+{
+ "titulo": "Abraham Lincoln Was a Wrestler. He Lost Once.",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "lincoln",
+ "hashtags": "#shorts #history #lincoln",
+ "formato": "Short reglas 19-21b + voz C3. Tema aprobado el 12-12 (lista de temas).",
+ "gancho": {
+  "texto": "Before he was president, Abraham Lincoln was a wrestler. He lost once.",
+  "hookscore": 46,
+  "control_regla_21": "choque (presidente = luchador) + contexto (Lincoln, antes de ser presidente) en 12 palabras; fotograma 0: Lincoln con chistera y barba sacando músculo en un círculo de lucha, sello WRESTLER; frase 2 concreta (récord); plano nuevo."
+ },
+ "bob": "Bob reta a Lincoln (1,93 m) y acaba aplastado. Frase: 'Lincoln was six foot four. Bob became a pancake.'",
+ "ledger": {
+  "récord": "~300 combates y ~1 derrota en ~12 años, según la tradición; no hay registro oficial (Snopes 'Is Lincoln in the Wrestling Hall of Fame?'; Mental Floss)",
+  "derrota": "contra Lorenzo Dow 'Hank' Thompson, guerra de Black Hawk, ~1832 (Mental Floss; Olympics.com)",
+  "armstrong": "New Salem, ~1831: lucha con Jack Armstrong, líder de los Clary's Grove Boys (Mental Floss; Snopes)",
+  "reto": "tras la pelea retó al público ('whet your horns'), según los relatos (Olympics.com; Mental Floss)",
+  "hall_of_fame": "National Wrestling Hall of Fame, 'Outstanding American', ~1992 (Snopes; Olympics.com)",
+  "altura": "~1,93 m (6 ft 4 in) (Britannica 'Abraham Lincoln')"
+ },
+ "fuentes": [
+  "https://www.snopes.com/fact-check/is-lincoln-in-wrestling-hall-of-fame/",
+  "https://www.mentalfloss.com/article/84081/he-became-president-abraham-lincoln-was-wrestling-champion",
+  "https://olympics.com/en/news/abraham-lincoln-usa-president-wrestling-champion",
+  "https://www.britannica.com/biography/Abraham-Lincoln"
+ ],
+ "descripcion": "Before he was president, Abraham Lincoln was a frontier wrestler. Legend says about 300 matches and only one loss. In New Salem he took on gang leader Jack Armstrong, then dared the crowd to try him. In 1992 the National Wrestling Hall of Fame honored him as an Outstanding American. Could any president today beat him?",
+ "tags": [
+  "abraham lincoln",
+  "lincoln wrestling",
+  "lincoln wrestler",
+  "us presidents",
+  "american history",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/031/voz/01.wav",
+   "texto": "Before he was president, Abraham Lincoln was a wrestler. He lost once.",
+   "clave": [
+    "wrestler",
+    "once"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "record",
+   "audio": "salida/031/voz/02.wav",
+   "texto": "Legend says about three hundred matches. One loss.",
+   "clave": [
+    "hundred",
+    "one"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "armstrong",
+   "audio": "salida/031/voz/03.wav",
+   "texto": "In New Salem, he took on the local gang leader, Jack Armstrong.",
+   "clave": [
+    "gang",
+    "Armstrong"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "reto",
+   "audio": "salida/031/voz/04.wav",
+   "texto": "Then he dared the whole crowd to come and try him.",
+   "clave": [
+    "dared",
+    "crowd"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "fama",
+   "audio": "salida/031/voz/05.wav",
+   "texto": "In 1992, he made the Wrestling Hall of Fame.",
+   "clave": [
+    "1992",
+    "Fame"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/031/voz/06.wav",
+   "texto": "Bob challenged Lincoln to a match.",
+   "clave": [
+    "challenged",
+    "match"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/031/voz/07.wav",
+   "texto": "Lincoln was six foot four. Bob became a pancake.",
+   "clave": [
+    "four",
+    "pancake"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/031/voz/08.wav",
+   "texto": "Could any president today beat him?",
+   "clave": [
+    "president",
+    "beat"
+   ]
+  }
+ ]
+}
