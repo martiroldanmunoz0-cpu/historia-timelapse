@@ -216,6 +216,7 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
   para subir suscriptores y vistas. Hacer los **vídeos nuevos de hoy (faltan) y del lunes**, pero **primero el análisis**.
   → Análisis en `docs/11-analisis-techo-1000.md` (techo del grupo de prueba de Shorts: ~50 % desliza en el 1.er segundo, 30 % llega al final,
   3 comentarios en 37 vídeos, largos con 0-2 vistas) y reglas 25-30 en `docs/06-retencion.md`. Shorts 044 (hoy 21:00) y 045-047 (lunes).
+- **2026-12-20:** «Sí, prográmalos a esas horas» → 044 el 20-12 a las 21:00; 045, 046 y 047 el 21-12 a las 15:00, 18:00 y 21:00 (hora de España).
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
