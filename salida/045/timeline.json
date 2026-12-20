@@ -1,0 +1,126 @@
+{
+ "titulo": "Nobody Has Been Allowed Up the Statue of Liberty's Torch Since 1916. Why?",
+ "total": 28.684,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/045/voz/01.wav",
+   "texto": "Nobody's allowed up this torch. Not since 1916.",
+   "clave": [
+    "Nobody's",
+    "1916"
+   ],
+   "dicho": "Nobody's allowed up this torch. Not since nineteen sixteen.",
+   "inicio": 0.12,
+   "fin": 3.136
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/045/voz/02.wav",
+   "texto": "You'd never get past the door. So why? What happened?",
+   "clave": [
+    "never",
+    "happened"
+   ],
+   "inicio": 3.286,
+   "fin": 6.143
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "muelle",
+   "audio": "salida/045/voz/03.wav",
+   "texto": "July 1916, 2 a.m. Across the water: a pier with 2 million pounds of explosives.",
+   "clave": [
+    "2",
+    "explosives"
+   ],
+   "dicho": "July nineteen sixteen, two a.m. Across the water: a pier with two million pounds of explosives.",
+   "inicio": 6.293,
+   "fin": 11.321
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "espias",
+   "audio": "salida/045/voz/04.wav",
+   "texto": "Then German saboteurs light it up.",
+   "clave": [
+    "saboteurs"
+   ],
+   "inicio": 11.471,
+   "fin": 13.966
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "boom",
+   "audio": "salida/045/voz/05.wav",
+   "texto": "Windows shatter all over Manhattan.",
+   "clave": [
+    "Manhattan"
+   ],
+   "inicio": 14.116,
+   "fin": 16.18
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/045/voz/06.wav",
+   "texto": "Bob was on the torch. He thought it was fireworks.",
+   "clave": [
+    "fireworks"
+   ],
+   "inicio": 16.33,
+   "fin": 19.036
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/045/voz/07.wav",
+   "texto": "He clapped. Then the shrapnel arrived. Oh, Bob.",
+   "clave": [
+    "shrapnel"
+   ],
+   "inicio": 19.186,
+   "fin": 22.25
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/045/voz/08.wav",
+   "texto": "The torch never reopened. Only park staff climb its 40-foot ladder.",
+   "clave": [
+    "never",
+    "40"
+   ],
+   "dicho": "The torch never reopened. Only park staff climb its forty-foot ladder.",
+   "inicio": 22.4,
+   "fin": 25.813
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/045/voz/09.wav",
+   "texto": "Would you climb it? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ],
+   "inicio": 25.963,
+   "fin": 27.934
+  }
+ ]
+}
