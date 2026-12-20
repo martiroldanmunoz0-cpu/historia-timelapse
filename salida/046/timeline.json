@@ -1,0 +1,116 @@
+{
+ "titulo": "This Man Had to Walk in Front of Cars. By Law.",
+ "total": 34.813,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/046/voz/01.wav",
+   "texto": "This man had to walk in front of cars.",
+   "clave": [
+    "walk"
+   ],
+   "inicio": 0.12,
+   "fin": 2.32
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/046/voz/02.wav",
+   "texto": "For 31 years. You'd never guess why. Or how it ended?",
+   "clave": [
+    "31",
+    "ended"
+   ],
+   "dicho": "For thirty-one years. You'd never guess why. Or how it ended?",
+   "inicio": 2.47,
+   "fin": 8.003
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "vapor",
+   "audio": "salida/046/voz/03.wav",
+   "texto": "Britain, 1865. Steam engines terrify the horses. So: 2 miles an hour in town.",
+   "clave": [
+    "horses",
+    "2"
+   ],
+   "dicho": "Britain, eighteen sixty-five. Steam engines terrify the horses. So: two miles an hour in town.",
+   "inicio": 8.153,
+   "fin": 13.828
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "bandera",
+   "audio": "salida/046/voz/04.wav",
+   "texto": "And a man walks 60 yards ahead, waving a red flag.",
+   "clave": [
+    "60",
+    "flag"
+   ],
+   "dicho": "And a man walks sixty yards ahead, waving a red flag.",
+   "inicio": 13.978,
+   "fin": 17.367
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "arnold",
+   "audio": "salida/046/voz/05.wav",
+   "texto": "Cars arrive. In 1896, a driver gets fined: no man walking in front.",
+   "clave": [
+    "fined"
+   ],
+   "dicho": "Cars arrive. In eighteen ninety-six, a driver gets fined: no man walking in front.",
+   "inicio": 17.517,
+   "fin": 22.909
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/046/voz/06.wav",
+   "texto": "Bob was a flag man. Bob loved it.",
+   "clave": [
+    "loved"
+   ],
+   "inicio": 23.059,
+   "fin": 25.374
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/046/voz/07.wav",
+   "texto": "November 1896: the law is scrapped. Limit: 14. Nobody told Bob.",
+   "clave": [
+    "14",
+    "Bob"
+   ],
+   "dicho": "November eighteen ninety-six: the law is scrapped. Limit: fourteen. Nobody told Bob.",
+   "inicio": 25.524,
+   "fin": 31.685
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/046/voz/08.wav",
+   "texto": "Would you do Bob's job? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ],
+   "inicio": 31.835,
+   "fin": 34.063
+  }
+ ]
+}
