@@ -254,7 +254,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - 2026-12-17: **«Programar los 8»**: aprobados 037-043 y L04 → 18-12 037 15:00, 038 18:00, 039 21:00 · 19-12 040 15:00, 041 18:00, 042 21:00 · 20-12 043 15:00, L04 19:00 (hora de España). Bloqueado: GitHub da 403 (las claves de YouTube solo están en los secretos de Actions); se programan en cuanto vuelva el acceso.
 
 ## Pendiente
-- [ ] **20-12: Shorts 044-047 (reglas 25-30) producidos en GitHub → esperar el SÍ del usuario para programar:** 044 llave del Titanic (hoy 20-12 21:00, enlaza a L04),
+- [x] **20-12: Shorts 044-047 (reglas 25-30) PROGRAMADOS con su sí:** 044 cJPt6PRlZE0 · 045 ppY-rjGa2Wk · 046 UTHrOp2XSVc · 047 5D7dKU9DYek. 044 llave del Titanic (hoy 20-12 21:00, enlaza a L04),
       045 antorcha de la Estatua de la Libertad (lun 21-12 15:00), 046 hombre de la bandera roja (21-12 18:00), 047 Big Ben y los peniques (21-12 21:00).
 - [ ] **Medir la prueba** el 23-12: lanzar «Diagnóstico» y comparar `engagedViews/views` de 044-047 con la media del 47 % (meta ≥ 60 %, > 2.000 vistas en 48 h).
 - [ ] Usuario (Studio): «Vídeo relacionado» 043 → L04 y 022/013-016 → L02; tráiler del canal; comprobar listas de 037/043/L04; sí/no a retitular L01-L03.
@@ -290,6 +290,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-20 (2): 044-047 programados. Ojo: `publicar.yml` tiene concurrencia «publicar» y GitHub cancela las ejecuciones en espera si se lanzan más de 2 seguidas → lanzar de una en una.
 - 2026-12-20: Diagnóstico nuevo (con `engagedViews`): 27.309 vistas, 14 suscriptores; 25 Shorts en 840-1.600 vistas; ~47 % de vistas enganchadas;
   ~30 % llega al final; 3 comentarios y 3 compartidos en total; L01-L03 con 0-2 vistas. Análisis en `docs/11-analisis-techo-1000.md`, reglas 25-30.
   Plantilla `herramientas/anim/plantillas/short_v2.js` + `armar_v2.sh` (sello «BOB DIES IN EVERY VIDEO» 2 s, empuje de cámara y temblor en el gancho, Ledger a los 2 s).
