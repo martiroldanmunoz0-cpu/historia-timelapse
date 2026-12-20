@@ -253,6 +253,10 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - 2026-12-17: **«Programar los 8»**: aprobados 037-043 y L04 → 18-12 037 15:00, 038 18:00, 039 21:00 · 19-12 040 15:00, 041 18:00, 042 21:00 · 20-12 043 15:00, L04 19:00 (hora de España). Bloqueado: GitHub da 403 (las claves de YouTube solo están en los secretos de Actions); se programan en cuanto vuelva el acceso.
 
 ## Pendiente
+- [ ] **20-12: Shorts 044-047 (reglas 25-30) producidos en GitHub → esperar el SÍ del usuario para programar:** 044 llave del Titanic (hoy 20-12 21:00, enlaza a L04),
+      045 antorcha de la Estatua de la Libertad (lun 21-12 15:00), 046 hombre de la bandera roja (21-12 18:00), 047 Big Ben y los peniques (21-12 21:00).
+- [ ] **Medir la prueba** el 23-12: lanzar «Diagnóstico» y comparar `engagedViews/views` de 044-047 con la media del 47 % (meta ≥ 60 %, > 2.000 vistas en 48 h).
+- [ ] Usuario (Studio): «Vídeo relacionado» 043 → L04 y 022/013-016 → L02; tráiler del canal; comprobar listas de 037/043/L04; sí/no a retitular L01-L03.
 - [x] **18-20 dic: TODO programado (17-12, con su sí).** 18: 037 15:00 (UAlDuSacN4I), 038 18:00 (Et71bD4-QD0), 039 21:00 (VXh4oIrMVKQ) · 19: 040 15:00 (yl6T-iWwi5g), 041 18:00 (nSCKxlGod5U), 042 21:00 (UyyxoElJTIs) · 20: 043 15:00 (7_mGeiN_zmA) + **L04 Titanic 19:00 (MD8u8dMIzkk, miniatura propia subida)**. Listas: «Bob Dies in Every Era» OK desde el 038; en 037, 043 y L04 la API devolvió 409 «already exists» al crear la lista nueva → comprobar en Studio que están dentro. Siguiente: episodio 4 (Chernóbil 1986) solo cuando lo pida.
 - [ ] **Propuestas del diagnóstico que necesitan su sí:** retitular L01-L03 con títulos buscables (ya en los JSON, campo `titulo_anterior`; aplicar con reempaquetar), listas de reproducción automáticas (`lista` en el guion, `publicar.py`), verificar el canal (youtube.com/verify), poner «Vídeo relacionado» a mano en Studio en cada Short de serie, revisar que L02 sea insertable, y valorar 2 Shorts muy buenos/día en vez de 3.
 - [x] Acceso a GitHub recuperado el 17-12 (el usuario lo reconectó): rama `claude/nice-goldberg-evieew` subida; vídeos 037-043 y L04 en gh-pages.
@@ -285,6 +289,10 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-20: Diagnóstico nuevo (con `engagedViews`): 27.309 vistas, 14 suscriptores; 25 Shorts en 840-1.600 vistas; ~47 % de vistas enganchadas;
+  ~30 % llega al final; 3 comentarios y 3 compartidos en total; L01-L03 con 0-2 vistas. Análisis en `docs/11-analisis-techo-1000.md`, reglas 25-30.
+  Plantilla `herramientas/anim/plantillas/short_v2.js` + `armar_v2.sh` (sello «BOB DIES IN EVERY VIDEO» 2 s, empuje de cámara y temblor en el gancho, Ledger a los 2 s).
+  Shorts 044 `llave.js`, 045 `antorcha.js`, 046 `bandera.js`, 047 `bigben.js` (Bob a escala ~3 en el fotograma 0). vidIQ sigue a 0 créditos (29-12).
 - 2026-12-17: Diagnóstico de la «jaula de las 1000» (ganchos 019-036 con hookscore 35-49 que cerraban la pregunta, fotograma 0 con fecha/sitio, Bob tarde, títulos de largos no buscables, sin vídeo relacionado ni listas) → docs 09 y 10, `control_gancho.py` + job `gancho` en `producir.yml`, listas en `publicar.py`, títulos nuevos de L01-L03 (sin aplicar). Guiones y animaciones 037-043 (9:16) y L04 Titanic (16:9). Voces y vídeos producidos en local (Chatterbox + Kokoro) porque GitHub Actions no era accesible. Duraciones: 037 26,1 s · 038 27,8 · 039 27,9 · 040 28,0 · 041 28,2 · 042 27,3 · 043 27,1 · L04 6:25. Nuevo campo opcional `dicho` en las líneas del guion (`narrador_chatterbox.py`): el narrador dice ese texto (horas en palabras, «twelve forty-five») y el subtítulo muestra `texto` («12:45»); el narrador leía mal las horas.
 - 2026-12-13: Reintento de subidas OK (ya no había límite): 034 h1BLzp-dX4A (16-12 18:00), 035 GkXAB200Gbw (16-12 21:00), 036 r3nU2XpLm7U (17-12 15:00), L03 Pompeya kyx1sPboM8E (17-12 19:00, 5:09).
 - 2026-12-12 (3): YouTube devolvió `uploadLimitExceeded` tras ~13 subidas en el día: no subir más de ~10 vídeos/día; repartir subidas.
