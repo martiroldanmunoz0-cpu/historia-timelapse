@@ -1,0 +1,110 @@
+{
+ "titulo": "There's a Sealed Room Behind Lincoln's Head. Here's What's Inside.",
+ "total": 28.026,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/040/voz/01.wav",
+   "texto": "There's a sealed room behind Lincoln's head.",
+   "clave": [
+    "sealed"
+   ],
+   "inicio": 0.12,
+   "fin": 2.065
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/040/voz/02.wav",
+   "texto": "You'll never get in. But 16 messages are inside. What?",
+   "clave": [
+    "never",
+    "16"
+   ],
+   "inicio": 2.215,
+   "fin": 6.893
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "idea",
+   "audio": "salida/040/voz/03.wav",
+   "texto": "The sculptor wanted a vault for America's story.",
+   "clave": [
+    "vault"
+   ],
+   "inicio": 7.043,
+   "fin": 9.662
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "tunel",
+   "audio": "salida/040/voz/04.wav",
+   "texto": "Workers blasted 70 feet in. Then the money ran out.",
+   "clave": [
+    "70",
+    "money"
+   ],
+   "inicio": 9.812,
+   "fin": 14.108
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "vacio",
+   "audio": "salida/040/voz/05.wav",
+   "texto": "For 60 years, the room sat empty.",
+   "clave": [
+    "60",
+    "empty"
+   ],
+   "inicio": 14.258,
+   "fin": 17.108
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "dentro",
+   "audio": "salida/040/voz/06.wav",
+   "texto": "In 1998, they filled it: 16 panels of history.",
+   "clave": [
+    "16",
+    "granite"
+   ],
+   "inicio": 17.258,
+   "fin": 21.22
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/040/voz/07.wav",
+   "texto": "Rushmore was carved with dynamite. Bob still had some.",
+   "clave": [
+    "dynamite"
+   ],
+   "inicio": 21.37,
+   "fin": 24.278
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/040/voz/08.wav",
+   "texto": "Bob found another way in. It didn't work.",
+   "clave": [
+    "didn't"
+   ],
+   "inicio": 24.428,
+   "fin": 27.276
+  }
+ ]
+}

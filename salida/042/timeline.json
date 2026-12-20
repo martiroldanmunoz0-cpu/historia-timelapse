@@ -1,0 +1,112 @@
+{
+ "titulo": "Hoover Dam's First and Last Deaths Happened on the Same Date",
+ "total": 27.288,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/042/voz/01.wav",
+   "texto": "You'd never guess who died last at Hoover Dam.",
+   "clave": [
+    "last"
+   ],
+   "inicio": 0.12,
+   "fin": 2.535
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/042/voz/02.wav",
+   "texto": "The son of the first. Same date, 13 years later. How?",
+   "clave": [
+    "son",
+    "13"
+   ],
+   "inicio": 2.685,
+   "fin": 7.111
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "padre",
+   "audio": "salida/042/voz/03.wav",
+   "texto": "December 20th, 1922: the father drowns, scouting the river.",
+   "clave": [
+    "1922",
+    "drowns"
+   ],
+   "inicio": 7.261,
+   "fin": 11.431
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "hijo",
+   "audio": "salida/042/voz/04.wav",
+   "texto": "December 20th, 1935: his son falls.",
+   "clave": [
+    "1935",
+    "son"
+   ],
+   "inicio": 11.581,
+   "fin": 14.717
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "colgados",
+   "audio": "salida/042/voz/06.wav",
+   "texto": "Deadliest job: hanging off cliffs, blasting rock.",
+   "clave": [
+    "ropes",
+    "blasting"
+   ],
+   "inicio": 14.867,
+   "fin": 17.853
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "cascos",
+   "audio": "salida/042/voz/07.wav",
+   "texto": "Falling rocks everywhere. Workers dipped hats in tar. Hard hats.",
+   "clave": [
+    "tar",
+    "Hard"
+   ],
+   "inicio": 18.003,
+   "fin": 22.141
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/042/voz/08.wav",
+   "texto": "Bob said tar hats looked stupid.",
+   "clave": [
+    "stupid"
+   ],
+   "inicio": 22.291,
+   "fin": 24.27
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/042/voz/09.wav",
+   "texto": "Bob was right. Then a rock found him.",
+   "clave": [
+    "right",
+    "rock"
+   ],
+   "inicio": 24.42,
+   "fin": 26.538
+  }
+ ]
+}

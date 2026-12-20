@@ -1,0 +1,168 @@
+{
+ "titulo": "Vikings Didn't Wear Horned Helmets. Guess Who Added the Horns",
+ "tipo": "short",
+ "idioma": "en",
+ "formato": "PRUEBA A/B (versión B, ESTILO ACTUAL): ~45 s, voz normal, gancho 'You know X… They didn't… Why?', quiz A/B/C con cuenta atrás hablada, freeze WAIT con la respuesta, Bob al ~70 %, pregunta hablada al final, bucle.",
+ "prueba": "A/B regla 19: 018 (estilo actual) contra 017 (rápido). Mismo tema y misma muerte de Bob.",
+ "gancho": {
+  "texto": "You know Vikings wore horned helmets. They didn't. So where did the horns come from?",
+  "hookscore": 43,
+  "por_que": "Es el patrón de gancho que veníamos usando (008-010): se mantiene a propósito como control del A/B."
+ },
+ "bucle": "El final vuelve al fotograma 0 (vikingo con cuernos).",
+ "bob": "Igual que el 017: cuernos de metal, barco, tormenta, rayo. 'Lightning loves metal horns. Thanks, Bob.'",
+ "recompensas": "quiz A/B/C con cuenta atrás, números tragaperras (793, 1943, 1,700), WAIT, sellos, música con cortes",
+ "ledger": {
+  "casco": "Casco de Gjermundbu: hallado en 1943 en Haugsbygd (Buskerud, Noruega), siglo X, hierro, redondo con protector de ojos; el único casco vikingo reconstruible (~1). Fuente: Wikipedia 'Gjermundbu helmet'; Museo de Historia Cultural de Oslo",
+  "vikingos": "Era vikinga ~793-1066 (~270 años). Fuente: Britannica 'Viking'",
+  "bronce": "Cascos de Veksø (Dinamarca), con cuernos, Edad del Bronce ~900 a. C. → ~1.700 años antes de los vikingos. Fuente: Nationalmuseet (Dinamarca); Wikipedia 'Veksø helmets'",
+  "ópera": "Los cuernos se hicieron famosos con el vestuario de Carl Emil Doepler para 'El anillo del nibelungo' de Wagner, Bayreuth, 1876 (ya había alguna pintura romántica antes). Fuente: Wikipedia 'Horned helmet'; History.com 'Did Vikings really wear horned helmets?'",
+  "rayo": "El rayo busca lo alto y puntiagudo (metal) en mar abierto: chiste de Bob, no un hecho histórico"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Gjermundbu_helmet",
+  "https://en.wikipedia.org/wiki/Horned_helmet",
+  "https://en.wikipedia.org/wiki/Veks%C3%B8_helmets",
+  "https://www.history.com/articles/did-vikings-really-wear-horned-helmets",
+  "https://www.britannica.com/topic/Viking-people"
+ ],
+ "cola": 0.6,
+ "animacion": "vikingos",
+ "nota": "Short 018 · PRUEBA A/B (B = estilo actual)",
+ "descripcion": "Vikings raided Europe for almost 300 years, and not one of them wore horns. So who added them? Here's the answer, and what happened to Bob.",
+ "tags": [
+  "vikings",
+  "viking helmet",
+  "horned helmet",
+  "history",
+  "history facts",
+  "norse",
+  "myths",
+  "the ledger of ages"
+ ],
+ "hashtags": "#shorts #history #vikings",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "ganchoB",
+   "audio": "salida/018/voz/01.wav",
+   "texto": "You know Vikings wore horned helmets. They didn't. So where did the horns come from?",
+   "clave": [
+    "horned",
+    "didn't"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/018/voz/02.wav",
+   "texto": "Guess. You've got three seconds.",
+   "clave": [
+    "three"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "incursiones",
+   "audio": "salida/018/voz/03.wav",
+   "texto": "Vikings raided Europe for almost 300 years, starting in 793.",
+   "clave": [
+    "300",
+    "793"
+   ],
+   "pausa_antes": 2.6
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "unico",
+   "audio": "salida/018/voz/04.wav",
+   "texto": "But only one complete Viking helmet has ever been found.",
+   "clave": [
+    "one",
+    "found"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "casco",
+   "audio": "salida/018/voz/05.wav",
+   "texto": "Norway, 1943. Iron, round, with a face guard. No horns.",
+   "clave": [
+    "1943",
+    "no",
+    "horns"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bronce",
+   "audio": "salida/018/voz/06.wav",
+   "texto": "Horned helmets did exist. But 1,700 years before the Vikings.",
+   "clave": [
+    "1,700",
+    "before"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/018/voz/07.wav",
+   "texto": "Bob didn't care. He made his own horns. Out of metal.",
+   "clave": [
+    "metal"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "tormenta",
+   "audio": "salida/018/voz/08.wav",
+   "texto": "Then he went sailing. Into a storm.",
+   "clave": [
+    "storm"
+   ]
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/018/voz/09.wav",
+   "texto": "Lightning loves metal horns. Thanks, Bob.",
+   "clave": [
+    "lightning",
+    "bob"
+   ]
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "wait",
+   "audio": "salida/018/voz/10.wav",
+   "texto": "Wait. The answer is B. An opera made the horns famous, in 1876.",
+   "clave": [
+    "b",
+    "opera",
+    "1876"
+   ],
+   "pausa_antes": 0.5
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "finalB",
+   "audio": "salida/018/voz/11.wav",
+   "texto": "Would you still draw Vikings with horns? Comment below.",
+   "clave": [
+    "horns",
+    "comment"
+   ]
+  }
+ ]
+}

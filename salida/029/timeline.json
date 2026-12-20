@@ -1,0 +1,114 @@
+{
+ "titulo": "Boston Was Hit by a 25-Foot Wave of Molasses",
+ "total": 28.447,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/029/voz/01.wav",
+   "texto": "In 1919, Boston was hit by a wave of syrup. It was faster than you can run.",
+   "clave": [
+    "wave",
+    "syrup"
+   ],
+   "inicio": 0.12,
+   "fin": 5.047
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "tanque",
+   "audio": "salida/029/voz/02.wav",
+   "texto": "A giant tank of molasses burst. Over two million gallons.",
+   "clave": [
+    "tank",
+    "burst"
+   ],
+   "inicio": 5.197,
+   "fin": 9.539
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "ola",
+   "audio": "salida/029/voz/03.wav",
+   "texto": "The wave was about twenty-five feet tall. It crushed buildings.",
+   "clave": [
+    "twenty-five",
+    "crushed"
+   ],
+   "inicio": 9.689,
+   "fin": 13.315
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "fugas",
+   "audio": "salida/029/voz/04.wav",
+   "texto": "The tank had leaked for years. The fix? They painted it brown.",
+   "clave": [
+    "leaked",
+    "brown"
+   ],
+   "inicio": 13.465,
+   "fin": 16.962
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "puerto",
+   "audio": "salida/029/voz/05.wav",
+   "texto": "Twenty-one people died. The harbor stayed brown for months.",
+   "clave": [
+    "died",
+    "brown"
+   ],
+   "inicio": 17.112,
+   "fin": 20.583
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/029/voz/06.wav",
+   "texto": "Bob knew the saying: slow as molasses.",
+   "clave": [
+    "saying",
+    "slow"
+   ],
+   "inicio": 20.733,
+   "fin": 23.785
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/029/voz/07.wav",
+   "texto": "So he walked. Bad idea.",
+   "clave": [
+    "walked",
+    "idea"
+   ],
+   "inicio": 23.935,
+   "fin": 25.869
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/029/voz/08.wav",
+   "texto": "Could you outrun a wave of syrup?",
+   "clave": [
+    "outrun",
+    "syrup"
+   ],
+   "inicio": 26.019,
+   "fin": 27.797
+  }
+ ]
+}

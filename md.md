@@ -171,6 +171,46 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-08 — **Sí: programar la serie Londres 1940 como propuse.** → 11-12: 013 (15:00), L02 (19:00), 016 (21:00);
   12-12: 014 (15:00), 015 (21:00).
 - **2026-12-09:** Pregunta si todo (la serie, la idea nueva) queda guardado para abrir una conversación nueva. → Sí: todo vive en `md.md` + repo.
+- **2026-12-09:** **Adelantar un día:** el vídeo de mañana (008-eiffel) sale **hoy a las 12 de la noche** (10-12 00:00), y todos los del 11-12 y 12-12
+  pasan un día antes: 10-12 013 15:00, L02 19:00, 016 21:00; 11-12 014 15:00, 015 21:00. Hecho con el workflow «Reprogramar».
+- **2026-12-09:** **Analizar por qué los Shorts retienen tan poco** (objetivo 90 %, «no estamos ni cerca») y decir qué mejorar/añadir.
+  → Diagnóstico ampliado con YouTube Analytics (falta que el usuario **habilite la YouTube Analytics API** en Google Cloud). Análisis entregado en el chat; esperar su elección.
+- **2026-12-09:** YouTube Analytics API **habilitada** por el usuario. **Le gustan las 7 ideas** → son regla fija (regla 19 de `docs/06-retencion.md`):
+  22-28 s y ~3 palabras/s, gancho ≤8 palabras visible en el fotograma 0, sin cuenta atrás hablada, respuesta + muerte de Bob al final con bucle,
+  mini-giro cada 5-6 s, pregunta de comentarios solo en pantalla, y prueba A/B 25 s vs 40 s.
+- **2026-12-09:** «Sí, hazlo» → **prueba A/B**: 017-viking-horns-fast (A, regla 19, ~25 s, voz +18 %) y 018-viking-horns-classic (B, estilo actual ~45 s).
+  Mismo tema (los vikingos nunca llevaron cuernos) y misma muerte de Bob (cuernos de metal + rayo). Programar solo con su sí.
+- **2026-12-10:** **REGLA DE TRATO: si Claude ve que el usuario se equivoca o está seguro de que su idea funcionará mejor, SE LO DICE**
+  (no hacer siempre lo que pida si no va a tener salida). **Si el usuario insiste después, se cambia como él diga.**
+- **2026-12-10:** Sobre la prueba A/B: **corto es mejor**; le gusta mucho el **mini-giro** (dopamina) y todas las ideas, pero teme que
+  **mucha información de golpe sature** y la **voz +18 % le suena rara** → buscar un **punto medio de velocidad** (+8-10 %) y menos datos por vídeo.
+- **2026-12-10:** **017 y 018 NO se publican** (se quedan como prueba interna).
+- **2026-12-10:** **Elegir los datos por lo que ENGANCHAN, no por lo "importantes" que sean.** Cada dato tiene que mantener al espectador
+  pegado a la pantalla (sorpresa, imagen rara, algo que pueda contar a otros). Un dato importante entra solo si también engancha;
+  si no, fuera (o va en el Ledger/descripción). No es «quitar los importantes», es filtrar por enganche.
+- **2026-12-10:** El contexto (qué/dónde/cuándo) **se queda**. **Ganchos MUCHO más fuertes**: primero un gancho que atraiga muchísimo
+  y después el contexto, o el contexto DENTRO del gancho. Pregunta si falla el gancho o se van después. → Análisis: el gancho pierde ~15 %
+  en 4 s, pero la fuga grande es **del s 4 al 10** (la frase de después del gancho). Regla 21 en `docs/06-retencion.md`.
+- **2026-12-10:** Le parece bien la regla 21. Pide **cómo mejorar la frase 2** → regla 21b (técnicas + ejemplos antes/después).
+- **2026-12-10:** «Crea un Short de prueba con todo lo nuevo» → **019-napoleon-short** (Napoleón no era bajito), reglas 19-21b. Programar solo con su sí.
+- **2026-12-10:** 019: **«ahora me parece mucho mejor todo»** (velocidad, animaciones OK). Pero **la voz del narrador no le convence**
+  («suena todo el rato igual»). Pide **opciones para cambiar la voz** (siguen sin pagar voces). → 11 muestras en `muestras/narrador/`
+  (A0 actual, K1-K7 Kokoro, C1-C3 Chatterbox, C3 = su voz con más emoción). Esperar su elección.
+- **2026-12-10:** **Voz elegida: C3 «100 %»** → **narrador nuevo = Chatterbox clonando `assets/voz/narrador.wav` con emoción**
+  (exaggeration 0.75, cfg 0.4). Es la voz por defecto de `producir.yml` desde hoy (`herramientas/voz/narrador_chatterbox.py`).
+  La antigua (VoxCPM2) solo si el guion pone `"motor_voz": "voxcpm"`. El 019 se rehace con la voz nueva.
+- **2026-12-10:** 019 con la voz C3: **«me gusta mucho más»**. **No subirlo.** «Hagamos otro» → proponer 3 temas (regla del 7-12: primero ideas).
+
+- 2026-12-10: Para el siguiente Short de prueba dijo "el que tu creeas" → elegido 020 Cleopatra (más cerca del iPhone que de las pirámides). Mismo trato que 019: no se sube ni programa sin su sí.
+- 2026-12-10: 020 Cleopatra: **«no me parece suficientemente interesante, es algo que saltaría»**. No se publica. Lección: los datos-comparación (números abstractos, sin peligro ni escena) no enganchan; lo que mejor retuvo fue Pompeya (91 %) y Titanic (88 %): peligro/muerte, un momento concreto que se ve, misterio. Antes de animar, el tema debe pasar el «¿lo saltarías?».
+- 2026-12-10: Elegir tema: «el que creas que a la gente le puede gustar» → 021 La maldición de Tutankamón.
+- 2026-12-10: Serie «Bob wakes up in…»: los Shorts sacados del largo (013-016) y el largo L02 tienen muy pocas visitas. Quiere: analizar TODO el largo y sacar los momentos con más potencial viral (o rehacer el enfoque); las animaciones están bien, el problema es que la gente se quede en los Shorts y le entren ganas de ver el largo (¿portada?).
+- 2026-12-10: **021 Tutankamón: «este sí que me gusta, súbelo»** → programado el 12-12 15:00 (hueco libre). «Vídeo relacionado» de las series: quiere que lo ponga yo (la API de YouTube no lo permite → avisado). **Datos sueltos valen** («primero hay que conseguir suscriptores»): se hacen LAS DOS cosas — Shorts de datos y Shorts tráiler/momentos virales que lleven al largo. 014/015 se quedan.
+- 2026-12-11: **022 y 023 aprobados: «publícalos a esas horas»** → 13-12 15:00 (022 tráiler) y 21:00 (023 té), hora de España.
+- 2026-12-12: **Días sin vídeo largo: 3 Shorts** (antes 2). Horas propuestas: 15:00, 18:00 y 21:00 (España). Revisar huecos y añadir vídeos.
+- 2026-12-12: **«Todos los temas me parecen bien, tú decides qué días publicas»** → aprobados: emús (024), Napoleón y conejos, plaga del baile 1518, médicos de la peste, Barbanegra, melaza de Boston, Gran Hedor 1858, Lincoln luchador, cuervos de la Torre. Claude elige las fechas y programa. Largo L03 Pompeya pasa al jue 17-12 (el lun 14 = 3 Shorts).
+- 2026-12-12: **«De momento ya no hace falta que hagas nada más»** (la semana ya está organizada): NO preparar todavía los Shorts del 18-19 (037-042 propuestos: maratón 1904, Torre de Pisa, cacao azteca, cerdo juzgado 1386, Hollywoodland, Gran Muralla con arroz) ni L04 hasta que lo pida. Mañana (13-12) Claude reintenta subir 034, 035, 036 y L03; él no tiene que subir nada a mano.
+- 2026-12-14: Encargo aparte (no tiene que ver con el canal): alargar su voz (AI_Generated_Voice.mp3, «Nuestra desconfianza es muy cara.», 2,8 s) a ~10 s **en español, a la MISMA velocidad, añadiendo texto** (no ralentizar: el primer intento con rubberband estaba mal). Hecho clonando la voz con Chatterbox multilingüe (es) en local; texto añadido elegido por Claude. Se añadió huggingface.co y su CDN a la red del entorno.
 
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
@@ -204,10 +244,20 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 ```bash
 mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ```
+- 2026-12-17: **«Analiza por qué seguimos en la jaula de las 1000 visualizaciones»**: actuar como generador de ganchos profesional (20+ años) y crear los mejores ganchos para Shorts; arreglar por qué en los largos no entra nadie y por qué no hay suscriptores. Después **generar los vídeos de mañana, pasado, viernes, sábado y domingo** (hoy es jueves 17 → se interpreta 18, 19 y 20-12; calendario: 3 Shorts los días sin largo, largo L04 Titanic + 1 Short el domingo 20). Diagnóstico en `docs/09-diagnostico-1000-vistas.md`, sistema de ganchos en `docs/10-ganchos.md`, control automático `herramientas/control_gancho.py` (obligatorio desde el 037).
+- 2026-12-17: **«Programar los 8»**: aprobados 037-043 y L04 → 18-12 037 15:00, 038 18:00, 039 21:00 · 19-12 040 15:00, 041 18:00, 042 21:00 · 20-12 043 15:00, L04 19:00 (hora de España). Bloqueado: GitHub da 403 (las claves de YouTube solo están en los secretos de Actions); se programan en cuanto vuelva el acceso.
 
 ## Pendiente
+- [x] **18-20 dic: TODO programado (17-12, con su sí).** 18: 037 15:00 (UAlDuSacN4I), 038 18:00 (Et71bD4-QD0), 039 21:00 (VXh4oIrMVKQ) · 19: 040 15:00 (yl6T-iWwi5g), 041 18:00 (nSCKxlGod5U), 042 21:00 (UyyxoElJTIs) · 20: 043 15:00 (7_mGeiN_zmA) + **L04 Titanic 19:00 (MD8u8dMIzkk, miniatura propia subida)**. Listas: «Bob Dies in Every Era» OK desde el 038; en 037, 043 y L04 la API devolvió 409 «already exists» al crear la lista nueva → comprobar en Studio que están dentro. Siguiente: episodio 4 (Chernóbil 1986) solo cuando lo pida.
+- [ ] **Propuestas del diagnóstico que necesitan su sí:** retitular L01-L03 con títulos buscables (ya en los JSON, campo `titulo_anterior`; aplicar con reempaquetar), listas de reproducción automáticas (`lista` en el guion, `publicar.py`), verificar el canal (youtube.com/verify), poner «Vídeo relacionado» a mano en Studio en cada Short de serie, revisar que L02 sea insertable, y valorar 2 Shorts muy buenos/día en vez de 3.
+- [x] Acceso a GitHub recuperado el 17-12 (el usuario lo reconectó): rama `claude/nice-goldberg-evieew` subida; vídeos 037-043 y L04 en gh-pages.
+- [x] **Plan 12-17 dic (15/18/21 h): TODO programado.** 12: 021, 025, 024 · 13: 022, 026, 023 · 14: 027, 028, 029 · 15: 030, 031, 032 · 16: 033 (3CjnPohXvDw), 034 (h1BLzp-dX4A), 035 (GkXAB200Gbw) · 17: 036 15:00 (r3nU2XpLm7U) + **L03 Pompeya 19:00 (kyx1sPboM8E)**. Siguiente (solo cuando lo pida): Shorts 18-19 dic (037-042) y L04 Titanic el 20.
 - [x] **Serie «Bob wakes up in…», ep. 1 Londres 1940:** largo L02 (`blitz.js`, ~6,5 min) + Shorts 013 Keep Calm, 014 raciones, 015 metro,
-      016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube:** 11-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 12-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
+      016 apagón (9:16, escenas propias). Producidos el 8-12. **Programados en YouTube (adelantados 1 día el 9-12):** 10-12 013 15:00 (4hJ_b9wC-Lc), L02 19:00 (JJ2quWID8Jk), 016 21:00 (vs0tozFihjo); 11-12 014 15:00 (2UEkasvTkDg), 015 21:00 (gLxVH4s68-0). 008-eiffel: 10-12 00:00.
+- [ ] **12-12 queda vacío** tras adelantar: producir 2 Shorts (o el siguiente episodio, Pompeya) para ese día. Los Shorts enlazan al largo. Frase 43 del L02 con voz algo distinta (pendiente de oír).
+- [x] **Prueba A/B 017/018:** producidos el 9-12; el usuario decide **no publicarlos** (10-12). Sus lecciones están en la regla 19 y la 20. y con su sí publicarlos en días distintos a la misma hora; comparar % medio visto con `diagnostico.yml` a los 3 días.
+- [ ] **019-napoleon-short (prueba, todo lo nuevo):** re-producido con la voz C3 (27,1 s). Le gusta mucho más; **NO se sube** (prueba interna).
+- [ ] **12-12 está vacío** (se adelantó todo): buen hueco para 017/018.
 - [ ] 012-mammoth: esperar el sí y la fecha. 011 descartado.
 - [x] 003-pompeii producido y programado para hoy 7-12 a las 15:00.
 - [x] 004-titanic producido y programado para hoy 7-12 a las 21:00.
@@ -230,6 +280,21 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 - [ ] Con créditos de vidIQ: `/yt-viral` del nicho.
 
 ## Registro
+- 2026-12-17: Diagnóstico de la «jaula de las 1000» (ganchos 019-036 con hookscore 35-49 que cerraban la pregunta, fotograma 0 con fecha/sitio, Bob tarde, títulos de largos no buscables, sin vídeo relacionado ni listas) → docs 09 y 10, `control_gancho.py` + job `gancho` en `producir.yml`, listas en `publicar.py`, títulos nuevos de L01-L03 (sin aplicar). Guiones y animaciones 037-043 (9:16) y L04 Titanic (16:9). Voces y vídeos producidos en local (Chatterbox + Kokoro) porque GitHub Actions no era accesible. Duraciones: 037 26,1 s · 038 27,8 · 039 27,9 · 040 28,0 · 041 28,2 · 042 27,3 · 043 27,1 · L04 6:25. Nuevo campo opcional `dicho` en las líneas del guion (`narrador_chatterbox.py`): el narrador dice ese texto (horas en palabras, «twelve forty-five») y el subtítulo muestra `texto` («12:45»); el narrador leía mal las horas.
+- 2026-12-13: Reintento de subidas OK (ya no había límite): 034 h1BLzp-dX4A (16-12 18:00), 035 GkXAB200Gbw (16-12 21:00), 036 r3nU2XpLm7U (17-12 15:00), L03 Pompeya kyx1sPboM8E (17-12 19:00, 5:09).
+- 2026-12-12 (3): YouTube devolvió `uploadLimitExceeded` tras ~13 subidas en el día: no subir más de ~10 vídeos/día; repartir subidas.
+- 2026-12-12 (2): Programados 028 Barbanegra (14-12 18:00, QH0BvPkHybs), 029 melaza (14-12 21:00, PPNUcPwubbM), 030 Gran Hedor (15-12 15:00, Ckm6-Zp6nbc), 031 Lincoln (15-12 18:00, Ybhs04FgtgY), 032 cuervos (15-12 21:00, ZURyYkxCn3E). Nuevos Shorts 033 panadero del Titanic (`panadero.js`), 034 impuesto de la orina (`orina.js`), 035 impuesto de barbas (`barbas.js`), 036 ketchup medicina (`ketchup.js`). Largo L03 Pompeya: `guiones/largos/L03-pompeii.json` (52 líneas, gancho 64, voces CORNELIA P09 y GARUM SELLER P05) + `herramientas/anim/ep/pompeya_largo.js` (16:9, miniatura «7 HOURS LEFT»). Anuncia como siguiente episodio «a ship that can't sink».
+- 2026-12-12: Programados 025 Napoleón-conejos (12-12 18:00, 0MXU_CywmbM), 026 plaga del baile (13-12 18:00, CBdk-kURSpE), 027 médicos de la peste (14-12 15:00, lU2dYrb015s). Guiones+animaciones nuevos: 028 Barbanegra (`barbanegra.js`), 029 melaza de Boston (`melaza.js`), 030 Gran Hedor (`hedor.js`), 031 Lincoln luchador (`lincoln.js`), 032 cuervos de la Torre (`cuervos.js`). Ojo: `producir.yml` quiere el nombre corto del guion (p. ej. 028-blackbeard), no la ruta.
+- 2026-12-10: 021 Tutankamón programado 12-12 15:00 (WB7ra9wwhvA). Producidos 022 tráiler Londres 1940 (23 s) y 023 Bob y el té (20 s), con 'relacionado' L02; esperando su sí. Vídeo relacionado de Studio: no se puede por API.
+- 2026-12-10: Diagnóstico serie: L01 y L02 con 1 vista cada uno; Shorts normales 120-2.172 vistas; 013/016 ~75 (solo horas publicados). Conclusión: los Shorts de la serie son «datos» sueltos (no dan motivo para ir al largo) y no llevan «Vídeo relacionado». Propuesto: Short tráiler con suspense (premisa + cuenta atrás + sirenas, corte en lo más alto), momentos más virales del L02 (fuego de pimienta, muerte por el té), «Vídeo relacionado» en Studio y pedir impresiones/CTR del L02. Pendiente de su sí.
+- 2026-12-10: Producido 020 Cleopatra (21,8 s, voz C3). Esperando visto bueno; no programado. producir.yml: ffmpeg estático si apt falla (runner sin repos Ubuntu).
+- 2026-12-10: Short de prueba **019 Napoleón** (`napoleon.js`): caricatura «Little Boney», pared de medir, pulgadas francesas vs inglesas, granaderos con gorro de piel, Bob en el cañón. 75 palabras, voz +10 %.
+- 2026-12-10: curvas de los 4 primeros Shorts del s 0 al 16: el gancho pierde ~10-16 % hasta el s 4; del s 4 al 10 se pierde otro ~20-30 %. 005/009/010 aún sin datos (retraso de YouTube).
+- 2026-12-09: guiones 017/018 (hookscore A 73) y animación `vikingos.js` (fiordo, drakkar, casco de Gjermundbu, cascos de Veksø, fragua, tormenta, ópera 1876). `montar.py` acepta `velocidad` (atempo) y `hueco`.
+- 2026-12-09: **Primera analítica real** (datos con ~2 días de retraso; 005/009/010 aún a 0): % medio visto 001=39 %, 002=64 %, **003 Pompeya=91 %**, 004=88 % (35 vistas, casi todo búsqueda).
+  Caídas: 001 pierde la mitad entre el s 7 y el 17; 002 cae en los s 4-11. 003 (45 s) baja suave y sin caídas fuertes. La API NO da «visto frente a deslizado».
+- 2026-12-09: `diagnostico.py` pide ahora retención (% visto, curva, tráfico) a YouTube Analytics; da 403 porque la API no está habilitada en el proyecto de Google. Vistas 9-12: 002=2172, 003=815, 005=743, 009=470, 010=386, 001=211, 004=120. Narración medida: ~2,3 palabras/s (lenta).
+- 2026-12-09: adelantados un día 008 (→10-12 00:00), 013, L02, 016 (→10-12) y 014, 015 (→11-12) con `reprogramar.yml`.
 - 2026-12-08: **009 Estatua de la Libertad** (`estatua.js`) y **010 baño romano** (`letrina.js`) hechos con regla 17 (qué/dónde/cuándo en 5 s) + recompensas; en producción. 006/007 v2 no se publican.
 - 2026-12-08: **006 Troya y 007 Lindisfarne rehechos** con el estilo de recompensas (módulo común `herramientas/anim/recompensas.js`), producidos y enviados.
   El control de timbre marca varias frases (posible falsa alarma; el usuario no notó nada en el 008). **Esperar su sí** para programar 006/007 (9-12) y 008 (10-12).

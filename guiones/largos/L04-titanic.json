@@ -1,0 +1,499 @@
+{
+ "titulo": "What It Was Really Like on the Titanic, Hour by Hour (Animated)",
+ "tipo": "largo",
+ "idioma": "en",
+ "formato": "Serie 'Bob wakes up in…' (16:9): Bob despierta en una época y vive un día hora a hora; muere al final. Episodio 3: Titanic, 14-15 de abril de 1912.",
+ "lienzo": [
+  1920,
+  1080
+ ],
+ "gancho": {
+  "texto": "You wake up on the Titanic, 17 hours before the iceberg. Can you survive?",
+  "texto_pantalla": "17 HOURS LEFT",
+  "control_regla_21": "premisa (despiertas en el Titanic) + cuenta atrás (17 h hasta el iceberg) + pregunta; fotograma 0: Bob en su litera de tercera, ojo de buey con el iceberg a lo lejos y reloj 06:40",
+  "apertura_fria": "el fotograma 0 ya es el barco y Bob en peligro; nada de títulos ni fechas antes de la frase 1"
+ },
+ "pregunta_final": "LIFEBOAT 7 OR STAY? ↓",
+ "miniatura": {
+  "texto": "17 HOURS LEFT",
+  "idea": "Bob con cara de miedo en cubierta, con su gorro rojo, delante de la proa del Titanic inclinada; iceberg enorme detrás; reloj 23:40; texto rojo '17 HOURS' y 'LEFT' en oro"
+ },
+ "bob": "Bob rechaza un asiento en el bote 7 (65 plazas, ~28 ocupadas) a las 00:45 porque 'el barco no se puede hundir'; a las 2:20 está en lo más alto de la popa cuando se hunde. Peligro visto (barco inclinado) + acción tonta (rechazar el bote).",
+ "ledger": {
+  "a bordo": "~2.224 personas (Wikipedia 'Sinking of the Titanic'; Encyclopedia Titanica)",
+  "tamaño": "~269 m de eslora; ~53 m de la quilla a lo alto de las chimeneas, ~11 pisos (Wikipedia 'Titanic')",
+  "tercera clase": "~709 pasajeros; 2 bañeras para toda la tercera clase (~) (History.com 'Titanic'; Encyclopedia Titanica)",
+  "billetes": "suite de primera ~£870; tercera ~£3-8 (Wikipedia 'Passengers of the Titanic')",
+  "simulacro": "previsto para la mañana del 14 y cancelado por el capitán Smith, motivo desconocido; misa a las 10:30 (Wikipedia 'Sinking of the Titanic')",
+  "botes": "20 botes, ~1.178 plazas, ~la mitad de los ~2.224 a bordo; la norma del Board of Trade pedía 16 (Wikipedia 'Lifeboats of the Titanic')",
+  "avisos de hielo": "~6 el 14 de abril; Baltic 13:42, Smith se lo da a Ismay que se lo guarda; Mesaba 21:40 no llega al puente (Wikipedia 'Sinking of the Titanic')",
+  "radio": "Phillips y Bride, empleados de Marconi; la radio se averió el día 13; 'Shut up, I am busy; I am working Cape Race' ~22:55-23:00; Evans (Californian) apaga ~23:30 (Wikipedia)",
+  "velocidad": "~22 nudos (~22,5) en el choque (Wikipedia)",
+  "noche": "mar en calma total y sin luna; agua ~-2 °C (Wikipedia 'Sinking of the Titanic')",
+  "prismáticos": "la llave del armario se fue con David Blair, apartado en Southampton (BBC, 2007; Wikipedia 'David Blair')",
+  "choque": "avistamiento 23:39 (Fleet), choque 23:40 ~37 s después; daño a lo largo de ~90 m; 5 compartimentos abiertos, aguantaba 4 (Wikipedia)",
+  "Carpathia": "~58 millas náuticas (~107 km), llega ~04:00; ~705-712 supervivientes (Wikipedia 'RMS Carpathia')",
+  "bote 7": "primero en bajar ~00:45, ~28 personas de 65 plazas (Wikipedia 'Lifeboats of the Titanic')",
+  "muertos": "más de ~1.500; supervivencia en tercera ~25% (Wikipedia 'Sinking of the Titanic')",
+  "Joughin": "jefe de panaderos; whisky, tumbonas al mar, ~2 h en el agua y sobrevive (Encyclopedia Titanica 'Charles Joughin')",
+  "pecio": "hallado en 1985 a ~3.800 m (Wikipedia 'Wreck of the Titanic')",
+  "después": "SOLAS 1914: botes para todos; radio 24 h (Radio Act 1912); Patrulla Internacional del Hielo (Wikipedia 'SOLAS')",
+  "menús": "desayuno de tercera del 14-4 (porridge, arenque ahumado, jamón y huevos); cena de primera de ~10 platos (Encyclopedia Titanica, menús conservados)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+  "https://en.wikipedia.org/wiki/Titanic",
+  "https://en.wikipedia.org/wiki/Lifeboats_of_the_Titanic",
+  "https://en.wikipedia.org/wiki/RMS_Carpathia",
+  "https://en.wikipedia.org/wiki/SS_Californian",
+  "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic",
+  "https://www.encyclopedia-titanica.org/",
+  "https://www.encyclopedia-titanica.org/titanic-survivor/charles-joughin.html",
+  "https://www.history.com/topics/early-20th-century-us/titanic",
+  "https://en.wikipedia.org/wiki/International_Convention_for_the_Safety_of_Life_at_Sea"
+ ],
+ "cola": 2.0,
+ "animacion": "titanic_largo",
+ "nota": "Largo L04 · Serie 'Bob wakes up in…' episodio 3: Titanic, 1912 (16:9). Tráiler: Short 043.",
+ "descripcion": "You wake up on the Titanic, 17 hours before the iceberg. We live Bob's last day hour by hour: third class with two bathtubs for 700 people, the lifeboat drill that never happened, six ice warnings, 'Iceberg, right ahead!', the half-empty lifeboats, the baker who survived on whisky, and 2:20 a.m. Lifeboat 7, or stay on the ship that can't sink?",
+ "tags": [
+  "titanic",
+  "titanic sinking",
+  "what was it like on the titanic",
+  "titanic hour by hour",
+  "rms titanic",
+  "1912",
+  "history",
+  "animated history",
+  "bob wakes up in",
+  "the ledger of ages"
+ ],
+ "hashtags": "#history #titanic #animation",
+ "lista": "Bob Wakes Up In… (full episodes)",
+ "relacionado_short": "043-titanic-trailer",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/L04/voz/01.wav",
+   "texto": "You wake up on the Titanic, 17 hours before the iceberg. Can you survive?",
+   "capitulo": "Intro"
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/L04/voz/02.wav",
+   "texto": "By morning, more than 1,500 people will be dead.",
+   "dicho": "By morning, more than fifteen hundred people will be dead."
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "regla",
+   "audio": "salida/L04/voz/03.wav",
+   "texto": "Bob is about to find out. We'll live his last day hour by hour, using only what really happened. And you know the rule: Bob never survives the day."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "titulo",
+   "audio": "salida/L04/voz/04.wav",
+   "texto": "Bob wakes up on the Titanic. April 14th, 1912."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "despierta",
+   "audio": "salida/L04/voz/05.wav",
+   "texto": "6:40 in the morning. Bob is in third class, near the bottom of the ship. Three strangers share his tiny cabin.",
+   "capitulo": "6:40 a.m. Third class",
+   "dicho": "Six forty in the morning. Bob is in third class, near the bottom of the ship. Three strangers share his tiny cabin."
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "ruido",
+   "audio": "salida/L04/voz/06.wav",
+   "texto": "The noise never stops. Right below him, coal-fired boilers are pushing this ship across the Atlantic."
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "barco",
+   "audio": "salida/L04/voz/07.wav",
+   "texto": "And what a ship. The biggest in the world. About 270 meters long, and as tall as an eleven-story building."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "pasajeros",
+   "audio": "salida/L04/voz/08.wav",
+   "texto": "On board: about 2,200 people. Millionaires at the top. Bob at the bottom. Day five of the trip, from England to New York."
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bano",
+   "audio": "salida/L04/voz/09.wav",
+   "texto": "First problem: a bath. Third class has about 700 passengers. And two bathtubs."
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "bano2",
+   "audio": "salida/L04/voz/10.wav",
+   "texto": "Bob decides he'll wash in New York."
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "desayuno",
+   "audio": "salida/L04/voz/11.wav",
+   "texto": "Breakfast, though, is great. Porridge, smoked herring, ham and eggs, fresh bread. For many people down here, it's the best food they've ever had."
+  },
+  {
+   "id": "12",
+   "quien": "narrador",
+   "escena": "rejas",
+   "audio": "salida/L04/voz/12.wav",
+   "texto": "After breakfast, Bob tries to go upstairs. He finds a gate. The classes are kept apart, because of American immigration rules."
+  },
+  {
+   "id": "13",
+   "quien": "narrador",
+   "escena": "primera",
+   "audio": "salida/L04/voz/13.wav",
+   "texto": "Up there, first class has a gym, a swimming pool and a Turkish bath. The best suite costs about 870 pounds. Bob's ticket: about 8."
+  },
+  {
+   "id": "14",
+   "quien": "narrador",
+   "escena": "simulacro",
+   "audio": "salida/L04/voz/14.wav",
+   "texto": "10:30. It's Sunday. A lifeboat drill was planned for this morning. It's cancelled. Nobody really knows why. The captain leads a church service instead.",
+   "capitulo": "10:30 The cancelled drill",
+   "dicho": "Ten thirty. It's Sunday. A lifeboat drill was planned for this morning. It's cancelled. Nobody really knows why. The captain leads a church service instead."
+  },
+  {
+   "id": "15",
+   "quien": "narrador",
+   "escena": "botes",
+   "audio": "salida/L04/voz/15.wav",
+   "texto": "That drill would have helped. The Titanic carries 20 lifeboats, enough for about 1,178 people. That's about half the people on board."
+  },
+  {
+   "id": "16",
+   "quien": "narrador",
+   "escena": "botes2",
+   "audio": "salida/L04/voz/16.wav",
+   "texto": "And that was legal. The rules were written for much smaller ships. The Titanic actually carried more boats than the law asked for."
+  },
+  {
+   "id": "17",
+   "quien": "narrador",
+   "escena": "hielo",
+   "audio": "salida/L04/voz/17.wav",
+   "texto": "1:42 in the afternoon. A message from another ship: icebergs ahead. The captain shows it to the boss of the company. He puts it in his pocket.",
+   "capitulo": "1:42 p.m. Ice warnings",
+   "dicho": "One forty-two in the afternoon. A message from another ship: icebergs ahead. The captain shows it to the boss of the company. He puts it in his pocket."
+  },
+  {
+   "id": "18",
+   "quien": "narrador",
+   "escena": "hielo2",
+   "audio": "salida/L04/voz/18.wav",
+   "texto": "That's one of six ice warnings today."
+  },
+  {
+   "id": "19",
+   "quien": "narrador",
+   "escena": "radio",
+   "audio": "salida/L04/voz/19.wav",
+   "texto": "They all come through the radio room. Two young operators, Jack Phillips and Harold Bride. They're paid to send passengers' messages."
+  },
+  {
+   "id": "20",
+   "quien": "narrador",
+   "escena": "radio2",
+   "audio": "salida/L04/voz/20.wav",
+   "texto": "And the radio broke down the day before. Now there's a huge pile to send. Business deals. Dinner plans. Arriving Wednesday, love."
+  },
+  {
+   "id": "21",
+   "quien": "narrador",
+   "escena": "rumbo",
+   "audio": "salida/L04/voz/21.wav",
+   "texto": "5:50 p.m. The captain turns onto a new course, a little further south. But he keeps the speed: about 22 knots. Almost flat out.",
+   "dicho": "Five fifty p.m. The captain turns onto a new course, a little further south. But he keeps the speed: about twenty-two knots. Almost flat out."
+  },
+  {
+   "id": "22",
+   "quien": "narrador",
+   "escena": "frio",
+   "audio": "salida/L04/voz/22.wav",
+   "texto": "7 p.m. The temperature drops fast, close to freezing. The sea is perfectly flat. And there's no moon.",
+   "capitulo": "7 p.m. No moon"
+  },
+  {
+   "id": "23",
+   "quien": "narrador",
+   "escena": "frio2",
+   "audio": "salida/L04/voz/23.wav",
+   "texto": "Sounds peaceful. It's terrible. With no waves, there's no white foam around an iceberg. With no moon, it's a black shape on black water."
+  },
+  {
+   "id": "24",
+   "quien": "narrador",
+   "escena": "cena",
+   "audio": "salida/L04/voz/24.wav",
+   "texto": "Upstairs, first class sits down to a ten-course dinner. Oysters, lamb, duck, chocolate eclairs. Down here, Bob gets gruel, biscuits and cheese."
+  },
+  {
+   "id": "25",
+   "quien": "narrador",
+   "escena": "mesaba",
+   "audio": "salida/L04/voz/25.wav",
+   "texto": "9:40 p.m. The worst warning yet: a field of ice, right in the Titanic's path. It never reaches the captain. The radio room is too busy.",
+   "capitulo": "9:40 p.m. The last warnings",
+   "dicho": "Nine forty p.m. The worst warning yet: a field of ice, right in the Titanic's path. It never reaches the captain. The radio room is too busy."
+  },
+  {
+   "id": "26",
+   "quien": "narrador",
+   "escena": "californian",
+   "audio": "salida/L04/voz/26.wav",
+   "texto": "Just before 11, a ship nearby, the Californian, has stopped for the night, surrounded by ice. Its operator calls the Titanic."
+  },
+  {
+   "id": "27",
+   "quien": "PHILLIPS",
+   "escena": "phillips",
+   "audio": "salida/L04/voz/27.wav",
+   "texto": "Shut up! I'm busy! I'm working Cape Race!",
+   "voz": "P02"
+  },
+  {
+   "id": "28",
+   "quien": "narrador",
+   "escena": "californian2",
+   "audio": "salida/L04/voz/28.wav",
+   "texto": "So at 11:30, the Californian's operator turns off his radio and goes to bed. Remember that.",
+   "dicho": "So at eleven thirty, the Californian's operator turns off his radio and goes to bed. Remember that."
+  },
+  {
+   "id": "29",
+   "quien": "narrador",
+   "escena": "vigias",
+   "audio": "salida/L04/voz/29.wav",
+   "texto": "High up in the crow's nest, two lookouts stare into the dark. With no binoculars. The key to the locker was left behind in England.",
+   "capitulo": "11:39 p.m. Iceberg"
+  },
+  {
+   "id": "30",
+   "quien": "narrador",
+   "escena": "vigias2",
+   "audio": "salida/L04/voz/30.wav",
+   "texto": "Bob, of course, is asleep."
+  },
+  {
+   "id": "31",
+   "quien": "narrador",
+   "escena": "avista",
+   "audio": "salida/L04/voz/31.wav",
+   "texto": "11:39 p.m. Lookout Frederick Fleet sees something. He rings the bell three times and grabs the phone.",
+   "dicho": "Eleven thirty-nine p.m. Lookout Frederick Fleet sees something. He rings the bell three times and grabs the phone."
+  },
+  {
+   "id": "32",
+   "quien": "FLEET",
+   "escena": "fleet",
+   "audio": "salida/L04/voz/32.wav",
+   "texto": "Iceberg, right ahead!",
+   "voz": "P01"
+  },
+  {
+   "id": "33",
+   "quien": "narrador",
+   "escena": "giro",
+   "audio": "salida/L04/voz/33.wav",
+   "texto": "The officer orders a hard turn and the engines into reverse. The bow swings. Slowly. Thirty-seven seconds later…"
+  },
+  {
+   "id": "34",
+   "quien": "narrador",
+   "escena": "choque",
+   "audio": "salida/L04/voz/34.wav",
+   "texto": "11:40. It's not a head-on crash. The iceberg scrapes along the side for about 90 meters, bending the steel plates open.",
+   "dicho": "Eleven forty. It's not a head-on crash. The iceberg scrapes along the side for about ninety meters, bending the steel plates open."
+  },
+  {
+   "id": "35",
+   "quien": "narrador",
+   "escena": "choque2",
+   "audio": "salida/L04/voz/35.wav",
+   "texto": "On deck, it feels like a little bump. Some passengers play football with chunks of ice. Bob turns over and goes back to sleep."
+  },
+  {
+   "id": "36",
+   "quien": "narrador",
+   "escena": "compartimentos",
+   "audio": "salida/L04/voz/36.wav",
+   "texto": "But below, the sea is pouring into five compartments. The ship was built to float with four.",
+   "capitulo": "Midnight. The math"
+  },
+  {
+   "id": "37",
+   "quien": "narrador",
+   "escena": "andrews",
+   "audio": "salida/L04/voz/37.wav",
+   "texto": "The ship's designer, Thomas Andrews, does the math. He tells the captain: she's going to sink. In an hour, maybe two."
+  },
+  {
+   "id": "38",
+   "quien": "narrador",
+   "escena": "medianoche",
+   "audio": "salida/L04/voz/38.wav",
+   "texto": "Midnight. Uncover the lifeboats. Women and children first. The radio starts calling for help."
+  },
+  {
+   "id": "39",
+   "quien": "narrador",
+   "escena": "carpathia",
+   "audio": "salida/L04/voz/39.wav",
+   "texto": "The closest ship to answer is the Carpathia. It's about 100 kilometers away. Four hours. The Titanic has about two."
+  },
+  {
+   "id": "40",
+   "quien": "narrador",
+   "escena": "cohetes",
+   "audio": "salida/L04/voz/40.wav",
+   "texto": "The Californian is much closer. Its crew even sees white rockets in the sky. But their radio is off. They don't come."
+  },
+  {
+   "id": "41",
+   "quien": "narrador",
+   "escena": "bote7",
+   "audio": "salida/L04/voz/41.wav",
+   "texto": "12:45 a.m. The first lifeboat goes down. It can hold 65 people. It has about 28.",
+   "capitulo": "12:45 a.m. Lifeboats",
+   "dicho": "Twelve forty-five a.m. The first lifeboat goes down. It can hold sixty-five people. It has about twenty-eight."
+  },
+  {
+   "id": "42",
+   "quien": "narrador",
+   "escena": "bote7b",
+   "audio": "salida/L04/voz/42.wav",
+   "texto": "Lots of people won't get in. The ship is warm and bright. The boat is tiny, above a freezing black sea. Why leave a ship that can't sink?"
+  },
+  {
+   "id": "43",
+   "quien": "narrador",
+   "escena": "tercera",
+   "audio": "salida/L04/voz/43.wav",
+   "texto": "Down in third class, it's a maze of stairs and corridors, and some gates stay shut. Many people never find their way up."
+  },
+  {
+   "id": "44",
+   "quien": "narrador",
+   "escena": "musica",
+   "audio": "salida/L04/voz/44.wav",
+   "texto": "2 a.m. The front of the ship is underwater. On deck, the band keeps playing to keep people calm."
+  },
+  {
+   "id": "45",
+   "quien": "narrador",
+   "escena": "ultimo",
+   "audio": "salida/L04/voz/45.wav",
+   "texto": "2:05. The last lifeboat leaves. More than 1,500 people are still on board.",
+   "dicho": "Two oh five. The last lifeboat leaves. More than fifteen hundred people are still on board."
+  },
+  {
+   "id": "46",
+   "quien": "narrador",
+   "escena": "panadero",
+   "audio": "salida/L04/voz/46.wav",
+   "texto": "The chief baker, Charles Joughin, has been drinking whisky. Now he's throwing deck chairs into the sea, for people to float on."
+  },
+  {
+   "id": "47",
+   "quien": "narrador",
+   "escena": "rompe",
+   "audio": "salida/L04/voz/47.wav",
+   "texto": "2:17. The back of the ship rises into the air. The lights go out. The Titanic breaks in two.",
+   "capitulo": "2:17 a.m. The end",
+   "dicho": "Two seventeen. The back of the ship rises into the air. The lights go out. The Titanic breaks in two."
+  },
+  {
+   "id": "48",
+   "quien": "narrador",
+   "escena": "hunde",
+   "audio": "salida/L04/voz/48.wav",
+   "texto": "2:20. She's gone. The water is about minus two degrees. Most people in it last only minutes.",
+   "dicho": "Two twenty. She's gone. The water is about minus two degrees. Most people in it last only minutes."
+  },
+  {
+   "id": "49",
+   "quien": "narrador",
+   "escena": "joughin",
+   "audio": "salida/L04/voz/49.wav",
+   "texto": "The baker rides the stern down like an elevator, steps off into the sea, and floats for about two hours. He survives."
+  },
+  {
+   "id": "50",
+   "quien": "narrador",
+   "escena": "rescate",
+   "audio": "salida/L04/voz/50.wav",
+   "texto": "4 a.m. The Carpathia arrives. About 710 people are saved. In third class, only about one in four.",
+   "dicho": "Four a.m. The Carpathia arrives. About seven hundred and ten people are saved. In third class, only about one in four."
+  },
+  {
+   "id": "51",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/L04/voz/51.wav",
+   "texto": "And Bob? At 12:45, he was offered a seat in lifeboat seven. He looked at the tiny boat. He looked at the giant ship. He said: no thanks. This ship can't sink.",
+   "capitulo": "What happened to Bob",
+   "dicho": "And Bob? At twelve forty-five, he was offered a seat in lifeboat seven. He looked at the tiny boat. He looked at the giant ship. He said: no thanks. This ship can't sink."
+  },
+  {
+   "id": "52",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/L04/voz/52.wav",
+   "texto": "At 2:20, Bob finally agreed the ship could sink. He was standing on the very top of it.",
+   "dicho": "At two twenty, Bob finally agreed the ship could sink. He was standing on the very top of it."
+  },
+  {
+   "id": "53",
+   "quien": "narrador",
+   "escena": "cierre",
+   "audio": "salida/L04/voz/53.wav",
+   "texto": "The wreck was found in 1985, almost 4 kilometers down. It's still there, broken in two.",
+   "capitulo": "The wreck today"
+  },
+  {
+   "id": "54",
+   "quien": "narrador",
+   "escena": "cierre2",
+   "audio": "salida/L04/voz/54.wav",
+   "texto": "After the Titanic, the rules changed. A lifeboat seat for every person on board. And a radio that never sleeps."
+  },
+  {
+   "id": "55",
+   "quien": "narrador",
+   "escena": "comentario",
+   "audio": "salida/L04/voz/55.wav",
+   "texto": "So tell me in the comments: lifeboat seven at 12:45, or stay on the ship that can't sink?",
+   "dicho": "So tell me in the comments: lifeboat seven at twelve forty-five, or stay on the ship that can't sink?"
+  },
+  {
+   "id": "56",
+   "quien": "narrador",
+   "escena": "siguiente",
+   "audio": "salida/L04/voz/56.wav",
+   "texto": "As for Bob, he just woke up again. In a brand-new town, next to a nuclear power plant. See you there."
+  }
+ ]
+}

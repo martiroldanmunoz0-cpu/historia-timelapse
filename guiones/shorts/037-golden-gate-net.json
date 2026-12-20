@@ -1,0 +1,119 @@
+{
+ "titulo": "19 Men Fell Off the Golden Gate Bridge. None Died. How?",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "animacion": "goldengate",
+ "hashtags": "#shorts #history #goldengatebridge",
+ "lista": "Bob Dies in Every Era",
+ "formato": "Short con el sistema de ganchos (docs/10-ganchos.md, 17-12-2026): Bob en el fotograma 0, monumento reconocible, gancho abierto.",
+ "gancho": {
+  "texto": "19 men fell off the Golden Gate Bridge.",
+  "texto_pantalla": "19 FELL. 0 DIED?",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "WOULD YOU WORK UP THERE? YES / NO ↓",
+ "siguiente": "TOMORROW: BOB VS. A LEANING TOWER",
+ "bob": "Bob quiere entrar en el Halfway to Hell Club: salta a la red a propósito, rebota como en una cama elástica, cada vez más alto, y cae fuera de la red al agua. Frase: 'Then he missed the net.'",
+ "ledger": {
+  "atrapados": "19 hombres cayeron a la red y sobrevivieron: 'Halfway to Hell Club' (goldengate.org, Construction history)",
+  "regla": "regla de la época: ~1 muerto por cada millón de dólares de obra (goldengate.org; Britannica)",
+  "coste": "~35 millones de dólares, 1933-1937 (goldengate.org)",
+  "red": "red de seguridad bajo el tablero, ~130.000 dólares, idea de Joseph Strauss (goldengate.org)",
+  "muertos": "~11 muertos en total, 10 el 17-2-1937 al caer un andamio a través de la red (goldengate.org); solo en el Ledger, no se bromea con ellos"
+ },
+ "fuentes": [
+  "https://www.goldengate.org/bridge/history-research/statistics-data/construction-data/",
+  "https://www.goldengate.org/bridge/history-research/bridge-construction/",
+  "https://www.britannica.com/topic/Golden-Gate-Bridge"
+ ],
+ "descripcion": "While building the Golden Gate Bridge (1933-1937), engineer Joseph Strauss hung a safety net under the deck. The rule of the time was one death for every million dollars spent; the bridge cost about $35 million. The net caught 19 men, who called themselves the Halfway to Hell Club. Would you have worked up there?",
+ "tags": [
+  "golden gate bridge",
+  "halfway to hell club",
+  "san francisco history",
+  "engineering history",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/037/voz/01.wav",
+   "texto": "19 men fell off the Golden Gate Bridge.",
+   "clave": [
+    "19"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/037/voz/02.wav",
+   "texto": "220 feet up. You'd die. None of them did. How?",
+   "clave": [
+    "220",
+    "None"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "regla",
+   "audio": "salida/037/voz/03.wav",
+   "texto": "1930s rule: one worker dies per million dollars.",
+   "clave": [
+    "one",
+    "million"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "red",
+   "audio": "salida/037/voz/04.wav",
+   "texto": "This bridge cost 35 million. So the engineer hung a giant net under it.",
+   "clave": [
+    "35",
+    "net"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "club",
+   "audio": "salida/037/voz/05.wav",
+   "texto": "Everyone it caught joined the Halfway to Hell Club.",
+   "clave": [
+    "Halfway",
+    "Hell"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/037/voz/06.wav",
+   "texto": "Bob wanted in. So he jumped. On purpose.",
+   "clave": [
+    "jumped",
+    "purpose"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/037/voz/07.wav",
+   "texto": "He bounced. Higher. Higher. Then he missed the net.",
+   "clave": [
+    "Higher",
+    "missed"
+   ]
+  }
+ ]
+}

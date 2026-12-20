@@ -38,6 +38,9 @@ def main():
     ep = json.load(open(guion, encoding="utf-8"))
     os.makedirs(out, exist_ok=True)
     raiz = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    # regla 19 (9-12): "velocidad" acelera la voz sin cambiar el tono (1.18 = +18 %) y "hueco" es el silencio entre frases
+    vel, hueco = float(ep.get("velocidad", 1.0)), float(ep.get("hueco", HUECO))
+    tempo = f"atempo={vel:.3f}," if abs(vel - 1) > .001 else ""
     t, piezas, tl = INICIO, [], []
     with tempfile.TemporaryDirectory() as tmp:
         sil = lambda d, n: (run("ffmpeg", "-y", "-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", f"{d:.3f}", n), n)[1]
@@ -48,7 +51,7 @@ def main():
                 sys.exit(f"falta el audio de la línea {ln['id']}: {ln['audio']}")
             fin = os.path.join(tmp, ln["id"] + ".wav")
             run("ffmpeg", "-y", "-i", src, "-af",
-                "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse," + tempo +
                 "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "1", "-sample_fmt", "s16", fin)
             p = ln.get("pausa_antes", 0)
             if p:
@@ -56,7 +59,7 @@ def main():
             d = duracion(fin)
             tl.append({**ln, "inicio": round(t, 3), "fin": round(t + d, 3), **({"env": envolvente(fin)} if ln.get("quien", "narrador") != "narrador" else {})})
             piezas.append(fin); t += d
-            piezas.append(sil(HUECO, os.path.join(tmp, ln["id"] + "_h.wav"))); t += HUECO
+            piezas.append(sil(hueco, os.path.join(tmp, ln["id"] + "_h.wav"))); t += hueco
         lista = os.path.join(tmp, "l.txt")
         open(lista, "w").writelines(f"file '{x}'\n" for x in piezas)
         run("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "2", os.path.join(out, "voz.wav"))

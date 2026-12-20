@@ -1,0 +1,154 @@
+{
+ "titulo": "Vikings Didn't Wear Horned Helmets. Guess Who Added the Horns",
+ "total": 47.442,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "ganchoB",
+   "audio": "salida/018/voz/01.wav",
+   "texto": "You know Vikings wore horned helmets. They didn't. So where did the horns come from?",
+   "clave": [
+    "horned",
+    "didn't"
+   ],
+   "inicio": 0.12,
+   "fin": 4.916
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "quiz",
+   "audio": "salida/018/voz/02.wav",
+   "texto": "Guess. You've got three seconds.",
+   "clave": [
+    "three"
+   ],
+   "inicio": 5.196,
+   "fin": 6.923
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "incursiones",
+   "audio": "salida/018/voz/03.wav",
+   "texto": "Vikings raided Europe for almost 300 years, starting in 793.",
+   "clave": [
+    "300",
+    "793"
+   ],
+   "pausa_antes": 2.6,
+   "inicio": 9.803,
+   "fin": 15.768
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "unico",
+   "audio": "salida/018/voz/04.wav",
+   "texto": "But only one complete Viking helmet has ever been found.",
+   "clave": [
+    "one",
+    "found"
+   ],
+   "inicio": 16.048,
+   "fin": 18.765
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "casco",
+   "audio": "salida/018/voz/05.wav",
+   "texto": "Norway, 1943. Iron, round, with a face guard. No horns.",
+   "clave": [
+    "1943",
+    "no",
+    "horns"
+   ],
+   "inicio": 19.045,
+   "fin": 23.815
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bronce",
+   "audio": "salida/018/voz/06.wav",
+   "texto": "Horned helmets did exist. But 1,700 years before the Vikings.",
+   "clave": [
+    "1,700",
+    "before"
+   ],
+   "inicio": 24.095,
+   "fin": 28.134
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/018/voz/07.wav",
+   "texto": "Bob didn't care. He made his own horns. Out of metal.",
+   "clave": [
+    "metal"
+   ],
+   "inicio": 28.414,
+   "fin": 31.265
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "tormenta",
+   "audio": "salida/018/voz/08.wav",
+   "texto": "Then he went sailing. Into a storm.",
+   "clave": [
+    "storm"
+   ],
+   "inicio": 31.545,
+   "fin": 34.036
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/018/voz/09.wav",
+   "texto": "Lightning loves metal horns. Thanks, Bob.",
+   "clave": [
+    "lightning",
+    "bob"
+   ],
+   "inicio": 34.316,
+   "fin": 36.945
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "wait",
+   "audio": "salida/018/voz/10.wav",
+   "texto": "Wait. The answer is B. An opera made the horns famous, in 1876.",
+   "clave": [
+    "b",
+    "opera",
+    "1876"
+   ],
+   "pausa_antes": 0.5,
+   "inicio": 37.725,
+   "fin": 43.294
+  },
+  {
+   "id": "11",
+   "quien": "narrador",
+   "escena": "finalB",
+   "audio": "salida/018/voz/11.wav",
+   "texto": "Would you still draw Vikings with horns? Comment below.",
+   "clave": [
+    "horns",
+    "comment"
+   ],
+   "inicio": 43.574,
+   "fin": 46.562
+  }
+ ]
+}

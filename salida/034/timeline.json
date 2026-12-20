@@ -1,0 +1,114 @@
+{
+ "titulo": "A Roman Emperor Taxed Pee. Here's Why.",
+ "total": 26.701,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/034/voz/01.wav",
+   "texto": "A Roman emperor put a tax on pee. His son was disgusted.",
+   "clave": [
+    "tax",
+    "pee"
+   ],
+   "inicio": 0.12,
+   "fin": 4.427
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "lavanderia",
+   "audio": "salida/034/voz/02.wav",
+   "texto": "Pee was valuable. Roman laundries used it to clean togas.",
+   "clave": [
+    "valuable",
+    "togas"
+   ],
+   "inicio": 4.577,
+   "fin": 7.608
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "impuesto",
+   "audio": "salida/034/voz/03.wav",
+   "texto": "So Emperor Vespasian taxed the urine from public toilets.",
+   "clave": [
+    "Vespasian",
+    "toilets"
+   ],
+   "inicio": 7.758,
+   "fin": 10.274
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "moneda",
+   "audio": "salida/034/voz/04.wav",
+   "texto": "His son complained. Vespasian held a coin to his nose. Does it smell?",
+   "clave": [
+    "coin",
+    "smell"
+   ],
+   "inicio": 10.424,
+   "fin": 15.169
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "frase",
+   "audio": "salida/034/voz/05.wav",
+   "texto": "Money doesn't stink. In France, urinals are still named after him.",
+   "clave": [
+    "stink",
+    "urinals"
+   ],
+   "inicio": 15.319,
+   "fin": 18.94
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/034/voz/06.wav",
+   "texto": "Bob got a job at the laundry.",
+   "clave": [
+    "job",
+    "laundry"
+   ],
+   "inicio": 19.09,
+   "fin": 20.662
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/034/voz/07.wav",
+   "texto": "Stomping togas in a tub of pee. Then he slipped.",
+   "clave": [
+    "tub",
+    "slipped"
+   ],
+   "inicio": 20.812,
+   "fin": 23.875
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/034/voz/08.wav",
+   "texto": "Would you work in a Roman laundry?",
+   "clave": [
+    "work",
+    "laundry"
+   ],
+   "inicio": 24.025,
+   "fin": 26.051
+  }
+ ]
+}

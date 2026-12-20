@@ -1,0 +1,113 @@
+{
+ "titulo": "Napoleon Conquered Europe. Then He Lost a Battle to Rabbits.",
+ "total": 26.313,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/025/voz/01.wav",
+   "texto": "Napoleon conquered half of Europe. Then he lost a battle to rabbits.",
+   "clave": [
+    "europe",
+    "rabbits"
+   ],
+   "inicio": 0.12,
+   "fin": 3.309
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "caza",
+   "audio": "salida/025/voz/02.wav",
+   "texto": "They released hundreds of rabbits for a royal hunt.",
+   "clave": [
+    "hundreds",
+    "hunt"
+   ],
+   "inicio": 3.459,
+   "fin": 5.847
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "granja",
+   "audio": "salida/025/voz/03.wav",
+   "texto": "But these were farm rabbits. They thought he had food.",
+   "clave": [
+    "farm",
+    "food"
+   ],
+   "inicio": 5.997,
+   "fin": 8.746
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "carga",
+   "audio": "salida/025/voz/04.wav",
+   "texto": "So they didn't run away. They charged.",
+   "clave": [
+    "charged"
+   ],
+   "inicio": 8.896,
+   "fin": 11.761
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "huida",
+   "audio": "salida/025/voz/05.wav",
+   "texto": "Napoleon ran for his carriage. The rabbits followed.",
+   "clave": [
+    "carriage",
+    "followed"
+   ],
+   "inicio": 11.911,
+   "fin": 14.951
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/025/voz/06.wav",
+   "texto": "Bob stayed to fight. He brought a carrot.",
+   "clave": [
+    "fight",
+    "carrot"
+   ],
+   "inicio": 15.101,
+   "fin": 17.729
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/025/voz/07.wav",
+   "texto": "Hundreds of rabbits. One carrot. No more Bob.",
+   "clave": [
+    "carrot",
+    "bob"
+   ],
+   "inicio": 17.879,
+   "fin": 22.47
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/025/voz/08.wav",
+   "texto": "Who wins? Napoleon, or a wall of bunnies?",
+   "clave": [
+    "napoleon",
+    "bunnies"
+   ],
+   "inicio": 22.62,
+   "fin": 25.663
+  }
+ ]
+}

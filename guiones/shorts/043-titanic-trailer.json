@@ -1,0 +1,126 @@
+{
+ "titulo": "You Wake Up on the Titanic, 17 Hours Before the Iceberg",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "animacion": "titanic_trailer",
+ "hashtags": "#shorts #history #titanic",
+ "lista": "Bob Wakes Up In… (Shorts)",
+ "formato": "Short con el sistema de ganchos (docs/10-ganchos.md, 17-12-2026): Bob en el fotograma 0, monumento reconocible, gancho abierto.",
+ "gancho": {
+  "texto": "You wake up on the Titanic.",
+  "texto_pantalla": "17 HOURS LEFT",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "BOAT OR STAY? ↓",
+ "siguiente": "FULL EPISODE: LINK ABOVE ▲",
+ "bob": "Tráiler del L04: Bob duerme en tercera clase mientras el reloj corre; spoiler dicho en voz: Bob no sobrevive. Muere al final del tráiler (fantasma sobre el agua helada) y el 'cómo' está en el largo. Frase: 'Spoiler: Bob doesn't make it. How? Full episode.'",
+ "ledger": {
+  "simulacro": "el domingo 14-4-1912 no se hizo el simulacro de botes previsto (Encyclopedia Titanica; Britannica)",
+  "avisos": "~6 avisos de hielo el 14-4; el del Mesaba no llegó al puente (Britannica; Encyclopedia Titanica)",
+  "choque": "choque con el iceberg ~23:40 del 14-4-1912; se hunde ~2:20 del 15-4 (Britannica)",
+  "botes": "20 botes para ~1.178 personas, con ~2.224 a bordo: ~la mitad (Britannica)"
+ },
+ "fuentes": [
+  "https://www.britannica.com/topic/Titanic",
+  "https://www.encyclopedia-titanica.org/",
+  "https://www.rmg.co.uk/stories/topics/rms-titanic-facts"
+ ],
+ "descripcion": "You wake up on the Titanic on April 14, 1912. The lifeboat drill never happens, ice warnings pile up, and at 11:40 p.m. the lookout rings the bell. The lifeboats can hold about half the people on board. Bob is asleep in third class. Watch his whole last day in the full episode.",
+ "tags": [
+  "titanic",
+  "titanic sinking",
+  "rms titanic",
+  "1912",
+  "bob wakes up in",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/043/voz/01.wav",
+   "texto": "You wake up on the Titanic.",
+   "clave": [
+    "Titanic"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/043/voz/02.wav",
+   "texto": "17 hours before the iceberg. Can you survive?",
+   "clave": [
+    "17"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "simulacro",
+   "audio": "salida/043/voz/03.wav",
+   "texto": "Morning. A lifeboat drill is planned. It never happens.",
+   "clave": [
+    "never"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "avisos",
+   "audio": "salida/043/voz/04.wav",
+   "texto": "Afternoon. Six ice warnings. Not all of them reach the captain.",
+   "clave": [
+    "Six"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "iceberg",
+   "audio": "salida/043/voz/05.wav",
+   "texto": "11:40 p.m. Iceberg, right ahead!",
+   "clave": [
+    "11:40"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "botes",
+   "audio": "salida/043/voz/06.wav",
+   "texto": "The lifeboats can hold about half the people on board.",
+   "clave": [
+    "half"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/043/voz/07.wav",
+   "texto": "Bob is asleep in third class, deep below the deck.",
+   "clave": [
+    "asleep",
+    "third"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/043/voz/08.wav",
+   "texto": "Spoiler: Bob doesn't make it. How? Full episode, link above.",
+   "clave": [
+    "Spoiler",
+    "How"
+   ]
+  }
+ ],
+ "relacionado": "L04-titanic"
+}

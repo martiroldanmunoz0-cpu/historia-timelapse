@@ -1,0 +1,115 @@
+{
+ "titulo": "Vikings Never Wore Horns. So Who Added Them?",
+ "total": 24.585,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/017/voz/01.wav",
+   "texto": "You've never seen a real Viking helmet.",
+   "clave": [
+    "viking",
+    "helmet"
+   ],
+   "inicio": 0.12,
+   "fin": 2.512
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "cero",
+   "audio": "salida/017/voz/02.wav",
+   "texto": "It has zero horns.",
+   "clave": [
+    "zero",
+    "horns"
+   ],
+   "inicio": 2.632,
+   "fin": 3.996
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/017/voz/03.wav",
+   "texto": "So why does every Viking you know have two?",
+   "clave": [
+    "two",
+    "why"
+   ],
+   "inicio": 4.116,
+   "fin": 6.735
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "casco",
+   "audio": "salida/017/voz/04.wav",
+   "texto": "The only complete one was found in Norway, in 1943.",
+   "clave": [
+    "only",
+    "1943",
+    "norway"
+   ],
+   "inicio": 6.855,
+   "fin": 9.747
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "bronce",
+   "audio": "salida/017/voz/05.wav",
+   "texto": "Horned helmets did exist. 1,700 years before the Vikings.",
+   "clave": [
+    "1,700",
+    "before"
+   ],
+   "inicio": 9.867,
+   "fin": 13.139
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/017/voz/06.wav",
+   "texto": "Bob wanted horns anyway. Metal ones. On a boat. In a storm.",
+   "clave": [
+    "metal",
+    "storm"
+   ],
+   "inicio": 13.259,
+   "fin": 17.07
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/017/voz/07.wav",
+   "texto": "Lightning loves metal horns. Thanks, Bob.",
+   "clave": [
+    "lightning",
+    "bob"
+   ],
+   "inicio": 17.19,
+   "fin": 19.268
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/017/voz/08.wav",
+   "texto": "The horns? An opera made them famous, in 1876. Not the Vikings.",
+   "clave": [
+    "opera",
+    "1876"
+   ],
+   "inicio": 19.388,
+   "fin": 23.965
+  }
+ ]
+}

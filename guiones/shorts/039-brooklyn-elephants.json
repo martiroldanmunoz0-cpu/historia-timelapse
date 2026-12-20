@@ -1,0 +1,126 @@
+{
+ "titulo": "Why 21 Elephants Walked Across the Brooklyn Bridge",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.14,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "animacion": "elefantes",
+ "hashtags": "#shorts #history #newyork",
+ "lista": "Bob Dies in Every Era",
+ "formato": "Short con el sistema de ganchos (docs/10-ganchos.md, 17-12-2026): Bob en el fotograma 0, monumento reconocible, gancho abierto.",
+ "gancho": {
+  "texto": "21 elephants just walked onto the Brooklyn Bridge.",
+  "texto_pantalla": "WHY ELEPHANTS?",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "WOULD YOU HAVE CROSSED? YES / NO ↓",
+ "siguiente": "TOMORROW: BOB VS. A SECRET ROOM",
+ "bob": "Bob se pone en medio del puente para animar el desfile; pasan 20 elefantes sin tocarle y el último, Jumbo, no le ve. Bob queda aplastado como un sello. Frase: 'Nobody told Jumbo.'",
+ "ledger": {
+  "apertura": "el puente abre el 24-5-1883 (history.com; NYC DOT)",
+  "estampida": "30-5-1883: un rumor de derrumbe provoca una estampida; ~12 muertos (history.com)",
+  "elefantes": "17-5-1884: P. T. Barnum cruza con 21 elefantes y 17 camellos, Jumbo el último (history.com; Smithsonian)",
+  "jumbo": "Jumbo, ~3,2 m de alto, el elefante más famoso del mundo (Smithsonian)"
+ },
+ "fuentes": [
+  "https://www.history.com/this-day-in-history/may-17/jumbo-the-elephant-crosses-the-brooklyn-bridge",
+  "https://www.smithsonianmag.com/history/jumbo-the-elephant-130818393/",
+  "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml"
+ ],
+ "descripcion": "A week after the Brooklyn Bridge opened in 1883, a rumor that it was collapsing caused a deadly stampede. A year later, on May 17, 1884, P. T. Barnum marched 21 elephants and 17 camels across it, with Jumbo at the back, to prove it was safe. Would you have crossed?",
+ "tags": [
+  "brooklyn bridge",
+  "pt barnum",
+  "jumbo the elephant",
+  "new york history",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/039/voz/01.wav",
+   "texto": "21 elephants just walked onto the Brooklyn Bridge.",
+   "clave": [
+    "21"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/039/voz/02.wav",
+   "texto": "On purpose. You'd never cross it after 12 people died. Why?",
+   "clave": [
+    "purpose",
+    "12"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "panico",
+   "audio": "salida/039/voz/03.wav",
+   "texto": "1883. A week after it opened, someone screamed: it's collapsing!",
+   "clave": [
+    "collapsing"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "estampida",
+   "audio": "salida/039/voz/04.wav",
+   "texto": "The crowd stampeded. The bridge was fine. But nobody trusted it.",
+   "clave": [
+    "fine",
+    "nobody"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "desfile",
+   "audio": "salida/039/voz/05.wav",
+   "texto": "So a circus boss sent 21 elephants. If it holds them, it holds you.",
+   "clave": [
+    "21",
+    "17"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "jumbo",
+   "audio": "salida/039/voz/06.wav",
+   "texto": "Last came Jumbo, the biggest elephant in the world.",
+   "clave": [
+    "Jumbo",
+    "biggest"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/039/voz/07.wav",
+   "texto": "Bob stood in the middle to cheer.",
+   "clave": [
+    "middle"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/039/voz/08.wav",
+   "texto": "Nobody told Jumbo.",
+   "clave": [
+    "Jumbo"
+   ]
+  }
+ ]
+}

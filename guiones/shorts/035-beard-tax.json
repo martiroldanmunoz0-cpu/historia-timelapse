@@ -1,0 +1,130 @@
+{
+ "titulo": "Russia's Tsar Taxed Beards. And Shaved Nobles Himself.",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "barbas",
+ "hashtags": "#shorts #history #russia",
+ "formato": "Short reglas 19-21b + voz C3. Tema nuevo elegido por mí (12-12).",
+ "gancho": {
+  "texto": "In 1698, Russia's tsar came home from Europe and shaved his nobles himself.",
+  "hookscore": 40,
+  "control_regla_21": "qué+dónde+cuándo (el zar afeita a sus nobles, Rusia, 1698) en la primera frase; fotograma 0: Pedro el Grande con navaja gigante y un noble barbudo asustado, sello SHAVED; frase 2 da el porqué; plano nuevo."
+ },
+ "bob": "Bob no paga ni se afeita; se deja crecer la barba en protesta y tropieza con ella. Frase: 'So he grew it in protest. Then he tripped on it.'",
+ "ledger": {
+  "afeitado": "al volver de la Gran Embajada (~1698), Pedro I afeitó él mismo a nobles de su corte (Smithsonian Magazine; JSTOR Daily)",
+  "impuesto": "impuesto anual a la barba desde ~1698; decreto de ~1705 (Wikipedia 'Beard tax'; Smithsonian)",
+  "ficha": "ficha de la barba con la inscripción 'dinero recibido' ('money taken'); de plata para nobles y de cobre para el común (British Museum; Numista; Smithsonian)",
+  "cuantía": "según el rango; hasta ~30-100 rublos al año para los más ricos (Smithsonian; Wikipedia)",
+  "fin": "abolido por Catalina la Grande en ~1772 (Wikipedia 'Beard tax')"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Beard_tax",
+  "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/",
+  "https://daily.jstor.org/peter-the-greats-beard-tax",
+  "https://www.britishmuseum.org/collection/object/C_C-3702"
+ ],
+ "descripcion": "In 1698, Peter the Great came back from Europe and shaved the beards of his nobles himself. Then he taxed beards: keep yours and pay every year, carrying a token that read 'money taken'. Richer men paid more, and the tax lasted until Catherine the Great ended it in 1772. Would you pay to keep your beard?",
+ "tags": [
+  "peter the great",
+  "beard tax",
+  "russian history",
+  "tsar",
+  "beard token",
+  "history facts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/035/voz/01.wav",
+   "texto": "In 1698, Russia's tsar came home from Europe and shaved his nobles himself.",
+   "clave": [
+    "shaved",
+    "himself"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "tsar",
+   "audio": "salida/035/voz/02.wav",
+   "texto": "Peter the Great thought beards made Russia look backward.",
+   "clave": [
+    "beards",
+    "backward"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "impuesto",
+   "audio": "salida/035/voz/03.wav",
+   "texto": "So he made a beard tax. Keep your beard? Pay every year.",
+   "clave": [
+    "tax",
+    "pay"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "ficha",
+   "audio": "salida/035/voz/04.wav",
+   "texto": "Payers carried a token. It said: money taken.",
+   "clave": [
+    "token",
+    "money"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "fin",
+   "audio": "salida/035/voz/05.wav",
+   "texto": "Rich men paid the most. The tax lasted until 1772.",
+   "clave": [
+    "Rich",
+    "1772"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/035/voz/06.wav",
+   "texto": "Bob refused to pay. And refused to shave.",
+   "clave": [
+    "pay",
+    "shave"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/035/voz/07.wav",
+   "texto": "So he grew it in protest. Then he tripped on it.",
+   "clave": [
+    "protest",
+    "tripped"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/035/voz/08.wav",
+   "texto": "Would you pay to keep your beard?",
+   "clave": [
+    "pay",
+    "beard"
+   ]
+  }
+ ]
+}

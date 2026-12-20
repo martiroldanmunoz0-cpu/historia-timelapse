@@ -1,0 +1,130 @@
+{
+ "titulo": "The Plague Doctor Mask Isn't From the Black Death",
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.5,
+ "animacion": "peste",
+ "hashtags": "#shorts #history #plague",
+ "formato": "Short reglas 19-21b + voz C3. Tema aprobado el 12-12 (lista de temas). Mito desmontado + imagen icónica.",
+ "gancho": {
+  "texto": "You've seen this plague doctor mask. It's not from the Black Death.",
+  "hookscore": 42,
+  "control_regla_21": "choque (mito) + contexto (médico de la peste, Peste Negra) en 11 palabras; fotograma 0: el médico con máscara de pico y sello MYTH; frase 2 de 7 palabras, giro; plano nuevo (línea del tiempo)."
+ },
+ "bob": "Bob cree que el pico lleva chuches; se quita la máscara para comérselas. Frase: 'He took the mask off to eat them. The plague said thank you.'",
+ "ledger": {
+  "peste negra": "1347-1351 en Europa (Britannica 'Black Death')",
+  "máscara": "traje atribuido a Charles de Lorme, brote de París de 1619; ~270-300 años después (National Geographic; Wikipedia 'Plague doctor costume', con reservas)",
+  "pico": "lleno de flores secas, hierbas (lavanda, menta), alcanfor o esponja con vinagre contra el 'miasma' (Wikipedia; National Geographic)",
+  "palo": "una vara para tocar o apartar a los enfermos sin contacto (Live Science; Wikipedia)",
+  "ojos": "aberturas de cristal (Wikipedia; National Geographic)"
+ },
+ "fuentes": [
+  "https://www.nationalgeographic.com/history/article/plague-doctors-beaked-masks-coronavirus",
+  "https://en.wikipedia.org/wiki/Plague_doctor_costume",
+  "https://www.livescience.com/plague-doctors.html",
+  "https://www.britannica.com/event/Black-Death"
+ ],
+ "descripcion": "The beaked plague doctor mask is from the 1600s, almost 300 years after the Black Death. The beak was stuffed with flowers and herbs because doctors believed 'bad air' spread disease; the stick was for poking patients without touching them. Would you let this doctor treat you?",
+ "tags": [
+  "plague doctor",
+  "plague doctor mask",
+  "black death",
+  "history myths",
+  "history facts",
+  "medieval",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/027/voz/01.wav",
+   "texto": "You've seen this plague doctor mask. It's not from the Black Death.",
+   "clave": [
+    "plague",
+    "not"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "tarde",
+   "audio": "salida/027/voz/02.wav",
+   "texto": "It showed up almost 300 years later.",
+   "clave": [
+    "300",
+    "later"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "pico",
+   "audio": "salida/027/voz/03.wav",
+   "texto": "The beak was stuffed with flowers and herbs. Doctors thought bad air spread disease.",
+   "clave": [
+    "herbs",
+    "air"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "palo",
+   "audio": "salida/027/voz/04.wav",
+   "texto": "The stick? To poke patients without touching them.",
+   "clave": [
+    "stick",
+    "poke"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "ojos",
+   "audio": "salida/027/voz/05.wav",
+   "texto": "And glass eyes, to keep the bad air out.",
+   "clave": [
+    "glass",
+    "air"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/027/voz/06.wav",
+   "texto": "Bob thought the beak was full of snacks.",
+   "clave": [
+    "beak",
+    "snacks"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/027/voz/07.wav",
+   "texto": "He took the mask off to eat them. The plague said thank you.",
+   "clave": [
+    "off",
+    "plague"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/027/voz/08.wav",
+   "texto": "Would you let this doctor treat you?",
+   "clave": [
+    "doctor",
+    "treat"
+   ]
+  }
+ ]
+}

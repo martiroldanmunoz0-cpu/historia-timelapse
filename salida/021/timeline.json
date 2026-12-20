@@ -1,0 +1,114 @@
+{
+ "titulo": "Tutankhamun's Curse Didn't Kill the Man Who Opened the Tomb",
+ "total": 25.015,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/021/voz/01.wav",
+   "texto": "Tutankhamun's tomb was cursed. The man who opened it lived 16 more years.",
+   "clave": [
+    "cursed",
+    "16"
+   ],
+   "inicio": 0.12,
+   "fin": 4.398
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "canario",
+   "audio": "salida/021/voz/02.wav",
+   "texto": "First, a cobra ate his canary. Allegedly.",
+   "clave": [
+    "cobra",
+    "allegedly"
+   ],
+   "inicio": 4.548,
+   "fin": 7.439
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "jefe",
+   "audio": "salida/021/voz/03.wav",
+   "texto": "Then his rich boss died. From a mosquito bite.",
+   "clave": [
+    "died",
+    "mosquito"
+   ],
+   "inicio": 7.589,
+   "fin": 11.222
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "prensa",
+   "audio": "salida/021/voz/04.wav",
+   "texto": "Newspapers went wild. They even made up the curse.",
+   "clave": [
+    "newspapers",
+    "made"
+   ],
+   "inicio": 11.372,
+   "fin": 14.514
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "ciencia",
+   "audio": "salida/021/voz/05.wav",
+   "texto": "Scientists checked. The tomb crew lived to about 70.",
+   "clave": [
+    "checked",
+    "70"
+   ],
+   "inicio": 14.664,
+   "fin": 18.063
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/021/voz/06.wav",
+   "texto": "Bob read the curse out loud. Just to test it.",
+   "clave": [
+    "curse",
+    "test"
+   ],
+   "inicio": 18.213,
+   "fin": 20.185
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/021/voz/07.wav",
+   "texto": "The curse was fake. The stone lid wasn't.",
+   "clave": [
+    "fake",
+    "lid"
+   ],
+   "inicio": 20.335,
+   "fin": 22.468
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/021/voz/08.wav",
+   "texto": "So... would you still go in?",
+   "clave": [
+    "still",
+    "in"
+   ],
+   "inicio": 22.618,
+   "fin": 24.365
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+01  100%  60s  «You wake up on the Titanic.»
+02  100%  57s  «17 hours before the iceberg. Can you survive?»
+03  100%  123s  «Morning.  A lifeboat drill is planned.  It never happens.»
+04  100%  68s  «Afternoon six ice warnings not all of them reach the captain»
+05  100%  50s  «11 40 p.m. Iceberg right ahead»
+06  100%  47s  «The lifeboats can hold about half the people on board.»
+07  100%  51s  «Bob is asleep in third class, deep below the deck.»
+08  100%  62s  «Spoiler, Bob doesn't make it.  How?  Full episode.  Link above.»

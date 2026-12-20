@@ -1,0 +1,114 @@
+{
+ "titulo": "Abraham Lincoln Was a Wrestler. He Lost Once.",
+ "total": 26.449,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/031/voz/01.wav",
+   "texto": "Before he was president, Abraham Lincoln was a wrestler. He lost once.",
+   "clave": [
+    "wrestler",
+    "once"
+   ],
+   "inicio": 0.12,
+   "fin": 3.418
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "record",
+   "audio": "salida/031/voz/02.wav",
+   "texto": "Legend says about three hundred matches. One loss.",
+   "clave": [
+    "hundred",
+    "one"
+   ],
+   "inicio": 3.568,
+   "fin": 7.246
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "armstrong",
+   "audio": "salida/031/voz/03.wav",
+   "texto": "In New Salem, he took on the local gang leader, Jack Armstrong.",
+   "clave": [
+    "gang",
+    "Armstrong"
+   ],
+   "inicio": 7.396,
+   "fin": 10.625
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "reto",
+   "audio": "salida/031/voz/04.wav",
+   "texto": "Then he dared the whole crowd to come and try him.",
+   "clave": [
+    "dared",
+    "crowd"
+   ],
+   "inicio": 10.775,
+   "fin": 14.458
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "fama",
+   "audio": "salida/031/voz/05.wav",
+   "texto": "In 1992, he made the Wrestling Hall of Fame.",
+   "clave": [
+    "1992",
+    "Fame"
+   ],
+   "inicio": 14.608,
+   "fin": 17.924
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/031/voz/06.wav",
+   "texto": "Bob challenged Lincoln to a match.",
+   "clave": [
+    "challenged",
+    "match"
+   ],
+   "inicio": 18.074,
+   "fin": 20.001
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/031/voz/07.wav",
+   "texto": "Lincoln was six foot four. Bob became a pancake.",
+   "clave": [
+    "four",
+    "pancake"
+   ],
+   "inicio": 20.151,
+   "fin": 23.503
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "final",
+   "audio": "salida/031/voz/08.wav",
+   "texto": "Could any president today beat him?",
+   "clave": [
+    "president",
+    "beat"
+   ],
+   "inicio": 23.653,
+   "fin": 25.799
+  }
+ ]
+}
