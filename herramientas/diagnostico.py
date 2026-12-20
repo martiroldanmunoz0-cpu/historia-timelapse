@@ -63,8 +63,8 @@ try:
         f = f"video=={v['video_id']}"
         try:
             r = ya.reports().query(ids="channel==MINE", startDate="2026-12-01", endDate=hoy, filters=f,
-                                   metrics="views,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained").execute()
-            v["analitica"] = dict(zip([c["name"] for c in r["columnHeaders"]], (r.get("rows") or [[None] * 7])[0]))
+                                   metrics="views,engagedViews,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained").execute()
+            v["analitica"] = dict(zip([c["name"] for c in r["columnHeaders"]], (r.get("rows") or [[None] * 8])[0]))
             c = ya.reports().query(ids="channel==MINE", startDate="2026-12-01", endDate=hoy, filters=f,
                                    dimensions="elapsedVideoTimeRatio", metrics="audienceWatchRatio,relativeRetentionPerformance").execute()
             v["curva"] = c.get("rows")
