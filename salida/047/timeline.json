@@ -1,0 +1,128 @@
+{
+ "titulo": "One Penny Can Make Big Ben Wrong. Here's Where They Hide Them.",
+ "total": 30.21,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/047/voz/01.wav",
+   "texto": "One penny can make Big Ben wrong.",
+   "clave": [
+    "penny",
+    "wrong"
+   ],
+   "inicio": 0.12,
+   "fin": 1.761
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/047/voz/02.wav",
+   "texto": "You'd never see it. But how does 1 coin do it?",
+   "clave": [
+    "1",
+    "how"
+   ],
+   "dicho": "You'd never see it. But how does one coin do it?",
+   "inicio": 1.911,
+   "fin": 4.677
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "pendulo",
+   "audio": "salida/047/voz/03.wav",
+   "texto": "Since 1859, a 4-meter pendulum has kept London's time.",
+   "clave": [
+    "4"
+   ],
+   "dicho": "Since eighteen fifty-nine, a four-meter pendulum has kept London's time.",
+   "inicio": 4.827,
+   "fin": 8.283
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "viento",
+   "audio": "salida/047/voz/04.wav",
+   "texto": "But heat, cold and wind push it fast or slow.",
+   "clave": [
+    "fast",
+    "slow"
+   ],
+   "inicio": 8.433,
+   "fin": 11.615
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "escaleras",
+   "audio": "salida/047/voz/05.wav",
+   "texto": "So clockmakers climb 334 steps. Pockets full of coins.",
+   "clave": [
+    "334",
+    "coins"
+   ],
+   "dicho": "So clockmakers climb three hundred thirty-four steps. Pockets full of coins.",
+   "inicio": 11.765,
+   "fin": 16.654
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/047/voz/06.wav",
+   "texto": "Each old penny on its tray shifts the clock 0.4 seconds a day.",
+   "clave": [
+    "0.4"
+   ],
+   "dicho": "Each old penny on its tray shifts the clock zero point four seconds a day.",
+   "inicio": 16.804,
+   "fin": 20.68
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/047/voz/07.wav",
+   "texto": "Bob added 500. Just to be safe.",
+   "clave": [
+    "500"
+   ],
+   "dicho": "Bob added five hundred. Just to be safe.",
+   "inicio": 20.83,
+   "fin": 24.339
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/047/voz/08.wav",
+   "texto": "Big Ben rang early. Bob was standing right next to it.",
+   "clave": [
+    "early"
+   ],
+   "inicio": 24.489,
+   "fin": 27.104
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/047/voz/09.wav",
+   "texto": "Would you trust it? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ],
+   "inicio": 27.254,
+   "fin": 29.46
+  }
+ ]
+}
