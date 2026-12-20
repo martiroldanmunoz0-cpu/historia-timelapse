@@ -135,3 +135,14 @@ El primer fotograma enseña a Bob ya metido en el peligro del vídeo + el texto 
 ## Regla 24 (2026-12-17): una promesa que se repite = suscriptores
 Cada Short termina con «TOMORROW: BOB VS. ___» (o el enlace al episodio largo) y entra en una lista de reproducción (`lista` en
 el guion). Los largos llevan títulos que la gente busca («…, Hour by Hour (Animated)») y apertura en frío con el peligro.
+
+## Reglas 25-30 (2026-12-20): romper el techo de ~1.000 vistas (datos en `docs/11-analisis-techo-1000.md`)
+Con 25 Shorts parados en ~1.000 vistas, solo ~47 % de vistas «enganchadas» y ~30 % llegando al final:
+- **25. Primer plano en el fotograma 0**: Bob ≥ 45 % del alto (escala ≥ 3 del stickman), cara visible, y algo moviéndose hacia él
+  desde el fotograma 0 (cámara que empuja, objeto que cae, temblor). Nada estático los 2 primeros segundos.
+- **26. Sello de serie los 2 primeros segundos** («BOB DIES IN EVERY VIDEO», sin número) en lugar del Ledger; el Ledger entra a los 2 s.
+- **27. Bucle abierto hasta el final**: ninguna frase entre la 2 y la penúltima responde al gancho. Respuesta + muerte de Bob al final.
+- **28. Pregunta de comentarios hablada** (última frase, ≤ 8 palabras, se contesta con una palabra) + en pantalla. Sustituye a la 19-6.
+- **29. Una sola frase grande** en pantalla a la vez, mayor que el subtítulo.
+- **30. 22-28 s**, voz ~1,10. Se mantiene el ritmo de 3 Shorts al día (los datos no muestran que perjudique).
+Medida de éxito: `engagedViews / views` ≥ 60 % (hoy 47 %) y > 2.000 vistas en 48 h.

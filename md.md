@@ -212,6 +212,11 @@ Proyecto hermano: `martiroldanmunoz0-cpu/clipping` (canal Dummy Tries It), del q
 - 2026-12-12: **«De momento ya no hace falta que hagas nada más»** (la semana ya está organizada): NO preparar todavía los Shorts del 18-19 (037-042 propuestos: maratón 1904, Torre de Pisa, cacao azteca, cerdo juzgado 1386, Hollywoodland, Gran Muralla con arroz) ni L04 hasta que lo pida. Mañana (13-12) Claude reintenta subir 034, 035, 036 y L03; él no tiene que subir nada a mano.
 - 2026-12-14: Encargo aparte (no tiene que ver con el canal): alargar su voz (AI_Generated_Voice.mp3, «Nuestra desconfianza es muy cara.», 2,8 s) a ~10 s **en español, a la MISMA velocidad, añadiendo texto** (no ralentizar: el primer intento con rubberband estaba mal). Hecho clonando la voz con Chatterbox multilingüe (es) en local; texto añadido elegido por Claude. Se añadió huggingface.co y su CDN a la red del entorno.
 
+- **2026-12-20:** **Objetivo: monetizar.** «No pasamos de las 1.000 visualizaciones»: analizar por qué y cambiar/añadir lo que haga falta
+  para subir suscriptores y vistas. Hacer los **vídeos nuevos de hoy (faltan) y del lunes**, pero **primero el análisis**.
+  → Análisis en `docs/11-analisis-techo-1000.md` (techo del grupo de prueba de Shorts: ~50 % desliza en el 1.er segundo, 30 % llega al final,
+  3 comentarios en 37 vídeos, largos con 0-2 vistas) y reglas 25-30 en `docs/06-retencion.md`. Shorts 044 (hoy 21:00) y 045-047 (lunes).
+
 ## Decisiones tomadas
 - **Nicho viable** con condición: nada de plantilla repetida de IA (política de contenido no auténtico,
   16-07-2026). Ver `docs/01-analisis-nicho.md`.
