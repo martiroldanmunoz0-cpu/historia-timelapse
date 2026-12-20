@@ -1,0 +1,142 @@
+{
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "lista": "Bob Dies in Every Era",
+ "formato": "Reglas 25-30 (20-12-2026, docs/11): Bob en primer plano y en movimiento en el fotograma 0, sello de serie 2 s, bucle abierto hasta el final, pregunta hablada.",
+ "titulo": "Nobody Has Been Allowed Up the Statue of Liberty's Torch Since 1916. Why?",
+ "animacion": "antorcha",
+ "hashtags": "#shorts #history #statueofliberty",
+ "gancho": {
+  "texto": "Nobody's allowed up this torch. Not since 1916.",
+  "texto_pantalla": "CLOSED. WHY?",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "WOULD YOU CLIMB IT? YES / NO",
+ "siguiente": "TOMORROW: BOB VS. ANOTHER FAMOUS PLACE",
+ "bob": "Bob está en el balcón de la antorcha de noche; cree que la explosión son fuegos artificiales y aplaude. La metralla le alcanza. Frase: 'Bob thought it was fireworks. He clapped. Oh, Bob.'",
+ "ledger": {
+  "cerrada": "la antorcha está cerrada desde la explosión de Black Tom, 30-7-1916 (NPS, FAQ de la Estatua de la Libertad)",
+  "explosivos": "~2 millones de libras de munición en el muelle de Black Tom (NPS / Smithsonian)",
+  "sabotaje": "atribuido a saboteadores alemanes; Alemania pagó indemnización en 1953 (Mixed Claims Commission)",
+  "metralla": "la metralla dañó el brazo y la antorcha (NPS)",
+  "escalera": "hoy solo sube personal del parque por una escalera de ~40 pies para las luces (NBC News / NPS)"
+ },
+ "fuentes": [
+  "https://www.nps.gov/stli/faqs.htm",
+  "https://www.nbcnews.com/news/us-news/here-s-why-you-can-t-visit-statue-liberty-s-n895856",
+  "https://www.smithsonianmag.com/history/the-black-tom-explosion-1916-180959907/"
+ ],
+ "descripcion": "On July 30, 1916, German saboteurs set off Black Tom pier in New York Harbor: ~2 million pounds of munitions, right across from Lady Liberty. Shrapnel hit her arm and torch, and the torch has been closed to visitors ever since. Today only park staff climb a ~40-foot ladder to reach it. Would you climb it?",
+ "tags": [
+  "statue of liberty",
+  "black tom explosion",
+  "statue of liberty torch",
+  "new york history",
+  "1916",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/045/voz/01.wav",
+   "texto": "Nobody's allowed up this torch. Not since 1916.",
+   "clave": [
+    "Nobody's",
+    "1916"
+   ],
+   "dicho": "Nobody's allowed up this torch. Not since nineteen sixteen."
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/045/voz/02.wav",
+   "texto": "You'd never get past the door. So why? What happened?",
+   "clave": [
+    "never",
+    "happened"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "muelle",
+   "audio": "salida/045/voz/03.wav",
+   "texto": "July 1916, 2 a.m. Across the water: a pier with 2 million pounds of explosives.",
+   "clave": [
+    "2",
+    "explosives"
+   ],
+   "dicho": "July nineteen sixteen, two a.m. Across the water: a pier with two million pounds of explosives."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "espias",
+   "audio": "salida/045/voz/04.wav",
+   "texto": "Then German saboteurs light it up.",
+   "clave": [
+    "saboteurs"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "boom",
+   "audio": "salida/045/voz/05.wav",
+   "texto": "Windows shatter all over Manhattan.",
+   "clave": [
+    "Manhattan"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/045/voz/06.wav",
+   "texto": "Bob was on the torch. He thought it was fireworks.",
+   "clave": [
+    "fireworks"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/045/voz/07.wav",
+   "texto": "He clapped. Then the shrapnel arrived. Oh, Bob.",
+   "clave": [
+    "shrapnel"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/045/voz/08.wav",
+   "texto": "The torch never reopened. Only park staff climb its 40-foot ladder.",
+   "clave": [
+    "never",
+    "40"
+   ],
+   "dicho": "The torch never reopened. Only park staff climb its forty-foot ladder."
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/045/voz/09.wav",
+   "texto": "Would you climb it? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ]
+  }
+ ]
+}

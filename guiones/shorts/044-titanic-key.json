@@ -1,0 +1,133 @@
+{
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "lista": "Bob Dies in Every Era",
+ "formato": "Reglas 25-30 (20-12-2026, docs/11): Bob en primer plano y en movimiento en el fotograma 0, sello de serie 2 s, bucle abierto hasta el final, pregunta hablada.",
+ "titulo": "Everyone Blames This Key for Sinking the Titanic. What Did It Open?",
+ "animacion": "llave",
+ "hashtags": "#shorts #history #titanic",
+ "gancho": {
+  "texto": "This key could have saved the Titanic.",
+  "texto_pantalla": "THE KEY THAT SANK IT?",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "COULD THEY HAVE DODGED IT? YES / NO",
+ "siguiente": "WATCH: BOB WAKES UP ON THE TITANIC",
+ "bob": "Bob, sin prismáticos, se hace unos con dos botellas y se asoma a la proa. Ve el iceberg el primero… y le cae encima el hielo que cayó en la cubierta de proa. Frase: 'Then the ice landed on deck. Right on Bob. Nice spotting, Bob.'",
+ "ledger": {
+  "llave": "Blair dejó el barco en Southampton con la llave de un armario del puesto de vigía (Wikipedia: David Blair; Encyclopedia Titanica)",
+  "prismaticos": "Fleet declaró que con prismáticos lo habrían visto 'a bit sooner' (investigación de EE. UU., 1912)",
+  "subasta": "la llave se subastó en 2007 por ~£90.000 (BBC / Henry Aldridge & Son)",
+  "telefono": "muchos historiadores creen que el armario guardaba el teléfono del puesto, no los prismáticos (Encyclopedia Titanica)",
+  "hielo": "trozos de hielo cayeron en la cubierta de proa tras el choque (testimonios de la investigación británica)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/David_Blair_(mariner)",
+  "https://encyclopedia-titanica.org/titanic-crows-nest-telephone-key.html",
+  "https://encyclopedia-titanica.org/we-have-no-look-out-glasses-in-the-crows-nest.html",
+  "https://www.titanicinquiry.org/"
+ ],
+ "descripcion": "Days before the Titanic sailed, Second Officer David Blair was dropped from the crew and walked off with a crow's nest key. The lookouts had no binoculars, and Fred Fleet said binoculars would have shown the iceberg sooner. The key sold in 2007 for ~£90,000. But many historians think it opened the crow's nest telephone locker, and that phone worked that night. Could they have dodged it?",
+ "tags": [
+  "titanic",
+  "titanic key",
+  "david blair",
+  "fred fleet",
+  "titanic binoculars",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "relacionado": "L04-titanic",
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/044/voz/01.wav",
+   "texto": "This key could have saved the Titanic.",
+   "clave": [
+    "key",
+    "saved"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/044/voz/02.wav",
+   "texto": "1,500 died. But you never asked: what did it open?",
+   "clave": [
+    "1,500",
+    "open"
+   ],
+   "dicho": "Fifteen hundred died. But you never asked: what did it open?"
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "blair",
+   "audio": "salida/044/voz/03.wav",
+   "texto": "Days before sailing, an officer gets kicked off the crew. With the key in his pocket.",
+   "clave": [
+    "kicked",
+    "pocket"
+   ]
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "cofa",
+   "audio": "salida/044/voz/04.wav",
+   "texto": "Up top, the lookouts have no binoculars. One later said they'd have seen it sooner.",
+   "clave": [
+    "no",
+    "sooner"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/044/voz/05.wav",
+   "texto": "Bob made his own. Two bottles.",
+   "clave": [
+    "bottles"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/044/voz/06.wav",
+   "texto": "Twist: historians think it opened the phone locker. And the phone worked.",
+   "clave": [
+    "phone",
+    "worked"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/044/voz/07.wav",
+   "texto": "Bob saw the iceberg first. Then its ice landed on deck. On Bob.",
+   "clave": [
+    "Bob"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/044/voz/08.wav",
+   "texto": "Could they have dodged it? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "lista": "Bob Dies in Every Era",
+ "formato": "Reglas 25-30 (20-12-2026, docs/11): Bob en primer plano y en movimiento en el fotograma 0, sello de serie 2 s, bucle abierto hasta el final, pregunta hablada.",
+ "titulo": "This Man Had to Walk in Front of Cars. By Law.",
+ "animacion": "bandera",
+ "hashtags": "#shorts #history #cars",
+ "gancho": {
+  "texto": "This man had to walk in front of cars.",
+  "texto_pantalla": "HIS JOB: WALK",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "WOULD YOU DO BOB'S JOB? YES / NO",
+ "siguiente": "TOMORROW: BOB VS. BIG BEN",
+ "bob": "Bob es el hombre de la bandera roja. Le encanta su trabajo. En 1896 quitan la ley y suben el límite a 14 mph, pero nadie se lo dice a Bob: sigue andando delante de los coches. Frase: 'Nobody told Bob. Bob, the law changed. Bob?'",
+ "ledger": {
+  "cambio1878": "desde 1878 la bandera fue opcional y la distancia 20 yardas, pero seguía haciendo falta alguien delante (Wikipedia: Locomotive Acts)",
+  "ley": "Locomotive Act 1865: una persona a ≥60 yardas delante con bandera roja; 2 mph en ciudad, 4 mph en el campo (Wikipedia: Locomotive Acts)",
+  "multa": "Walter Arnold, multado el 28-1-1896 por exceso de velocidad y no llevar abanderado (Guinness World Records)",
+  "fin": "14-11-1896: Locomotives on Highways Act, fuera la bandera y límite de 14 mph; carrera Londres-Brighton para celebrarlo (Wikipedia)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Locomotive_Acts",
+  "https://guinnessworldrecords.com/world-records/414379-first-person-charged-with-a-speeding-offence",
+  "https://law-school.open.ac.uk/blog/red-flag-act"
+ ],
+ "descripcion": "Britain's 1865 Locomotive Act: 2 mph in towns, 4 in the country, and a person walking at least 60 yards ahead with a red flag. When the first cars arrived, the law stayed. In January 1896 Walter Arnold was fined for speeding and for having no flag man. On November 14, 1896, the flag law was scrapped and the limit jumped to 14 mph. Would you take the job?",
+ "tags": [
+  "red flag act",
+  "locomotive act 1865",
+  "first speeding ticket",
+  "car history",
+  "walter arnold",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/046/voz/01.wav",
+   "texto": "This man had to walk in front of cars.",
+   "clave": [
+    "walk"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/046/voz/02.wav",
+   "texto": "For 31 years. You'd never guess why. Or how it ended?",
+   "clave": [
+    "31",
+    "ended"
+   ],
+   "dicho": "For thirty-one years. You'd never guess why. Or how it ended?"
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "vapor",
+   "audio": "salida/046/voz/03.wav",
+   "texto": "Britain, 1865. Steam engines terrify the horses. So: 2 miles an hour in town.",
+   "clave": [
+    "horses",
+    "2"
+   ],
+   "dicho": "Britain, eighteen sixty-five. Steam engines terrify the horses. So: two miles an hour in town."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "bandera",
+   "audio": "salida/046/voz/04.wav",
+   "texto": "And a man walks 60 yards ahead, waving a red flag.",
+   "clave": [
+    "60",
+    "flag"
+   ],
+   "dicho": "And a man walks sixty yards ahead, waving a red flag."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "arnold",
+   "audio": "salida/046/voz/05.wav",
+   "texto": "Cars arrive. In 1896, a driver gets fined: no man walking in front.",
+   "clave": [
+    "fined"
+   ],
+   "dicho": "Cars arrive. In eighteen ninety-six, a driver gets fined: no man walking in front."
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/046/voz/06.wav",
+   "texto": "Bob was a flag man. Bob loved it.",
+   "clave": [
+    "loved"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/046/voz/07.wav",
+   "texto": "November 1896: the law is scrapped. Limit: 14. Nobody told Bob.",
+   "clave": [
+    "14",
+    "Bob"
+   ],
+   "dicho": "November eighteen ninety-six: the law is scrapped. Limit: fourteen. Nobody told Bob."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/046/voz/08.wav",
+   "texto": "Would you do Bob's job? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ]
+  }
+ ]
+}

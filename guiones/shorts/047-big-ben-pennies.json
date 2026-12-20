@@ -1,0 +1,144 @@
+{
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "lista": "Bob Dies in Every Era",
+ "formato": "Reglas 25-30 (20-12-2026, docs/11): Bob en primer plano y en movimiento en el fotograma 0, sello de serie 2 s, bucle abierto hasta el final, pregunta hablada.",
+ "titulo": "One Penny Can Make Big Ben Wrong. Here's Where They Hide Them.",
+ "animacion": "bigben",
+ "hashtags": "#shorts #history #bigben",
+ "gancho": {
+  "texto": "One penny can make Big Ben wrong.",
+  "texto_pantalla": "1 PENNY. HOW?",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "WOULD YOU TRUST IT? YES / NO",
+ "siguiente": "TOMORROW: BOB VS. ANOTHER FAMOUS PLACE",
+ "bob": "Bob sube a ajustar el reloj y, 'por si acaso', pone 500 peniques en la bandeja del péndulo: el reloj adelanta y la campana suena antes de tiempo mientras Bob está al lado. Frase: 'Big Ben struck early. Bob was standing right next to it. Bong.'",
+ "ledger": {
+  "pendulo": "péndulo de ~3,9 m y ~300 kg; un golpe cada 2 s (Parlamento del Reino Unido)",
+  "penique": "cada penique viejo en la bandeja cambia el reloj ~0,4 s al día (Parlamento del Reino Unido, 2015)",
+  "escalones": "334 escalones hasta el campanario de la Elizabeth Tower (Parlamento del Reino Unido)",
+  "1859": "el reloj funciona desde 1859 (Parlamento del Reino Unido)",
+  "bob": "500 peniques × 0,4 s = ~200 s (~3 min) al día de adelanto (cálculo propio)"
+ },
+ "fuentes": [
+  "https://www.parliament.uk/business/news/news-by-year/2015/august/great-clock-adjustments/",
+  "https://www.parliament.uk/bigben",
+  "https://www.smithsonianmag.com/smart-news/big-ben-running-fast-180956409/"
+ ],
+ "descripcion": "Big Ben's Great Clock has kept London's time since 1859 with a ~3.9 m pendulum. To fine-tune it, the clockmakers put old pennies on a small tray on the pendulum: each one changes the clock by ~0.4 seconds a day. Would you trust a clock that runs on pennies?",
+ "tags": [
+  "big ben",
+  "great clock",
+  "elizabeth tower",
+  "london history",
+  "big ben pennies",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/047/voz/01.wav",
+   "texto": "One penny can make Big Ben wrong.",
+   "clave": [
+    "penny",
+    "wrong"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/047/voz/02.wav",
+   "texto": "You'd never see it. But how does 1 coin do it?",
+   "clave": [
+    "1",
+    "how"
+   ],
+   "dicho": "You'd never see it. But how does one coin do it?"
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "pendulo",
+   "audio": "salida/047/voz/03.wav",
+   "texto": "Since 1859, a 4-meter pendulum has kept London's time.",
+   "clave": [
+    "4"
+   ],
+   "dicho": "Since eighteen fifty-nine, a four-meter pendulum has kept London's time."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "viento",
+   "audio": "salida/047/voz/04.wav",
+   "texto": "But heat, cold and wind push it fast or slow.",
+   "clave": [
+    "fast",
+    "slow"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "escaleras",
+   "audio": "salida/047/voz/05.wav",
+   "texto": "So clockmakers climb 334 steps. Pockets full of coins.",
+   "clave": [
+    "334",
+    "coins"
+   ],
+   "dicho": "So clockmakers climb three hundred thirty-four steps. Pockets full of coins."
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/047/voz/06.wav",
+   "texto": "Each old penny on its tray shifts the clock 0.4 seconds a day.",
+   "clave": [
+    "0.4"
+   ],
+   "dicho": "Each old penny on its tray shifts the clock zero point four seconds a day."
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/047/voz/07.wav",
+   "texto": "Bob added 500. Just to be safe.",
+   "clave": [
+    "500"
+   ],
+   "dicho": "Bob added five hundred. Just to be safe."
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/047/voz/08.wav",
+   "texto": "Big Ben rang early. Bob was standing right next to it.",
+   "clave": [
+    "early"
+   ]
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/047/voz/09.wav",
+   "texto": "Would you trust it? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ]
+  }
+ ]
+}
