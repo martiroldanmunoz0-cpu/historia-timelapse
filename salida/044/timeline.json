@@ -1,0 +1,113 @@
+{
+ "titulo": "Everyone Blames This Key for Sinking the Titanic. What Did It Open?",
+ "total": 31.705,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/044/voz/01.wav",
+   "texto": "This key could have saved the Titanic.",
+   "clave": [
+    "key",
+    "saved"
+   ],
+   "inicio": 0.12,
+   "fin": 2.178
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/044/voz/02.wav",
+   "texto": "1,500 died. But you never asked: what did it open?",
+   "clave": [
+    "1,500",
+    "open"
+   ],
+   "dicho": "Fifteen hundred died. But you never asked: what did it open?",
+   "inicio": 2.328,
+   "fin": 5.724
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "blair",
+   "audio": "salida/044/voz/03.wav",
+   "texto": "Days before sailing, an officer gets kicked off the crew. With the key in his pocket.",
+   "clave": [
+    "kicked",
+    "pocket"
+   ],
+   "inicio": 5.874,
+   "fin": 9.511
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "cofa",
+   "audio": "salida/044/voz/04.wav",
+   "texto": "Up top, the lookouts have no binoculars. One later said they'd have seen it sooner.",
+   "clave": [
+    "no",
+    "sooner"
+   ],
+   "inicio": 9.661,
+   "fin": 14.838
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/044/voz/05.wav",
+   "texto": "Bob made his own. Two bottles.",
+   "clave": [
+    "bottles"
+   ],
+   "inicio": 14.988,
+   "fin": 17.605
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/044/voz/06.wav",
+   "texto": "Twist: historians think it opened the phone locker. And the phone worked.",
+   "clave": [
+    "phone",
+    "worked"
+   ],
+   "inicio": 17.755,
+   "fin": 22.012
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/044/voz/07.wav",
+   "texto": "Bob saw the iceberg first. Then its ice landed on deck. On Bob.",
+   "clave": [
+    "Bob"
+   ],
+   "inicio": 22.162,
+   "fin": 29.142
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/044/voz/08.wav",
+   "texto": "Could they have dodged it? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ],
+   "inicio": 29.292,
+   "fin": 30.955
+  }
+ ]
+}
