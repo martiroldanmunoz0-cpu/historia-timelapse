@@ -1,0 +1,123 @@
+{
+ "titulo": "The Colosseum Is Covered in Holes. Here's What Made Them.",
+ "total": 31.634,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/048/voz/01.wav",
+   "texto": "The Colosseum is covered in holes.",
+   "clave": [
+    "holes"
+   ],
+   "inicio": 0.12,
+   "fin": 2.026
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/048/voz/02.wav",
+   "texto": "For 1,000 years, you'd never guess what made them. Why?",
+   "clave": [
+    "1,000"
+   ],
+   "dicho": "For a thousand years, you'd never guess what made them. Why?",
+   "inicio": 2.176,
+   "fin": 6.027
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "piedra",
+   "audio": "salida/048/voz/03.wav",
+   "texto": "Rome, 80 AD. No cement between the blocks. Just stone on stone.",
+   "clave": [
+    "80"
+   ],
+   "dicho": "Rome, eighty AD. No cement between the blocks. Just stone on stone.",
+   "inicio": 6.177,
+   "fin": 9.871
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "caos",
+   "audio": "salida/048/voz/04.wav",
+   "texto": "Earthquakes. Wars. Rome falls. The arena empties.",
+   "clave": [
+    "falls"
+   ],
+   "inicio": 10.021,
+   "fin": 13.365
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "ladrones",
+   "audio": "salida/048/voz/05.wav",
+   "texto": "Then people start climbing the walls. With hammers.",
+   "clave": [
+    "hammers"
+   ],
+   "inicio": 13.515,
+   "fin": 16.519
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "hierro",
+   "audio": "salida/048/voz/06.wav",
+   "texto": "Inside every joint: iron clamps. Around 300 tonnes of them.",
+   "clave": [
+    "300"
+   ],
+   "dicho": "Inside every joint: iron clamps. Around three hundred tonnes of them.",
+   "inicio": 16.669,
+   "fin": 21.983
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/048/voz/07.wav",
+   "texto": "Bob was a scrap hunter. Bob was good at it.",
+   "clave": [
+    "scrap"
+   ],
+   "inicio": 22.133,
+   "fin": 24.498
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/048/voz/08.wav",
+   "texto": "Bob found the last clamp holding a block. The block found Bob.",
+   "clave": [
+    "last",
+    "block"
+   ],
+   "inicio": 24.648,
+   "fin": 28.064
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/048/voz/09.wav",
+   "texto": "Would you have stolen from it? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ],
+   "inicio": 28.214,
+   "fin": 30.884
+  }
+ ]
+}
