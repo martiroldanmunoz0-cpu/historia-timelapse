@@ -1,0 +1,137 @@
+{
+ "titulo": "Someone Bought Stonehenge at an Auction for £6,600",
+ "total": 34.734,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/050/voz/01.wav",
+   "texto": "Someone bought Stonehenge at an auction.",
+   "clave": [
+    "auction"
+   ],
+   "inicio": 0.12,
+   "fin": 1.954
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/050/voz/02.wav",
+   "texto": "For 6,600 pounds. You'd never guess why. Or what happened next?",
+   "clave": [
+    "6,600"
+   ],
+   "dicho": "For six thousand six hundred pounds. You'd never guess why. Or what happened next?",
+   "inicio": 2.104,
+   "fin": 7.336
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "sala",
+   "audio": "salida/050/voz/03.wav",
+   "texto": "1915. The owner's heir died in the war. The land is for sale.",
+   "clave": [
+    "1915",
+    "sale"
+   ],
+   "dicho": "Nineteen fifteen. The owner's heir died in the war. The land is for sale.",
+   "inicio": 7.486,
+   "fin": 13.191
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "lote",
+   "audio": "salida/050/voz/04.wav",
+   "texto": "Next lot: Stonehenge. About 5,000 years old.",
+   "clave": [
+    "15",
+    "5,000"
+   ],
+   "dicho": "Next lot: Stonehenge. About five thousand years old.",
+   "inicio": 13.341,
+   "fin": 18.118
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "chubb",
+   "audio": "salida/050/voz/05.wav",
+   "texto": "A local lawyer raises his hand. Sold.",
+   "clave": [
+    "Sold"
+   ],
+   "inicio": 18.268,
+   "fin": 20.994
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "sillas",
+   "audio": "salida/050/voz/06.wav",
+   "texto": "Legend says his wife sent him for dining chairs.",
+   "clave": [
+    "chairs"
+   ],
+   "inicio": 21.144,
+   "fin": 23.467
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/050/voz/07.wav",
+   "texto": "Three years later, he gave it away. To the whole country.",
+   "clave": [
+    "gave"
+   ],
+   "inicio": 23.617,
+   "fin": 27.237
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/050/voz/08.wav",
+   "texto": "Bob lost. So he took one stone home.",
+   "clave": [
+    "one"
+   ],
+   "inicio": 27.387,
+   "fin": 29.472
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/050/voz/09.wav",
+   "texto": "About 25 tons. The stone said no.",
+   "clave": [
+    "25"
+   ],
+   "dicho": "About twenty-five tons. The stone said no.",
+   "inicio": 29.622,
+   "fin": 32.44
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/050/voz/10.wav",
+   "texto": "Would you have bought it? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ],
+   "inicio": 32.59,
+   "fin": 33.984
+  }
+ ]
+}
