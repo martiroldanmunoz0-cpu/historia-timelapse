@@ -1,0 +1,123 @@
+{
+ "titulo": "London Bridge Is in Arizona. Here's How It Got There.",
+ "total": 33.282,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/051/voz/01.wav",
+   "texto": "London Bridge is in Arizona.",
+   "clave": [
+    "Arizona"
+   ],
+   "inicio": 0.12,
+   "fin": 2.383
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/051/voz/02.wav",
+   "texto": "You never asked how. Or why someone paid 2 million for it?",
+   "clave": [
+    "2"
+   ],
+   "dicho": "You never asked how. Or why someone paid two million for it?",
+   "inicio": 2.533,
+   "fin": 5.446
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "hunde",
+   "audio": "salida/051/voz/03.wav",
+   "texto": "London, 1960s. The old bridge is sinking into the Thames.",
+   "clave": [
+    "sinking"
+   ],
+   "dicho": "London, nineteen sixties. The old bridge is sinking into the Thames.",
+   "inicio": 5.596,
+   "fin": 10.015
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "mcculloch",
+   "audio": "salida/051/voz/04.wav",
+   "texto": "So London sells it. The buyer: an American with a desert town and no tourists.",
+   "clave": [
+    "desert"
+   ],
+   "inicio": 10.165,
+   "fin": 15.935
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "barco",
+   "audio": "salida/051/voz/05.wav",
+   "texto": "1968: about 2.46 million dollars. The stones sail to Arizona.",
+   "clave": [
+    "2.46"
+   ],
+   "dicho": "Nineteen sixty-eight: about two point four six million dollars. The stones sail to Arizona.",
+   "inicio": 16.085,
+   "fin": 21.142
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "mito",
+   "audio": "salida/051/voz/06.wav",
+   "texto": "Did he think he bought Tower Bridge? He always said no.",
+   "clave": [
+    "Tower"
+   ],
+   "inicio": 21.292,
+   "fin": 24.655
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/051/voz/07.wav",
+   "texto": "One problem: no river. So they dug one. Bob napped in it.",
+   "clave": [
+    "dug",
+    "napped"
+   ],
+   "inicio": 24.805,
+   "fin": 28.808
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/051/voz/08.wav",
+   "texto": "Then they let the water in.",
+   "clave": [
+    "water"
+   ],
+   "inicio": 28.958,
+   "fin": 30.158
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/051/voz/09.wav",
+   "texto": "Would you buy a bridge? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ],
+   "inicio": 30.308,
+   "fin": 32.532
+  }
+ ]
+}
