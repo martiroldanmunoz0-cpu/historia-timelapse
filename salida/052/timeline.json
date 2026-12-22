@@ -1,0 +1,122 @@
+{
+ "titulo": "This Venice Church Stands on a Million Trees",
+ "total": 31.076,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/052/voz/01.wav",
+   "texto": "This church stands on 1 million trees.",
+   "clave": [
+    "1"
+   ],
+   "dicho": "This church stands on one million trees.",
+   "inicio": 0.12,
+   "fin": 2.642
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/052/voz/02.wav",
+   "texto": "But you'll never see one. Why don't they rot?",
+   "clave": [
+    "never",
+    "rot"
+   ],
+   "inicio": 2.792,
+   "fin": 5.678
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "laguna",
+   "audio": "salida/052/voz/03.wav",
+   "texto": "Venice, 1631. The city is built on a lagoon. Mud, not rock.",
+   "clave": [
+    "Mud"
+   ],
+   "dicho": "Venice, sixteen thirty-one. The city is built on a lagoon. Mud, not rock.",
+   "inicio": 5.828,
+   "fin": 10.226
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "pilotes",
+   "audio": "salida/052/voz/04.wav",
+   "texto": "So they hammer tree trunks into the mud. Side by side.",
+   "clave": [
+    "trunks"
+   ],
+   "inicio": 10.376,
+   "fin": 14.665
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "millon",
+   "audio": "salida/052/voz/05.wav",
+   "texto": "Under this one church: about a million of them.",
+   "clave": [
+    "million"
+   ],
+   "inicio": 14.815,
+   "fin": 17.124
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/052/voz/06.wav",
+   "texto": "Here's the trick: down there, there's almost no oxygen. So the wood can't rot.",
+   "clave": [
+    "oxygen"
+   ],
+   "inicio": 17.274,
+   "fin": 21.539
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/052/voz/07.wav",
+   "texto": "Bob wasn't sure. So he dived down to check.",
+   "clave": [
+    "check"
+   ],
+   "inicio": 21.689,
+   "fin": 24.724
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/052/voz/08.wav",
+   "texto": "He pulled one out. Just one. To look.",
+   "clave": [
+    "one"
+   ],
+   "inicio": 24.874,
+   "fin": 26.824
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/052/voz/09.wav",
+   "texto": "Would you live on a buried forest? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ],
+   "inicio": 26.974,
+   "fin": 30.326
+  }
+ ]
+}
