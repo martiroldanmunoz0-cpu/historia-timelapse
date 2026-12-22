@@ -257,6 +257,8 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [x] **20-12: Shorts 044-047 (reglas 25-30) PROGRAMADOS con su sí:** 044 cJPt6PRlZE0 · 045 ppY-rjGa2Wk · 046 UTHrOp2XSVc · 047 5D7dKU9DYek. 044 llave del Titanic (hoy 20-12 21:00, enlaza a L04),
       045 antorcha de la Estatua de la Libertad (lun 21-12 15:00), 046 hombre de la bandera roja (21-12 18:00), 047 Big Ben y los peniques (21-12 21:00).
+- [x] **22-12: Shorts 048-052 (reglas 25-30) PROGRAMADOS** (encargo directo «hazlos y súbelos»): 048 Coliseo agujeros La2wbhdXlsE (22-12 18:00) · 049 Niágara apagado nkZVyppg_tc (22-12 21:00) · 050 Stonehenge subasta sFrAeMjFfAM (23-12 15:00) · 051 London Bridge en Arizona 8JB6L4NJA9s (23-12 18:00) · 052 Venecia sobre 1 M de pilotes EVj0daRZ550 (23-12 21:00). Hoy no hubo Short de 15:00 (encargo a las 14:20). Duraciones 31-35 s (por encima de la meta 22-28).
+- [ ] **044 (llave del Titanic) atascado en 12 vistas** a las ~40 h (047 ya 1.119 en 16 h, 045 889, 046 516). Posible causa: tercer vídeo seguido de Titanic (043, L04, 044) → no repetir tema en días seguidos. Revisar en Studio si tiene alguna restricción.
 - [ ] **Medir la prueba** el 23-12: lanzar «Diagnóstico» y comparar `engagedViews/views` de 044-047 con la media del 47 % (meta ≥ 60 %, > 2.000 vistas en 48 h).
 - [ ] Usuario (Studio): «Vídeo relacionado» 043 → L04 y 022/013-016 → L02; tráiler del canal; comprobar listas de 037/043/L04; sí/no a retitular L01-L03.
 - [x] **18-20 dic: TODO programado (17-12, con su sí).** 18: 037 15:00 (UAlDuSacN4I), 038 18:00 (Et71bD4-QD0), 039 21:00 (VXh4oIrMVKQ) · 19: 040 15:00 (yl6T-iWwi5g), 041 18:00 (nSCKxlGod5U), 042 21:00 (UyyxoElJTIs) · 20: 043 15:00 (7_mGeiN_zmA) + **L04 Titanic 19:00 (MD8u8dMIzkk, miniatura propia subida)**. Listas: «Bob Dies in Every Era» OK desde el 038; en 037, 043 y L04 la API devolvió 409 «already exists» al crear la lista nueva → comprobar en Studio que están dentro. Siguiente: episodio 4 (Chernóbil 1986) solo cuando lo pida.
@@ -292,6 +294,7 @@ mkdir -p ~/.claude/youtube && cp config/voice.md ~/.claude/youtube/voice.md
 
 ## Registro
 - 2026-12-20 (2): 044-047 programados. Ojo: `publicar.yml` tiene concurrencia «publicar» y GitHub cancela las ejecuciones en espera si se lanzan más de 2 seguidas → lanzar de una en una.
+- 2026-12-22: 048-052 hechos y programados. Defs en `herramientas/anim/ep/{agujeros,niagara,stonehenge,puente,venecia}.js`. Arreglado: `data/publicados.json` de la rama iba atrasado respecto a main (el diagnóstico no veía 044-047) → copiado de main. Ojo en defs: `C.grande(c, W, y, …)` centra en W/2 (el 2.º argumento es el ancho, no la x) → usar helper `txt(x,…)` con translate.
 - 2026-12-20: Diagnóstico nuevo (con `engagedViews`): 27.309 vistas, 14 suscriptores; 25 Shorts en 840-1.600 vistas; ~47 % de vistas enganchadas;
   ~30 % llega al final; 3 comentarios y 3 compartidos en total; L01-L03 con 0-2 vistas. Análisis en `docs/11-analisis-techo-1000.md`, reglas 25-30.
   Plantilla `herramientas/anim/plantillas/short_v2.js` + `armar_v2.sh` (sello «BOB DIES IN EVERY VIDEO» 2 s, empuje de cámara y temblor en el gancho, Ledger a los 2 s).
