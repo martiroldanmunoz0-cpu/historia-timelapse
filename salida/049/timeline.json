@@ -1,0 +1,124 @@
+{
+ "titulo": "America Turned Off Niagara Falls for 6 Months. Here's Why.",
+ "total": 32.051,
+ "lienzo": [
+  1080,
+  1920
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/049/voz/01.wav",
+   "texto": "America turned off Niagara Falls.",
+   "clave": [
+    "off"
+   ],
+   "inicio": 0.12,
+   "fin": 2.23
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/049/voz/02.wav",
+   "texto": "For 6 months. But why would you stop a waterfall?",
+   "clave": [
+    "6",
+    "stop"
+   ],
+   "dicho": "For six months. But why would you stop a waterfall?",
+   "inicio": 2.38,
+   "fin": 5.592
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "presa",
+   "audio": "salida/049/voz/03.wav",
+   "texto": "June 1969. Army engineers dump about 27,000 tons of rock in the river.",
+   "clave": [
+    "27,000"
+   ],
+   "dicho": "June nineteen sixty-nine. Army engineers dump about twenty-seven thousand tons of rock in the river.",
+   "inicio": 5.742,
+   "fin": 11.359
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "seca",
+   "audio": "salida/049/voz/04.wav",
+   "texto": "The roar stops. The American Falls go dry.",
+   "clave": [
+    "dry"
+   ],
+   "inicio": 11.509,
+   "fin": 13.78
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "rocas",
+   "audio": "salida/049/voz/05.wav",
+   "texto": "Underneath: a wall of cracked rock, and a pile of fallen boulders.",
+   "clave": [
+    "cracked"
+   ],
+   "inicio": 13.93,
+   "fin": 17.918
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/049/voz/06.wav",
+   "texto": "That's why: they were checking if the falls were crumbling.",
+   "clave": [
+    "crumbling"
+   ],
+   "inicio": 18.068,
+   "fin": 20.706
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/049/voz/07.wav",
+   "texto": "Bob saw something else. Coins. Thousands of tourist coins.",
+   "clave": [
+    "Coins"
+   ],
+   "inicio": 20.856,
+   "fin": 24.987
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/049/voz/08.wav",
+   "texto": "November 25th: the dam comes out. Nobody told Bob.",
+   "clave": [
+    "25th",
+    "Bob"
+   ],
+   "dicho": "November twenty-fifth: the dam comes out. Nobody told Bob.",
+   "inicio": 25.137,
+   "fin": 28.57
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/049/voz/09.wav",
+   "texto": "Would you walk down there? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ],
+   "inicio": 28.72,
+   "fin": 31.301
+  }
+ ]
+}
