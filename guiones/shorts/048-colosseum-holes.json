@@ -1,0 +1,137 @@
+{
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "lista": "Bob Dies in Every Era",
+ "formato": "Reglas 25-30 (20-12-2026, docs/11): Bob en primer plano y en movimiento en el fotograma 0, sello de serie 2 s, bucle abierto hasta el final, pregunta hablada.",
+ "titulo": "The Colosseum Is Covered in Holes. Here's What Made Them.",
+ "animacion": "agujeros",
+ "hashtags": "#shorts #history #colosseum",
+ "gancho": {
+  "texto": "The Colosseum is covered in holes.",
+  "texto_pantalla": "WHO DID THIS?",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "WOULD YOU STEAL FROM IT? YES / NO",
+ "siguiente": "TOMORROW: BOB VS. NIAGARA FALLS",
+ "bob": "Bob es un chatarrero medieval que arranca grapas de hierro con una palanca; saca la última de un bloque y el bloque se le cae encima. Frase: 'Bob found the last clamp. The block found Bob.'",
+ "ledger": {
+  "grapas": "los agujeros son de las grapas de hierro que unían los bloques de travertino, arrancadas para reutilizar el metal tras la época romana (cartel del Parco archeologico del Colosseo / HMdb)",
+  "hierro": "~300 toneladas de hierro según estimaciones (Walks of Italy; cifra aproximada, otras fuentes ~200 t)",
+  "edad media": "el expolio fue sobre todo en la Edad Media, cuando el anfiteatro ya no se usaba (Walks of Italy)"
+ },
+ "fuentes": [
+  "https://www.hmdb.org/m.asp?m=265979",
+  "https://www.walksofitaly.com/blog/art-culture/what-is-the-colosseum-made-of",
+  "https://rome.us/ask-us/why-the-colosseum-has-holes.html"
+ ],
+ "descripcion": "The holes all over the Colosseum's walls aren't battle damage. The Romans held its stone blocks together with iron clamps, ~300 tonnes of metal by some estimates. After Rome fell, people pried the clamps out to melt and reuse the iron, leaving hundreds of holes. Would you have stolen from it?",
+ "tags": [
+  "colosseum",
+  "colosseum holes",
+  "ancient rome",
+  "rome history",
+  "roman engineering",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/048/voz/01.wav",
+   "texto": "The Colosseum is covered in holes.",
+   "clave": [
+    "holes"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/048/voz/02.wav",
+   "texto": "For 1,000 years, you'd never guess what made them. Why?",
+   "clave": [
+    "1,000"
+   ],
+   "dicho": "For a thousand years, you'd never guess what made them. Why?"
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "piedra",
+   "audio": "salida/048/voz/03.wav",
+   "texto": "Rome, 80 AD. No cement between the blocks. Just stone on stone.",
+   "clave": [
+    "80"
+   ],
+   "dicho": "Rome, eighty AD. No cement between the blocks. Just stone on stone."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "caos",
+   "audio": "salida/048/voz/04.wav",
+   "texto": "Earthquakes. Wars. Rome falls. The arena empties.",
+   "clave": [
+    "falls"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "ladrones",
+   "audio": "salida/048/voz/05.wav",
+   "texto": "Then people start climbing the walls. With hammers.",
+   "clave": [
+    "hammers"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "hierro",
+   "audio": "salida/048/voz/06.wav",
+   "texto": "Inside every joint: iron clamps. Around 300 tonnes of them.",
+   "clave": [
+    "300"
+   ],
+   "dicho": "Inside every joint: iron clamps. Around three hundred tonnes of them."
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/048/voz/07.wav",
+   "texto": "Bob was a scrap hunter. Bob was good at it.",
+   "clave": [
+    "scrap"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/048/voz/08.wav",
+   "texto": "Bob found the last clamp holding a block. The block found Bob.",
+   "clave": [
+    "last",
+    "block"
+   ]
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/048/voz/09.wav",
+   "texto": "Would you have stolen from it? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ]
+  }
+ ]
+}

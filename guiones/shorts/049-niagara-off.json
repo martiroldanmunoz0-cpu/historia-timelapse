@@ -1,0 +1,140 @@
+{
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "lista": "Bob Dies in Every Era",
+ "formato": "Reglas 25-30 (20-12-2026, docs/11): Bob en primer plano y en movimiento en el fotograma 0, sello de serie 2 s, bucle abierto hasta el final, pregunta hablada.",
+ "titulo": "America Turned Off Niagara Falls for 6 Months. Here's Why.",
+ "animacion": "niagara",
+ "hashtags": "#shorts #history #niagarafalls",
+ "gancho": {
+  "texto": "America turned off Niagara Falls.",
+  "texto_pantalla": "SWITCHED OFF?!",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "WOULD YOU WALK DOWN THERE? YES / NO",
+ "siguiente": "TOMORROW: BOB BUYS STONEHENGE",
+ "bob": "Bob baja a la catarata seca a recoger monedas que tiraron los turistas; el 25 de noviembre retiran la presa y vuelve el agua. Frase: 'Nobody told Bob the water was coming back. Bob. Run.'",
+ "ledger": {
+  "presa": "el Cuerpo de Ingenieros del Ejército de EE. UU. construyó una ataguía y dejó seca la American Falls en junio de 1969 (USACE Buffalo District / History.com)",
+  "motivo": "para estudiar la erosión y las rocas caídas al pie de la catarata (USACE)",
+  "roca": "~27.000 toneladas de roca en la presa (History.com; otras fuentes ~28.000)",
+  "vuelta": "la ataguía se retiró el 25-11-1969 y volvió el agua (USACE / CBC)",
+  "monedas": "aparecieron muchísimas monedas tiradas por los visitantes (Business Insider)"
+ },
+ "fuentes": [
+  "https://www.dvidshub.net/news/printable/326866",
+  "https://www.history.com/news/niagara-falls-dewatering-1969",
+  "https://www.cbc.ca/archives/when-the-u-s-turned-off-their-part-of-niagara-falls-1.5153072"
+ ],
+ "descripcion": "In June 1969, the US Army Corps of Engineers built a dam of ~27,000 tons of rock and switched off the American Falls to study the rock and erosion. For almost 6 months, people walked where the water had been, and the riverbed was full of coins. On November 25, 1969, they let the water back. Would you walk down there?",
+ "tags": [
+  "niagara falls",
+  "niagara falls turned off",
+  "american falls 1969",
+  "us history",
+  "engineering history",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/049/voz/01.wav",
+   "texto": "America turned off Niagara Falls.",
+   "clave": [
+    "off"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/049/voz/02.wav",
+   "texto": "For 6 months. But why would you stop a waterfall?",
+   "clave": [
+    "6",
+    "stop"
+   ],
+   "dicho": "For six months. But why would you stop a waterfall?"
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "presa",
+   "audio": "salida/049/voz/03.wav",
+   "texto": "June 1969. Army engineers dump about 27,000 tons of rock in the river.",
+   "clave": [
+    "27,000"
+   ],
+   "dicho": "June nineteen sixty-nine. Army engineers dump about twenty-seven thousand tons of rock in the river."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "seca",
+   "audio": "salida/049/voz/04.wav",
+   "texto": "The roar stops. The American Falls go dry.",
+   "clave": [
+    "dry"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "rocas",
+   "audio": "salida/049/voz/05.wav",
+   "texto": "Underneath: a wall of cracked rock, and a pile of fallen boulders.",
+   "clave": [
+    "cracked"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/049/voz/06.wav",
+   "texto": "That's why: they were checking if the falls were crumbling.",
+   "clave": [
+    "crumbling"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/049/voz/07.wav",
+   "texto": "Bob saw something else. Coins. Thousands of tourist coins.",
+   "clave": [
+    "Coins"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/049/voz/08.wav",
+   "texto": "November 25th: the dam comes out. Nobody told Bob.",
+   "clave": [
+    "25th",
+    "Bob"
+   ],
+   "dicho": "November twenty-fifth: the dam comes out. Nobody told Bob."
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/049/voz/09.wav",
+   "texto": "Would you walk down there? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ]
+  }
+ ]
+}

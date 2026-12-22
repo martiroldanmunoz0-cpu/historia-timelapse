@@ -1,0 +1,139 @@
+{
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "lista": "Bob Dies in Every Era",
+ "formato": "Reglas 25-30 (20-12-2026, docs/11): Bob en primer plano y en movimiento en el fotograma 0, sello de serie 2 s, bucle abierto hasta el final, pregunta hablada.",
+ "titulo": "London Bridge Is in Arizona. Here's How It Got There.",
+ "animacion": "puente",
+ "hashtags": "#shorts #history #londonbridge",
+ "gancho": {
+  "texto": "London Bridge is in Arizona.",
+  "texto_pantalla": "IN THE DESERT?",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "WOULD YOU BUY A BRIDGE? YES / NO",
+ "siguiente": "TOMORROW: BOB VS. VENICE",
+ "bob": "Bob ayuda a montar el puente en el desierto; se echa la siesta en el cauce seco del canal justo cuando lo inundan. Frase: 'They flooded the canal. Bob was napping in it.'",
+ "ledger": {
+  "compra": "18-4-1968: Robert McCulloch compra el London Bridge de 1831 por ~$2,46 millones (Wikipedia; History.com)",
+  "motivo": "McCulloch quería atraer gente a su ciudad nueva, Lake Havasu City (History.com)",
+  "traslado": "las piedras de fachada viajaron por barco vía Panamá; el puente nuevo es de hormigón revestido con ellas (Wikipedia)",
+  "canal": "se excavó un canal para que el puente cruzara agua (History.com)",
+  "mito": "la idea de que creía comprar el Tower Bridge la negaron McCulloch y el vendedor, Ivan Luckin (Wikipedia)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/London_Bridge_(Lake_Havasu_City)",
+  "https://www.history.com/news/how-london-bridge-ended-up-in-arizona",
+  "https://www.bloomberg.com/news/articles/2013-10-10/how-the-london-bridge-ended-up-in-arizona"
+ ],
+ "descripcion": "In 1968, London sold its 1831 London Bridge, which was sinking into the Thames. American businessman Robert McCulloch paid ~$2.46 million, shipped its stone facing to Arizona and rebuilt it in Lake Havasu City, over a canal dug just so it had water to cross. And no, he didn't think he was buying Tower Bridge: he denied it. Would you buy a bridge?",
+ "tags": [
+  "london bridge",
+  "lake havasu",
+  "london bridge arizona",
+  "robert mcculloch",
+  "weird history",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/051/voz/01.wav",
+   "texto": "London Bridge is in Arizona.",
+   "clave": [
+    "Arizona"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/051/voz/02.wav",
+   "texto": "You never asked how. Or why someone paid 2 million for it?",
+   "clave": [
+    "2"
+   ],
+   "dicho": "You never asked how. Or why someone paid two million for it?"
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "hunde",
+   "audio": "salida/051/voz/03.wav",
+   "texto": "London, 1960s. The old bridge is sinking into the Thames.",
+   "clave": [
+    "sinking"
+   ],
+   "dicho": "London, nineteen sixties. The old bridge is sinking into the Thames."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "mcculloch",
+   "audio": "salida/051/voz/04.wav",
+   "texto": "So London sells it. The buyer: an American with a desert town and no tourists.",
+   "clave": [
+    "desert"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "barco",
+   "audio": "salida/051/voz/05.wav",
+   "texto": "1968: about 2.46 million dollars. The stones sail to Arizona.",
+   "clave": [
+    "2.46"
+   ],
+   "dicho": "Nineteen sixty-eight: about two point four six million dollars. The stones sail to Arizona."
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "mito",
+   "audio": "salida/051/voz/06.wav",
+   "texto": "Did he think he bought Tower Bridge? He always said no.",
+   "clave": [
+    "Tower"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/051/voz/07.wav",
+   "texto": "One problem: no river. So they dug one. Bob napped in it.",
+   "clave": [
+    "dug",
+    "napped"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/051/voz/08.wav",
+   "texto": "Then they let the water in.",
+   "clave": [
+    "water"
+   ]
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/051/voz/09.wav",
+   "texto": "Would you buy a bridge? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ]
+  }
+ ]
+}

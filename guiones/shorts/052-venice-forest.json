@@ -1,0 +1,137 @@
+{
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "lista": "Bob Dies in Every Era",
+ "formato": "Reglas 25-30 (20-12-2026, docs/11): Bob en primer plano y en movimiento en el fotograma 0, sello de serie 2 s, bucle abierto hasta el final, pregunta hablada.",
+ "titulo": "This Venice Church Stands on a Million Trees",
+ "animacion": "venecia",
+ "hashtags": "#shorts #history #venice",
+ "gancho": {
+  "texto": "This church stands on 1 million trees.",
+  "texto_pantalla": "1,000,000 TREES?",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "WOULD YOU LIVE ON IT? YES / NO",
+ "siguiente": "TOMORROW: BOB VS. ANOTHER FAMOUS PLACE",
+ "bob": "Bob, buceando en el barro bajo la iglesia, decide sacar 'un solo' pilote para ver si está podrido; la iglesia se le inclina encima. Frase: 'Bob pulled one out. Just to check.'",
+ "ledger": {
+  "pilotes": "Santa Maria della Salute descansa sobre ~1.000.000 de pilotes de madera (Wikipedia; una fuente da 1.106.657)",
+  "madera": "en Venecia: aliso, alerce, roble, pino y olmo (estudios de cimentaciones venecianas)",
+  "barro": "no se pudren porque están en barro de laguna con muy poco oxígeno (Wikipedia: Timber piling)",
+  "construccion": "la iglesia se empezó en 1631 tras la peste (Wikipedia)"
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute",
+  "https://en.wikipedia.org/wiki/Timber_piling",
+  "https://repository.tudelft.nl/record/uuid:baf4c9bc-bda9-4f1d-878b-ae8b9cd020eb"
+ ],
+ "descripcion": "Santa Maria della Salute in Venice rests on roughly 1,000,000 wooden piles driven into the lagoon mud. Venice's builders used alder, larch, oak, pine and elm. The piles don't rot because the mud and water keep the oxygen out, so the wood slowly turns almost to stone. Would you live on a buried forest?",
+ "tags": [
+  "venice",
+  "santa maria della salute",
+  "venice foundations",
+  "italy history",
+  "engineering history",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/052/voz/01.wav",
+   "texto": "This church stands on 1 million trees.",
+   "clave": [
+    "1"
+   ],
+   "dicho": "This church stands on one million trees."
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/052/voz/02.wav",
+   "texto": "But you'll never see one. Why don't they rot?",
+   "clave": [
+    "never",
+    "rot"
+   ]
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "laguna",
+   "audio": "salida/052/voz/03.wav",
+   "texto": "Venice, 1631. The city is built on a lagoon. Mud, not rock.",
+   "clave": [
+    "Mud"
+   ],
+   "dicho": "Venice, sixteen thirty-one. The city is built on a lagoon. Mud, not rock."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "pilotes",
+   "audio": "salida/052/voz/04.wav",
+   "texto": "So they hammer tree trunks into the mud. Side by side.",
+   "clave": [
+    "trunks"
+   ]
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "millon",
+   "audio": "salida/052/voz/05.wav",
+   "texto": "Under this one church: about a million of them.",
+   "clave": [
+    "million"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/052/voz/06.wav",
+   "texto": "Here's the trick: down there, there's almost no oxygen. So the wood can't rot.",
+   "clave": [
+    "oxygen"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/052/voz/07.wav",
+   "texto": "Bob wasn't sure. So he dived down to check.",
+   "clave": [
+    "check"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/052/voz/08.wav",
+   "texto": "He pulled one out. Just one. To look.",
+   "clave": [
+    "one"
+   ]
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/052/voz/09.wav",
+   "texto": "Would you live on a buried forest? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "tipo": "short",
+ "idioma": "en",
+ "velocidad": 1.1,
+ "hueco": 0.15,
+ "cola": 0.6,
+ "lista": "Bob Dies in Every Era",
+ "formato": "Reglas 25-30 (20-12-2026, docs/11): Bob en primer plano y en movimiento en el fotograma 0, sello de serie 2 s, bucle abierto hasta el final, pregunta hablada.",
+ "titulo": "Someone Bought Stonehenge at an Auction for £6,600",
+ "animacion": "stonehenge",
+ "hashtags": "#shorts #history #stonehenge",
+ "gancho": {
+  "texto": "Someone bought Stonehenge at an auction.",
+  "texto_pantalla": "SOLD! TO WHO?",
+  "bob_fotograma0": true
+ },
+ "pregunta_final": "WOULD YOU BUY IT? YES / NO",
+ "siguiente": "TOMORROW: BOB VS. LONDON BRIDGE",
+ "bob": "Bob puja también, pierde, y decide llevarse 'solo una piedra' a casa; la levanta con una palanca y la piedra cae sobre él. Frase: 'Bob tried to take one home. The stone said no.'",
+ "ledger": {
+  "subasta": "21-9-1915, subasta en Salisbury: Cecil Chubb compra Stonehenge por £6.600 (English Heritage)",
+  "sillas": "la leyenda dice que su mujer le mandó a comprar sillas de comedor; es una historia transmitida, no un hecho seguro (English Heritage)",
+  "regalo": "26-10-1918: Cecil y Mary Chubb lo regalan a la nación (English Heritage)",
+  "titulo": "Chubb recibió un título nobiliario (baronet, 1919) (Wikipedia: Cecil Chubb)",
+  "lote": "Stonehenge salió como lote dentro de la finca Amesbury Abbey (English Heritage)"
+ },
+ "fuentes": [
+  "https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/stonehenge-monumental-auction/",
+  "https://www.english-heritage.org.uk/about/search-news/stonehenge-sold-100-years-ago/",
+  "https://en.wikipedia.org/wiki/Cecil_Chubb"
+ ],
+ "descripcion": "On September 21, 1915, Stonehenge went up for auction in Salisbury. A local man, Cecil Chubb, bought it for £6,600. Legend says his wife had sent him to buy dining chairs. Three years later, Cecil and Mary Chubb gave it to the nation, and today English Heritage looks after it. Would you have bought it?",
+ "tags": [
+  "stonehenge",
+  "stonehenge auction",
+  "cecil chubb",
+  "british history",
+  "1915",
+  "history shorts",
+  "the ledger of ages"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "quien": "narrador",
+   "escena": "gancho",
+   "audio": "salida/050/voz/01.wav",
+   "texto": "Someone bought Stonehenge at an auction.",
+   "clave": [
+    "auction"
+   ]
+  },
+  {
+   "id": "02",
+   "quien": "narrador",
+   "escena": "gancho2",
+   "audio": "salida/050/voz/02.wav",
+   "texto": "For 6,600 pounds. You'd never guess why. Or what happened next?",
+   "clave": [
+    "6,600"
+   ],
+   "dicho": "For six thousand six hundred pounds. You'd never guess why. Or what happened next?"
+  },
+  {
+   "id": "03",
+   "quien": "narrador",
+   "escena": "sala",
+   "audio": "salida/050/voz/03.wav",
+   "texto": "1915. The owner's heir died in the war. The land is for sale.",
+   "clave": [
+    "1915",
+    "sale"
+   ],
+   "dicho": "Nineteen fifteen. The owner's heir died in the war. The land is for sale."
+  },
+  {
+   "id": "04",
+   "quien": "narrador",
+   "escena": "lote",
+   "audio": "salida/050/voz/04.wav",
+   "texto": "Next lot: Stonehenge. About 5,000 years old.",
+   "clave": [
+    "15",
+    "5,000"
+   ],
+   "dicho": "Next lot: Stonehenge. About five thousand years old."
+  },
+  {
+   "id": "05",
+   "quien": "narrador",
+   "escena": "chubb",
+   "audio": "salida/050/voz/05.wav",
+   "texto": "A local lawyer raises his hand. Sold.",
+   "clave": [
+    "Sold"
+   ]
+  },
+  {
+   "id": "06",
+   "quien": "narrador",
+   "escena": "sillas",
+   "audio": "salida/050/voz/06.wav",
+   "texto": "Legend says his wife sent him for dining chairs.",
+   "clave": [
+    "chairs"
+   ]
+  },
+  {
+   "id": "07",
+   "quien": "narrador",
+   "escena": "respuesta",
+   "audio": "salida/050/voz/07.wav",
+   "texto": "Three years later, he gave it away. To the whole country.",
+   "clave": [
+    "gave"
+   ]
+  },
+  {
+   "id": "08",
+   "quien": "narrador",
+   "escena": "bob",
+   "audio": "salida/050/voz/08.wav",
+   "texto": "Bob lost. So he took one stone home.",
+   "clave": [
+    "one"
+   ]
+  },
+  {
+   "id": "09",
+   "quien": "narrador",
+   "escena": "bob2",
+   "audio": "salida/050/voz/09.wav",
+   "texto": "About 25 tons. The stone said no.",
+   "clave": [
+    "25"
+   ],
+   "dicho": "About twenty-five tons. The stone said no."
+  },
+  {
+   "id": "10",
+   "quien": "narrador",
+   "escena": "pregunta",
+   "audio": "salida/050/voz/10.wav",
+   "texto": "Would you have bought it? Yes or no?",
+   "clave": [
+    "Yes",
+    "no"
+   ]
+  }
+ ]
+}
